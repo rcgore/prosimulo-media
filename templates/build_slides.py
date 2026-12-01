@@ -21,10 +21,13 @@ h1{{color:#123A5A;font-weight:700;letter-spacing:-1px;line-height:1.08}}.sub{{co
 .small{{font-size:26px;color:#6F8CA3;margin-top:26px}}'''
 def page(body): return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>'
 # 1. camera screen with viewfinder
-cam=open('/home/claude/slides/camscreen.html').read()
-s=cam.index('<svg'); e=cam.index('</svg>')+6
-vf=f'<svg style="position:absolute;left:0;top:318px" width="1125" height="1500" viewBox="0 0 1125 1500">{cfg["viewfinder_svg"]}</svg>'
-open(f'{out}_cam.html','w').write(cam[:s]+vf+cam[e:])
+if 'screen_html' in cfg:
+    open(f'{out}_cam.html','w').write(cfg['screen_html'])
+else:
+    cam=open('/home/claude/slides/camscreen.html').read()
+    s=cam.index('<svg'); e=cam.index('</svg>')+6
+    vf=f'<svg style="position:absolute;left:0;top:318px" width="1125" height="1500" viewBox="0 0 1125 1500">{cfg["viewfinder_svg"]}</svg>'
+    open(f'{out}_cam.html','w').write(cam[:s]+vf+cam[e:])
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path="/usr/bin/google-chrome")
     pg=b.new_page(viewport={"width":1125,"height":2436}); pg.goto(f"file://{out}_cam.html"); pg.wait_for_timeout(300); pg.screenshot(path=f"{out}_cam.png")
@@ -44,7 +47,7 @@ with sync_playwright() as p:
   <div style="font-size:22px;color:#123A5A;margin-top:8px;line-height:1.35">{c["d"]}</div>
   <div style="display:flex;gap:12px;margin-top:20px"><div style="background:#123A5A;color:#fff;font-weight:700;font-size:23px;border-radius:28px;padding:13px 30px">Confirm</div><div style="border:2px solid #9FB6CC;color:#6F8CA3;font-weight:600;font-size:23px;border-radius:28px;padding:11px 30px">Edit</div></div></div>
  <div style="position:absolute;left:0;right:0;bottom:110px;height:130px;background:rgba(18,58,90,.94);display:flex;align-items:center;justify-content:center;gap:34px;z-index:2;color:#fff;font-weight:700;font-size:40px">
-  <span><span class="n">1</span>Snap it.</span><span><span class="n">2</span>Confirm it.</span><span><span class="n">3</span><span style="color:#9FB6CC">Forget it.</span></span></div>
+  <span><span class="n">1</span>{cfg.get("step1","Snap it.")}</span><span><span class="n">2</span>Confirm it.</span><span><span class="n">3</span><span style="color:#9FB6CC">Forget it.</span></span></div>
  {FOOT}</div>'''.replace('class="n"','style="display:inline-flex;width:52px;height:52px;border-radius:26px;background:#E3EEF7;color:#123A5A;align-items:center;justify-content:center;font-size:30px;margin-right:12px;vertical-align:middle"')
     s2=f'''<div class="slide" id="s">{HEAD}<div style="padding:190px 64px 0">
  <div class="label">EXAMPLE CONVERSATION WITH AN AI CONNECTED TO PROSIMULO</div>
