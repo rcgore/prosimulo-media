@@ -445,35 +445,75 @@
 - **Recall (in Grok):** "Review this sign draft against the brief and the brand words."
 - **Real answer from:** sign brief; brand words; readability check
 
-## I. Held for later
+## I. Approvals, deadlines and the whole project
 
-### 53. Round 2 on the sign
-- **Held.** Needs the sign feedback record.
+### 53. The menu board, delivered
+- **Save:** intentional · 💬
+- **Slide 1:** "Menu board artwork delivered, 36 × 24." → **Menu board delivered**
+- **Slide 2:** "It's the $650 change, billed with the balance." → same
+- **Gap:** the final invoice
+- **Recall:** "Did I deliver the menu board, and how is it being billed?"
+- **Real answer from:** menu board delivered (November 2); Time log — menu board (7 hours); invoice open item
 
-### 54. The sign shop's specs
-- **Held.** Needs the reply.
+### 54. Which color goes where
+- **Save:** casual · 💬
+- **Slide 1:** "Cedar red for product names; pine green for backgrounds and the sign." → **Palette usage rules**
+- **Slide 2:** "Charcoal for all body text, for contrast." → same
+- **Gap:** the sign shop asks
+- **Recall:** "Which brand color is the sign background, and what color is body text?"
+- **Real answer from:** palette usage rules; sign brief
 
-### 55. Instagram: yes or no?
-- **Held.** Needs the decision.
+### 55. Where the meeting time went
+- **Save:** casual · 💬
+- **Slide 1:** "Eight hours on calls, meetings and email so far." → **Time log — meetings and email**
+- **Slide 2:** "Not billed separately." → same
+- **Gap:** quoting the next project
+- **Recall:** "How much time did client communication take on this job?"
+- **Real answer from:** meetings and email (8 hours); Estimate vs actual hours (73 hours excluding communication)
 
-### 56. Delivery day
-- **Held until December 11.**
+### 56. Label text from the client
+- **Save:** casual · 💬
+- **Slide 1:** "Got the ingredient and allergen text for the six products." → **Label text received**
+- **Slide 2:** "Cinnamon bread text came October 22." → same
+- **Gap:** a reprint with a recipe change
+- **Recall:** "When did the owners send the label text, and who confirmed it?"
+- **Real answer from:** label text received; Label content requirements (owners confirm accuracy)
 
-### 57. Did they pay?
-- **Held until after December 26.**
+### 57. Everything approved in writing
+- **Save:** intentional · 📎 (each approval email)
+- **Slide 1:** "Labels approved by both owners by email." → **Approval — labels by email**
+- **Slide 2:** "Save every approval like this." → same
+- **Gap:** a dispute about what was approved
+- **Recall:** "List every written approval and its date."
+- **Real answer from:** logo (September 23), palette (September 30), 7th label (October 20), menu board (October 27), labels (November 4)
+- **Watch:** strong trust story: the paper trail comes back in one answer.
 
-### 58. The sign goes up
-- **Held until January.**
+### 58. Have we hit every deadline?
+- **Save:** casual · 💬 (as each milestone closed)
+- **Recall:** "Have we hit every deadline in the timeline so far?"
+- **Real answer from:** project timeline vs. logo final (September 23), palette (September 30), labels approved (November 4); the sign still in round 1
+- **Watch:** check the real answer's dates against the timeline.
 
-### 59. The case study goes live
-- **Held until after the sign is installed.**
+### 59. What's left before December 11?
+- **Save:** casual · 💬
+- **Slide 1:** "Logo, palette, labels and menu board are done." → **Project status summary**
+- **Slide 2:** "Still to do: sign specs, sign final, guidelines, delivery, invoice." → same
+- **Gap:** the first week of December
+- **Recall:** "What's left to do before December 11, in order?"
+- **Real answer from:** status summary; guidelines (December 6); sign artwork (December 4); delivery list; invoice
 
-### 60. The whole project, start to finish
-- **Held until wrap-up.** The series closer.
+### 60. One question, the whole project
+- **Save:** all of the above
+- **Recall:** "Give me Cedar & Pine start to finish: scope, changes, approvals, hours, money and what's left."
+- **Real answer from:** scope; change log; approvals; hours and rate; balance; status summary
+- **Watch:** series closer. When the sign, delivery and payment records exist, rerun it for a finished-project version.
+
+### Later stories, once the records exist
+- Sign round 2 feedback; the sign shop's specs; the Instagram decision; delivery day (December 11); payment (due December 26); the sign installed (January); the case study posted.
 
 ---
 
 **Overlaps to mark:** 27/31, 32/33, 38/39, 50/52.
-**Held:** 53–60.
+**Held:** none. Seven later stories are listed at the end of section I for when their records exist.
 **Run now:** #41 (sign feedback overdue), #30 (the Instagram follow-up was due December 1), #42 (launch is December 5).
 **Strongest:** #1 (in scope?), #14 (the freebie and precedent), #18 (who owns the allergen text), #38 (the call briefing).
