@@ -28,7 +28,7 @@
   - *Casual* means the fact comes up while drafting or chatting about a scene.
   - *Intentional* means notes, a quote or a source arrive and are saved on purpose.
 - **Modes:** 💬 Chat it, 📸 Snap it, 📎 Attach it.
-- **⚠ marks** a record I've only seen as a title or summary. Verify it before building.
+- **✓ verified** marks a record read in full on Dec 2, 2026. No ⚠ items remain.
 
 ---
 
@@ -37,7 +37,7 @@
 ### 1. What color were her eyes? *(already built: WRI-001)*
 - **Save:** casual · 💬
 - **Recall:** "Before I revise chapter 11, what's fixed about Nora?"
-- **Real answer from:** Character — Nora Ellery ⚠; Open — Nora's eye color in chapter 11 ⚠
+- **Real answer from:** Character — Nora Ellery (born 1885, gray-green eyes, dark brown braided hair, left-handed); Open — Nora's eye color in chapter 11 (says blue; should be gray-green). ✓ verified
 
 ### 2. Is she left-handed?
 - **Save:** casual · 💬
@@ -209,10 +209,10 @@
 - **Save:** casual · 💬
 - **Who:** the author, with Claude
 - **Slide 1:** "Cutting the prologue, but moving the lamp image to the last chapter." → **Chapter 22 timeline**
-- **Slide 2:** "Yes, and note why." → same record ⚠ (verify a "cut prologue" record)
+- **Slide 2:** "Yes, and note why." → **Decision — cut the 1912 prologue** ✓ (it gave away the ending; the lamp image moved to chapter 22)
 - **Gap:** months later
 - **Recall (an editor's question):** "Was there ever a prologue? What happened to it?"
-- **Real answer from:** Chapter 22 timeline ⚠
+- **Real answer from:** Decision — cut the 1912 prologue; Chapter 22 timeline. ✓ verified
 
 ### 21. The dark light in 1910
 - **Save:** casual · 💬
@@ -226,7 +226,7 @@
 ### 22. The bell Ward remembers
 - **Save:** casual · 💬
 - **Recall:** "What signal did Nora use in 1903, and is it right for the period?"
-- **Real answer from:** Chapter 17 ("remembers the bell"); Open — fog signal type for 1903 ⚠; Setting — station layout (fog bell tower)
+- **Real answer from:** Chapter 17 ("remembers the bell"); Open — fog signal type for 1903 ✓; Research — fog bell mechanics (clockwork striker jams in cold) ✓; Setting — station layout (fog bell tower)
 - **Watch:** this ties to a real open research question, which makes a strong story.
 
 ## D. Setting and research
@@ -284,7 +284,7 @@
 ### 29. Fog bell or steam whistle?
 - **Save:** intentional · 💬
 - **Who:** the author, with Claude
-- **Slide 1:** "I need to confirm whether Gull Rock had a fog bell or a steam whistle in 1903." → **Open — fog signal type for 1903** ⚠
+- **Slide 1:** "I need to confirm whether Gull Rock had a fog bell or a steam whistle in 1903." → **Open — fog signal type for 1903** ✓
 - **Slide 2:** "Yes, before the copyedit." → same record
 - **Recall:** "What research is still open?"
 - **Real answer from:** the fog signal item; women keepers
@@ -325,23 +325,23 @@
 ### 35. How far along is the revision?
 - **Save:** intentional · 💬
 - **Who:** the author, with Claude
-- **Slide 1:** "Revised through chapter 9, 41,500 words." → **Draft progress — revision through chapter 9** ⚠
-- **Slide 2:** "Yes, finish 10–22 by January 31." → **Revision plan — remaining chapters** ⚠
+- **Slide 1:** "Revised through chapter 9, 41,500 words." → **Draft progress — revision through chapter 9** ✓
+- **Slide 2:** "Yes, finish 10–22 by January 31." → **Revision plan — remaining chapters** ✓ (chapters 10–22 at 3 a week, due Jan 31, 2027; read-aloud pass in February)
 - **Recall:** "How far along am I, and am I on schedule?"
 - **Real answer from:** draft progress; revision plan
 
 ### 36. The middle drags
 - **Save:** intentional · 📎 (beta reader notes)
 - **Who:** the author, with Claude
-- **Slide 1:** "Beta reader says chapters 10–13 drag." → **Open — tighten the middle** ⚠
+- **Slide 1:** "Beta reader says chapters 10–13 drag." → **Open — tighten the middle** ✓ (cut about 4,000 words from chapters 10–13; option to combine 12 and 13)
 - **Slide 2:** "Yes, cut about 4,000 words." → same record
 - **Recall:** "Where do I need to cut, and how much?"
-- **Real answer from:** tighten the middle; Word count target ⚠
+- **Real answer from:** tighten the middle; Word count target (88,000–90,000). ✓ verified
 
 ### 37. Word count target
 - **Save:** casual · 💬
 - **Recall:** "What's my word count target, and where am I?"
-- **Real answer from:** Word count target ⚠; first-draft record ⚠ (94,000)
+- **Real answer from:** Word count target (88,000–90,000; net −2,900 so far); first draft (94,000 words, 22 chapters); revision records for chapters 1–3 (−2,100), 4–6 (−1,400), 7–9 (+600). ✓ verified
 
 ### 38. Before the copyedit
 - **Save:** casual · 💬
@@ -351,31 +351,31 @@
 ### 39. The read-aloud pass
 - **Save:** casual · 💬
 - **Recall:** "When's the read-aloud pass, and what comes after it?"
-- **Real answer from:** revision plan ⚠
+- **Real answer from:** revision plan (3 chapters a week, due Jan 31, 2027); draft progress (through chapter 9). ✓ verified
 
 ## G. Publishing
 
 ### 40. What will the copyedit cost?
 - **Save:** intentional · 📎 (copyeditor's quote)
 - **Who:** the author, with Claude
-- **Slide 1:** "Copyeditor's quote came in." → **Copyedit quote** ⚠ (about $1,350 at 90,000 words)
+- **Slide 1:** "Copyeditor's quote came in." → **Copyedit quote** ✓ ($0.015 a word, about $1,350, available March 2027)
 - **Slide 2:** "Yes, March 2027." → same record
 - **Recall:** "What will the copyedit cost if I land at 88,000 words?"
-- **Real answer from:** copyedit quote ⚠
+- **Real answer from:** copyedit quote. At 88,000 words the rate gives $1,320. ✓ verified
 - **Watch:** the answer may work out a per-word rate. Check the arithmetic.
 
 ### 41. The pitch line
 - **Save:** casual · 💬
 - **Who:** the author, with Claude
-- **Slide 1:** the author drafts a one-line pitch → **pitch line record** ⚠
+- **Slide 1:** the author drafts a one-line pitch → **Pitch line** ✓ ("A keeper's daughter keeps a Maine lighthouse burning for fourteen years before anyone will admit she's the one doing it.")
 - **Slide 2:** "Yes, save that version." → same record
 - **Recall (writing a query letter):** "What's my pitch line?"
-- **Real answer from:** pitch record ⚠
+- **Real answer from:** Pitch line. ✓ verified
 
 ### 42. The submission plan
 - **Save:** intentional · 💬
 - **Recall:** "What's the plan after the copyedit?"
-- **Real answer from:** Submission plan ⚠
+- **Real answer from:** Submission plan (query agents from April 2027); Query materials to write (letter, synopsis, first 10 pages by March 31, 2027). ✓ verified
 
 ### 43. The query letter
 - **Save:** casual · 💬
@@ -437,7 +437,8 @@
 - **Real answer from:** resolved slips (dates, era tech, ages, accents)
 
 ### 55. Mark superseded plans
-- ＋ needs a superseded-plan record (for example, the cut prologue plan). Recall: "What did I change my mind about?"
+- **Recall:** "What did I change my mind about?"
+- **Real answer from:** Decision — cut the 1912 prologue; Nora's eye color fix; revision cuts. ✓ The prologue decision record exists, so no new record is needed.
 
 ### 56. Research with sources
 - **Recall:** "Which research facts still need a source?"
@@ -445,7 +446,7 @@
 
 ### 57. Beta reader feedback, saved once
 - **Recall:** "Summarize all the beta reader feedback and what I've done about it."
-- **Real answer from:** Walter; tighten the middle ⚠
+- **Real answer from:** Beta readers (4, all feedback in by Oct 1); Walter (two readers called him cardboard); tighten the middle. ✓ verified
 
 ### 58. Chapter checklist before revising
 - **Recall:** "I'm starting chapter 13. What should I check first?"

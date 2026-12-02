@@ -23,7 +23,7 @@
   - *Casual* means the thing worth saving comes up in passing.
   - *Intentional* means a result, brief or review arrives and is saved on purpose.
 - **Modes:** 💬 Chat it, 📸 Snap it, 📎 Attach it.
-- **⚠ marks** a record I haven't read in full. Verify it before building.
+- **✓ verified** marks a record read in full on Dec 2, 2026. No ⚠ items remain.
 - **No financial advice:** answers lay out numbers and never recommend spend.
 
 ---
@@ -54,7 +54,7 @@
 - **Slide 2:** "Yes, and note final creative approval is still pending." → **Creative Review and Approval Decision**
 - **Gap:** about two months later
 - **Recall:** "Is Work Trip Ready cleared to launch yet? How long has it been sitting?"
-- **Real answer from:** both decisions; NLT-041 Approval and NLT-042 Publication Record ⚠
+- **Real answer from:** both decisions; NLT-041 Approval (final approval must be attributable to the responsible role, not inferred from publication); NLT-042 Publication Record (launch date, channel, creative version, offer). No launch record exists yet, so the answer shows the campaign hasn't launched. ✓ verified
 - **Watch:** the real answer counts the days. A stalled approval is a strong, relatable moment.
 
 ### 4. Why is Meta getting 60%?
@@ -82,7 +82,7 @@
 - **Slide 2:** "Yes, and link it to NLT-128." → **NLT-128 — Demonstration-First Short-Form Opening**
 - **Gap:** months later
 - **Recall (a new agency):** "Which of our creative practices are approved, and which are still candidates?"
-- **Real answer from:** NLT-128; NLT-183; practice records ⚠ (verify status fields)
+- **Real answer from:** NLT-128 (Candidate); NLT-183 (results support it but don't elevate it to Approved); other candidates NLT-142, NLT-143, NLT-145; approved example NLT-164. ✓ verified
 
 ### 7. Who has to sign off on product claims?
 - **Save:** intentional · 💬
@@ -147,7 +147,7 @@
 - **Slide 2:** "Yes, and note it's only a test." → same record
 - **Gap:** months later
 - **Recall (a new agency):** "The aggressive durability video did better. Why don't we run it?"
-- **Real answer from:** NLT-160; NLT-192 (unsupported claims) ⚠ (verify NLT-160's outcome)
+- **Real answer from:** NLT-160 (higher engagement); NLT-161 (more audience doubt, weaker trust feedback); NLT-162 (Rejected, Feb 20, 2026: performance doesn't override claim rules); NLT-192 (unsupported terms). ✓ verified
 
 ### 14. Does "five days in one carry-on" promise anything?
 - **Save:** intentional · 📎 (campaign brief)
@@ -239,7 +239,7 @@
 - **Slide 2:** "Yes, and open on the packing problem." → same record
 - **Gap:** months later
 - **Recall (an editor):** "What does the Work Trip Ready Reel need technically?"
-- **Real answer from:** WTR-05; NLT-040 ⚠
+- **Real answer from:** WTR-05; NLT-040 Platform Review (check creative against platform rules and approved platform practices). ✓ verified
 
 ### 24. Is our category even eligible for ChatGPT ads?
 - **Save:** casual · 💬
@@ -302,7 +302,7 @@
 - **Save:** intentional · 📎
 - **Who:** the performance marketer, with Claude
 - **Slide 1:** "Airport to Meeting results." → **NLT-123 — Airport to Meeting — Campaign Result**
-- **Slide 2:** "Yes, and the lesson." → **NLT-124 — Lesson Learned** ⚠
+- **Slide 2:** "Yes, and the lesson." → **NLT-124 — Lesson Learned** ✓ (workflow and organization beat prestige imagery)
 - **Gap:** months later
 - **Recall:** "What works with business travelers: prestige imagery or practical benefits?"
 - **Real answer from:** NLT-123; NLT-124
@@ -351,7 +351,7 @@
 - **Slide 2:** "Yes, and finance says the margin story is weaker." → same record
 - **Gap:** a year later
 - **Recall (the CEO):** "Should we run a 20% sale again? It looked great last time."
-- **Real answer from:** NLT-158 ⚠ (verify the full content). Lay out the facts; no recommendation.
+- **Real answer from:** NLT-157 (72-hour test); NLT-158 (lower CAC, strong ROAS, but much less contribution gain than ROAS suggests); NLT-159 (team decision Dec 1, 2025: no always-on discounting; selective genuine promos allowed). Lay out the facts and the team's own decision; no recommendation. ✓ verified
 
 ### 36. When should specs lead?
 - **Save:** casual · 💬
@@ -465,7 +465,7 @@
 - **Slide 2:** "Yes, and when to reduce or investigate." → same record
 - **Gap:** weeks after launch
 - **Recall:** "Google AI is at $100 CAC two weeks in. What do our rules say?"
-- **Real answer from:** performance plan ⚠ (verify the exact rules)
+- **Real answer from:** Performance Management Plan. Rules: CAC > $85 with ROAS ≥ 3.5 → investigate before adding spend; CAC > $85 and ROAS < 3.5 → reduce or stop; AI channels → keep structured testing, no major reallocation without enough evidence. The answer depends on Google AI's ROAS, so the recall should state it. ✓ verified
 
 ### 48. Planning assumptions versus actuals
 - **Save:** casual · 💬
@@ -495,7 +495,7 @@
 - **Slide 2:** "Yes, and the same construction approach as the 38." → same record
 - **Gap:** months later
 - **Recall:** "Can the Waypoint 65 ad reuse the 38's durability claims?"
-- **Real answer from:** NLT-006; NLT-005; NLT-192 ⚠ (verify claim scope)
+- **Real answer from:** NLT-006 (shares the 38's construction philosophy); NLT-005; NLT-192 (claim support covers the Waypoint 38 shell only). No claim-support record exists for the 65, so the honest answer is "not yet verified." ✓ verified
 
 ### 51. What's in the Waypoint?
 - **Save:** intentional · 📸 (a photo of the bag's spec card)
@@ -515,7 +515,7 @@
 - **Slide 2:** "Yes, and it's still proposed." → same record
 - **Gap:** months later
 - **Recall:** "Did we ever test where ads should land?"
-- **Real answer from:** NLT-163 ⚠ (verify results)
+- **Real answer from:** NLT-163 (test); NLT-164 (Approved Apr 25, 2026: match the destination to intent; don't default to the homepage). Good before/after: saved as proposed, answered as approved. ✓ verified
 
 ### 53. Is the creator test approved?
 - **Save:** casual · 💬
@@ -529,11 +529,11 @@
 ### 54. Publication record
 - **Save:** intentional · 💬
 - **Who:** the creative producer, with Claude
-- **Slide 1:** "Logging what we published and when." → **NLT-042 Publication Record** ⚠
-- **Slide 2:** "Yes, and who approved it." → **NLT-041 Approval** ⚠
+- **Slide 1:** "Logging what we published and when." → **NLT-042 Publication Record** ✓
+- **Slide 2:** "Yes, and who approved it." → **NLT-041 Approval** ✓
 - **Gap:** months later
 - **Recall:** "Was the 30-Second Pack Reel approved before it ran?"
-- **Real answer from:** NLT-041; NLT-042 ⚠
+- **Real answer from:** NLT-041; NLT-042 (these are the rules; a per-campaign publication record for 30-Second Pack would need to be staged from NLT-126 facts). ✓ verified
 
 ### 55. Truthful claims
 - **Save:** intentional · 💬
