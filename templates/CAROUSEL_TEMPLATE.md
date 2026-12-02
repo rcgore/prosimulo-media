@@ -29,3 +29,5 @@ Closing slide (standard, approved December 1, 2026):
 - Bottom bar replaces the step strip: "Works with the AI you already use."
 - Footer link: prosimulo.ai/showcase.html
 - Per-slide keys used: full_html, ph_top, scale, cy, hfs, strip_text, link
+
+See STORY_SPEC.md at the repo root for all story rules (it supersedes this file where they differ).
