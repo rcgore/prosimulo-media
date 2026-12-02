@@ -2,19 +2,33 @@
 
 This is the one place for every rule about ProSimulo social stories. Use it whether you are Claude, Cursor or another agent. If a rule here conflicts with an older note, this file wins. Change it only with the founder's approval, and add the date.
 
-Last updated: December 1, 2026.
+Last updated: December 1, 2026 (added casual vs. intentional saves).
 
 ---
 
 ## 1. What a story is
 
-A story shows one everyday moment where a casual AI chat becomes lasting memory:
+A story shows one everyday moment where something worth keeping becomes lasting memory:
 
-1. **Moment:** something happens that's worth keeping. You decide something, pay for something, measure something or sign something.
-2. **Save:** you mention it in an AI chat, or snap or attach it. The AI drafts a record, you add what matters in your own words, and you Confirm.
+1. **Moment:** something happens that's worth keeping. You decide something, pay for something, measure something, sign something, or something important arrives.
+2. **Save:** the AI drafts a record, you add what matters in your own words, and you Confirm.
 3. **Recall:** weeks or months later, in a new chat, you ask a real question and get a real answer from the saved records.
 
 The point is that the user doesn't take notes. The AI drafts the record, and the user confirms it.
+
+### Two kinds of save (founder, Dec 1, 2026)
+Not every story starts with a casual chat. Use whichever kind is true to the moment.
+- **Casual:** the important part comes up in passing, while chatting about something else, and the AI offers to save it. Examples: a decision made mid-conversation, a measurement mentioned while planning.
+  - Slide 1 explainer: "Mention a [thing] in a casual AI chat. / Your AI offers to save it."
+  - Long-post line: "You don't keep a log. When you mention …, your AI drafts it as a record."
+- **Intentional:** something arrives that the user knows matters and deliberately saves. Examples: a septic or inspection report, an insurance policy, a signed lease, a warranty, a closing document, a test result for a well.
+  - The user opens the chat to save it: "The septic report came in. Save it to the house."
+  - The AI reads it, pulls out what matters (dates, findings, next due date, cost, who did it) and drafts the record.
+  - Slide 1 explainer: "Got the [report]? / Send it to your AI and save it."
+  - Long-post line: "When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record."
+  - Usually paired with Attach it or Snap it. Use **Save it.** only when there's no file.
+
+Never describe an intentional save as casual; nobody casually happens to mention their septic report.
 
 ### Picking the moment (founder lessons)
 - **Pick moments people actually care about later.** Good examples: a furnace that keeps shutting off, an insurer asking for a contents list, a lease deadline, the reason behind a decision. Bad examples: nobody tracks when the gutters were cleaned or a downspout was reattached.
@@ -57,7 +71,7 @@ The point is that the user doesn't take notes. The AI drafts the record, and the
 - Footer: "Your information. Your AI. Your control." plus the landing link.
 
 **The 5 slides:**
-1. **Capture.** Explainer like "Mention a [thing] in a casual AI chat. / Your AI offers to save it." (or "Snap a room…" / "Attach a lease…"). The phone shows the user's casual message, or the photo or PDF with a line of text, and the AI's drafted record: "Here's the record I'd save to [Item]: …".
+1. **Capture.** Explainer matching the kind of save (section 1): casual, like "Mention a [thing] in a casual AI chat. / Your AI offers to save it."; intentional, like "Got the septic report? / Send it to your AI and save it."; or "Snap a room…" / "Attach a lease…". The phone shows the user's casual message, or the photo or PDF with a line of text, and the AI's drafted record: "Here's the record I'd save to [Item]: …".
 2. **Add what matters.** Explainer: "Add what matters, / in your own words." The user writes "Yes, and include …"; the AI replies "Added a second record: …".
 3. **Confirm.** Explainer: "Nothing is saved / until you say so." The AI says "N records ready for [Item]. Nothing has been saved. **Confirm** to save, **Edit** to revise, or **Cancel** to discard." The user types "Confirm", then "✓ Saved N records to [Item]." Always include the Confirm/Edit/Cancel line. Never show buttons.
 4. **Recall.** Explainer like "Two weeks later, a new chat." or "Months later, a new chat." (choose by the real dates), plus a short second line. The chat title is "New chat". Show the question and the real answer below it.
@@ -97,7 +111,9 @@ prosimulo.ai/<landing>
 **Long version (LinkedIn, Facebook, Instagram; same text in three separate posts; 5 slides):**
 1. The problem, in one or two sentences.
 2. The habit line.
-3. "You don't [keep a log / build a spreadsheet / …]. When you [mention/snap/attach] …, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm."
+3. How it works, matching the kind of save:
+   - Casual: "You don't [keep a log / build a spreadsheet / …]. When you [mention/snap/attach] …, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm."
+   - Intentional: "When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm."
 4. "In our [Item] example, a made-up …, [what was saved]. [Time] later, in a brand-new chat: "[question]?""
 5. The real answer as 3–5 bullets (•).
 6. One closing line, for example: "The [thing] outlived the chat it was made in."
