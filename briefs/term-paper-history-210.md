@@ -224,16 +224,15 @@
 - **Save:** casual · 💬
 - **Slide 1:** "Section 4 on markets and tenants, about 450 words." → **Open: draft section 4**
 - **Slide 2:** "Target November 29." → same
-- **Gap:** today
-- **Recall:** "When is section 4 due?"
-- **Real answer from:** open item — a landing question; it's past the target with no draft on record
-- **Watch:** honest overdue answer.
+- **Gap:** a week later
+- **Recall:** "It's November 24. When is section 4 due, and how long should it be?"
+- **Real answer from:** open item (November 29, about 450 words) — a landing question
 
 ### 24. The conclusion
 - **Save:** casual · 💬
 - **Slide 1:** "Conclusion: programs that showed and paid moved faster." → **Outline — conclusion**
 - **Slide 2:** "Draft by December 1." → **Open: draft conclusion**
-- **Gap:** today
+- **Gap:** late November
 - **Recall:** "What's my conclusion supposed to cover?"
 - **Real answer from:** conclusion outline; open item
 - **Watch:** the student writes it; the AI only lays out the plan.
@@ -268,10 +267,9 @@
 - **Save:** casual · 💬
 - **Slide 1:** "Peer review December 3. Bring two printed copies." → **Peer review plan**
 - **Slide 2:** "Print by December 2." → **Reminder — print copies for peer review**
-- **Gap:** today
-- **Recall:** "What do I need for peer review tomorrow?"
+- **Gap:** a week later
+- **Recall:** "Peer review is December 3. What do I need to bring?"
 - **Real answer from:** peer review plan; print reminder
-- **Watch:** time-sensitive; run today.
 
 ### 29. The key dates
 - **Save:** intentional · 📎 (syllabus)
@@ -535,10 +533,9 @@
 - **Save:** casual · 💬
 - **Slide 1:** "Section 4 and conclusion still open." → **Open: draft section 4**; **Open: draft conclusion**
 - **Slide 2:** "Peer review Wednesday." → **Peer review plan**
-- **Gap:** today
-- **Recall:** "Am I on track for December 12?"
+- **Gap:** late November
+- **Recall:** "It's November 28. What's left before the December 12 deadline, and when is each piece due?"
 - **Real answer from:** open items; key dates
-- **Watch:** time-sensitive and honest: two drafting targets have passed.
 
 ### 60. One question, the whole paper
 - **Save:** all of the above
@@ -553,4 +550,4 @@
 
 **Overlaps to mark:** 1/2, 7/54, 9/10/31, 22/49, 23/24/59, 27/56, 33/34.
 **Strongest:** #4 (rejected sources), #11 (the number with its caveat), #13 (the hero question), #16 (how the thesis changed), #33 (the AI policy), #47 (summarized chat, details survive).
-**Run now:** #28 (print copies today; peer review tomorrow), #23 and #59 (two drafting targets have passed).
+**Dates:** recall questions that depend on "today" state the date in the question (see `STORY_SPEC.md`), so any brief can be run any time.

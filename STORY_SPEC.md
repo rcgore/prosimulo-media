@@ -2,7 +2,7 @@
 
 This is the one place for every rule about ProSimulo social stories. Use it whether you are Claude, Cursor or another agent. If a rule here conflicts with an older note, this file wins. Change it only with the founder's approval, and add the date.
 
-Last updated: December 1, 2026 (added casual vs. intentional saves).
+Last updated: December 2, 2026 (recall questions can state their own date).
 
 ---
 
@@ -80,6 +80,8 @@ Never describe an intentional save as casual; nobody casually happens to mention
    - A floating card says "Find your example. / Assets, business, writing, coding and more."
    - The strip reads "Works with the AI you already use."
    - The footer link is prosimulo.ai/showcase.html.
+
+**Dates in the recall:** a story doesn't have to be run on the day it depicts. When the answer depends on "today" (what's due, what's overdue, what's next), put the date in the question: "It's November 24. When is section 4 due?" or "Peer review is December 3. What do I need to bring?" The AI answers from that date. Before using the answer, check it doesn't mention a record saved after the stated date.
 
 **Layout checks:**
 - Look at every slide before presenting.
