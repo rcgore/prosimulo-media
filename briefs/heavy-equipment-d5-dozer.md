@@ -16,7 +16,7 @@
 - Open: a hydraulic seep at the left blade-angle hose connection (October 4, 2026), on the same circuit as a $980 abrasion repair in June.
 - Two inconsistencies the real answers may catch:
   - The October 1 condition note calls the warranty "active," but the factory warranty ended March 1 (the protection plan is still active).
-  - The purchase record says home base is Calera, Oklahoma; the location record says the yard is near Purcellville, VA. **Fix one before filming.**
+  - The purchase record says home base is Calera, Oklahoma; the location record says the yard is near Purcellville, VA. **Kept on purpose** (founder decision, December 2, 2026): #44 is a "the AI catches the conflict" story. Don't correct either record.
 
 **Hard rules for this silo**
 - No financial or insurance advice. Lay out the records.
@@ -413,7 +413,7 @@
 - **Gap:** a dealer asks
 - **Recall:** "Where is the dozer based?"
 - **Real answer from:** location record vs. purchase record (Calera, Oklahoma)
-- **Watch:** fix the purchase record before filming, unless the founder wants this as a "catch the mismatch" story.
+- **Watch:** kept on purpose as a "the AI catches the conflict" story. The real answer should point out both locations and ask which is right. Don't correct either record.
 
 ### 45. Parts and labor on separate records
 - **Save:** intentional · 📎 (parts invoice and labor invoice)
@@ -557,5 +557,5 @@
 ---
 
 **Overlaps to mark:** 1/2/3, 8/9/10, 14/15, 26/27/28, 31/33/58, 32/33.
-**Strongest:** #1 (the hero question), #24 (dry on October 1, seeping October 4), #27 (why we paid for the hose), #28 (which warranty is active), #45 (parts and labor joined).
-**Fix before filming:** the home-base conflict (#44).
+**Strongest:** #1 (the hero question), #24 (dry on October 1, seeping October 4), #27 (why we paid for the hose), #28 (which warranty is active), #44 (two home bases), #45 (parts and labor joined).
+**Kept on purpose:** the home-base conflict (#44) stays as a "the AI catches the conflict" story.
