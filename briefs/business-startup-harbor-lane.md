@@ -465,11 +465,23 @@
 - **Real answer from:** Dockside record
 - **Watch:** held for the delivered result; buildable now as "what's next."
 
-### 52. The second Pier 9 shoot
-- **Held until after November 30.** No record of the second shoot happening yet.
+### 52. The business card rules
+- **Save:** intentional · 💬
+- **Slide 1:** "Business credit card for supplies and subscriptions, $5,000 limit." → **Business credit card**
+- **Slide 2:** "Paid in full every month from checking. Don't save the number." → same
+- **Gap:** a big equipment purchase
+- **Recall:** "What's the limit on the business card, and how do I pay it?"
+- **Real answer from:** business credit card; Lesson — one personal charge on business card
+- **Watch:** no card number on any slide.
 
-### 53. Did Cove pay?
-- **Held.** Needs a payment or reminder record after November 25.
+### 53. What's booked but not done?
+- **Save:** casual · 💬
+- **Slide 1:** "Second Pier 9 shoot is on for November 30." → **Client — Pier 9 Outfitters**
+- **Slide 2:** "Dockside delivers December 4; $900 then." → **Client — Dockside Bakery**
+- **Gap:** planning the week
+- **Recall:** "What work is booked but not done yet, and what will it bring in?"
+- **Real answer from:** Revenue to date (booked $2,425); Pier 9; Dockside; Cove balance; Harborview
+- **Watch:** the answer is as of the November 20 records; it can't know whether Pier 9's shoot happened.
 
 ## G. Looking back and ahead
 
@@ -528,5 +540,5 @@
 
 **Overlaps to mark:** 19/20, 17/56, 31/57, 33/40.
 **Thin, likely cuts:** 7 (registered agent).
-**Held:** 52, 53. #51 and #54 are better after December 4 and January.
+**Held:** none. Later stories, once records exist: the second Pier 9 shoot and whether Cove paid. #51 and #54 are better after December 4 and January.
 **Strongest:** #6 (the EIN, without the number), #29 (the personal lunch), #47 (the brand-kit lesson and price rise), #59 (the AI catches a mismatch).

@@ -481,7 +481,7 @@
 - **Recall:** "What do I need to confirm with the electrician at rough-in?"
 - **Real answer from:** outlet measurement; GFCI open item; Schedule — rough plumbing and electrical
 
-## G. After the job (held)
+## G. Before and after the walls close
 
 ### 54. Which warranties do I register?
 - **Save:** intentional · 📎 (warranty cards)
@@ -492,17 +492,32 @@
 - **Real answer from:** both warranties; Reminder — register warranties (by about February 8, 2027)
 - **Watch:** a landing question. Buildable now as a reminder story.
 
-### 55. Did we pass the rough-in inspection?
-- **Held until after December 14.** No inspection result exists yet.
+### 55. Will the base fit the alcove?
+- **Save:** casual · 📸 (tape on the studs)
+- **Slide 1:** "Alcove long wall is 60½ stud to stud." → **Measurement: shower alcove, long wall**
+- **Slide 2:** "Back wall 32¼." → **Measurement: shower alcove, back wall**
+- **Gap:** ordering the base
+- **Recall:** "Will a 60 × 30 base fit the alcove, and how much room is left?"
+- **Real answer from:** both alcove measurements; Selection: shower base AX-6030-L
+- **Watch:** check the real answer's arithmetic (½ inch and 2¼ inches of room before wall board).
 
-### 56. What did demolition find?
-- **Held until after December 7.** Needs records for the subfloor, the niche wall and the stud bay behind the vanity.
-
-### 57. Insurance after the remodel
+### 56. Old-house surprises we don't expect
 - **Save:** casual · 💬
-- **Recall:** "Did I tell the insurer about the remodel?"
-- **Real answer from:** the landing example says the insurer hasn't been told; House insurance and resale details
-- **Watch:** held until there's a record that the insurer was notified (or a clear "not yet" record). No insurance advice.
+- **Slide 1:** "House is 1994, so no lead paint expected." → **Note: house built 1994**
+- **Slide 2:** "Copper supply, PVC drains, original fixtures." → same
+- **Gap:** demolition day
+- **Recall:** "What do we know about the pipes and paint behind these walls?"
+- **Real answer from:** house note (post-1978, copper supply, PVC drain)
+- **Watch:** no safety advice beyond the record.
+
+### 57. Before the drywall goes up
+- **Save:** casual · 💬 (as each item came up)
+- **Slide 1:** "Towel bar, ring, paper holder and hook all need blocking at rough-in." → **Selection: towel bar and accessories AC-SET-BN**
+- **Slide 2:** "And the vanity light goes at about 78 inches." → **Selection: vanity light VL-3L-BN**
+- **Gap:** rough-in week
+- **Recall:** "What has to be decided or built into the walls before drywall?"
+- **Real answer from:** accessory blocking; vanity light height; Open: mirror or medicine cabinet (stud bay); Open: GFCI and outlet location; Open: confirm niche is not in an exterior wall
+- **Watch:** strong checklist story; five open items come back together.
 
 ## H. Working with more than one AI
 
@@ -529,5 +544,5 @@
 ---
 
 **Overlaps to mark:** 11/13, 22/27 (both about costs that were cut), 38/43.
-**Held (need records that don't exist yet):** 55, 56, 57. #7 and #41 are stronger once demolition records exist.
+**Held:** none. Later stories, once records exist: the rough-in inspection result, what demolition found, and telling the insurer about the remodel. #7 and #41 are stronger once demolition records exist.
 **Time-sensitive:** #31 (vanity overdue as of December 2), #47 (tile arrives today). These are best run now, while the real answers are true.

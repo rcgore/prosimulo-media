@@ -477,28 +477,58 @@
 - **Real answer from:** vacancy sensitivity; reassessment scenario; exit check
 - **Watch:** the second AI uses the saved numbers, not its own.
 
-## K. Held for later
+## K. Details and the whole deal
 
-### 55. What did we do about the counter?
-- **Held.** Needs the decision record.
+### 55. Tax history
+- **Save:** intentional · 📎 (three years of tax bills)
+- **Slide 1:** "Taxes: $17,900, $18,400, $18,900." → **Property tax history**
+- **Slide 2:** "About 2.8% a year." → same
+- **Gap:** the assessor calls back
+- **Recall:** "How have the taxes moved, and how far above them is our assumption?"
+- **Real answer from:** tax history; Underwriting expense — real estate taxes ($22,400); reassessment scenario
 
-### 56. The term sheet
-- **Held.** Needs the term sheet record.
+### 56. What did we actually see?
+- **Save:** casual · 💬 (after the tour)
+- **Slide 1:** "Toured with the broker: 4A, two occupied units, the boiler and laundry rooms." → **Broker tour**
+- **Slide 2:** "Fuller site visit October 9." → same
+- **Gap:** due diligence
+- **Recall:** "Which units have we actually been inside?"
+- **Real answer from:** broker tour; site visit findings
+- **Watch:** honest gap: most units haven't been seen.
 
-### 57. The assessor's answer
-- **Held.** Needs the assessor's reply.
+### 57. The longest tenancies
+- **Save:** intentional · 📎 (rent roll)
+- **Slide 1:** "2B since 2016, 6B since 2017." → **Unit 2B**; **Unit 6B**
+- **Slide 2:** "5B since 2018, 1B since 2019." → **Unit 5B**; **Unit 1B**
+- **Gap:** planning rent increases
+- **Recall:** "Which units have the longest tenancies, and how do their rents compare with the averages?"
+- **Real answer from:** unit records; rent roll averages ($1,385 two-bed, $1,140 one-bed)
+- **Watch:** units by number only; no tenant names.
 
-### 58. Did the laundry records show up?
-- **Held.** Needs a document record; then #8 pays off.
+### 58. Cash to close
+- **Save:** casual · 💬
+- **Slide 1:** "Down payment $595,500 plus about $39,700 in closing costs." → **Equity needed (70% plan)**
+- **Slide 2:** "Add the $72,000 renovation." → same
+- **Gap:** talking to a partner
+- **Recall:** "How much cash do we need at closing, and what's not included?"
+- **Real answer from:** equity needed ($635,200; $707,200 with the renovation; roof excluded)
 
-### 59. Due diligence findings
-- **Held until a contract.** Needs inspection, estoppel and lease-review records.
+### 59. The capital calendar
+- **Save:** casual · 💬
+- **Slide 1:** "Parking lot needs sealcoat within two years, about $6,500." → **Parking lot**
+- **Slide 2:** "Roof within five; boilers years 5 to 10." → **Capital needs summary**
+- **Gap:** after closing
+- **Recall:** "Lay out the big repairs by year of ownership."
+- **Real answer from:** parking lot; roof; boilers; water heaters (2020, about 12-year life)
 
-### 60. Close or walk
-- **Held.** The series closer: the final decision with every reason on record.
+### 60. One question, the whole deal
+- **Save:** all of the above
+- **Recall:** "Give me Elm Street in one answer: price, income, value, loan, capital needs and what's still open."
+- **Real answer from:** status summary; base and value-add cases; coverage check; capital needs; documents pending
+- **Watch:** series closer. Rerun after the decision for a close-or-walk version.
 
 ---
 
 **Overlaps to mark:** 1/22, 16/19, 40/41, 49/50, 13/52.
-**Held:** 55–60.
+**Held:** none. Later stories, once records exist: the counter decision, the term sheet, the assessor's answer, the laundry records, due diligence findings, and close or walk.
 **Strongest:** #8 (the laundry claim without proof), #27 (the sobering exit check), #34 (the landing example: the counter), #37 (how long the counter has been sitting).

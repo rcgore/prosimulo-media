@@ -342,11 +342,22 @@
 - **Recall:** "How many miles did sales travel take this quarter?"
 - **Real answer from:** mileage record
 
-### 37. How did the Tidewater meeting go?
-- **Held until after December 3.** Needs a meeting-outcome record.
+### 37. From first call to first order
+- **Save:** casual · 💬 (each step as it happened)
+- **Slide 1:** "Capitol Hill wants to drop non-compostable bags by year end." → **Activity — Capitol Hill Roasting first call**
+- **Slide 2:** "Sample's out." → **Activity — Capitol Hill sample sent**
+- **Gap:** forecasting the next deal
+- **Recall:** "How long did Capitol Hill take from first call to first order?"
+- **Real answer from:** first call (September 10); sample (September 12); order (September 24): 14 days
+- **Watch:** check the real answer's day count.
 
-### 38. What came of the trip?
-- **Held until after December 9.** Needs Blue Heron and Cobblestone visit records.
+### 38. Blue Heron, before I walk in
+- **Save:** casual · 💬
+- **Slide 1:** "Blue Heron, Annapolis, about 350 pounds a week." → **Prospect — Blue Heron Coffee**
+- **Slide 2:** "Haven't contacted them yet. Cold visit on the trip." → **Sales trip plan — December**
+- **Gap:** the morning of the visit
+- **Recall:** "What do I know about Blue Heron, and what should I offer them?"
+- **Real answer from:** Blue Heron prospect; ranking rule (over 300, so a printed sample); sample kit; Capitol Hill reference
 
 ## F. Numbers
 
@@ -478,26 +489,51 @@
 - **Real answer from:** wording rule; collateral
 - **Watch:** overlaps #12. Pick one.
 
-## I. Held for later
+## I. Next steps and the whole list
 
-### 56. Did Ironworks' owner say yes?
-- **Held.** Needs the owner-call outcome (the owner was back December 1).
+### 56. When do I call Ironworks' owner?
+- **Save:** casual · 💬
+- **Slide 1:** "Ironworks' roaster likes the samples; the owner's traveling." → **Activity — Ironworks follow-up**
+- **Slide 2:** "Back December 1. Call that week." → same
+- **Gap:** December 1 (this week)
+- **Recall:** "Is it time to call Ironworks' owner, and what do I lead with?"
+- **Real answer from:** Ironworks follow-up; Ironworks prospect (liked the matte finish); Lesson — owners decide
+- **Watch:** true right now; run this week.
 
-### 57. Did Ridgeback get the call?
-- **Held.** Needs a follow-up record after November 20.
+### 57. What do I offer each cold prospect?
+- **Save:** intentional · 💬
+- **Slide 1:** "Big ones get a printed sample; small ones get the stock-bag offer." → **Ranking rule applied**
+- **Slide 2:** "Largest first." → same
+- **Gap:** working through the uncontacted five
+- **Recall:** "For each roaster I haven't contacted, what do I offer?"
+- **Real answer from:** ranking rule; Shenandoah (500), Blue Heron (350), Laurel Highlands (220), Delaware Valley (200), Chesapeake (120); stock-bag decision
 
-### 58. Brandywine: call or pause?
-- **Held.** Needs the result of the phone call.
+### 58. Fast deal, slow deal
+- **Save:** casual · 💬
+- **Slide 1:** "Tidewater: emailed the 5th, called the 12th, meeting set." → **Activity — Tidewater intro and meeting set**
+- **Slide 2:** "With the head roaster." → same
+- **Gap:** weeks later
+- **Recall:** "Why did Tidewater move fast when Cobblestone stalled?"
+- **Real answer from:** Tidewater activity; Cobblestone quote note; Lesson — owners decide; Lesson — faster quotes
+- **Watch:** lay out the records; the AI shouldn't invent causes.
 
-### 59. Capitol Hill's reorder
-- **Held until January.** Needs the reorder record.
+### 59. Getting ready for Capitol Hill's reorder
+- **Save:** casual · 💬
+- **Slide 1:** "Capitol Hill reorders in January." → **Prospect — Capitol Hill Roasting**
+- **Slide 2:** "Quote 2,000 2 lb bags too; plates are on file." → **Open — Capitol Hill reorder and 2 lb quote**
+- **Gap:** mid-December
+- **Recall:** "What should Capitol Hill's January reorder look like, and what do I quote?"
+- **Real answer from:** first order (5,000 12 oz at $0.55); 2 lb pricing ($0.84); customer feedback
 
-### 60. Five by March?
-- **Held until March 2027.** The series closer: goal met or missed, with the reasons.
+### 60. One question, the whole list
+- **Save:** all of the above
+- **Recall:** "Give me the whole Mid-Atlantic list: customers, warm deals, cold prospects, what's overdue and the goal."
+- **Real answer from:** goal tracking; pipeline value; contact rate; open items; Q4 summary
+- **Watch:** series closer. Rerun in March for a goal-met-or-missed version.
 
 ---
 
 **Overlaps to mark:** 2/50, 3/44, 19/53, 24/25/26, 12/55, 51/52.
-**Held (outcomes not on record yet):** 37, 38, 56, 57, 58, 59, 60.
+**Held:** none. Later stories, once records exist: the Tidewater meeting, the December trip, the Ironworks owner's answer, the Ridgeback and Brandywine calls, the Capitol Hill reorder, and five accounts by March.
 **Run soon:** #33 (Tidewater is tomorrow), #45 (the December plan; true right now).
 **Strongest:** #6 (the Monday plan), #12 (the wording rule catches a slip), #17 (the missed follow-up), #22 (the quote that slipped, and the lesson).
