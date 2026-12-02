@@ -246,9 +246,13 @@
 - **Watch:** strong trust story: the AI won't close something without proof.
 
 ### 26. Every open issue
-- **Save:** casual · 💬
+- **Save:** casual · 💬 (each issue as it was saved or imported)
+- **Slide 1:** "Flame sensor reads low; not scheduled yet." → **Open: furnace flame sensor**
+- **Slide 2:** "And the 2026 well test isn't done." → **Well water test — 2026 not done**
+- **Gap:** a month later
 - **Recall:** "List every open issue on the house, newest first."
 - **Real answer from:** flame sensor; well test; and eight legacy issues (safety, appliances, roof, plumbing, water heater, HVAC, pest control, drainage)
+- **Watch:** the answer should separate the owner's two items from the eight imported ones.
 
 ### 27. Cleaning up the history
 - **Save:** intentional · 💬
@@ -260,9 +264,12 @@
 - **Watch:** lays out the list; the owner decides.
 
 ### 28. Files that don't match
-- **Save:** casual · 💬
+- **Save:** intentional · 📎 (the old database export)
+- **Slide 1:** "Imported the old records with their attachments." → legacy records
+- **Slide 2:** "Some file names look wrong. Flag them." → **About the imported history**
+- **Gap:** reconciling the history
 - **Recall:** "Do any old records have attachments that don't match what they describe?"
-- **Real answer from:** legacy records (for example, a pest invoice pointing to an insurance summary file)
+- **Real answer from:** legacy records (for example, a pest control invoice pointing to an insurance summary file, an HVAC record pointing to a closing summary)
 
 ## F. Safety and protection
 
@@ -284,9 +291,12 @@
 - **Watch:** the hero story. No coverage advice.
 
 ### 31. Open safety follow-up
-- **Save:** casual · 💬
+- **Save:** intentional · 📎 (imported history)
+- **Slide 1:** "The old records show a safety follow-up from May 2025." → **Safety — Follow-up required**
+- **Slide 2:** "No details. Keep it open." → same
+- **Gap:** before a family visit
 - **Recall:** "Is there anything safety-related still open?"
-- **Real answer from:** Safety — Follow-up required (open, May 2025, no details)
+- **Real answer from:** the open safety follow-up (no details); Safety — Replacement and Report recorded (May 2025)
 - **Watch:** honest "the old record doesn't say what" answer.
 
 ### 32. Smoke and CO
@@ -318,9 +328,12 @@
 - **Real answer from:** property features; garage door plan
 
 ### 35. What did the house cost to run this fall?
-- **Save:** casual · 💬
+- **Save:** casual · 💬 (each bill as it came)
+- **Slide 1:** "Furnace tune-up, $189." → **HVAC — fall furnace tune-up, October 2026**
+- **Slide 2:** "Generator service $340; propane $1,060.20." → **Generator service**; **Propane delivery**
+- **Gap:** year-end
 - **Recall:** "What have I spent on the house since October?"
-- **Real answer from:** furnace tune-up $189; generator service $340; propane $1,060.20
+- **Real answer from:** the three bills ($1,589.20)
 - **Watch:** check the arithmetic.
 
 ### 36. The flame sensor
@@ -351,9 +364,12 @@
 - **Real answer from:** vendor list
 
 ### 39. Before winter
-- **Save:** casual · 💬
+- **Save:** casual · 💬 (each task as it was done)
+- **Slide 1:** "Outdoor water's shut off and drained." → **Outdoor water winterized**
+- **Slide 2:** "Generator serviced; propane filled." → **Generator service**; **Propane delivery**
+- **Gap:** the first cold snap
 - **Recall:** "What have I done to get ready for winter, and what's left?"
-- **Real answer from:** generator service; sump test; propane fill; winterizing; flame sensor; filter
+- **Real answer from:** winterizing; generator; propane; sump test; filter; flame sensor (open)
 - **Watch:** strong seasonal story.
 
 ### 40. Status in one look
@@ -376,61 +392,100 @@
 - **Watch:** no pricing advice.
 
 ### 42. Construction details
-- **Save:** casual · 💬
+- **Save:** intentional · 📎 (inspection or insurance form)
+- **Slide 1:** "Wood frame, clapboard, fieldstone foundation." → **Insurance and resale details**
+- **Slide 2:** "Windows replaced 2011." → same
+- **Gap:** the insurance agent asks
 - **Recall:** "What's the house built of, and how old are the windows?"
-- **Real answer from:** insurance details (wood frame, clapboard, fieldstone foundation, windows 2011)
+- **Real answer from:** insurance and resale details
 
 ### 43. What runs on propane?
 - **Save:** casual · 💬
+- **Slide 1:** "The tank feeds the generator, water heater and range." → **Propane tank**
+- **Slide 2:** "And the furnace is propane too." → **HVAC system — equipment**
+- **Gap:** a propane shortage warning
 - **Recall:** "What runs on propane in this house?"
-- **Real answer from:** propane tank (generator, water heater, range); HVAC equipment (furnace)
-- **Watch:** nice catch if the answer includes the furnace from another record.
+- **Real answer from:** propane tank; HVAC equipment
+- **Watch:** the answer has to combine two records.
 
 ### 44. The barn
 - **Save:** casual · 💬
+- **Slide 1:** "Barn's post-and-beam with a metal roof." → **Insurance and resale details**
+- **Slide 2:** "It has a water line." → **Property features**
+- **Gap:** planning to fix up the barn
 - **Recall:** "What do the records say about the barn?"
-- **Real answer from:** property features (water line); insurance details (post-and-beam, metal roof); winterizing (barn line drained); septic (field behind the barn)
+- **Real answer from:** insurance details; property features; winterizing (barn line drained); septic (field behind the barn)
 
 ### 45. The school district
 - **Save:** casual · 💬
+- **Slide 1:** "We're in Bedford Central." → **Property features**
+- **Slide 2:** "Yes." → same
+- **Gap:** a friend with kids asks
 - **Recall:** "Which school district is the house in?"
-- **Real answer from:** property features (Bedford Central)
+- **Real answer from:** property features
 - **Watch:** thin; could fold into #41.
 
 ## J. Old records, specific systems
 
 ### 46. The water heater history
+- **Save:** intentional · 📎 (imported history)
+- **Slide 1:** "Old records show water heater service and an open condition from 2022." → **Water heater — Observed condition**
+- **Slide 2:** "And a repair in February 2025." → **Water heater — Repair**
+- **Gap:** the water heater makes noise
 - **Recall:** "What's the water heater's history, and is anything open?"
-- **Real answer from:** legacy water heater records (2019–2025); Water heater — Observed condition (open)
-- **Watch:** legacy records are thin; say so.
+- **Real answer from:** legacy water heater records (2019–2025); the 2022 open condition
+- **Watch:** the legacy records are thin; the answer should say so.
 
 ### 47. The plumbing issue
-- **Recall:** "There's an old 'intermittent' plumbing issue. What do we know?"
-- **Real answer from:** Plumbing — Intermittent issue (open, 2022); plumbing legacy records
+- **Save:** intentional · 📎 (imported history)
+- **Slide 1:** "An 'intermittent' plumbing issue from 2022 came over open." → **Plumbing — Intermittent issue**
+- **Slide 2:** "Plus a cleaning and a warranty record that month." → plumbing legacy records
+- **Gap:** a drip under a sink
+- **Recall:** "There's an old intermittent plumbing issue. What do we know about it?"
+- **Real answer from:** the open 2022 issue; plumbing legacy records
+- **Watch:** honest "not much" answer.
 
 ### 48. Pest control
+- **Save:** intentional · 📎 (imported history)
+- **Slide 1:** "Pest inspection and invoice from August 2025." → **Pest control — Safety inspection**; **Pest control — Invoice recorded**
+- **Slide 2:** "An open deficiency from 2019 came over too." → **Pest control — Deficiency noted**
+- **Gap:** mice in the barn
 - **Recall:** "When was pest control last done, and is anything open?"
-- **Real answer from:** pest records (2025 inspection and invoice); 2019 deficiency (open)
+- **Real answer from:** pest records; vendor list (County Pest Management)
 
 ### 49. Electrical
+- **Save:** intentional · 📎 (inspection report)
+- **Slide 1:** "Electrical safety inspection, April 2026." → **Electrical — Safety inspection**
+- **Slide 2:** "200-amp panel with the generator transfer switch." → **Insurance and resale details**
+- **Gap:** adding a circuit for the garage openers
 - **Recall:** "What's on record for the electrical system?"
-- **Real answer from:** 200-amp panel with transfer switch; electrical legacy records (2026 safety inspection)
+- **Real answer from:** electrical records; panel; garage door plan ($750 electrical allowance)
 
 ### 50. Landscaping
+- **Save:** intentional · 📎 (imported history)
+- **Slide 1:** "Landscaping charges from the old records." → **Landscaping — Service charge** records
+- **Slide 2:** "Filed under the drainage company." → same
+- **Gap:** budgeting next year
 - **Recall:** "What have we spent on landscaping, per the records?"
-- **Real answer from:** landscaping expense records (with mismatched vendors)
-- **Watch:** answer should note the vendor mismatch.
+- **Real answer from:** landscaping expense records ($694 and $2,338, both under Foundation & Drainage Co.); vendor list (Evergreen does grounds)
+- **Watch:** the answer should note the vendor mismatch.
 
 ## K. More than one AI
 
 ### 51. Saved in one AI, asked in another
 - **Save:** intentional · 📎 in ChatGPT (generator invoice)
+- **Slide 1:** "Generator service invoice, $340." → **Generator service — November 2026**
+- **Slide 2:** "Battery passed." → same
+- **Gap:** next fall
 - **Recall (in Claude):** "When was the generator last serviced?"
 - **Real answer from:** generator service
 
 ### 52. A second AI reviews the imported history
-- **Save:** casual · 💬
-- **Recall (in Gemini):** "Go through the imported records and list ones that look mismatched."
+- **Save:** intentional · 📎 (imported history)
+- **Slide 1:** "Here's who I actually use." → **Vendors the owner actually uses**
+- **Slide 2:** "Check the old records against it." → **About the imported history**
+- **Gap:** a free afternoon
+- **Recall (in Gemini):** "Go through the imported records and list the ones that look mismatched."
 - **Real answer from:** legacy records; vendor list
 - **Watch:** the second AI reviews; the owner decides what to fix.
 
@@ -462,27 +517,42 @@
 
 ### 56. Don't park there
 - **Save:** casual · 💬
-- **Recall (planning a party):** "Where can guests park without hurting the septic field?"
-- **Real answer from:** septic system (field behind the barn)
+- **Slide 1:** "Leach field's behind the barn." → **Septic system**
+- **Slide 2:** "No cars on it." → same
+- **Gap:** planning a party
+- **Recall:** "Where can guests park without hurting the septic field?"
+- **Real answer from:** septic system
 - **Watch:** overlaps #14.
 
 ### 57. The propane safety check
 - **Save:** casual · 💬
+- **Slide 1:** "Ask the propane company to check the tank." → **Owner's upcoming maintenance list**
+- **Slide 2:** "Add it to my list." → same
+- **Gap:** the next delivery
 - **Recall:** "Did I ever ask the propane company for the tank check?"
-- **Real answer from:** maintenance list (still on the list)
+- **Real answer from:** maintenance list (still on it); propane tank (leased)
 
 ### 58. Softener service
 - **Save:** casual · 💬
-- **Recall:** "When is the softener due for service?"
-- **Real answer from:** maintenance list (spring, ClearFlow); softener record
+- **Slide 1:** "Have ClearFlow service the softener in spring." → **Owner's upcoming maintenance list**
+- **Slide 2:** "It was installed in 2020." → **Water softener**
+- **Gap:** March
+- **Recall:** "When is the softener due for service, and who does it?"
+- **Real answer from:** maintenance list; softener; vendor list
 
 ### 59. What the condenser is
-- **Save:** casual · 💬
-- **Recall:** "The AC unit outside: what size is it and what refrigerant?"
-- **Real answer from:** HVAC equipment (3-ton, R-410A, east side)
+- **Save:** casual · 📸 (condenser label)
+- **Slide 1:** "3-ton AC condenser on the east side." → **HVAC system — equipment**
+- **Slide 2:** "R-410A." → same
+- **Gap:** the AC stops cooling
+- **Recall:** "The AC unit outside: what size is it, what refrigerant, and is it under warranty?"
+- **Real answer from:** HVAC equipment; HVAC warranty (parts to June 2031)
 
 ### 60. One question, the whole house
 - **Save:** all of the above
+- **Slide 1:** "Generator serviced, sump tested, basement dry." → **Status summary — owner view**
+- **Slide 2:** "Water test, septic and the old records still to do." → same
+- **Gap:** a year in the house
 - **Recall:** "Give me the whole house in one answer: systems, what's done, what's overdue, what's open and what's unverified."
 - **Real answer from:** status summary; open items; imported-history note
 - **Watch:** series closer.
