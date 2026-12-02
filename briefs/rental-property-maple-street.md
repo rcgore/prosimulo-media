@@ -4,7 +4,7 @@
 - **Item:** Maple Street House (Showcase, `a545fd81-8c02-4f96-b69c-1b29b55589eb`)
 - **Landing:** prosimulo.ai/maple-street
 - **Rules:** follow `STORY_SPEC.md`.
-- **Status:** drafted December 2, 2026, for founder review. LAN-001 (the lease and its renewal deadline) is already parked; #1 below is that story.
+- **Status:** drafted December 2, 2026, for founder review. All records checked December 2: every brief is backed by a real record. LAN-001 (the lease and its renewal deadline) is already parked; #1 below is that story.
 
 **The property** (made up)
 - A furnished 3-bed, 2-bath single-family home in Lititz, PA, built in 1978.
@@ -22,7 +22,7 @@
 - **Slide 4 must be real.**
 - **Save types:** *Casual* means it comes up in passing. *Intentional* means an invoice, inspection, lease or policy arrives and is saved on purpose.
 - **Modes:** 💬 Chat it, 📸 Snap it, 📎 Attach it.
-- **⚠ marks** a record I've only seen as a title. Verify it before building.
+- **All records verified** December 2, 2026.
 
 ---
 
@@ -39,7 +39,7 @@
 - **Slide 2:** "Yes, and the original lease was $1,950." → **Lease 1 — first tenant**
 - **Gap:** a year later
 - **Recall:** "What has rent been at each lease, and how much did it go up each time?"
-- **Real answer from:** Lease 1, Lease 1 renewal, Lease 2, Rent history ⚠
+- **Real answer from:** Lease 1, Lease 1 renewal, Lease 2, Rent history ($1,950 → $2,025 → $2,150)
 
 ### 3. What are my standard lease terms?
 - **Save:** intentional · 📎 (lease template)
@@ -71,7 +71,7 @@
 ### 6. Why rent furnished?
 - **Save:** casual · 💬
 - **Recall (a friend thinking about doing the same):** "Why did I rent it furnished?"
-- **Real answer from:** Why rent furnished ⚠; Rental overview
+- **Real answer from:** Why rent furnished (owner kept the furniture; draws relocating professionals); Rental overview
 
 ### 7. How was the last listing?
 - **Save:** intentional · 📸 Snap it (screenshot of the listing stats)
@@ -91,12 +91,12 @@
 - **Slide 2:** "Yes, and it's paid with September rent." → same record
 - **Gap:** months later
 - **Recall (deciding on renewal):** "How reliable has the current tenant been with rent?"
-- **Real answer from:** late rent; Status summary ⚠ (only late payment)
+- **Real answer from:** late rent (the only late payment); Rent collected — 2024 and 2025 (all on time)
 
 ### 9. How much rent came in this year?
 - **Save:** casual · 💬
 - **Recall:** "How much rent has come in this year?"
-- **Real answer from:** Rent history ⚠; leases; vacancy
+- **Real answer from:** Rent collected — 2026 to date ($21,375 through November); vacancy; Rent collected — 2025 ($24,225) for comparison
 
 ### 10. What did the vacancy cost?
 - **Save:** casual · 💬
@@ -195,7 +195,7 @@
 - **Slide 1:** "Returned $1,640; kept $310." → **Deposit return — first tenant**
 - **Slide 2:** "Yes, carpet $180, blind $45, wall $85." → same record
 - **Recall (a tenant disputes a deduction):** "What did I deduct last time, and for what?"
-- **Real answer from:** deposit return; move-out inspection
+- **Real answer from:** deposit return; move-out inspection; Security deposit — current tenant (itemized return within 30 days)
 
 ### 23. What does a turnover cost?
 - **Save:** intentional · 📎 (invoices)
@@ -209,7 +209,7 @@
 - **Save:** intentional · 📎 (signed checklist)
 - **Who:** the owner, with Claude
 - **Slide 1:** "Tenant signed the move-in inventory March 1." → **Move-in inspection — March 2026**
-- **Slide 2:** "Yes, and photos are in the binder." → **Documents location** ⚠
+- **Slide 2:** "Yes, and photos are in the binder." → **Documents location**
 - **Recall (at move-out):** "Did the tenant sign the inventory, and where is it?"
 - **Real answer from:** move-in inspection; documents location
 
@@ -263,7 +263,7 @@
 ### 33. What does the house cost me each month?
 - **Save:** casual · 💬
 - **Recall:** "What are my fixed monthly costs?"
-- **Real answer from:** mortgage $1,180; utilities $155; lawn $140 (Apr–Oct); insurance $1,380 a year
+- **Real answer from:** mortgage $1,180; utilities $155; lawn $140 (Apr–Oct); insurance $1,380 a year; taxes $4,900 a year (from the 2025 income and expenses)
 
 ### 34. Who pays which utilities?
 - **Save:** intentional · 💬
@@ -276,7 +276,7 @@
 ### 35. Did the rental make money last year?
 - **Save:** intentional · 📎 (year-end statement)
 - **Recall:** "What did the house actually net in 2025?"
-- **Real answer from:** Income and expenses — 2025 ⚠; mortgage
+- **Real answer from:** Income and expenses — 2025 (rent $24,225; operating $9,908; mortgage $14,160; about $157 left)
 - **Watch:** no tax advice; numbers only.
 
 ### 36. Insurance renewal
@@ -285,7 +285,7 @@
 - **Slide 1:** "Landlord policy renewed: $1,380 a year, $25,000 for furnishings." → **Landlord insurance**
 - **Slide 2:** "Yes, renews in January." → same record
 - **Recall:** "When does insurance renew, and what does it cover?"
-- **Real answer from:** landlord insurance; renters requirement
+- **Real answer from:** landlord insurance; Insurance and resale details (dwelling $310,000, $1,000 deductible, loss of rent and liability); renters requirement
 
 ### 37. What did I pay for the house?
 - **Recall:** "What did I pay, and when?"
@@ -306,27 +306,27 @@
 
 ### 40. Missing receipts at tax time
 - **Recall:** "Which 2026 expenses don't have a receipt?"
-- **Real answer from:** garage door (no invoice); other records ⚠
+- **Real answer from:** garage door (the only repair with no invoice on file)
 
 ## G. Compliance and paperwork
 
 ### 41. Borough rental inspection
 - **Save:** casual · 💬
 - **Recall:** "When's the next borough rental inspection?"
-- **Real answer from:** City rental registration ⚠; Status summary
-- **Watch:** the real answer may say it's not confirmed. That's still a real, useful answer.
+- **Real answer from:** City rental registration (last inspection January 2024; next date set by the borough); Status summary
+- **Watch:** the real answer says to confirm the date with the borough. That's still a real, useful answer.
 
 ### 42. Where are the documents?
 - **Save:** intentional · 💬
 - **Who:** the owner, with Claude
-- **Slide 1:** "Leases, checklists and receipts are in the rental binder; scans are in the cloud folder." → **Documents location** ⚠
+- **Slide 1:** "Leases, checklists and receipts are in the rental binder; scans are in the cloud folder." → **Documents location**
 - **Slide 2:** "Yes, and applications get shredded after move-in." → same record
 - **Recall (a spouse or co-owner):** "Where are the signed leases?"
 - **Real answer from:** documents location
 
 ### 43. Tenant contact rules
 - **Recall:** "How should tenants report a repair, and what counts as an emergency?"
-- **Real answer from:** Tenant contact rules ⚠
+- **Real answer from:** Tenant contact rules (repairs by text or rental email; true emergencies by phone any time)
 
 ## H. Property facts
 
@@ -352,11 +352,23 @@
 - **Recall:** "What would losing this tenant cost me?"
 - **Real answer from:** vacancy; turnover; listing; deposit; late rent
 
-### 49. Raise the rent next time?
-- ＋ needs a renewal-decision record after Dec 30. Hold.
+### 49. How old are the big systems?
+- **Save:** intentional · 📎 (home inspection or insurance form)
+- **Who:** the owner, with Claude
+- **Slide 1:** "Saving the house details for insurance: roof 2015, windows 2010, furnace and AC 2011, water heater 2017." → **Insurance and resale details**
+- **Slide 2:** "Yes, and the 150-amp panel." → same record
+- **Gap:** months later
+- **Recall:** "Which big systems are getting old, and what's been repaired?"
+- **Real answer from:** Insurance and resale details; furnace igniter (2025); AC capacitor (2026)
 
-### 50. Sell or keep?
-- ＋ needs a value estimate record. Hold, or skip.
+### 50. When must the deposit go back?
+- **Save:** intentional · 💬
+- **Who:** the owner, with Claude
+- **Slide 1:** "Deposit of $2,150 received and held in a separate account." → **Security deposit — current tenant**
+- **Slide 2:** "Yes, return it itemized within 30 days of move-out." → same record
+- **Gap:** at move-out
+- **Recall:** "The tenant moves out February 28. When does the deposit have to go back, and what did I deduct last time?"
+- **Real answer from:** security deposit; deposit return — first tenant
 
 ## J. Working with others
 
@@ -366,7 +378,7 @@
 
 ### 52. The spouse asks
 - **Recall:** "What's going on with the rental? Anything I need to do?"
-- **Real answer from:** status summary; renewal open item
+- **Real answer from:** Status summary; renewal open item
 
 ### 53. Accountant at tax time
 - **Save:** intentional · 📎 (accountant's request list)
