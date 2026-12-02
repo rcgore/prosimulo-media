@@ -29,7 +29,7 @@
 - **Save types:** *Casual* means it comes up in passing. *Intentional* means a receipt, appraisal, policy or room photo is saved on purpose.
 - **Modes:** 💬 Chat it, 📸 Snap it, 📎 Attach it. This silo is Snap-heavy.
 - **Who:** "the homeowner" unless noted. Never named or shown.
-- **⏳** marks a record proposed on December 2, 2026, waiting for the founder's Confirm. Don't build those stories until it's saved.
+- **⏳** marks a correction proposed on December 2, 2026, waiting for the founder's Confirm. The 10 new records were saved December 2.
 
 ---
 
@@ -143,7 +143,7 @@
 - **Slide 2:** "Yes, use that instead of the estimate." → same (confidence becomes high)
 - **Gap:** months later
 - **Recall:** "Which values come from real prices or appraisals, not estimates?"
-- **Real answer from:** the four high-confidence records, plus the rug receipt ⏳ and the art appraisal ⏳
+- **Real answer from:** the four high-confidence records, plus the rug receipt and the art appraisal
 
 ### 14. Replacement, not resale
 - **Save:** casual · 💬
@@ -248,7 +248,7 @@
 
 ### 26. The renewal notice
 - **Save:** intentional · 📎 (Renewal-2027.pdf)
-- **Slide 1:** PDF chip; "Renewal came in." → **Homeowners policy renewal notice** ⏳
+- **Slide 1:** PDF chip; "Renewal came in." → **Homeowners policy renewal notice**
 - **Slide 2:** "Yes, and note what changed." → same
 - **Gap:** a few weeks later
 - **Recall:** "Did anything change at renewal?"
@@ -276,7 +276,7 @@
 
 ### 29. The appraisal arrives
 - **Save:** intentional · 📎 (Art-Appraisal.pdf)
-- **Slide 1:** PDF chip; "Appraisal for the Great Room painting." → **framed abstract artwork appraisal** ⏳ ($35,000, Sept 2026)
+- **Slide 1:** PDF chip; "Appraisal for the Great Room painting." → **framed abstract artwork appraisal** ($35,000, Sept 2026)
 - **Slide 2:** "Yes, use it as the value." → **framed abstract wall artwork**
 - **Gap:** months later
 - **Recall:** "What's the painting appraised at, and when was that?"
@@ -284,7 +284,7 @@
 
 ### 30. The rug receipt
 - **Save:** intentional · 📸 (Rug-Receipt.jpg)
-- **Slide 1:** receipt photo; "Receipt for the Great Room rug." → **area rug purchase receipt** ⏳ ($7,500, Cliffside Rug Co., Aug 2026)
+- **Slide 1:** receipt photo; "Receipt for the Great Room rug." → **area rug purchase receipt** ($7,500, Cliffside Rug Co., Aug 2026)
 - **Slide 2:** "Yes, link it to the rug." → **large neutral area rug**
 - **Gap:** months later
 - **Recall:** "Do we have proof of what we paid for the Great Room rug?"
@@ -292,7 +292,7 @@
 
 ### 31. Something new comes in
 - **Save:** intentional · 📸 (Bed3-Chair.jpg)
-- **Slide 1:** delivery photo; "New reading chair for Bedroom 3, $1,100." → **upholstered reading chair (new purchase)** ⏳
+- **Slide 1:** delivery photo; "New reading chair for Bedroom 3, $1,100." → **upholstered reading chair (new purchase)**
 - **Slide 2:** "Yes, add it to the inventory." → same
 - **Gap:** months later
 - **Recall:** "What have we bought since the inventory?"
@@ -310,7 +310,7 @@
 
 ### 33. Read the label
 - **Save:** intentional · 📸 (Laundry-Labels.jpg)
-- **Slide 1:** label photo; "Washer and dryer labels." → **washer and dryer purchase** ⏳ (LG, March 2024, $2,300 pair)
+- **Slide 1:** label photo; "Washer and dryer labels." → **washer and dryer purchase** (LG, March 2024, $2,300 pair)
 - **Slide 2:** "Yes, and don't copy the serial numbers." → same
 - **Gap:** months later
 - **Recall:** "What brand is the washer and dryer, and when did we buy them?"
@@ -319,7 +319,7 @@
 
 ### 34. Still under warranty?
 - **Save:** intentional · 💬
-- **Slide 1:** "The store plan on the washer and dryer runs 5 years." → **washer and dryer warranty** ⏳
+- **Slide 1:** "The store plan on the washer and dryer runs 5 years." → **washer and dryer warranty**
 - **Slide 2:** "Yes, and the maker's warranty already ended." → same
 - **Gap:** the dryer stops heating, two years later
 - **Recall:** "The dryer's not heating. Is it still covered?"
@@ -335,7 +335,7 @@
 
 ### 36. Jewelry lives elsewhere
 - **Save:** casual · 💬
-- **Slide 1:** "Jewelry isn't part of this list." → **Jewelry — tracked separately** ⏳
+- **Slide 1:** "Jewelry isn't part of this list." → **Jewelry — tracked separately**
 - **Slide 2:** "Right, I keep it separate." → same
 - **Gap:** months later
 - **Recall:** "Is my jewelry on the home inventory?"
@@ -344,7 +344,7 @@
 
 ### 37. The mattress was separate
 - **Save:** casual · 💬
-- **Slide 1:** "It's a king, and the mattress was bought separately." → **Bedroom 1 — king mattress** ⏳ ($2,400)
+- **Slide 1:** "It's a king, and the mattress was bought separately." → **Bedroom 1 — king mattress** ($2,400)
 - **Slide 2:** "Yes, and update the bed." → **Tufted upholstered bed** (correction ⏳: size king, mattress valued separately)
 - **Gap:** months later
 - **Recall:** "Is the mattress included in the bed's value?"
@@ -366,7 +366,7 @@
 - **Slide 2:** "Yes, it's tracked on its own." → same
 - **Gap:** months later
 - **Recall:** "What's left off the home inventory, and why?"
-- **Real answer from:** exclusions (wine, car, jewelry ⏳); policy record (wine not scheduled)
+- **Real answer from:** exclusions (wine, car, jewelry); policy record (wine not scheduled)
 - **Watch:** can tease the Wine Collection item. No advice on scheduling. Absorbs the old #40.
 
 ### 40. A list for the adjuster
@@ -424,8 +424,8 @@
 
 ### 46. The leak we already had
 - **Save:** intentional · 💬
-- **Slide 1:** "Claim for the game room leak: rug and console, $3,200." → **Claim — Game Room water leak (filed)** ⏳
-- **Slide 2:** "Paid $700 after the deductible. Closed." → **Claim — Game Room water leak (settled)** ⏳
+- **Slide 1:** "Claim for the game room leak: rug and console, $3,200." → **Claim — Game Room water leak (filed)**
+- **Slide 2:** "Paid $700 after the deductible. Closed." → **Claim — Game Room water leak (settled)**
 - **Gap:** a year later
 - **Recall:** "Have we ever made a claim? What happened?"
 - **Real answer from:** both claim records (March–April 2025)
@@ -436,7 +436,7 @@
 - **Slide 2:** "Yes, and the rug's the only thing on the floor." → **white textured area rug** ($600)
 - **Gap:** after water damage
 - **Recall:** "Bedroom 3 had water damage. What's on the list for that room?"
-- **Real answer from:** Bedroom 3 records ($6,660, plus the new reading chair ⏳ at $1,100)
+- **Real answer from:** Bedroom 3 records ($6,660, plus the new reading chair at $1,100)
 
 ### 48. Fire in the kitchen
 - **Save:** intentional · 📸 (four FamilyKitchen photos)
@@ -457,7 +457,7 @@
 
 ### 50. What the deductible took
 - **Save:** intentional · 💬
-- **Slide 1:** "Insurer paid $700 on the leak." → **Claim — Game Room water leak (settled)** ⏳
+- **Slide 1:** "Insurer paid $700 on the leak." → **Claim — Game Room water leak (settled)**
 - **Slide 2:** "Yes, the deductible took most of it." → same
 - **Gap:** before the next claim
 - **Recall:** "Last time, how much did the deductible take out of our claim?"
@@ -466,7 +466,7 @@
 
 ### 51. The things we didn't replace
 - **Save:** casual · 💬
-- **Slide 1:** "We never replaced the game room rug." → **Claim — Game Room water leak (filed)** ⏳
+- **Slide 1:** "We never replaced the game room rug." → **Claim — Game Room water leak (filed)**
 - **Slide 2:** "Yes, note that." → same
 - **Gap:** months later
 - **Recall:** "Why isn't there a rug in the game room on our inventory?"
@@ -514,8 +514,8 @@
 ### 57. What's changed since October?
 - **Save:** casual · 💬 (the reading chair, mattress, chair move, bunk bed sale)
 - **Recall:** "What's changed on the inventory since October?"
-- **Real answer from:** new chair ⏳, mattress ⏳, chair move ⏳, bunk bed sale ⏳
-- **Watch:** replaces the old renewal story (now #26). Build last, once the ⏳ records are saved.
+- **Real answer from:** new chair, mattress, chair move ⏳, bunk bed sale ⏳
+- **Watch:** replaces the old renewal story (now #26). Build last, once the records are saved.
 
 ## H. Working with more than one AI
 
@@ -539,13 +539,12 @@
 ### 60. A spouse asks from their own phone
 - **Save:** intentional · 📸 (one spouse snaps the receipt)
 - **Recall (the other spouse):** "Is the Great Room rug on the inventory, and do we have the receipt?"
-- **Real answer from:** rug record; rug receipt ⏳
+- **Real answer from:** rug record; rug receipt
 - **Watch:** needs a shared Item. Check that sharing works before building.
 
 ---
 
 **Overlaps to mark:** 6/45, 12/15/53, 46/50, 36/39.
 **Thin, likely cuts:** 52, 56.
-**⏳ records (proposed December 2, 2026):**
-- 10 new records: art appraisal, rug receipt, Bedroom 3 reading chair, washer and dryer purchase, warranty, jewelry note, king mattress, two claim records, renewal notice.
-- 3 corrections to existing records: bed size, chair move, bunk bed sale. These go in a second review after the first is saved.
+**Records added December 2, 2026 (saved):** art appraisal, rug receipt, Bedroom 3 reading chair, washer and dryer purchase, warranty, jewelry note, king mattress, two claim records, renewal notice.
+**⏳ Corrections awaiting Confirm:** bed size (#37), chair move (#54), bunk bed sale (#55, #57).
