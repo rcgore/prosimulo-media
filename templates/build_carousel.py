@@ -4,7 +4,7 @@ from playwright.sync_api import sync_playwright
 cfg=json.load(open(sys.argv[1])); sid=cfg["id"]; out=f"/home/claude/slides/{sid}"
 FONT="'Helvetica Now','Helvetica','Arial','Liberation Sans',sans-serif"
 SCALE=cfg.get("scale",1.6); HW,HH=1152,1728
-PH_TOP=300
+PH_TOP=cfg.get("ph_top",300)
 OFFX=int(560-487*SCALE); OFFY=int(cfg.get("cy",430)-847*SCALE)
 def phone(body,title=None,fs=58):
     return f'''<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{{margin:0}}</style></head><body>
@@ -38,20 +38,23 @@ with sync_playwright() as p:
     imB=cv2.resize(im,(HW*BIG,HH*BIG),interpolation=cv2.INTER_CUBIC); mkB=cv2.resize(mk,(HW*BIG,HH*BIG))
     n=len(cfg["slides"])
     for i,sl in enumerate(cfg["slides"],1):
-        ph=f"{out}_c{i}_phone.html"; open(ph,"w").write(phone(sl["screen"],sl.get("title"),sl.get("fs",58)))
+        ph=f"{out}_c{i}_phone.html"; open(ph,"w").write(sl["full_html"] if "full_html" in sl else phone(sl["screen"],sl.get("title"),sl.get("fs",58)))
         pg=b.new_page(viewport={"width":1125,"height":2436}); pg.goto("file://"+ph); pg.wait_for_timeout(250); pg.screenshot(path=f"{out}_c{i}_phone.png"); pg.close()
         scr=cv2.imread(f"{out}_c{i}_phone.png"); H,W=scr.shape[:2]
         M=cv2.getPerspectiveTransform(np.float32([[0,0],[W,0],[W,H],[0,H]]),dst*BIG)
         warp=cv2.warpPerspective(scr,M,(HW*BIG,HH*BIG),flags=cv2.INTER_AREA)
         cv2.imwrite(f"{out}_c{i}_hand.png",(imB*(1-mkB[...,None])+warp*mkB[...,None]).astype(np.uint8))
+        SCALE=sl.get("scale",cfg.get("scale",1.6)); PH_TOP=sl.get("ph_top",cfg.get("ph_top",300))
+        OFFX=int(560-487*SCALE); OFFY=int(sl.get("cy",cfg.get("cy",430))-847*SCALE)
+        strip=f'<span style="color:#fff">{sl["strip_text"]}</span>' if "strip_text" in sl else steps(sl.get("step",0))
         body=f'''<div class="slide" id="s">
-<div class="top"><div style="display:flex;align-items:center;gap:18px"><img src="file:///home/claude/slides/icon_dark.svg" style="width:84px;height:84px"><div class="wm"><span>Pro</span><b>Simulo</b></div></div><div class="tag">{cfg["tag"]} · {i}/{n}</div></div>
+<div class="top"><div style="display:flex;align-items:center;gap:18px"><img src="file:///home/claude/slides/icon_dark.svg" style="width:84px;height:84px"><div class="wm"><span>Pro</span><b>Simulo</b></div></div><div class="tag">{i}/{n}</div></div>
 <div style="position:absolute;top:{PH_TOP}px;left:0;width:1080px;height:{1240-PH_TOP}px;overflow:hidden;background:url(file://{out}_c{i}_hand.png) no-repeat;background-size:{int(HW*SCALE)}px auto;background-position:{OFFX}px {OFFY}px"></div>
-<div style="position:absolute;top:120px;left:0;right:0;height:{PH_TOP-120}px;background:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 64px;z-index:2;border-bottom:1px solid #E3EEF7">
- <div style="font-size:50px;font-weight:700;color:#123A5A;letter-spacing:-.8px;line-height:1.1">{sl["a"]}</div>
- <div style="font-size:50px;font-weight:700;color:#6F8CA3;letter-spacing:-.8px;line-height:1.1;margin-top:4px">{sl.get("b","")}</div></div>
-<div style="position:absolute;left:0;right:0;bottom:110px;height:130px;background:rgba(18,58,90,.96);display:flex;align-items:center;justify-content:center;gap:34px;z-index:2;font-weight:700;font-size:40px">{steps(sl.get("step",0))}</div>
-<div class="foot"><span>Your information. Your AI. Your control.</span><span class="u">{cfg["link"]}</span></div></div>'''
+<div style="position:absolute;top:{"140px" if PH_TOP<200 else "120px"};left:{"36px" if PH_TOP<200 else "0"};{"" if PH_TOP<200 else "right:0;"}{"border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.25);padding:20px 30px;background:#ffffff;" if PH_TOP<200 else "height:"+str(PH_TOP-120)+"px;background:#fff;padding:0 64px;border-bottom:1px solid #E3EEF7;"}display:flex;flex-direction:column;justify-content:center;z-index:2">
+ <div style="font-size:{sl.get("hfs",50)}px;font-weight:700;color:#123A5A;letter-spacing:-.8px;line-height:1.1">{sl["a"]}</div>
+ <div style="font-size:{sl.get("hfs",50)}px;font-weight:700;color:#6F8CA3;letter-spacing:-.8px;line-height:1.1;margin-top:4px">{sl.get("b","")}</div></div>
+<div style="position:absolute;left:0;right:0;bottom:110px;height:130px;background:rgba(18,58,90,.96);display:flex;align-items:center;justify-content:center;gap:34px;z-index:2;font-weight:700;font-size:40px">{strip}</div>
+<div class="foot"><span>Your information. Your AI. Your control.</span><span class="u">{sl.get("link",cfg["link"])}</span></div></div>'''
         hp=f"{out}_c{i}.html"; open(hp,"w").write(f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>')
         pg=b.new_page(viewport={"width":1080,"height":1350}); pg.goto("file://"+hp); pg.wait_for_timeout(400)
         pg.locator("#s").screenshot(path=f"{out}-c{i}.png"); pg.close()

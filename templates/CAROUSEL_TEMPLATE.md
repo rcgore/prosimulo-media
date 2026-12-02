@@ -3,7 +3,7 @@
 Use for stories told as a short chat sequence (4-7 slides, 1080x1350).
 
 Fixed on every slide:
-- ProSimulo header (icon + wordmark) with the silo tag and slide number (n/N)
+- ProSimulo header (icon + wordmark) with the slide number (n/N); no silo tag
 - The same hand holding the phone (hand-phone-greenscreen.png), zoomed about 1.6x so the chat is readable
 - Step strip "Chat it. / Confirm it. / Forget it." (or "Snap it." / "Attach it." / "Save it." as step 1); the active step lights up
 - Footer: "Your information. Your AI. Your control." and the landing link
@@ -22,3 +22,10 @@ Story pattern (BIZ-001):
 Dialog rule: any answer shown must be real (run against the records, trimmed only for length). A save may be staged only if everything it shows is already in the Item.
 
 Build: python3 build_carousel.py config.json  (see carousel_example_BIZ-001.json; per slide keys: a, b, step, screen, optional title, fs)
+
+Closing slide (standard, approved December 1, 2026):
+- Phone shows a capture of prosimulo.ai/showcase.html, zoomed larger (no white band; scale 1.95, ph_top 120)
+- Floating white card: "Find your example." / "Assets, business, writing, coding and more."
+- Bottom bar replaces the step strip: "Works with the AI you already use."
+- Footer link: prosimulo.ai/showcase.html
+- Per-slide keys used: full_html, ph_top, scale, cy, hfs, strip_text, link
