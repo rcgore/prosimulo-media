@@ -498,10 +498,9 @@
 - **Save:** intentional · 💬
 - **Slide 1:** "Walked through every paper and location June 1." → **Annual review — June 2026**
 - **Slide 2:** "Next review December." → same
-- **Gap:** December (now)
-- **Recall:** "Is our December review due, and what should it cover?"
+- **Gap:** six months later
+- **Recall:** "It's December 2026. Is our review due, and what should it cover?"
 - **Real answer from:** annual review; open items
-- **Watch:** time-sensitive; true this month.
 
 ### 56. Everything located
 - **Save:** intentional · 💬

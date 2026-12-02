@@ -290,9 +290,9 @@
 - **Slide 1:** "White with doors, $640, two weeks. Or sage with drawers, $890, five weeks." → **Vanity comparison**
 - **Slide 2:** "Yes, and the sage has to be ordered soon to make January 4." → same
 - **Gap:** the deadline
-- **Recall:** "Remind me of the vanity choice and the deadline."
+- **Recall:** "It's December 2. Remind me of the vanity choice and the deadline."
 - **Real answer from:** vanity comparison; Open: vanity decision (by December 1)
-- **Watch:** today is past December 1. The real answer will say it's overdue. That's a strong, honest moment.
+- **Watch:** the real answer will say the deadline has passed. That's a strong, honest moment.
 
 ### 32. Mirror or medicine cabinet?
 - **Save:** casual · 💬
@@ -426,10 +426,9 @@
 - **Save:** casual · 💬
 - **Slide 1:** "When the tile comes, count boxes and open one per lot." → **Open: tile delivery check**
 - **Slide 2:** "Yes, before Brookside sets it." → same
-- **Gap:** delivery day (December 2, today)
-- **Recall:** "Tile just arrived. What did I say to check?"
+- **Gap:** delivery day
+- **Recall:** "It's December 2 and the tile just arrived. What did I say to check?"
 - **Real answer from:** tile delivery check; tile orders (110 and 48 sq ft)
-- **Watch:** perfect timing; the real run can happen today.
 
 ### 48. Has the permit been issued?
 - **Save:** intentional · 📸 (permit card)
@@ -545,4 +544,4 @@
 
 **Overlaps to mark:** 11/13, 22/27 (both about costs that were cut), 38/43.
 **Held:** none. Later stories, once records exist: the rough-in inspection result, what demolition found, and telling the insurer about the remodel. #7 and #41 are stronger once demolition records exist.
-**Time-sensitive:** #31 (vanity overdue as of December 2), #47 (tile arrives today). These are best run now, while the real answers are true.
+**Dates:** recall questions that depend on "today" state the date in the question (see `STORY_SPEC.md`), so any brief can be run any time.

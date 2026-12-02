@@ -133,8 +133,8 @@
 - **Save:** casual · 💬
 - **Slide 1:** "We test the well every August." → **Well water test — 2026 not done**
 - **Slide 2:** "No 2026 test yet. Order a kit." → same
-- **Gap:** today
-- **Recall:** "Is anything overdue on the house?"
+- **Gap:** months later
+- **Recall:** "It's December 2026. Is anything overdue on the house?"
 - **Real answer from:** well test open; septic pumping (due August 2026)
 - **Watch:** strong honest-overdue story.
 
@@ -151,7 +151,7 @@
 - **Save:** intentional · 📎 (pumping invoice)
 - **Slide 1:** "Pumped August 2023, $425." → **Septic pumping history**
 - **Slide 2:** "Every 3 years for our household." → same
-- **Gap:** today
+- **Gap:** years later
 - **Recall:** "When is the septic due to be pumped?"
 - **Real answer from:** pumping history (due by August 2026; none on file)
 

@@ -129,10 +129,9 @@
 - **Save:** intentional · 💬
 - **Slide 1:** "Cleaned, greased, tank topped, battery disconnected." → **Winter Layup — 2025**
 - **Slide 2:** "Coolant protection verified." → same
-- **Gap:** December (now)
+- **Gap:** the next December
 - **Recall:** "What do we do to lay up the dozer for winter?"
 - **Real answer from:** winter layup 2024 and 2025
-- **Watch:** time-sensitive.
 
 ### 13. Preseason check
 - **Save:** intentional · 💬
@@ -541,7 +540,7 @@
 - **Save:** casual · 💬
 - **Slide 1:** "Seep still there on the walkaround." → **Routine Visual Inspection — October 8, 2026**
 - **Slide 2:** "No diagnosis yet." → same
-- **Gap:** today
+- **Gap:** weeks later
 - **Recall:** "Is anything open on the dozer?"
 - **Real answer from:** the open seep (no repair on record)
 

@@ -360,10 +360,9 @@
 - **Save:** casual · 💬
 - **Slide 1:** "Owners are reviewing the sign with the sign shop." → **Sign round 1 feedback pending**
 - **Slide 2:** "Expected by November 25." → same
-- **Gap:** today
-- **Recall:** "Did I get the sign feedback?"
-- **Real answer from:** pending feedback (not on record, so overdue)
-- **Watch:** time-sensitive; run now.
+- **Gap:** a few days past the due date
+- **Recall:** "It's November 28. Did I get the sign feedback?"
+- **Real answer from:** pending feedback (expected November 25; not on record, so overdue)
 
 ### 42. When do the products launch?
 - **Save:** casual · 💬
@@ -515,5 +514,5 @@
 
 **Overlaps to mark:** 27/31, 32/33, 38/39, 50/52.
 **Held:** none. Seven later stories are listed at the end of section I for when their records exist.
-**Run now:** #41 (sign feedback overdue), #30 (the Instagram follow-up was due December 1), #42 (launch is December 5).
+**Dates:** recall questions that depend on "today" state the date in the question (see `STORY_SPEC.md`), so any brief can be run any time.
 **Strongest:** #1 (in scope?), #14 (the freebie and precedent), #18 (who owns the allergen text), #38 (the call briefing).

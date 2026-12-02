@@ -489,10 +489,9 @@
 - **Save:** intentional · 📎 (business plan)
 - **Slide 1:** PDF chip "HLS-Plan.pdf"; "The plan: photography, brand kits, social graphics." → **Business plan summary**
 - **Slide 2:** "$60,000 in year one; break even by month 4." → same
-- **Gap:** month 4
-- **Recall:** "Did we hit break-even by month 4?"
+- **Gap:** month 3
+- **Recall:** "The plan says break even by month 4. Are we on pace?"
 - **Real answer from:** plan; revenue and expenses to date
-- **Watch:** month 4 is January 2027. Hold the real run until then, or run now as "on pace?"
 
 ### 55. What I'd tell myself in September
 - **Save:** casual · 💬 (the lessons as they happen)
