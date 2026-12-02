@@ -29,7 +29,7 @@
 - **Save types:** *Casual* means it comes up in passing. *Intentional* means a receipt, appraisal, policy or room photo is saved on purpose.
 - **Modes:** 💬 Chat it, 📸 Snap it, 📎 Attach it. This silo is Snap-heavy.
 - **Who:** "the homeowner" unless noted. Never named or shown.
-- **⏳** marks a correction proposed on December 2, 2026, waiting for the founder's Confirm. The 10 new records were saved December 2.
+- **All records saved and verified** December 2, 2026.
 
 ---
 
@@ -345,7 +345,7 @@
 ### 37. The mattress was separate
 - **Save:** casual · 💬
 - **Slide 1:** "It's a king, and the mattress was bought separately." → **Bedroom 1 — king mattress** ($2,400)
-- **Slide 2:** "Yes, and update the bed." → **Tufted upholstered bed** (correction ⏳: size king, mattress valued separately)
+- **Slide 2:** "Yes, and update the bed." → **Tufted upholstered bed** (corrected: size king, mattress valued separately)
 - **Gap:** months later
 - **Recall:** "Is the mattress included in the bed's value?"
 - **Real answer from:** bed record; mattress record
@@ -491,7 +491,7 @@
 
 ### 54. The chair moved
 - **Save:** casual · 💬
-- **Slide 1:** "Moved the leather lounge chair from the Great Room to the office." → **dark leather wood-frame lounge chair** (correction ⏳: room → Office)
+- **Slide 1:** "Moved the leather lounge chair from the Great Room to the office." → **dark leather wood-frame lounge chair** (corrected: room → Office)
 - **Slide 2:** "Yes, update the room." → same
 - **Gap:** months later
 - **Recall:** "Where's the leather lounge chair now?"
@@ -499,7 +499,7 @@
 
 ### 55. The bunk bed is gone
 - **Save:** casual · 💬
-- **Slide 1:** "Sold the bunk bed for $450." → **wooden bunk bed** (correction ⏳: sold November 2026)
+- **Slide 1:** "Sold the bunk bed for $450." → **wooden bunk bed** (corrected: sold November 2026)
 - **Slide 2:** "Yes, take it off the inventory." → same
 - **Gap:** months later
 - **Recall:** "What have we gotten rid of since the inventory?"
@@ -514,7 +514,7 @@
 ### 57. What's changed since October?
 - **Save:** casual · 💬 (the reading chair, mattress, chair move, bunk bed sale)
 - **Recall:** "What's changed on the inventory since October?"
-- **Real answer from:** new chair, mattress, chair move ⏳, bunk bed sale ⏳
+- **Real answer from:** new chair, mattress, chair move, bunk bed sale
 - **Watch:** replaces the old renewal story (now #26). Build last, once the records are saved.
 
 ## H. Working with more than one AI
@@ -547,4 +547,4 @@
 **Overlaps to mark:** 6/45, 12/15/53, 46/50, 36/39.
 **Thin, likely cuts:** 52, 56.
 **Records added December 2, 2026 (saved):** art appraisal, rug receipt, Bedroom 3 reading chair, washer and dryer purchase, warranty, jewelry note, king mattress, two claim records, renewal notice.
-**⏳ Corrections awaiting Confirm:** bed size (#37), chair move (#54), bunk bed sale (#55, #57).
+**Corrections saved December 2, 2026:** bed size (#37), chair move (#54), bunk bed sale (#55, #57).
