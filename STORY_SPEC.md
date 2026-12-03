@@ -2,7 +2,22 @@
 
 This is the one place for every rule about ProSimulo social stories. Use it whether you are Claude, Cursor or another agent. If a rule here conflicts with an older note, this file wins. Change it only with the founder's approval, and add the date.
 
-Last updated: December 2, 2026 (recall questions can state their own date).
+Last updated: December 3, 2026 (audience and reach, six story structures, Showcase records can change to serve a story).
+
+---
+
+## 0. Who the stories are for (founder, Dec 3, 2026)
+
+- **Audience:** ordinary people dealing with real life-admin problems: family continuity, home records, projects, documents, decisions that get lost. They aren't looking for AI plugins or developer tools. They respond to clear outcomes that reduce risk, chaos or wasted effort. **Agentic Coding is the exception:** its audience is people who build with coding agents.
+- **Stories drive traffic; the Showcase is the destination.** Lead with the problem and the outcome, not the product or the technology. Once a story lands, the next step is the Showcase, to see the same approach across the other silos.
+- **Priority silos first:** Estate Records ("where things are"), Moving, Home Ownership, renovations (Bathroom Remodel), Home Furnishings (inventory). Others follow once the pattern is proven.
+- **Every story must travel outside our channels:**
+  - Open with a **recognition hook**: the problem or tension the reader already feels.
+  - Keep the product mention **light and late**. The useful outcome does the work.
+  - Make shareable formats: short outcome posts, simple checklists people can send, brief demos of getting the information back.
+  - Place them where the conversations already happen: Threads, Instagram, relevant Reddit communities, Facebook groups and other life-admin spaces, not mainly AI-tool circles.
+- **The "send this to someone" trigger:** write so the reader wants to forward it to a partner, sibling, parent or co-owner. Practical relief plus mild urgency (what happens if this can't be found) gets shared more than brand content.
+- **The goal** isn't one viral post. It's a steady flow of the right people finding the examples because the stories reached them where they already talk about these problems.
 
 ---
 
@@ -54,7 +69,56 @@ Never describe an intentional save as casual; nobody casually happens to mention
 - **Real answers only.** Any AI answer shown on a slide must be real. Query the Item's records (ProSimulo `query_asset_records`), use what comes back, and trim it only for length. Never invent facts.
 - **Staged saves.** The save steps on slides 1–3 may be staged, but they may only show information already in the Item's records.
 - **Never do a real save to build a story.** Design the script so the real run never needs a Confirm.
-- **Thin Items.** If an Item doesn't have the records to support a strong story, stop. Propose new records for the Item and get the founder's Confirm before building the story (for example, the 6 HVAC records added to 72 Bellwether Farm Road on Dec 1, 2026).
+- **Real is the goal; the Showcase serves the story.** The Showcase Items are made up and exist to make compelling stories. If a story would be stronger with records an Item doesn't have, or with a record changed, propose the new or corrected records and get the founder's Confirm, then build the story on them (for example, the 6 HVAC records added to 72 Bellwether Farm Road on Dec 1, 2026). Never fake an answer to avoid changing the Item.
+
+---
+
+## 2a. Six story structures (founder, Dec 3, 2026)
+
+Each silo gets **60 stories: 10 of each structure.** Remembering is only one thing the AI and ProSimulo do together; the other five show planning, focus, keeping a plan consistent, insight and checking.
+
+Slide 5 is always the standard close. Slides 1–4 and the step strip depend on the structure. In every structure, any answer shown is real; save steps may be staged (section 2).
+
+| # | Structure | What it shows | Habit line |
+|---|---|---|---|
+| 1 | **Remember it** | Save something, forget it, and the AI brings it back when it matters. | `💬 Chat it. Confirm it. Forget it.` (or 📸/📎) |
+| 2 | **Map it out** | Think it through in chat (often 20–30 rounds), save only the final version: a master record, a roadmap record and one record per part. Nothing starts until the whole thing is mapped. | `🗺️ Think it through. Save the final. Then start.` |
+| 3 | **Stay on course** | A long chat drifts to the latest shiny thing. The saved plan pulls it back to the intent. | `🧭 Save the plan. Ask if you're still on it.` |
+| 4 | **Change it once** | One thing changes. The AI finds every record it touches and drafts the updates, so the whole plan stays consistent. | `🔁 Change it once. Update it everywhere.` |
+| 5 | **Connect the dots** | Ask the AI to look across many records that seem unrelated; it finds what no single record shows. | `🔍 Save it all. Ask what you're missing.` |
+| 6 | **Check the work** | A draft, quote, invoice, delivery or build is checked against what was decided; the AI catches what doesn't match. | `✅ Save the decision. Check the work against it.` |
+
+**Slides 1–4 by structure:**
+
+1. **Remember it:** Capture → Add what matters → Confirm → Recall (section 3).
+2. **Map it out:**
+   1. *Think it through.* Explainer: "Rounds of back-and-forth? / Save only the final." The phone shows the end of a long planning chat and the AI's summary of the final version.
+   2. *Lay it out.* The AI drafts the master record, the roadmap and one record per part: "Here are the N records I'd save to [Item]: …".
+   3. *Confirm.* The Confirm/Edit/Cancel line, as in section 3.
+   4. *Start from the plan.* A new chat, or a different AI or helper: "Read the plan. What's step 1, and what must it not do?" Real answer.
+3. **Stay on course:**
+   1. *The plan is saved.* The master record, staged.
+   2. *Down the rabbit hole.* A long chat about a detail. No save.
+   3. *"Are we still on plan?"* The user names the detail and asks whether it's part of the plan. Real answer from the plan.
+   4. *Back on track.* "What's next on the plan?" Real answer.
+4. **Change it once:**
+   1. *What changed.* The user says what's different.
+   2. *What it touches.* "If [change], which records need to change?" Real answer.
+   3. *Update them together.* The AI's drafted corrections and the Confirm/Edit/Cancel line. The real run stops here, at the review step.
+   4. *Consistent again.* "✓ Updated N records." Staged; it may show only what the review showed.
+5. **Connect the dots:**
+   1. *Months of records.* A list of real record titles from the Item.
+   2. *The question.* "Look across everything. What am I not seeing?" or a narrower version.
+   3. *The insight.* Real answer: two or three findings that need several records together.
+   4. *What it means now.* A real follow-up answer: which finding has a deadline, or what to ask whom. Lay out facts; give no financial, legal or investment advice.
+6. **Check the work:**
+   1. *The decision is saved.* The decision record, staged.
+   2. *The work arrives.* Snap it or Attach it: a draft, quote, invoice, delivery or build report.
+   3. *"Check this against what we decided."* Real answer listing what matches and what doesn't.
+   4. *Catch it now.* Real answer to "What do I need to tell them?" or "What still has to change?"
+
+**Brief format (all structures):**
+- **Structure** (1–6) · **Hook** (the recognition line that opens the post) · **Save** (type and mode, if any) · **Who** · **Slides 1–4**, each staged slide pointing to a named record · **Gap** (if any) · **Question(s)** · **Real answer from** · **Send to** (who the reader would forward it to) · **Watch** (optional).
 
 ---
 
@@ -70,7 +134,7 @@ Never describe an intentional save as casual; nobody casually happens to mention
 - A step strip with the active step lit.
 - Footer: "Your information. Your AI. Your control." plus the landing link.
 
-**The 5 slides:**
+**The 5 slides** (Remember it; for the other structures see section 2a):
 1. **Capture.** Explainer matching the kind of save (section 1): casual, like "Mention a [thing] in a casual AI chat. / Your AI offers to save it."; intentional, like "Got the septic report? / Send it to your AI and save it."; or "Snap a room…" / "Attach a lease…". The phone shows the user's casual message, or the photo or PDF with a line of text, and the AI's drafted record: "Here's the record I'd save to [Item]: …".
 2. **Add what matters.** Explainer: "Add what matters, / in your own words." The user writes "Yes, and include …"; the AI replies "Added a second record: …".
 3. **Confirm.** Explainer: "Nothing is saved / until you say so." The AI says "N records ready for [Item]. Nothing has been saved. **Confirm** to save, **Edit** to revise, or **Cancel** to discard." The user types "Confirm", then "✓ Saved N records to [Item]." Always include the Confirm/Edit/Cancel line. Never show buttons.
@@ -109,6 +173,12 @@ prosimulo.ai/<landing>
 - `💬 Chat it. Confirm it. Forget it.`
 - `📸 Snap it. Confirm it. Forget it.`
 - `📎 Attach it. Confirm it. Forget it.`
+- For the other five structures, use the structure's habit line in section 2a.
+
+**Hook and forward line (every format):**
+- The first line is the recognition hook: the problem the reader already feels, in their words. No product name.
+- Name ProSimulo only in the closing two lines.
+- Before the closing two lines, add one forward line that names who to send it to, for example: "Send this to whoever would have to find it."
 
 **Long version (LinkedIn, Facebook, Instagram; same text in three separate posts; 5 slides):**
 1. The problem, in one or two sentences.
