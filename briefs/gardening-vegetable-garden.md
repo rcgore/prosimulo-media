@@ -3,548 +3,513 @@
 - **Silo:** Hobbies (gardening)
 - **Item:** Vegetable Garden Log (Showcase, `d047a405-7ee1-4df2-b1c0-fa2df6087850`)
 - **Landing:** prosimulo.ai/vegetable-garden
-- **Rules:** follow `STORY_SPEC.md`.
-- **Status:** full briefs, December 2, 2026, for founder review. HOB-001 ("Which tomatoes did best last year?") is an older text draft in the Story Library, not yet built on Template B; #1 below is that story. All 83 records read December 2.
+- **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
+- **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. HOB-001 ("Which tomatoes did best last year?") is an older text draft; it's #1. The December 2 version is in git history. All 83 records read December 3.
+- **New records needed:** one (marked **NEW**), drafted at the end.
 
 **The garden** (made up)
-- Six 4 × 8 ft raised beds in full sun at 241 Lacey St, West Chester, PA (zone 7a). Drip irrigation on a timer. Average last frost April 20.
-- Tomatoes: 8 plants each year. 2025: 80 lb (beds 1–2). 2026: 98 lb (beds 4–5), with Celebrity added in place of one Brandywine.
-- 2026 per plant: Celebrity 17 lb, Sungold 15.5, Juliet 13, Cherokee Purple 9, Brandywine 6. Brandywine was lowest both years.
-- Other crops 2026: beans 14 lb, zucchini 22 lb (vine borers again in mid-July), peppers 9 lb, peas 5 lb, basil and pesto, 14 pints of sauce.
+- Six 4 × 8 ft raised beds in West Chester, PA (zone 7a). Drip irrigation on a timer. Average last frost April 20.
+- Tomatoes: 8 plants a year. 2025: 80 lb (beds 1–2). 2026: 98 lb (beds 4–5). 2026 per plant: Celebrity 17 lb, Sungold 15.5, Juliet 13, Cherokee Purple 9, Brandywine 6. Brandywine lowest both years.
+- Zucchini lost to vine borers in mid-July both years. Row cover ($25) not bought.
 - Fall: garlic in bed 6 (48 cloves), winter rye in beds 1–5, soil pH 6.5.
-- Open: the 2027 seed order by February 1 (keep Brandywine or not), and row cover for the vine borers.
-- Two contradictions in the records that the real answer catches: the seed order lists four varieties already saved as leftover seed; the 2027 rotation says beds 2–3 had no tomatoes in 2025–26, but bed 2 did in 2025.
-- 2026 inputs $120 (plus $110 compost in fall 2025).
+- Open: the 2027 seed order by February 1 (keep Brandywine or not). Seed start about March 6.
+- Conflicts the real answers catch: the seed order lists four varieties already saved as leftover seed; the 2027 rotation says beds 2–3 had no tomatoes in 2025–26, but bed 2 did in 2025.
 
 **Hard rules for this silo**
 - No pesticide or chemical advice. Lay out what the gardener did and wrote down.
 - Seed brands and catalog names aren't on record; don't add them.
 
-**How to use a brief**
-- **Slides 1–2 are staged.** They may show only what's in the named records.
-- **Slide 4 must be real.**
-- **Save types:** *Casual* means it comes up in passing (in the garden, at the kitchen scale). *Intentional* means a seed order, soil test or season summary is saved on purpose.
-- **Modes:** 💬 Chat it, 📸 Snap it, 📎 Attach it. 📸 fits this silo well: a pest, a ripe tomato, a soil test card.
-- **Who:** "the gardener" unless noted. Never named or shown.
+**Who forwards these:** a gardener to a gardening friend, a partner who shares the beds, a community-garden group.
+
+**Brief format** (STORY_SPEC 2a): Structure · Hook · Save · Slides · Question · Real answer from · Send to · Watch.
 
 ---
 
-## A. Tomatoes
+## A. Remember it (1–10)
 
-### 1. Which tomatoes did best last year? *(HOB-001 draft; rebuild on Template B)*
-- **Save:** intentional · 💬 (end of season)
-- **Slide 1:** "Season's done. Celebrity 17 pounds from one plant, Sungold 15½." → **Pounds per plant by variety**
+### 1. Which tomatoes did best? *(HOB-001 draft; rebuild on Template B)*
+- **Hook:** "Every January you order the same tomatoes, because you can't remember which ones did well."
+- **Save:** casual · 💬 (at the kitchen scale)
+- **Slide 1:** "Celebrity 17 lb from one plant." → **Pounds per plant by variety**
 - **Slide 2:** "Brandywine just 6." → same
-- **Gap:** January, seed catalogs on the table
-- **Recall:** "Which tomatoes did best last year?"
-- **Real answer from:** pounds per plant (2025 and 2026); season totals
+- **Question:** "Which tomatoes did best last year?"
+- **Real answer from:** Pounds per plant by variety; 2026 harvest totals
+- **Send to:** a gardening friend
 
-### 2. Plan next year's tomatoes
-- **Save:** all of the above
-- **Slide 1:** "98 pounds this year, up from 80." → **2026 tomato total**
-- **Slide 2:** "Celebrity was the surprise." → **Lessons — 2026**
-- **Gap:** January
-- **Recall:** "Plan my 2027 tomatoes based on what actually worked."
-- **Real answer from:** the landing example (18 records), including the two contradictions
-- **Watch:** the hero story. The AI catches the gardener's own mistakes.
-
-### 3. Keep Brandywine or not?
+### 2. When to start seeds
+- **Hook:** "Start seeds too early and they're leggy; too late and you're buying transplants."
 - **Save:** casual · 💬
-- **Slide 1:** "Brandywine cracked, got blight, dropped blossoms in the heat." → **Brandywine track record**
-- **Slide 2:** "Still the best flavor when it produces." → same
-- **Gap:** February 1
-- **Recall:** "Should I keep growing Brandywine? Give me its record."
-- **Real answer from:** track record; taste notes; disease-resistant alternatives note
-- **Watch:** lays out the record; the gardener decides.
+- **Slide 1:** "Started March 8 under lights, transplanted April 30." → **Seed starting — 2026**
+- **Slide 2:** "2027: about March 6." → **2027 seed-start date**
+- **Question:** "When should I start seeds?"
+- **Real answer from:** the two records (a landing question)
+- **Send to:** a gardening friend
 
-### 4. First ripe dates
-- **Save:** casual · 📸 (first ripe Sungold)
-- **Slide 1:** photo of a ripe Sungold; "First one! July 2." → **First ripe — Sungold**
-- **Slide 2:** "63 days after transplant." → same
-- **Gap:** next July
-- **Recall:** "When did each tomato first ripen last year?"
-- **Real answer from:** first-ripe records (Sungold July 2, Juliet July 6, Celebrity July 14, Cherokee Purple July 20, Brandywine July 29)
-- **Watch:** strong Snap story.
+### 3. The vine borer date
+- **Hook:** "Your zucchini dies the same week every summer."
+- **Save:** casual · 📸 (the wilted plant)
+- **Slide 1:** "Zucchini wilted July 16; borer frass at the base." → **Squash vine borer — 2026 details**
+- **Slide 2:** "Same as July 14 last year." → **Squash vine borer — 2025 details**
+- **Question:** "When did the vine borers hit, both years?"
+- **Real answer from:** both borer records
+- **Send to:** anyone who grows squash
 
-### 5. Does planting earlier help?
+### 4. The garlic
+- **Hook:** "You planted garlic in October. In June you'll wonder what kind."
 - **Save:** casual · 💬
-- **Slide 1:** "Transplanted April 30 this year, May 3 last year." → **Planting dates compared**
-- **Slide 2:** "Sungold ripened six days sooner." → same
-- **Gap:** April
-- **Recall:** "Did transplanting earlier make a difference?"
-- **Real answer from:** planting dates compared; first ripe Sungold (July 2 vs. July 8)
+- **Slide 1:** "48 cloves of hardneck, Music, bed 6." → **Garlic details**
+- **Slide 2:** "Scapes June, harvest early July." → same
+- **Question:** "What garlic did I plant, and when do I harvest?"
+- **Real answer from:** Garlic details; Fall 2026 garlic planted
+- **Send to:** a gardening friend
 
-### 6. The heat wave
+### 5. The drip timer
+- **Hook:** "The irrigation timer has settings you'll forget by spring."
 - **Save:** casual · 💬
-- **Slide 1:** "Six days over 95. Brandywine and Cherokee Purple dropping blossoms." → **Weather — July 2026 heat**
-- **Slide 2:** "Cherries are still setting fruit." → same
-- **Gap:** choosing varieties
-- **Recall:** "Which tomatoes handled the heat wave best?"
-- **Real answer from:** heat record; Lessons — 2026
+- **Slide 1:** "20 minutes at 6 a.m. in May–June." → **Drip irrigation timer**
+- **Slide 2:** "30 minutes in July and August." → same
+- **Question:** "What did I set the drip timer to, by month?"
+- **Real answer from:** Drip irrigation timer
+- **Send to:** whoever waters while you're away
 
-### 7. The August storm
-- **Save:** casual · 📸 (cracked tomatoes)
-- **Slide 1:** photo; "3.1 inches of rain. Cherokee Purple and Brandywine cracked." → **Weather — August 2026 rain**
-- **Slide 2:** "Celebrity and the cherries barely cracked." → same
-- **Gap:** next season
-- **Recall:** "Which varieties crack after heavy rain?"
-- **Real answer from:** August rain; 2025 Brandywine cracking note
-
-### 8. Month by month
-- **Save:** casual · 💬 (end of each month)
-- **Slide 1:** "July: 24 pounds." → **Tomato harvest — July 2026**
-- **Slide 2:** "August: 49, the peak." → **Tomato harvest — August 2026**
-- **Gap:** planning canning days
-- **Recall:** "When does the tomato harvest peak?"
-- **Real answer from:** July, August and September harvest records
-
-### 9. How I weigh the harvest
-- **Save:** intentional · 💬
-- **Slide 1:** "Every picking goes on the kitchen scale, by variety, same day." → **How harvests are weighed**
-- **Slide 2:** "Totaled monthly." → same
-- **Gap:** a friend asks how I know
-- **Recall:** "How do I know the yields are right?"
-- **Real answer from:** weighing method; Tools (kitchen scale)
-
-### 10. Taste notes
-- **Save:** casual · 💬
-- **Slide 1:** "Sungold is the family's snacking favorite." → **Taste notes**
-- **Slide 2:** "Cherokee Purple is best for slicing." → same
-- **Gap:** choosing seed
-- **Recall:** "Which tomato tasted best for slicing?"
-- **Real answer from:** taste notes
-
-### 11. Staked or caged?
-- **Save:** casual · 💬
-- **Slide 1:** "Indeterminates on 7-foot stakes." → **Staking and cages**
-- **Slide 2:** "Celebrity in a heavy cage." → same
-- **Gap:** May
-- **Recall:** "Which tomatoes go on stakes and which in cages?"
-- **Real answer from:** staking record
-
-### 12. Pruning
-- **Save:** casual · 💬
-- **Slide 1:** "Pruned suckers below the first cluster." → **Pruning**
-- **Slide 2:** "Pulled leaves touching the soil to cut blight splash." → same
-- **Gap:** next July
-- **Recall:** "What pruning did I do on the tomatoes?"
-- **Real answer from:** pruning; early blight record
-
-### 13. Sauce
-- **Save:** casual · 💬
-- **Slide 1:** "Canned 14 pints of sauce." → **Preserving — tomato sauce**
-- **Slide 2:** "About 40 pounds, mostly Celebrity and Cherokee Purple." → same
-- **Gap:** planning next year's sauce
-- **Recall:** "How many pounds of tomatoes make a year of sauce?"
-- **Real answer from:** sauce record
-
-## B. Seeds and starting
-
-### 14. When to start seeds
-- **Save:** casual · 💬
-- **Slide 1:** "Start seeds around March 6 next year." → **2027 seed-start date**
-- **Slide 2:** "Aim for late April transplant." → same
-- **Gap:** late February
-- **Recall:** "When should I start seeds?"
-- **Real answer from:** seed-start date; Seed starting — 2026 (March 8) — a landing question
-
-### 15. Germination
-- **Save:** casual · 📸 (seed tray)
-- **Slide 1:** photo; "22 of 24 tomatoes sprouted." → **Germination — 2026**
-- **Slide 2:** "Peppers 9 of 12, slower." → same
-- **Gap:** next March
-- **Recall:** "How did germination go last year, and how long did peppers take?"
-- **Real answer from:** germination (92% tomatoes; peppers about 12 days)
-
-### 16. What seed do I already have?
-- **Save:** casual · 💬
-- **Slide 1:** "Leftover seed: Sungold, Juliet, Celebrity, Cherokee Purple." → **Leftover seed**
-- **Slide 2:** "In the fridge." → same
-- **Gap:** ordering seed
-- **Recall:** "What seed do I already have?"
-- **Real answer from:** leftover seed — a landing question
-
-### 17. The order I'd have doubled
-- **Save:** casual · 💬
-- **Slide 1:** "Order Sungold, Juliet, Celebrity, Cherokee Purple by February 1." → **Open — 2027 seed order**
-- **Slide 2:** "Decide on Brandywine too." → same
-- **Gap:** January
-- **Recall:** "Check my seed order against what I already have."
-- **Real answer from:** seed order vs. leftover seed (all four are already on hand)
-- **Watch:** strong story: the AI stops a duplicate order.
-
-### 18. Hardening off
-- **Save:** casual · 💬
-- **Slide 1:** "Hardening off, starting with an hour in the shade." → **Hardening off**
-- **Slide 2:** "April 20 to 29." → same
-- **Gap:** next April
-- **Recall:** "How did I harden off the seedlings?"
-- **Real answer from:** hardening off
-
-### 19. Extra seedlings
-- **Save:** casual · 💬
-- **Slide 1:** "Kept the best 8, gave 10 away." → **Extra seedlings given away**
-- **Slide 2:** "Neighbors and a coworker." → same
-- **Gap:** starting seeds again
-- **Recall:** "How many tomato seeds should I start for 8 plants?"
-- **Real answer from:** germination (24 sown); seedlings kept (8) and given away (10)
-
-### 20. Seed costs
-- **Save:** intentional · 📸 (order receipt)
-- **Slide 1:** "Seeds came to $38." → **Expense — seeds 2026**
-- **Slide 2:** "Four tomato packets, two pepper, beans, zucchini, basil." → same
-- **Gap:** budgeting
-- **Recall:** "What did seeds cost last year?"
-- **Real answer from:** seed expense; seed sources
-
-## C. Beds and rotation
-
-### 21. Which beds get tomatoes next year?
-- **Save:** intentional · 💬
-- **Slide 1:** "Tomatoes move to beds 2 and 3 next year." → **Rotation idea for 2027**
-- **Slide 2:** "Bed 6 has garlic till July." → same
-- **Gap:** January
-- **Recall:** "Which beds get tomatoes next year?"
-- **Real answer from:** rotation idea; bed maps 2025 and 2026 (bed 2 had tomatoes in 2025) — a landing question
-- **Watch:** the AI catches the rotation mistake. Strong story.
-
-### 22. Last year's bed map
-- **Save:** casual · 📸 (sketch of the beds)
-- **Slide 1:** sketch; "Beds 4–5 tomatoes, bed 1 beans, bed 2 zucchini." → **Bed map — 2026**
-- **Slide 2:** "Bed 3 peppers and basil; bed 6 peas, lettuce, then garlic." → same
-- **Gap:** planning
-- **Recall:** "What grew where the last two years?"
-- **Real answer from:** both bed maps
-
-### 23. How much fits in a bed?
-- **Save:** casual · 💬
-- **Slide 1:** "A bed fits 4 staked tomatoes." → **Space per bed**
-- **Slide 2:** "Or 6 peppers, or about 48 garlic cloves." → same
-- **Gap:** planning
-- **Recall:** "How many beds do 8 tomato plants need?"
-- **Real answer from:** spacing rule (two beds)
-
-### 24. The garden layout
-- **Save:** intentional · 💬
-- **Slide 1:** "Six 4 × 8 beds, full sun, drip on a timer." → **Garden layout**
-- **Slide 2:** "Zone 7a, last frost around April 20." → same
-- **Gap:** a new neighbor asks
-- **Recall:** "Describe my garden setup."
-- **Real answer from:** layout
-
-## D. Pests and problems
-
-### 25. The vine borers, again
-- **Save:** casual · 📸 (wilted zucchini stem)
-- **Slide 1:** photo; "Zucchini wilted overnight. Holes at the stem." → **Squash vine borer — 2026 details**
-- **Slide 2:** "Same as last year." → **Note — squash vine borer**
-- **Gap:** next spring
-- **Recall:** "What happened to the zucchini both years, and what did I want to try?"
-- **Real answer from:** both vine borer records; row cover option ($25, not bought); second planting idea
-
-### 26. Early blight
-- **Save:** casual · 📸 (spotted leaves)
-- **Slide 1:** photo; "Blight on the lower Brandywine leaves." → **2026 issue — early blight on Brandywine**
-- **Slide 2:** "Pulled the leaves and mulched." → same
-- **Gap:** next July
-- **Recall:** "Did I have blight last year, and what did I do?"
-- **Real answer from:** early blight; fall cleanup (blighted leaves bagged, not composted)
-
-### 27. Hornworms
-- **Save:** casual · 📸 (a hornworm)
-- **Slide 1:** photo; "Seven hornworms, mostly on Celebrity and Juliet." → **Pest — tomato hornworms**
-- **Slide 2:** "Hand-picked. No damage." → same
-- **Gap:** next August
-- **Recall:** "When did hornworms show up last year?"
-- **Real answer from:** hornworms (early August)
-
-### 28. Aphids on the peppers
-- **Save:** casual · 💬
-- **Slide 1:** "Aphids on the peppers." → **Pest — aphids on peppers**
-- **Slide 2:** "Hosed them off twice; gone." → same
-- **Gap:** next June
-- **Recall:** "What did I do about aphids last year?"
-- **Real answer from:** aphids record
-
-### 29. Every problem, two seasons
-- **Save:** casual · 📸 (each problem as it showed up)
-- **Slide 1:** photo of hornworm damage; "Seven hornworms, picked off." → **Pest — tomato hornworms**
-- **Slide 2:** "And aphids on the peppers in June." → **Pest — aphids on peppers**
-- **Gap:** next spring
-- **Recall:** "List every pest and problem from the last two seasons and what I did."
-- **Real answer from:** vine borers (both years); blight; hornworms; aphids; cracking; heat blossom drop
-- **Watch:** strong one-question payoff.
-
-## E. Soil and inputs
-
-### 30. Soil test
-- **Save:** intentional · 📸 (soil test result)
-- **Slide 1:** photo; "pH 6.5. Organic matter up a bit." → **Soil test — fall 2026**
+### 6. Soil test
+- **Hook:** "Do you need lime this year? The test from last fall knows."
+- **Save:** intentional · 📸 (test card)
+- **Slide 1:** "pH 6.5, up from 6.4." → **Soil test — fall 2026**
 - **Slide 2:** "No lime needed." → same
-- **Gap:** spring
-- **Recall:** "What's my soil pH, and is it changing?"
-- **Real answer from:** fall 2026 (6.5) and fall 2025 (6.4)
+- **Question:** "What did the soil test say?"
+- **Real answer from:** Soil test — fall 2026; Soil amendment — fall 2025
+- **Send to:** a gardening friend
 
-### 31. Compost
-- **Save:** intentional · 📸 (delivery ticket)
-- **Slide 1:** "Two yards of compost, $110." → **Expense — compost 2025**
-- **Slide 2:** "Two inches on every bed." → **Soil amendment — fall 2025**
-- **Gap:** next fall
-- **Recall:** "How much compost do the beds take, and what did it cost?"
-- **Real answer from:** compost expense; soil amendment
+### 7. First ripe
+- **Hook:** "First ripe tomato is a date worth writing down."
+- **Save:** casual · 📸 (the first Sungold)
+- **Slide 1:** "First Sungold July 2, 63 days after transplant." → **First ripe — Sungold**
+- **Slide 2:** "Last year it was July 8." → same
+- **Question:** "When did each tomato first ripen?"
+- **Real answer from:** first-ripe records
+- **Send to:** a gardening friend
 
-### 32. The compost bins
+### 8. What seed I already have
+- **Hook:** "Half the seed you're about to order is in your fridge."
 - **Save:** casual · 💬
-- **Slide 1:** "Two-bin compost behind the shed, turned monthly." → **Compost bin**
-- **Slide 2:** "No diseased plants in it." → same
-- **Gap:** fall cleanup
-- **Recall:** "Can I compost the blighted tomato leaves?"
-- **Real answer from:** compost bin rule; fall cleanup (bagged, not composted)
+- **Slide 1:** "Leftover: Sungold, Juliet, Celebrity, Cherokee Purple." → **Leftover seed**
+- **Slide 2:** "Tomato seed keeps 4+ years." → same
+- **Question:** "What seed do I already have?"
+- **Real answer from:** Leftover seed (a landing question)
+- **Send to:** a gardening friend
 
-### 33. Fertilizing
+### 9. The sauce
+- **Hook:** "How many tomatoes make a year of sauce?"
 - **Save:** casual · 💬
-- **Slide 1:** "Fertilized at transplant and at first fruit set." → **Fertilizing**
-- **Slide 2:** "One bag, $22." → **Expense — fertilizer**
-- **Gap:** next June
-- **Recall:** "When do I fertilize the tomatoes?"
-- **Real answer from:** fertilizing; fertilizer expense
+- **Slide 1:** "14 pints from about 40 lb." → **Preserving — tomato sauce**
+- **Slide 2:** "Mostly Celebrity and Cherokee Purple." → same
+- **Question:** "How much sauce did we make, and from which tomatoes?"
+- **Real answer from:** Preserving — tomato sauce
+- **Send to:** your partner
 
-### 34. Mulch
+### 10. Spacing
+- **Hook:** "How many plants fit in a bed? You'll ask again in May."
 - **Save:** casual · 💬
-- **Slide 1:** "Three inches of straw on the tomato beds." → **Mulching**
-- **Slide 2:** "Four bales for the season, $36." → **Expense — straw mulch**
-- **Gap:** May
-- **Recall:** "When did I mulch, and how much straw do I need?"
-- **Real answer from:** mulching; straw expense
+- **Slide 1:** "Each 4 x 8 bed: 4 staked tomatoes or 6 peppers." → **Space per bed**
+- **Slide 2:** "Or about 48 garlic cloves." → same
+- **Question:** "How many tomato plants per bed?"
+- **Real answer from:** Space per bed
+- **Send to:** a gardening friend
 
-### 35. What the garden costs
-- **Save:** casual · 💬
-- **Slide 1:** "Seeds, straw, garlic, fertilizer: $120." → **2026 garden spending**
-- **Slide 2:** "Compost was last fall." → same
-- **Gap:** budgeting
-- **Recall:** "What does the garden cost me a year?"
-- **Real answer from:** spending record ($120 plus $110 compost)
+---
 
-### 36. Cover crop
-- **Save:** casual · 💬
-- **Slide 1:** "Winter rye in beds 1 to 5." → **Cover crop**
-- **Slide 2:** "Cut it in April before planting." → same
-- **Gap:** April
-- **Recall:** "Is there anything I need to do before planting in April?"
-- **Real answer from:** cover crop; Winter tasks
+## B. Map it out (11–20)
 
-## F. Water and weather
+### 11. The 2027 season, before ordering seed **(NEW record)**
+- **Hook:** "Most gardens are planned in the seed catalog. That's backwards."
+- **Slide 1:** end of a chat: "Final plan for 2027, February through October." → **Plan — 2027 season roadmap** *(NEW)*
+- **Slide 2:** AI drafts the roadmap with dates. → same
+- **Question:** "Walk me through the 2027 garden plan, month by month."
+- **Real answer from:** the new roadmap; 2027 seed-start date; Winter tasks
+- **Send to:** your garden partner
 
-### 37. The drip timer
-- **Save:** casual · 💬
-- **Slide 1:** "Drip runs 20 minutes at 6 a.m." → **Drip irrigation timer**
-- **Slide 2:** "30 in July and August." → same
-- **Gap:** a heat wave
-- **Recall:** "What's the drip schedule, and when do I lengthen it?"
-- **Real answer from:** drip timer
+### 12. The tomato plan
+- **Hook:** "Plan your tomatoes on results, not catalog photos."
+- **Slide 1:** chat: "Keep what earned its place." → **Pounds per plant by variety**
+- **Slide 2:** AI lays out the varieties with numbers. → **Brandywine track record**; **Taste notes**
+- **Question:** "Plan my 2027 tomatoes based on what actually worked."
+- **Real answer from:** the landing example (18 records)
+- **Send to:** a gardening friend
+- **Watch:** the hero story for this silo.
 
-### 38. Rain for the season
-- **Save:** casual · 📸 (rain gauge)
-- **Slide 1:** "About 19 inches May through September." → **Rain total — 2026 growing season**
-- **Slide 2:** "3.1 in one storm." → same
-- **Gap:** a dry spring
-- **Recall:** "How much rain did we get last season?"
-- **Real answer from:** rain total
+### 13. The bed map
+- **Hook:** "Crop rotation is easy if you know where everything was."
+- **Slide 1:** chat: "Tomatoes to beds 2–3; garlic holds bed 6." → **Rotation idea for 2027**
+- **Slide 2:** AI lays out both past maps. → **Bed map — 2025**; **Bed map — 2026**
+- **Question:** "Which beds get tomatoes next year?"
+- **Real answer from:** rotation idea; both bed maps (catches bed 2 had tomatoes in 2025) — a landing question
+- **Send to:** a gardening friend
 
-### 39. Frost dates
-- **Save:** casual · 💬
-- **Slide 1:** "Last frost was April 17." → **Weather — last spring frost 2026**
-- **Slide 2:** "First fall frost October 30." → **Weather — first fall frost 2026**
-- **Gap:** next April
-- **Recall:** "When were the last spring frost and first fall frost?"
-- **Real answer from:** both frost records; average last frost April 20
+### 14. Seed starting, step by step
+- **Hook:** "Seed starting is five steps you only do once a year."
+- **Slide 1:** chat: "Lights, heat mat, germination, harden off, transplant." → **Seed starting — 2026**
+- **Slide 2:** AI maps it. → **Germination — 2026**; **Hardening off**
+- **Question:** "Walk me through how I started seeds last year."
+- **Real answer from:** the three records
+- **Send to:** a beginner gardener
 
-## G. Other crops
+### 15. Beating the vine borer
+- **Hook:** "Two years, same pest, same week. Time for a plan."
+- **Slide 1:** chat: "Row cover until flowering, then a second planting in July." → **Note — squash vine borer**
+- **Slide 2:** AI maps the plan. → **Second zucchini planting idea**; **Row cover option**
+- **Question:** "What's my plan for the zucchini this year?"
+- **Real answer from:** the three records
+- **Send to:** anyone who grows squash
 
-### 40. Beans
-- **Save:** casual · 💬
-- **Slide 1:** "Bush beans: first picking June 30." → **Green beans — details**
-- **Slide 2:** "14 pounds over six weeks." → same
-- **Gap:** planting time
-- **Recall:** "When did I sow beans, and what did they yield?"
-- **Real answer from:** bean details (sown May 10)
+### 16. Winter to-do list
+- **Hook:** "A garden in December still has a to-do list."
+- **Slide 1:** chat: "Seed order, trays, lights, bed map." → **Winter tasks**
+- **Slide 2:** AI maps it. → **Status summary**
+- **Question:** "What do I need to do before spring?"
+- **Real answer from:** Winter tasks; Status summary
+- **Send to:** your garden partner
 
-### 41. Peppers
-- **Save:** casual · 💬
-- **Slide 1:** "Three bells, two jalapeños, one banana pepper." → **Peppers — details**
-- **Slide 2:** "Bells slow till August." → same
-- **Gap:** ordering seed
-- **Recall:** "Which peppers did I grow, and how did they do?"
-- **Real answer from:** pepper details (9 lb)
+### 17. Feeding and mulching
+- **Hook:** "Fertilize when? Mulch how deep? You did it right last year."
+- **Slide 1:** chat: "Fertilizer at transplant and first fruit; straw at 3 inches." → **Fertilizing**
+- **Slide 2:** AI maps it. → **Mulching**; **Expense — fertilizer**
+- **Question:** "When did I fertilize and mulch the tomatoes?"
+- **Real answer from:** the three records
+- **Send to:** a gardening friend
 
-### 42. Peas and lettuce
-- **Save:** casual · 💬
-- **Slide 1:** "Snap peas sown March 20; 5 pounds." → **Spring peas — 2026**
-- **Slide 2:** "Lettuce bolted mid-June." → **Spring lettuce — 2026**
-- **Gap:** next March
-- **Recall:** "When do I sow peas and lettuce, and when do they quit?"
-- **Real answer from:** peas; lettuce
+### 18. Staking
+- **Hook:** "Stakes or cages? It depends on the variety."
+- **Slide 1:** chat: "Indeterminates on 7-ft stakes; Celebrity in a cage." → **Staking and cages**
+- **Slide 2:** AI maps it with pruning. → **Pruning**
+- **Question:** "How did I support and prune each tomato?"
+- **Real answer from:** Staking and cages; Pruning
+- **Send to:** a beginner gardener
 
-### 43. Basil and pesto
-- **Save:** casual · 💬
-- **Slide 1:** "Four basil plants, pinched weekly." → **Basil — 2026**
-- **Slide 2:** "Four batches of pesto in the freezer." → same
-- **Gap:** winter
-- **Recall:** "How much pesto did I make?"
-- **Real answer from:** basil
+### 19. Fall cleanup to spring
+- **Hook:** "The best spring starts in September."
+- **Slide 1:** chat: "Pull plants, bag blight, cover crop, garlic." → **Fall cleanup 2026**
+- **Slide 2:** AI maps fall into spring. → **Cover crop**; **Fall 2026 garlic planted**
+- **Question:** "What did I do in the fall, and what has to happen in April?"
+- **Real answer from:** Fall cleanup; Cover crop (cut in April); garlic
+- **Send to:** your garden partner
 
-### 44. Garlic
-- **Save:** intentional · 📸 (planting the cloves)
-- **Slide 1:** "48 cloves of Music garlic in bed 6." → **Fall 2026 garlic planted**
-- **Slide 2:** "6 inches apart, 2 deep; scapes in June." → **Garlic details**
-- **Gap:** June
-- **Recall:** "When do I harvest the garlic, and what bed is it in?"
-- **Real answer from:** garlic records (early July 2027)
+### 20. The compost
+- **Hook:** "Two bins, six months, free soil."
+- **Slide 1:** chat: "Scraps, leaves, spent plants, not diseased ones." → **Compost bin**
+- **Slide 2:** AI maps it. → **Expense — compost 2025**
+- **Question:** "How does our compost work, and what doesn't go in?"
+- **Real answer from:** Compost bin; Fall cleanup (blighted leaves bagged)
+- **Send to:** a gardening friend
 
-### 45. Zucchini, two years
-- **Save:** casual · 💬
-- **Slide 1:** "18 pounds of zucchini before the borers." → **Zucchini — 2025 harvest**
-- **Slide 2:** "22 this year, same ending." → **2026 other crops**
-- **Gap:** planning
-- **Recall:** "Is zucchini worth the bed space, given the borers?"
-- **Real answer from:** both years; row cover and second-planting ideas
-- **Watch:** lays out the record; the gardener decides.
+---
 
-## H. Lessons and planning
+## C. Stay on course (21–30)
 
-### 46. What did I learn this season?
-- **Save:** intentional · 💬
-- **Slide 1:** "Celebrity most productive, no disease." → **Lessons — 2026**
-- **Slide 2:** "Cherries handled the heat and rain best." → same
-- **Gap:** January
-- **Recall:** "What did I learn this season?"
-- **Real answer from:** Lessons 2025 and 2026 — a landing question
+### 21. The catalog rabbit hole
+- **Hook:** "An hour reading seed catalogs and adding 14 new varieties to the cart."
+- **Slide 1:** → **Open — 2027 seed order**
+- **Slide 2:** a chat about exotic tomatoes
+- **Question:** "What did I actually plan to order, and what do I already have?"
+- **Real answer from:** seed order; Leftover seed
+- **Send to:** a gardening friend
 
-### 47. Winter tasks
-- **Save:** casual · 💬
-- **Slide 1:** "Decide on Brandywine, order seed by Feb 1." → **Winter tasks**
-- **Slide 2:** "Clean trays, check grow lights, finish the bed map." → same
-- **Gap:** January
-- **Recall:** "What do I need to do this winter?"
-- **Real answer from:** winter tasks; status summary
+### 22. A greenhouse, maybe
+- **Hook:** "Researching greenhouses when the seed order's due."
+- **Slide 1:** → **Winter tasks**
+- **Slide 2:** a chat about greenhouse kits
+- **Question:** "What's actually due this winter?"
+- **Real answer from:** Winter tasks; Open — 2027 seed order (February 1)
+- **Send to:** your partner
 
-### 48. Where things stand
-- **Save:** casual · 💬
-- **Slide 1:** "Garlic in, rye sown, soil tested." → **Status summary**
-- **Slide 2:** "Open: seed order and the row cover plan." → same
-- **Gap:** December
-- **Recall:** "Where does the garden stand for winter?"
-- **Real answer from:** status summary
+### 23. Pepper varieties
+- **Hook:** "The tomato decision isn't made. You're on peppers."
+- **Slide 1:** → **Open — 2027 seed order**
+- **Slide 2:** a chat about hot peppers
+- **Question:** "What's the one open decision on the seed order?"
+- **Real answer from:** seed order (Brandywine); Brandywine track record
+- **Send to:** a gardening friend
 
-### 49. Fall cleanup
-- **Save:** casual · 💬
-- **Slide 1:** "Pulled the tomatoes September 28." → **Fall cleanup 2026**
-- **Slide 2:** "Stakes cleaned and stored." → same
-- **Gap:** next spring
-- **Recall:** "Where did I put the stakes, and what did I do with the blighted plants?"
-- **Real answer from:** fall cleanup
+### 24. Pest gadgets
+- **Hook:** "Shopping for a high-tech pest trap."
+- **Slide 1:** → **Row cover option**
+- **Slide 2:** a chat about traps
+- **Question:** "What was my plan for the vine borers?"
+- **Real answer from:** Row cover option; Note — squash vine borer; Second zucchini planting idea
+- **Send to:** anyone who grows squash
 
-### 50. Time in the garden
-- **Save:** casual · 💬
-- **Slide 1:** "About 3 hours a week May to September." → **Garden hours**
-- **Slide 2:** "Plus a few full weekend days." → same
-- **Gap:** thinking about adding a bed
-- **Recall:** "How much time does the garden take?"
-- **Real answer from:** garden hours
+### 25. Redesigning the beds
+- **Hook:** "Planning new raised beds instead of planting the ones you have."
+- **Slide 1:** → **Garden layout**
+- **Slide 2:** a chat about bed designs
+- **Question:** "What's the plan for the six beds we already have?"
+- **Real answer from:** Rotation idea for 2027; garlic in bed 6
+- **Send to:** your partner
 
-### 51. Sharing the harvest
-- **Save:** casual · 💬
-- **Slide 1:** "Gave about 15 pounds of tomatoes to the neighbors." → **Shared harvest**
-- **Slide 2:** "Mostly cherries." → same
-- **Gap:** planting
-- **Recall:** "How much did we give away last year?"
-- **Real answer from:** shared harvest; extra seedlings
+### 26. Heirloom stories
+- **Hook:** "Reading the history of every heirloom."
+- **Slide 1:** → **Brandywine track record**
+- **Slide 2:** a chat about heirloom history
+- **Question:** "What do my own records say about Brandywine?"
+- **Real answer from:** Brandywine track record
+- **Send to:** a gardening friend
 
-### 52. The tools
-- **Save:** casual · 💬
-- **Slide 1:** "Hori-hori, pruners, fork, trowel, kitchen scale." → **Tools**
-- **Slide 2:** "In the shed." → same
-- **Gap:** a gift idea
-- **Recall:** "What garden tools do I already have?"
-- **Real answer from:** tools
-- **Watch:** thin; could cut.
+### 27. Fancy irrigation
+- **Hook:** "Researching smart irrigation controllers."
+- **Slide 1:** → **Drip irrigation timer**
+- **Slide 2:** a chat about Wi-Fi timers
+- **Question:** "How did the current drip setup do this year?"
+- **Real answer from:** Drip irrigation timer; Rain total — 2026 (covered dry spells)
+- **Send to:** your partner
 
-## I. Two seasons compared
+### 28. Canning equipment
+- **Hook:** "An evening on pressure canners."
+- **Slide 1:** → **Preserving — tomato sauce**
+- **Slide 2:** a chat about canners
+- **Question:** "How much sauce did we make, and from what?"
+- **Real answer from:** Preserving — tomato sauce
+- **Send to:** your partner
 
-### 53. 2025 vs. 2026
-- **Save:** intentional · 💬 (end of each season)
-- **Slide 1:** "2025: 80 pounds of tomatoes." → **2025 harvest — tomatoes**
-- **Slide 2:** "2026: 98." → **2026 harvest — tomatoes**
-- **Gap:** January
-- **Recall:** "Compare 2025 and 2026: tomatoes, other crops, problems and timing."
-- **Real answer from:** both seasons' totals, first-ripe dates, pests and weather
+### 29. Adding a seventh bed
+- **Hook:** "One more bed would fix everything. Would it?"
+- **Slide 1:** → **Space per bed**
+- **Slide 2:** a chat about expanding
+- **Question:** "With garlic in bed 6, how many beds are open for 2027?"
+- **Real answer from:** Rotation idea; Garlic details; Space per bed
+- **Send to:** your partner
 
-### 54. Was Celebrity a good swap?
-- **Save:** casual · 💬
-- **Slide 1:** "Trying Celebrity instead of one Brandywine." → **2026 plan**
-- **Slide 2:** "It's disease resistant." → same
-- **Gap:** end of season
-- **Recall:** "Did swapping a Brandywine for Celebrity pay off?"
-- **Real answer from:** 2026 plan; per-plant yields (17 vs. 6); lessons
+### 30. Mid-winter check
+- **Hook:** "January: are you ready for spring, or still dreaming?"
+- **Slide 1:** → **Status summary**
+- **Slide 2:** a sprawling chat
+- **Question:** "It's January 20. What's left before the seed order is due?"
+- **Real answer from:** Status summary; Winter tasks; seed order
+- **Send to:** your garden partner
 
-## J. More than one AI
+---
 
-### 55. Logged in one AI, planned in another
-- **Save:** casual · 💬 in ChatGPT (weighing a picking)
-- **Slide 1:** "August: Sungold 14, Juliet 12, Celebrity 9." → **Tomato harvest — August 2026**
-- **Slide 2:** "Peak month." → same
-- **Gap:** January
-- **Recall (in Claude):** "Which tomato gave the most per plant?"
-- **Real answer from:** pounds per plant (Celebrity, 17 lb)
+## D. Change it once (31–40)
 
-### 56. A second AI checks the plan
-- **Save:** intentional · 💬
-- **Slide 1:** "Tomatoes to beds 2 and 3 next year." → **Rotation idea for 2027**
-- **Slide 2:** "Neither had tomatoes the last two years." → same
-- **Gap:** January
-- **Recall (in Gemini):** "Check my 2027 rotation against the last two bed maps."
-- **Real answer from:** rotation idea; bed maps (bed 2 had tomatoes in 2025)
-- **Watch:** overlaps #21.
+### 31. Dropping Brandywine
+- **Hook:** "One variety out changes the order, the map and the sauce."
+- **Slide 1:** "We're dropping Brandywine."
+- **Question:** "If I drop Brandywine, what changes?"
+- **Real answer from:** seed order; Disease-resistant alternatives; Leftover seed; Taste notes
+- **Send to:** a gardening friend
 
-### 57. A spouse at the seed rack
-- **Save:** casual · 💬
-- **Who:** the gardener's spouse, at a garden center
-- **Slide 1:** "Leftover seed in the fridge: the four keepers." → **Leftover seed**
-- **Slide 2:** "Brandywine's undecided." → **Open — 2027 seed order**
-- **Gap:** a weekend errand
-- **Recall:** "Which tomato seeds do we still need?"
-- **Real answer from:** leftover seed; seed order
-- **Watch:** needs a shared Item.
+### 32. A late frost
+- **Hook:** "A late frost moves the whole spring."
+- **Slide 1:** "It's April 25. Frost is forecast for April 28."
+- **Question:** "If frost hits April 28, what's affected?"
+- **Real answer from:** 2027 seed-start date (late-April transplant); Hardening off; last frost records
+- **Send to:** your garden partner
 
-## K. Small and specific
+### 33. Moving tomatoes to different beds
+- **Hook:** "Change the bed map and the rotation changes with it."
+- **Slide 1:** "Let's put tomatoes in beds 3 and 4."
+- **Question:** "If tomatoes go in beds 3–4, when did each last have tomatoes?"
+- **Real answer from:** Bed map — 2025; Bed map — 2026; rotation idea
+- **Send to:** a gardening friend
 
-### 58. Seed sources
-- **Save:** casual · 💬
-- **Slide 1:** "Tomato and pepper seed from two mail-order catalogs." → **Seed sources**
-- **Slide 2:** "Garlic from a farm stand." → same
-- **Gap:** January
-- **Recall:** "Where did I get my seed and garlic?"
-- **Real answer from:** seed sources
+### 34. Skipping zucchini
+- **Hook:** "Give up on zucchini? It frees a bed."
+- **Slide 1:** "No zucchini this year."
+- **Question:** "If we skip zucchini, what frees up, and what plans go away?"
+- **Real answer from:** zucchini records; Row cover option; Second zucchini planting idea
+- **Send to:** your partner
 
-### 59. Row cover cost
-- **Save:** casual · 💬
-- **Slide 1:** "Row cover with hoops is about $25." → **Row cover option**
-- **Slide 2:** "Haven't bought it." → same
-- **Gap:** April
-- **Recall:** "Did I ever buy the row cover?"
-- **Real answer from:** row cover option (not bought); vine borer note
+### 35. Starting seeds earlier
+- **Hook:** "Earlier transplant, earlier tomatoes. Is it worth it?"
+- **Slide 1:** "Start seeds February 25 instead."
+- **Question:** "What did moving the transplant earlier do last year?"
+- **Real answer from:** Planting dates compared (six days earlier); First ripe — Sungold
+- **Send to:** a gardening friend
 
-### 60. One question, the whole garden
-- **Save:** all of the above
-- **Slide 1:** "Garlic's in, rye's sown." → **Status summary**
-- **Slide 2:** "Seed order by February 1." → **Winter tasks**
-- **Gap:** February
-- **Recall:** "Give me the garden in one answer: what worked, what didn't, what's planted now, and what I need to do before spring."
-- **Real answer from:** lessons; yields; status summary; winter tasks
+### 36. A new fertilizer
+- **Hook:** "Switching fertilizer means updating the schedule."
+- **Slide 1:** "Trying a different fertilizer."
+- **Question:** "When and how much did I fertilize last year?"
+- **Real answer from:** Fertilizing; Expense — fertilizer
+- **Send to:** a gardening friend
+
+### 37. Going on vacation in July
+- **Hook:** "Two weeks away at peak season."
+- **Slide 1:** "We're away July 10–24."
+- **Question:** "What happens in the garden July 10–24, from our records?"
+- **Real answer from:** vine borer dates; first-ripe dates; drip timer (30 minutes in July); hornworms in early August
+- **Send to:** whoever watches the garden
+
+### 38. No cover crop
+- **Hook:** "Skip the rye and the April plan changes."
+- **Slide 1:** "Let's skip the cover crop next fall."
+- **Question:** "What does the cover crop do in our plan?"
+- **Real answer from:** Cover crop (cut in April)
+- **Send to:** your partner
+
+### 39. More cherry tomatoes
+- **Hook:** "The cherries beat the heat. Plant more?"
+- **Slide 1:** "Swap a slicer for a third Sungold."
+- **Question:** "How did the cherry types do in the heat and rain?"
+- **Real answer from:** Weather — July 2026 heat; Weather — August 2026 rain; Lessons — 2026
+- **Send to:** a gardening friend
+
+### 40. Moving the garlic
+- **Hook:** "Garlic sits in a bed until July. Plan around it."
+- **Slide 1:** "Can we plant tomatoes in bed 6?"
+- **Question:** "When is bed 6 free?"
+- **Real answer from:** Garlic details (harvest early July); Rotation idea
+- **Send to:** your garden partner
+
+---
+
+## E. Connect the dots (41–50)
+
+### 41. The seed you're about to buy twice
+- **Hook:** "Half the seed order is already in your fridge."
+- **Question:** "Compare my seed order with what I already have."
+- **Real answer from:** Open — 2027 seed order; Leftover seed
+- **Send to:** a gardening friend
+- **Watch:** strongest Connect the dots story.
+
+### 42. The rotation mistake
+- **Hook:** "Your rotation plan says one thing. Your old bed map says another."
+- **Question:** "Check the 2027 rotation against where tomatoes actually were."
+- **Real answer from:** Rotation idea (beds 2–3 'not used'); Bed map — 2025 (beds 1–2)
+- **Send to:** a gardening friend
+
+### 43. What weather did to each variety
+- **Hook:** "Heat and rain picked the winners."
+- **Question:** "How did each tomato handle the heat wave and the August storm?"
+- **Real answer from:** Weather — July heat; Weather — August rain; Brandywine cracking 2025
+- **Send to:** a gardening friend
+
+### 44. Brandywine, two years in
+- **Hook:** "Some plants earn their space. Some don't."
+- **Question:** "Put everything about Brandywine together."
+- **Real answer from:** Brandywine track record; 2025 cracking; 2026 blight and blossom drop; taste notes
+- **Send to:** a gardening friend
+
+### 45. Earlier planting paid off
+- **Hook:** "Three days of planting difference, six days of tomatoes."
+- **Question:** "Did planting earlier make a difference?"
+- **Real answer from:** Planting dates compared; first-ripe dates; last frost April 17
+- **Send to:** a gardening friend
+
+### 46. What a pound of tomatoes cost
+- **Hook:** "Is the garden worth it? Count it."
+- **Question:** "What did the garden cost this year and what did it produce?"
+- **Real answer from:** 2026 garden spending ($120); harvest totals; Garden hours
+- **Send to:** your partner
+
+### 47. Pests by month
+- **Hook:** "Pests show up on a schedule."
+- **Question:** "List every pest problem with when it showed up."
+- **Real answer from:** aphids (mid-June); vine borers (mid-July); hornworms (early August); early blight (late July)
+- **Send to:** a gardening friend
+
+### 48. Where the tomatoes went
+- **Hook:** "98 pounds of tomatoes. Where did they all go?"
+- **Question:** "How were the 2026 tomatoes used?"
+- **Real answer from:** sauce (~40 lb); Shared harvest (~15 lb); totals
+- **Send to:** your partner
+
+### 49. What's improved year over year
+- **Hook:** "Is your garden getting better?"
+- **Question:** "Compare 2025 and 2026."
+- **Real answer from:** tomato totals; per-plant; zucchini; soil pH
+- **Send to:** a gardening friend
+
+### 50. What to change, from everything
+- **Hook:** "Your notes already know what to change."
+- **Question:** "From all my notes, what did I say I'd do differently?"
+- **Real answer from:** Lessons — 2025; Lessons — 2026; borer note; seed order
+- **Send to:** your garden partner
+
+---
+
+## F. Check the work (51–60)
+
+### 51. The seed cart
+- **Hook:** "Check your cart before you click buy."
+- **Slide 2:** 📸 seed cart: Sungold, Juliet, Celebrity, Cherokee Purple, Brandywine
+- **Question:** "Check this seed cart against what I already have and what I planned."
+- **Real answer from:** Leftover seed; Open — 2027 seed order
+- **Send to:** a gardening friend
+- **Watch:** strongest Check the work story.
+
+### 52. The bed map draft
+- **Hook:** "You sketched next year's beds. Check it."
+- **Slide 2:** 📸 sketch: tomatoes in beds 1 and 6
+- **Question:** "Check this 2027 bed map against our history and the garlic."
+- **Real answer from:** bed maps; garlic in bed 6 until July
+- **Send to:** your garden partner
+
+### 53. The row cover order
+- **Hook:** "Ordering the row cover. Right size?"
+- **Slide 2:** 📸 product: 6 x 20 ft
+- **Question:** "What bed is the row cover for, and what size is it?"
+- **Real answer from:** Space per bed (4 x 8); Row cover option
+- **Send to:** a gardening friend
+
+### 54. The new soil test
+- **Hook:** "New test, compare it with the old one."
+- **Slide 2:** 📸 card: pH 6.0
+- **Question:** "Compare this soil test with the last two."
+- **Real answer from:** Soil test — fall 2026 (6.5); 2025 (6.4)
+- **Send to:** a gardening friend
+
+### 55. The garden helper's notes
+- **Hook:** "Your helper wrote down the watering schedule."
+- **Slide 2:** 📸 note: "Water 10 minutes at night."
+- **Question:** "Does this match our drip schedule?"
+- **Real answer from:** Drip irrigation timer
+- **Send to:** whoever waters while you're away
+
+### 56. The seed-start calendar
+- **Hook:** "Your calendar reminder says March 20."
+- **Slide 2:** 📸 calendar
+- **Question:** "Is March 20 the right seed-start date?"
+- **Real answer from:** 2027 seed-start date (about March 6)
+- **Send to:** a gardening friend
+
+### 57. The harvest log
+- **Hook:** "The monthly totals should add up to the season."
+- **Slide 2:** the monthly harvest records
+- **Question:** "Do the monthly tomato totals add up to the season total?"
+- **Real answer from:** July 24 + August 49 + September 25 = 98 lb; season totals
+- **Send to:** a gardening friend
+
+### 58. The fertilizer label
+- **Hook:** "Same fertilizer as last year?"
+- **Slide 2:** 📸 bag label
+- **Question:** "What fertilizer did I use, and when?"
+- **Real answer from:** Expense — fertilizer; Fertilizing
+- **Send to:** a gardening friend
+
+### 59. The spending tally
+- **Hook:** "Your bank says $150 on garden stuff. Your records say?"
+- **Slide 2:** 📸 bank summary
+- **Question:** "What did we spend on the garden in 2026?"
+- **Real answer from:** 2026 garden spending ($120); compost bought in fall 2025
+- **Send to:** your partner
+
+### 60. The season, checked against the plan
+- **Hook:** "You made a plan in February. Did you follow it?"
+- **Slide 2:** the 2026 plan
+- **Question:** "Compare the 2026 plan with what happened."
+- **Real answer from:** 2026 plan; Bed map — 2026; results
+- **Send to:** your garden partner
 - **Watch:** series closer.
 
 ---
 
-**Overlaps to mark:** 1/2, 21/56, 16/17/57, 46/54.
-**Thin, likely cuts:** 52 (tools).
-**Strongest:** #2 (the landing example), #4 (first ripe, snapped), #17 (stops a duplicate seed order), #21 (catches the rotation mistake), #29 (every problem in one answer).
+**Strongest:** #12 (the tomato plan), #13 (the bed map), #41 (seed bought twice), #42 (the rotation mistake), #51 (the seed cart), #37 (vacation in July).
+**Shareable formats:** #2 (when to start seeds), #14 (seed starting step by step), #47 (pests by month).
+**Overlaps to mark:** 8/21/41/51, 13/33/42/52, 15/24/34, 1/12/44.
+
+---
+
+## Draft record (NEW): not saved until the founder confirms
+
+**Plan — 2027 season roadmap** (note, open, December 3, 2026)
+Final plan for 2027, after a few rounds of planning: by February 1, place the seed order (check leftover seed first; decide on Brandywine); about March 6, start tomatoes and peppers under lights on the heat mat; early April, cut the winter rye in beds 1–5; April 20–29, harden off; late April, transplant after the April 20 average last frost, tomatoes moved off beds 4–5 (bed map to be finalized in winter); at planting, row cover over the zucchini until flowering; early July, harvest garlic in bed 6 and sow a second zucchini round; October, plant garlic and sow the cover crop again.
