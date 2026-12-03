@@ -3,580 +3,522 @@
 - **Silo:** Landlords & property investors
 - **Item:** Maple Street House (Showcase, `a545fd81-8c02-4f96-b69c-1b29b55589eb`)
 - **Landing:** prosimulo.ai/maple-street
-- **Rules:** follow `STORY_SPEC.md`.
-- **Status:** full briefs, December 2, 2026, for founder review. All records checked December 2: every brief is backed by a real record. LAN-001 (the lease and its renewal deadline) is already parked; #1 below is that story.
+- **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
+- **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. LAN-001 (the lease and its renewal deadline) is already parked; it's #1. The December 2 version is in git history. All 83 records read December 3.
+- **New records needed:** two (marked **NEW**), drafted at the end.
 
 **The property** (made up)
-- A furnished 3-bed, 2-bath single-family home in Lititz, PA, built in 1978.
-- Bought in 2019 for $285,000; rented furnished since February 2024.
-- Lease 1 ran 2024–2026: $1,950, then $2,025.
-- Lease 2 runs March 2026 to February 2027 at $2,150.
-- The mortgage is $1,180 a month; landlord insurance is $1,380 a year.
+- A furnished 3-bed, 2-bath house in Lititz, PA, built 1978. Bought 2019 for $285,000; rented furnished since February 2024.
+- Rent: $1,950 (2024), $2,025 (2025 renewal), $2,150 (Lease 2, March 2026–February 2027). Market check November 2026: $2,200–$2,350.
+- Renewal offer or notice due by December 30, 2026 (60 days' notice).
+- Mortgage $1,180 a month. 2025 operating costs $9,908 against $24,225 rent.
+- Turnover February 2026: $1,775 of work ($310 from the deposit) plus about $2,025 of vacancy.
+- Repairs: 2024 $72; 2025 $430; 2026 so far $950 (garage door $240 quoted, no invoice on file).
+- Furnishings about $12,850 at cost; landlord policy covers $25,000 of owner furnishings.
 
 **Hard rules for this silo**
-- Never name a tenant or show tenant contact details.
+- Never name a tenant or show tenant contact details. Never show the smart lock code.
 - No rent, legal or investment recommendations: lay out the numbers only.
 
-**How to use a brief**
-- **Slides 1–2 are staged.** They may show only what's in the named records.
-- **Slide 4 must be real.**
-- **Save types:** *Casual* means it comes up in passing. *Intentional* means an invoice, inspection, lease or policy arrives and is saved on purpose.
-- **Modes:** 💬 Chat it, 📸 Snap it, 📎 Attach it.
-- **All records verified** December 2, 2026.
+**Who forwards these:** a first-time landlord to a friend, an owner to their spouse or accountant, anyone renting out their old house.
+
+**Brief format** (STORY_SPEC 2a): Structure · Hook · Save · Slides · Question · Real answer from · Send to · Watch.
 
 ---
 
-## A. Leases and renewals
+## A. Remember it (1–10)
 
-### 1. When does the renewal offer have to go out? *(already built: LAN-001)*
-- **Save:** intentional · 📎 Attach it (lease PDF)
-- **Recall:** "When does the renewal offer have to go out, and what should I look at for rent?"
+### 1. The renewal deadline *(already built: LAN-001)*
+- **Hook:** "The lease ends in February. The deadline to act is in December."
+- **Save:** intentional · 📎 (lease PDF)
+- **Slide 1:** PDF chip "Lease-2026.pdf"; "March 1, 2026 to February 28, 2027, $2,150." → **Lease 2 — current tenant**
+- **Slide 2:** "60 days' notice either way." → **Lease terms used**
+- **Question:** "When does the renewal offer have to go out, and what should I look at for rent?"
+- **Real answer from:** Lease 2; Lease terms; Open — renewal decision; Market rent check
+- **Send to:** a first-time landlord
 
-### 2. What did we charge before?
-- **Save:** intentional · 📎 (renewal letter)
-- **Who:** the owner, with Claude
-- **Slide 1:** "First tenant renewed at $2,025." → **Lease 1 renewal** (+3.8%)
-- **Slide 2:** "Yes, and the original lease was $1,950." → **Lease 1 — first tenant**
-- **Gap:** a year later
-- **Recall:** "What has rent been at each lease, and how much did it go up each time?"
-- **Real answer from:** Lease 1, Lease 1 renewal, Lease 2, Rent history ($1,950 → $2,025 → $2,150)
-
-### 3. What are my standard lease terms?
-- **Save:** intentional · 📎 (lease template)
-- **Who:** the owner, with Claude
-- **Slide 1:** "Here's my lease template: 12 months, rent due the 1st, $75 late after the 5th." → **Lease terms used**
-- **Slide 2:** "Yes, and 60 days' notice, no smoking, no pets." → same record
-- **Gap:** months later
-- **Recall (a prospective tenant asks):** "Do I allow pets? What's the late fee?"
-- **Real answer from:** Lease terms used
-
-### 4. Does the tenant need renters insurance?
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Lease makes tenants carry renters insurance, and send proof each year." → **Tenant renters insurance requirement**
-- **Slide 2:** "Yes, my policy doesn't cover their stuff." → same record
-- **Gap:** months later
-- **Recall (after a tenant's laptop is stolen):** "Am I responsible for the tenant's belongings?"
-- **Real answer from:** renters insurance requirement; Landlord insurance
-
-### 5. What stays with the house?
+### 2. The deposit rules
+- **Hook:** "Security deposits come with a clock."
 - **Save:** intentional · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "All furniture and appliances stay with the house and are mine." → **Owner furnishings rule**
-- **Slide 2:** "Yes, and the lease lists them." → same record
-- **Gap:** months later
-- **Recall (the tenant wants to swap the sofa):** "Can the tenant replace the furniture?"
-- **Real answer from:** furnishings rule
+- **Slide 1:** "$2,150 deposit, separate account." → **Security deposit — current tenant**
+- **Slide 2:** "Return with an itemized list within 30 days." → same
+- **Question:** "Where's the deposit held, and what are the rules at move-out?"
+- **Real answer from:** Security deposit — current tenant; Deposit return — first tenant
+- **Send to:** a first-time landlord
 
-### 6. Why rent furnished?
+### 3. Who pays which utility
+- **Hook:** "Tenant pays this, owner pays that. Write it down once."
 - **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "I'm keeping the furniture in the house and renting it furnished." → **Why rent furnished**
-- **Slide 2:** "Yes, and it pulls in people relocating for work." → same record
-- **Gap:** two years later
-- **Recall (a friend thinking about doing the same):** "Why did I rent it furnished?"
-- **Real answer from:** Why rent furnished (owner kept the furniture; draws people relocating for work who want a 12-month lease); Rental overview; Owner furnishings rule
+- **Slide 1:** "Tenant: electric and gas." → **Utilities split**
+- **Slide 2:** "Owner: water, sewer, trash, internet." → same
+- **Question:** "Which utilities do we pay, and about how much?"
+- **Real answer from:** Utilities split
+- **Send to:** your spouse
 
-### 7. How was the last listing?
-- **Save:** intentional · 📸 Snap it (screenshot of the listing stats)
-- **Who:** the owner, with Claude
-- **Slide 1:** screenshot + "Listed furnished at $2,150: 14 inquiries, 5 showings." → **Listing — February 2026**
-- **Slide 2:** "Yes, and it rented for March 1." → **Lease 2 — current tenant**
-- **Gap:** a year later, relisting
-- **Recall:** "How fast did it rent last time, and at what price?"
-- **Real answer from:** listing; vacancy; Lease 2
-
-## B. Rent and payments
-
-### 8. Has the tenant ever paid late?
+### 4. The filter swap
+- **Hook:** "The tenant changes the furnace filter. Did they?"
 - **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "August rent came on the 9th. Charged the $75 fee." → **Late rent — August 2026**
-- **Slide 2:** "Yes, and it's paid with September rent." → same record
-- **Gap:** months later
-- **Recall (deciding on renewal):** "How reliable has the current tenant been with rent?"
-- **Real answer from:** late rent (the only late payment); Rent collected — 2024 and 2025 (all on time)
+- **Slide 1:** "16x25x1 every three months." → **Furnace filter changes**
+- **Slide 2:** "Last October 13; next mid-January." → same
+- **Question:** "It's January 5. Is a furnace filter due?"
+- **Real answer from:** Furnace filter changes
+- **Send to:** your spouse
 
-### 9. How much rent came in this year?
+### 5. The late fee
+- **Hook:** "Rent's late. What does the lease actually say?"
 - **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "November rent's in, $2,150." → **Rent collected — 2026 to date**
-- **Slide 2:** "Yes, and February was empty." → **Vacancy — February 2026**
-- **Gap:** a few weeks later
-- **Recall:** "How much rent has come in this year, and how does it compare with last year?"
-- **Real answer from:** Rent collected — 2026 to date ($21,375 through November); Vacancy; Rent collected — 2025 ($24,225)
+- **Slide 1:** "Due the 1st; $75 if not in by the 5th." → **Lease terms used**
+- **Slide 2:** "August came on the 9th; fee charged." → **Late rent — August 2026**
+- **Question:** "What's the late fee, and has the tenant ever been late?"
+- **Real answer from:** Lease terms; Late rent — August 2026
+- **Send to:** your spouse
 
-### 10. What did the vacancy cost?
+### 6. How much rent came in this year
+- **Hook:** "Tax time asks one question first."
 - **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Empty all February. That's a month of rent gone." → **Vacancy — February 2026** ($2,025)
-- **Slide 2:** "Yes, and the turnover work." → **Turnover work — February 2026** ($1,775)
-- **Gap:** months later
-- **Recall:** "What did the last turnover really cost me, all in?"
-- **Real answer from:** vacancy; turnover; deposit deductions ($310)
+- **Slide 1:** "2026 through November: $21,375." → **Rent collected — 2026 to date**
+- **Slide 2:** "February vacant." → same
+- **Question:** "How much rent has come in this year?"
+- **Real answer from:** Rent collected — 2026 to date (a landing question)
+- **Send to:** your accountant
 
-## C. Repairs and vendors
-
-### 11. The garage door with no invoice
+### 7. Renters insurance
+- **Hook:** "Your policy doesn't cover the tenant's stuff. Does the tenant know?"
 - **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Garage door spring replaced. They quoted $240 on the phone." → **Repair — garage door spring**
-- **Slide 2:** "Yes, mark it done." → same record (no invoice on file)
-- **Gap:** at tax time
-- **Recall:** "Which repairs am I missing receipts for?"
-- **Real answer from:** garage door record (invoice.onFile false)
-- **Watch:** strong. The answer catches the missing invoice before taxes.
+- **Slide 1:** "Lease requires renters insurance and yearly proof." → **Tenant renters insurance requirement**
+- **Slide 2:** "Our policy covers $25,000 of furnishings." → **Landlord insurance**
+- **Question:** "What does our policy cover, and what must the tenant carry?"
+- **Real answer from:** the two records
+- **Send to:** a first-time landlord
 
-### 12. How fast do repairs get done?
+### 8. Detectors at turnover
+- **Hook:** "Smoke detector batteries are the first thing to check at move-in."
 - **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Faucet's fixed. Took a week to get the plumber." → **Repair — bathroom faucet drip (2026)**
-- **Slide 2:** "Yes, and log the days from report to fix." → **Repair response times**
-- **Gap:** months later
-- **Recall (writing a listing that promises fast service):** "How fast do I actually fix things?"
-- **Real answer from:** Repair response times (same day to 2 days for most; the washer took 3, gutters 4, the faucet 7)
+- **Slide 1:** "Smoke and CO on each floor and bedroom." → **Smoke and CO detectors**
+- **Slide 2:** "Batteries replaced March 1." → same
+- **Question:** "When were the detectors last checked?"
+- **Real answer from:** Smoke and CO detectors; Annual owner walkthrough
+- **Send to:** your spouse
 
-### 13. What have repairs cost each year?
+### 9. The vendor list
+- **Hook:** "At 10 p.m. with a tenant calling, you need a name, not a search."
 - **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "AC capacitor, $310." → **Repair — AC not cooling (2026)**
-- **Slide 2:** "Yes, add it to this year's repairs." → **Repair costs by year**
-- **Gap:** end of the year
-- **Recall:** "What have repairs cost each year, and why is 2026 so high?"
-- **Real answer from:** Repair costs by year ($72 / $430 / $950 so far); the five 2026 repairs
+- **Slide 1:** "HVAC, appliance, plumbing, garage door, lawn, cleaning." → **Vendor list**
+- **Slide 2:** "Emergencies by phone any time." → **Tenant contact rules**
+- **Question:** "No heat at the rental. Who do we call, and what happened last time?"
+- **Real answer from:** Vendor list; Repair — furnace igniter (2025)
+- **Send to:** your spouse
 
-### 14. No heat in January
-- **Save:** intentional · 📎 (HVAC invoice)
-- **Who:** the owner, with Claude
-- **Slide 1:** "No heat. North County replaced the igniter same day, $280." → **Repair — furnace igniter (2025)**
-- **Slide 2:** "Yes, and the smart thermostat alerted me too." → same record
-- **Gap:** a year later, another cold snap
-- **Recall:** "The furnace is out again. What failed last time, and who fixed it?"
-- **Real answer from:** furnace igniter; Vendor list; Smart thermostat
-
-### 15. The AC in a heat wave
-- **Save:** intentional · 📎 (invoice)
-- **Who:** the owner, with Claude
-- **Slide 1:** "AC blowing warm. Capacitor replaced next day, $310." → **Repair — AC not cooling**
-- **Slide 2:** "Yes, North County HVAC." → same record
-- **Gap:** next summer
-- **Recall:** "AC's out. Who did we use last time, and what was it?"
-- **Real answer from:** AC repair; vendor list
-
-### 16. Which appliance repair company?
+### 10. Where the paperwork is
+- **Hook:** "Signed leases, checklists, photos. Where?"
 - **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Maple Appliance cleared the dishwasher drain, $165." → **Repair — dishwasher**
-- **Slide 2:** "Yes, and they did the washer seal too." → **Repair — washer leak**
-- **Gap:** months later
-- **Recall:** "The dryer's making noise. Who do I call?"
-- **Real answer from:** vendor list; appliance repairs
+- **Slide 1:** "Rental binder at home; scans in the cloud." → **Documents location**
+- **Slide 2:** "Applications shredded after the lease starts." → same
+- **Question:** "Where are the signed lease and move-in photos?"
+- **Real answer from:** Documents location
+- **Send to:** your spouse
 
-### 17. Who are my vendors?
-- **Save:** intentional · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Here's who I use: HVAC, appliances, plumbing, garage door, lawn, cleaning." → **Vendor list**
-- **Slide 2:** "Yes, keep them together." → same record
-- **Gap:** before a trip
-- **Recall (a friend covers while the owner travels):** "Who do I call for heat, plumbing, appliances and the garage door?"
-- **Real answer from:** Vendor list; HVAC tune-ups; the repair records (who fixed what)
-- **Watch:** all vendor names are fictional. Show no phone numbers.
+---
 
-### 18. The faucet took a week
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Faucet drip took a week to get to. Cartridge was $95." → **Repair — bathroom faucet drip**
-- **Slide 2:** "Yes, that's my slowest one." → **Repair response times**
-- **Recall:** "What's my slowest repair, and why?"
-- **Real answer from:** response times; faucet
+## B. Map it out (11–20)
 
-### 19. DIY fixes
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Fixed the running toilet myself. $12 flapper." → **Repair — running toilet (2024)**
-- **Slide 2:** "Yes, and log that I did it." → same record
-- **Gap:** two years later
-- **Recall:** "Which repairs did I do myself, and what did they cost?"
-- **Real answer from:** toilet flapper ($12, owner); porch light ($60, owner)
+### 11. The renewal decision, laid out
+- **Hook:** "Renewal season: the decision is one number, but it rests on ten."
+- **Slide 1:** end of a chat: "Lay out everything before deciding." → **Open — renewal decision**
+- **Slide 2:** AI maps the deadline, rent history, market and turnover cost. → records
+- **Question:** "Should I raise the rent at renewal? Give me the numbers."
+- **Real answer from:** the landing example (rent history; market check; turnover and vacancy costs; repairs)
+- **Send to:** your spouse
+- **Watch:** numbers only; the owner decides.
 
-### 20. Is the washer a lemon?
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Washer door seal replaced, $140." → **Repair — washer leak (2026)**
-- **Slide 2:** "Yes, and it's the 2023 washer." → **Laundry — washer and dryer**
-- **Gap:** the next time it acts up
-- **Recall:** "How many times has the washer needed work, and how old is it?"
-- **Real answer from:** washer leak (once, October 2026, $140); Laundry — washer and dryer (bought 2023, $1,500 for the pair)
+### 12. The turnover checklist **(NEW record)**
+- **Hook:** "Every tenant turnover costs a month. A checklist saves some of it."
+- **Slide 1:** chat: "Final checklist from last February's turnover." → **Plan — turnover checklist** *(NEW)*
+- **Slide 2:** AI drafts it in order. → same
+- **Question:** "If the tenant leaves February 28, what's the turnover plan?"
+- **Real answer from:** the new plan; Turnover work — February 2026; Move-out inspection; Deposit rules
+- **Send to:** a first-time landlord
 
-## D. Turnover and inspections
+### 13. The landlord's year **(NEW record)**
+- **Hook:** "Owning a rental is a calendar more than a job."
+- **Slide 1:** chat: "Put every recurring task on one calendar." → **Plan — yearly landlord calendar** *(NEW)*
+- **Slide 2:** AI lays out the months. → same
+- **Question:** "It's December 3. What's coming up in the next three months?"
+- **Real answer from:** the new calendar; renewal deadline; insurance renewal; tax records
+- **Send to:** your spouse
 
-### 21. What did the move-out inspection find?
-- **Save:** intentional · 📸 (photos at move-out)
-- **Who:** the owner, with Claude
-- **Slide 1:** photos + "Move-out: carpet stains, one broken blind, small wall damage." → **Move-out inspection — January 2026**
-- **Slide 2:** "Yes, all furnishings present." → same record
-- **Gap:** a year later
-- **Recall (the next move-out):** "What did the last tenant damage, and what did I deduct?"
-- **Real answer from:** move-out inspection; deposit return
+### 14. Furnished, on purpose
+- **Hook:** "Renting furnished is a choice with a list attached."
+- **Slide 1:** chat: "Why furnished, and what we own in there." → **Why rent furnished**
+- **Slide 2:** AI maps the inventory and the rules. → **Owner furnishings rule**; **Furnishings inventory total**
+- **Question:** "What's in the house that's ours, and what does the lease say about it?"
+- **Real answer from:** the three records
+- **Send to:** someone thinking about renting furnished
 
-### 22. What did I deduct from the deposit?
-- **Save:** intentional · 📎 (deposit letter)
-- **Who:** the owner, with Claude
-- **Slide 1:** "Returned $1,640; kept $310." → **Deposit return — first tenant**
-- **Slide 2:** "Yes, carpet $180, blind $45, wall $85." → same record
-- **Recall (a tenant disputes a deduction):** "What did I deduct last time, and for what?"
-- **Real answer from:** deposit return; move-out inspection; Security deposit — current tenant (itemized return within 30 days)
+### 15. Winter prep
+- **Hook:** "One frozen hose bib costs more than the whole checklist."
+- **Slide 1:** chat: "Hose bibs, gutters, furnace, filters." → **Winter prep**
+- **Slide 2:** AI maps it. → **HVAC tune-ups**; **Furnace filter changes**
+- **Question:** "Is the rental ready for winter?"
+- **Real answer from:** Winter prep; HVAC tune-ups; filter schedule
+- **Send to:** your spouse
 
-### 23. What does a turnover cost?
-- **Save:** intentional · 📎 (invoices)
-- **Who:** the owner, with Claude
-- **Slide 1:** "Turnover: paint $1,200, deep clean $350, carpet $180, blind $45." → **Turnover work — February 2026**
-- **Slide 2:** "Yes, $1,775 total." → same record
-- **Recall (budgeting for next February):** "What should I set aside if this tenant leaves?"
-- **Real answer from:** turnover; vacancy; listing
+### 16. The tax packet
+- **Hook:** "February: the accountant wants everything."
+- **Slide 1:** chat: "Income, expenses, receipts, furnishings list." → **Tax records**
+- **Slide 2:** AI maps the packet. → **Income and expenses — 2025**
+- **Question:** "What goes to the accountant in February?"
+- **Real answer from:** Tax records; Income and expenses — 2025
+- **Send to:** your accountant
 
-### 24. Did the new tenant sign the inventory?
-- **Save:** intentional · 📎 (signed checklist)
-- **Who:** the owner, with Claude
-- **Slide 1:** "Tenant signed the move-in inventory March 1." → **Move-in inspection — March 2026**
-- **Slide 2:** "Yes, and photos are in the binder." → **Documents location**
-- **Recall (at move-out):** "Did the tenant sign the inventory, and where is it?"
-- **Real answer from:** move-in inspection; documents location
+### 17. Listing the house
+- **Hook:** "Fourteen inquiries, five showings, one tenant. What worked?"
+- **Slide 1:** chat: "How we listed last time." → **Listing — February 2026**
+- **Slide 2:** AI maps it. → same
+- **Question:** "How did the last listing go, and how did we choose a tenant?"
+- **Real answer from:** Listing — February 2026
+- **Send to:** a first-time landlord
 
-### 25. What changes at turnover?
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Changed the lock code and put new protectors on both beds." → **Smart lock**; **Mattress protectors**
-- **Slide 2:** "Yes, and tested the detectors." → **Smoke and CO detectors**
-- **Gap:** the next turnover
-- **Recall:** "What do I need to do at turnover?"
-- **Real answer from:** Smart lock (code changed every turnover, never stored); Mattress protectors; Smoke and CO detectors; Turnover work; Housewares replaced
-- **Watch:** never show a lock code. The record says it isn't stored.
+### 18. Move-in day
+- **Hook:** "The move-in walkthrough is your best evidence a year later."
+- **Slide 1:** chat: "Inventory, photos, signed condition notes." → **Move-in inspection — March 2026**
+- **Slide 2:** AI maps it. → **Smoke and CO detectors**
+- **Question:** "What did we do at move-in?"
+- **Real answer from:** Move-in inspection; detectors; deposit
+- **Send to:** a first-time landlord
 
-## E. Furnishings inventory (snap-heavy)
+### 19. The fall walkthrough
+- **Hook:** "Once a year, see the house you own."
+- **Slide 1:** chat: "24 hours' notice; furnishings, filters, detectors, under sinks." → **Annual owner walkthrough**
+- **Slide 2:** AI maps it. → **Furnishings condition — October 2026**
+- **Question:** "What did the last walkthrough find?"
+- **Real answer from:** walkthrough; furnishings condition (sofa wear)
+- **Send to:** your spouse
 
-### 26. Room-by-room inventory
-- **Save:** intentional · 📸 (living room photo)
-- **Who:** the owner, with Claude
-- **Slide 1:** photo + "Living room for the inventory." → **sofa, TV, rug, lamp, bookcases**
-- **Slide 2:** "Yes, and the bookcases are inherited." → **Living room — oak bookcases**
-- **Recall (after a burst pipe):** "What was in the living room and what's it worth?"
-- **Real answer from:** living room records
+### 20. Repairs, fast
+- **Hook:** "Tenants stay when repairs happen fast."
+- **Slide 1:** chat: "Report, call the vendor, record the fix." → **Tenant contact rules**
+- **Slide 2:** AI maps how each repair went. → **Repair response times**
+- **Question:** "How fast do repairs get done?"
+- **Real answer from:** Repair response times (a landing question)
+- **Send to:** a first-time landlord
 
-### 27. What's the furniture worth in total?
-- **Save:** intentional · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Total up what I paid for the furniture." → **Furnishings inventory total** (about $12,850)
-- **Slide 2:** "Yes, plus the inherited bookcases." → same record; **Living room — oak bookcases (2)**
-- **Gap:** at insurance renewal in January
-- **Recall:** "What's all the furniture worth, and what does my landlord policy cover for it?"
-- **Real answer from:** Furnishings inventory total; Landlord insurance ($25,000 for owner furnishings)
-- **Watch:** numbers only; no "you're covered." Different from Home Furnishings: this is a landlord's purchase-cost list, not a photo inventory.
+---
 
-### 28. TV serial number
-- **Save:** intentional · 📸 (serial label)
-- **Who:** the owner, with Claude
-- **Slide 1:** photo of the serial label + "Save the TV." → **Living room — television**
-- **Slide 2:** "Yes, $620, 2024." → same record
-- **Recall (the TV stops working):** "When did I buy the TV, and do I have the serial number?"
-- **Real answer from:** TV record
+## C. Stay on course (21–30)
 
-### 29. Where's the inventory if the house burns?
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "I downloaded the export and keep a copy off-site." → **Inventory copy kept outside the house**
-- **Slide 2:** "Yes, and the binder's at my place too." → **Documents location**
-- **Gap:** months later
-- **Recall:** "If the house burned, where's my inventory and paperwork?"
-- **Real answer from:** Inventory copy kept outside the house; Documents location (binder at the owner's home, scans in the cloud folder)
+### 21. Redecorating the rental
+- **Hook:** "Choosing throw pillows for a house you don't live in."
+- **Slide 1:** → **Open — renewal decision**
+- **Slide 2:** a chat about decor
+- **Question:** "What's actually due on the rental this month?"
+- **Real answer from:** renewal decision (by December 30)
+- **Send to:** your spouse
 
-### 30. Kitchen basics
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Dishes and glasses for eight, counted at move-in." → **Kitchen — dishes and glassware**
-- **Slide 2:** "Yes, plus pots, pans and the small appliances." → **Kitchen — cookware**; **Kitchen — small appliances**
-- **Gap:** months later
-- **Recall (the tenant says there aren't enough plates):** "What kitchenware did I supply?"
-- **Real answer from:** dishes (service for 8, counted each move-in and move-out); cookware; small appliances; Housewares replaced at turnover
+### 22. Researching a second rental
+- **Hook:** "Shopping for rental number two before rental number one's renewal."
+- **Slide 1:** → **Status summary**
+- **Slide 2:** a chat about another property
+- **Question:** "What's open on Maple Street?"
+- **Real answer from:** Status summary
+- **Send to:** your spouse
 
-### 31. Bedding replacement
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "New waterproof protectors on both beds, $70." → **Mattress protectors**
-- **Slide 2:** "Yes, and the linens are replaced as needed." → **Linens and towels**
-- **Gap:** the next turnover
-- **Recall:** "When did I last replace mattress protectors and linens?"
-- **Real answer from:** Mattress protectors (February 2026); Linens and towels (2023, replaced as needed); Housewares replaced (one towel set, February 2026)
+### 23. Smart home upgrades
+- **Hook:** "An evening on smart cameras."
+- **Slide 1:** → **Smart lock**; **Smart thermostat**
+- **Slide 2:** a chat about gadgets
+- **Question:** "What smart devices are already there, and what do they do?"
+- **Real answer from:** Smart lock (code never stored); Smart thermostat (alerts)
+- **Send to:** your spouse
 
-### 32. How old is the fridge?
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Stainless French-door fridge, bought 2022." → **Kitchen — refrigerator**
-- **Slide 2:** "Yes, $1,250." → same record
-- **Gap:** years later
-- **Recall (the fridge is struggling):** "How old is the refrigerator, and what did it cost?"
-- **Real answer from:** Kitchen — refrigerator (2022, $1,250); no repair records for it
-- **Watch:** thin. Could fold into a "how old are the appliances?" story with the washer and dryer.
+### 24. Rent-pricing websites
+- **Hook:** "Five rent estimate sites, five numbers."
+- **Slide 1:** → **Market rent check**
+- **Slide 2:** a chat comparing estimate sites
+- **Question:** "What did our own market check find?"
+- **Real answer from:** Market rent check
+- **Send to:** your spouse
 
-## F. Costs, insurance and the numbers
+### 25. Lawn service shopping
+- **Hook:** "Shopping for a new lawn service in December."
+- **Slide 1:** → **Lawn service**
+- **Slide 2:** a chat about lawn companies
+- **Question:** "When does the lawn service run, and what does it cost?"
+- **Real answer from:** Lawn service (April–October, $140 a month)
+- **Send to:** your spouse
 
-### 33. What does the house cost me each month?
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Mortgage is $1,180; taxes and insurance I pay directly." → **Mortgage payment**
-- **Slide 2:** "Yes, and I cover water, trash and internet." → **Utilities split**
-- **Gap:** months later
-- **Recall:** "What are my fixed costs, by month and by year?"
-- **Real answer from:** mortgage $1,180; water/sewer/trash about $85 and internet about $70; lawn $140 (April–October); insurance $1,380 a year; taxes about $4,900 a year
+### 26. A new sofa, or not
+- **Hook:** "The sofa's worn. You're shopping instead of deciding."
+- **Slide 1:** → **Furnishings condition — October 2026**
+- **Slide 2:** a chat about sofas
+- **Question:** "What did the walkthrough say about the sofa, and what did it cost?"
+- **Real answer from:** furnishings condition; Living room — sofa ($1,400, 2023)
+- **Send to:** your spouse
 
-### 34. Who pays which utilities?
-- **Save:** intentional · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Tenant pays electric and gas. I pay water/sewer/trash and internet." → **Utilities split**
-- **Slide 2:** "Yes, $85 and $70 a month." → same record
-- **Recall (the tenant asks about the water bill):** "Who pays water?"
-- **Real answer from:** utilities split
+### 27. Reading landlord forums
+- **Hook:** "Three hours of landlord horror stories."
+- **Slide 1:** → **Status summary**
+- **Slide 2:** a chat about worst-case tenants
+- **Question:** "How has our current tenant actually been?"
+- **Real answer from:** Status summary (one late payment); Rent collected
+- **Send to:** your spouse
 
-### 35. Did the rental make money last year?
-- **Save:** intentional · 📎 (year-end statement)
-- **Recall:** "What did the house actually net in 2025?"
-- **Real answer from:** Income and expenses — 2025 (rent $24,225; operating $9,908; mortgage $14,160; about $157 left)
-- **Watch:** no tax advice; numbers only.
+### 28. Repainting plans
+- **Hook:** "Picking paint for a turnover that may not happen."
+- **Slide 1:** → **Open — renewal decision**
+- **Slide 2:** a chat about paint
+- **Question:** "Is a turnover even planned?"
+- **Real answer from:** renewal decision (undecided); Lease 2
+- **Send to:** your spouse
 
-### 36. Insurance renewal
-- **Save:** intentional · 📎 (policy)
-- **Who:** the owner, with Claude
-- **Slide 1:** "Landlord policy renewed: $1,380 a year, $25,000 for furnishings." → **Landlord insurance**
-- **Slide 2:** "Yes, renews in January." → same record
-- **Recall:** "When does insurance renew, and what does it cover?"
-- **Real answer from:** landlord insurance; Insurance and resale details (dwelling $310,000, $1,000 deductible, loss of rent and liability); renters requirement
+### 29. The borough inspection rabbit hole
+- **Hook:** "Reading the whole rental ordinance at midnight."
+- **Slide 1:** → **City rental registration**
+- **Slide 2:** a chat about ordinance details
+- **Question:** "What's actually open with the borough?"
+- **Real answer from:** City rental registration; Status summary (confirm next inspection)
+- **Send to:** your spouse
 
-### 37. What did I pay for the house?
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Bought it in 2019 for $285,000; lived here until late 2023." → **House purchase**
-- **Slide 2:** "Yes." → same record
-- **Gap:** years later
-- **Recall:** "What did I pay for the house, and when did it become a rental?"
-- **Real answer from:** House purchase ($285,000, 2019); Rental overview (rented furnished since February 2024)
-- **Watch:** no resale or investment talk.
+### 30. Year three: on track?
+- **Hook:** "Three years renting. Is it working?"
+- **Slide 1:** → **Rental overview**
+- **Slide 2:** a sprawling chat
+- **Question:** "Give me rent, costs and repairs by year."
+- **Real answer from:** rent by year; Income and expenses — 2025; Repair costs by year
+- **Send to:** your accountant
 
-### 38. Market rent
-- **Save:** intentional · 📸 (screenshots of comparable listings)
-- **Who:** the owner, with Claude
-- **Slide 1:** screenshots + "Similar furnished 3-beds are listed at $2,200–$2,350." → **Market rent check**
-- **Slide 2:** "Yes, save it for renewal." → same record
-- **Recall:** "Where's my rent compared with the market?"
-- **Real answer from:** market check; Lease 2
-- **Watch:** no recommendation.
+---
 
-### 39. Lawn service
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Greenline does the lawn, $140 a month, April to October." → **Lawn service**
-- **Slide 2:** "Yes, I pay it, not the tenant." → same record
-- **Gap:** at tax time
-- **Recall:** "What do I pay for lawn care, and which months?"
-- **Real answer from:** Lawn service ($140 a month, April–October); 2025 income and expenses (lawn $980)
+## D. Change it once (31–40)
 
-### 40. Missing receipts at tax time
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Garage door spring fixed. They quoted $240 on the phone." → **Repair — garage door spring (2026)**
-- **Slide 2:** "Yes, mark it done. Invoice to come." → same record
-- **Gap:** February, at tax time
-- **Recall:** "Which 2026 expenses don't have a receipt?"
-- **Real answer from:** garage door (quoted, marked done, no invoice on file)
+### 31. The tenant gives notice
+- **Hook:** "One email: the tenant is leaving. Ten things follow."
+- **Slide 1:** "It's December 15. The tenant gave notice for February 28."
+- **Question:** "If the tenant moves out February 28, what has to happen and by when?"
+- **Real answer from:** Lease terms; deposit (30 days); move-out inspection; turnover; listing; vacancy
+- **Send to:** your spouse
+- **Watch:** strongest ripple.
 
-## G. Compliance and paperwork
+### 32. Raising the rent
+- **Hook:** "A new rent changes more than the lease."
+- **Slide 1:** "We're offering renewal at a higher rent."
+- **Question:** "If the rent changes at renewal, which records and dates change?"
+- **Real answer from:** Rent history; Lease 2; renewal decision; deposit (if it changes)
+- **Send to:** your spouse
+- **Watch:** no rent recommendation.
 
-### 41. Borough rental inspection
-- **Save:** casual · 💬
-- **Recall:** "When's the next borough rental inspection?"
-- **Real answer from:** City rental registration (last inspection January 2024; next date set by the borough); Status summary
-- **Watch:** the real answer says to confirm the date with the borough. That's still a real, useful answer.
+### 33. Changing HVAC companies
+- **Hook:** "Your furnace company knows the history. The new one doesn't."
+- **Slide 1:** "Switching HVAC vendors."
+- **Question:** "What should a new HVAC company know about this house?"
+- **Real answer from:** HVAC tune-ups; furnace igniter; AC capacitor; filter schedule
+- **Send to:** your spouse
 
-### 42. Where are the documents?
-- **Save:** intentional · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Leases, checklists and receipts are in the rental binder; scans are in the cloud folder." → **Documents location**
-- **Slide 2:** "Yes, and applications get shredded after move-in." → same record
-- **Recall (a spouse or co-owner):** "Where are the signed leases?"
-- **Real answer from:** documents location
+### 34. Replacing the sofa
+- **Hook:** "New sofa: update the inventory, the lease list and the insurer."
+- **Slide 1:** "Replacing the living room sofa."
+- **Question:** "If we replace the sofa, what records change?"
+- **Real answer from:** Living room — sofa; Furnishings inventory total; Owner furnishings rule (lease lists furnishings)
+- **Send to:** your spouse
 
-### 43. Tenant contact rules
-- **Save:** intentional · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Repairs by text or the rental email; emergencies by phone." → **Tenant contact rules**
-- **Slide 2:** "Yes, and keep their contact info in the lease, not here." → same record
-- **Gap:** a new tenant moves in
-- **Recall:** "How should tenants report a repair, and what counts as an emergency?"
-- **Real answer from:** Tenant contact rules (no heat, water leak and no power are emergencies)
+### 35. Switching insurers
+- **Hook:** "A cheaper policy might cover less."
+- **Slide 1:** "Shopping the landlord policy."
+- **Question:** "What does our current policy cover that a new one would need to match?"
+- **Real answer from:** Landlord insurance (dwelling, liability, loss of rent, $25,000 furnishings)
+- **Send to:** your spouse
+- **Watch:** facts only.
 
-## H. Property facts
+### 36. Allowing a pet
+- **Hook:** "The tenant asks about a dog."
+- **Slide 1:** "The tenant wants a dog."
+- **Question:** "What do our lease and records say that a pet would change?"
+- **Real answer from:** Lease terms (no pets); Owner furnishings rule; deposit
+- **Send to:** your spouse
 
-### 44. House specs for a listing
-- **Save:** intentional · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Saving the house basics: 1978, 1,650 square feet, 3 bed, 2 bath." → **Property features**
-- **Slide 2:** "Yes, and the garage and central air." → same record
-- **Gap:** at the next listing
-- **Recall (writing a new listing):** "Give me the house specs."
-- **Real answer from:** Property features; Insurance and resale details (roof 2015, windows 2010)
+### 37. Moving back in
+- **Hook:** "What if you moved back into your rental?"
+- **Slide 1:** "We might move back in 2028."
+- **Question:** "What would we need to wind down to stop renting?"
+- **Real answer from:** City rental registration; Landlord insurance; Utilities split; Lease 2
+- **Send to:** your spouse
 
-### 45. Smart home devices
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Smart thermostat in, $180. I get alerts if the heat fails." → **Smart thermostat**
-- **Slide 2:** "Yes, and the keypad lock, $230." → **Smart lock**
-- **Gap:** months later
-- **Recall:** "What smart devices are in the house, and have they helped?"
-- **Real answer from:** smart lock; smart thermostat; furnace igniter repair (the thermostat alerted the owner)
+### 38. Selling the house
+- **Hook:** "Selling a rental means a lot of paperwork changes hands."
+- **Slide 1:** "Thinking about selling."
+- **Question:** "If we sell, what does a buyer need to know about the lease and furnishings?"
+- **Real answer from:** Lease 2; deposit; furnishings inventory; Property features
+- **Send to:** your spouse
 
-### 46. The grill and propane
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Propane grill on the patio. Tenants bring their own tank." → **Patio — gas grill**
-- **Slide 2:** "Yes." → same record
-- **Gap:** summer
-- **Recall (the tenant asks for propane):** "Who supplies propane for the grill?"
-- **Real answer from:** Patio — gas grill (tenant supplies propane)
-- **Watch:** thin. Could fold into a "what's on the patio?" story.
+### 39. A new lawn company
+- **Hook:** "One vendor change, three records."
+- **Slide 1:** "Switching lawn services."
+- **Question:** "What does the lawn service do, and where is it in our records?"
+- **Real answer from:** Lawn service; Vendor list; Income and expenses
+- **Send to:** your spouse
 
-## I. Decisions with stakes
+### 40. Internet stops being included
+- **Hook:** "Taking internet out of the rent changes the lease."
+- **Slide 1:** "We may stop including internet."
+- **Question:** "If internet stops being included, what does it touch?"
+- **Real answer from:** Utilities split ($70 a month); Why rent furnished; Lease terms
+- **Send to:** your spouse
 
-### 47. Renew, and at what rent? (numbers only)
-- **Save:** intentional · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Similar furnished 3-bedrooms are listed at $2,200 to $2,350." → **Market rent check**
-- **Slide 2:** "Yes, and I'm at $2,150." → same record
-- **Gap:** weeks later, before December 30
-- **Recall:** "Lay out the numbers for renewing at $2,150, $2,250 or $2,350."
-- **Real answer from:** market check; Lease 2; Renewal decision open item; 2025 income and expenses; turnover and vacancy
-- **Watch:** numbers only. No recommendation. Overlaps LAN-001; check before building.
+---
 
-### 48. Keep the tenant or turn it over?
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Turnover cost $1,775 and a month empty." → **Turnover work — February 2026**; **Vacancy — February 2026**
-- **Slide 2:** "Yes, and the deposit covered $310." → **Deposit return — first tenant**
-- **Gap:** at the next renewal
-- **Recall:** "What did the last turnover cost me, all in?"
-- **Real answer from:** vacancy (about $2,025 lost); turnover ($1,775, $310 from the deposit); listing; late rent (one, August)
+## E. Connect the dots (41–50)
+
+### 41. What a turnover really costs
+- **Hook:** "A vacancy month isn't just one month of rent."
+- **Question:** "What did the last turnover cost us in total, counting vacancy?"
+- **Real answer from:** Turnover work ($1,775; $310 from deposit); Vacancy ($2,025); housewares and mattress protectors
+- **Send to:** a first-time landlord
+- **Watch:** the hero story for this silo.
+
+### 42. Repairs are rising
+- **Hook:** "Repairs were $72 the first year."
+- **Question:** "How have repairs changed by year, and what's behind the increase?"
+- **Real answer from:** Repair costs by year; appliance purchase years
+- **Send to:** your spouse
+
+### 43. The missing invoice
+- **Hook:** "A repair marked done, with no invoice."
+- **Question:** "Is any repair missing paperwork?"
+- **Real answer from:** Repair — garage door spring ($240 quoted; no invoice on file); Tax records
+- **Send to:** your accountant
+
+### 44. Rent vs. market vs. turnover
+- **Hook:** "Below market isn't the whole story."
+- **Question:** "Put the rent, the market range and the turnover cost side by side."
+- **Real answer from:** Rent history; Market rent check; turnover and vacancy
+- **Send to:** your spouse
 - **Watch:** numbers only.
 
-### 49. How old are the big systems?
-- **Save:** intentional · 📎 (home inspection or insurance form)
-- **Who:** the owner, with Claude
-- **Slide 1:** "Saving the house details for insurance: roof 2015, windows 2010, furnace and AC 2011, water heater 2017." → **Insurance and resale details**
-- **Slide 2:** "Yes, and the 150-amp panel." → same record
-- **Gap:** months later
-- **Recall:** "Which big systems are getting old, and what's been repaired?"
-- **Real answer from:** Insurance and resale details; furnace igniter (2025); AC capacitor (2026)
+### 45. Furnishings vs. coverage
+- **Hook:** "You insured $25,000 of furniture. What do you actually have?"
+- **Question:** "Compare our furnishings list with the furnishings coverage."
+- **Real answer from:** Furnishings inventory total (about $12,850 at cost); Landlord insurance ($25,000)
+- **Send to:** your spouse
 
-### 50. When must the deposit go back?
-- **Save:** intentional · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Deposit of $2,150 received and held in a separate account." → **Security deposit — current tenant**
-- **Slide 2:** "Yes, return it itemized within 30 days of move-out." → same record
-- **Gap:** at move-out
-- **Recall:** "The tenant moves out February 28. When does the deposit have to go back, and what did I deduct last time?"
-- **Real answer from:** security deposit; deposit return — first tenant
+### 46. The aging appliances
+- **Hook:** "Most of the appliances were bought the same year."
+- **Question:** "Which appliances are oldest, and which have needed repairs?"
+- **Real answer from:** refrigerator 2022; washer and dryer 2023; dishwasher repair; washer door seal
+- **Send to:** your spouse
 
-## J. Working with others
+### 47. What the money actually does
+- **Hook:** "Rent minus costs minus mortgage. What's left?"
+- **Question:** "For 2025, show rent, operating costs and the mortgage."
+- **Real answer from:** Income and expenses — 2025; Mortgage payment
+- **Send to:** your accountant
+- **Watch:** numbers only; no investment advice.
 
-### 51. A property manager takes over
-- **Save:** casual · 💬 (the owner, over two years)
-- **Who:** a property manager, with their own AI
-- **Recall (the manager's AI):** "Catch me up on this rental: lease terms, vendors and what's open."
-- **Real answer from:** Lease 2; Lease terms used; vendor list; open renewal decision; Documents location
-- **Watch:** needs a shared Item. No tenant names.
+### 48. HVAC history in one place
+- **Hook:** "Two emergencies and two tune-ups a year."
+- **Question:** "What's the heating and cooling history at the rental?"
+- **Real answer from:** HVAC tune-ups; furnace igniter (2025); AC capacitor (2026)
+- **Send to:** your spouse
 
-### 52. The spouse asks
-- **Save:** casual · 💬
-- **Who:** the owner's spouse, from their own phone
-- **Recall:** "What's going on with the rental? Anything I need to do?"
-- **Real answer from:** Status summary; renewal open item (deadline December 30, 2026)
-- **Watch:** needs a shared Item. Overlaps #51; pick one.
+### 49. What's due before February
+- **Hook:** "Three deadlines cluster at the start of the year."
+- **Question:** "It's December 3. What's due before the end of February?"
+- **Real answer from:** renewal (December 30); insurance renews January; filter mid-January; tax records February; lease ends February 28
+- **Send to:** your spouse
 
-### 53. Accountant at tax time
-- **Save:** intentional · 📎 (accountant's request list)
-- **Who:** the owner, with Claude
-- **Slide 1:** PDF chip "Tax-Checklist.pdf"; "Same as every February: income, expenses, receipts." → **Tax records**
-- **Slide 2:** "Yes, and the furnishings list goes separately." → same record
-- **Gap:** February
-- **Recall:** "My accountant wants 2026 income, repairs and turnover costs."
-- **Real answer from:** rent collected; repair costs; turnover work; Tax records
-- **Watch:** no tax advice.
-
-### 54. Insurance claim prep
-- **Save:** casual · 📸 (living room)
-- **Who:** the owner, with Claude
-- **Slide 1:** "Sofa $1,400, receipt kept. Rug $750." → **Living room — sofa**; **Living room — wool area rug**
-- **Slide 2:** "Yes, and the TV, the lamp and the bookcases." → living room records
-- **Gap:** after a burst pipe
-- **Recall:** "A pipe burst in the living room. List everything there and its value."
-- **Real answer from:** living room records (sofa, rug, TV, lamp, two bookcases); Landlord insurance
-- **Watch:** no coverage advice.
-
-## K. Process tips
-
-### 55. Log every repair with dates
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Gutters overflowing, reported the 3rd; cleaned the 7th." → **Gutter cleaning (2025)**
-- **Slide 2:** "Yes, keep the report date and the fix date." → same record
-- **Gap:** months later
-- **Recall:** "Which repairs took more than three days?"
-- **Real answer from:** response times (gutters 4 days, faucet 7)
-- **Watch:** overlaps #12. Pick one.
-
-### 56. Save the quote and the invoice
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "They quoted $240 on the phone." → **Repair — garage door spring (2026)**
-- **Slide 2:** "Mark it done." → same record
-- **Gap:** months later
-- **Recall:** "Which repairs were quoted but never invoiced?"
-- **Real answer from:** garage door
-- **Watch:** overlaps #40. Pick one.
-
-### 57. Was it like that at move-in?
-- **Save:** intentional · 📸 (move-in walkthrough photos)
-- **Who:** the owner, with Claude
-- **Slide 1:** "Move-in walkthrough done, photos taken, tenant signed." → **Move-in inspection — March 2026**
-- **Slide 2:** "Yes, and the sofa's worn on the left seat now." → **Furnishings condition — October 2026**
-- **Gap:** at move-out
-- **Recall:** "Was the sofa worn before this tenant moved in?"
-- **Real answer from:** move-in inspection; October condition check; sofa record
-- **Watch:** lay out the records; deposit deductions are the owner's call.
-
-### 58. Track the year's costs as they happen
-- **Save:** casual · 💬
-- **Who:** the owner, with Claude
-- **Slide 1:** "Gutters cleaned, $150." → **Winter prep**
-- **Slide 2:** "Yes, add it to this year's costs." → same record
-- **Gap:** December
-- **Recall:** "What did 2026 cost me so far, by category?"
-- **Real answer from:** repairs; turnover; HVAC tune-ups; lawn; insurance; taxes
-- **Watch:** the real answer may add figures. Check the arithmetic.
-
-### 59. Same question, two AIs
-- **Save:** intentional · 📎 (lease PDF, in Claude)
-- **Who:** the owner
-- **Recall (in ChatGPT and Grok):** "When's my renewal deadline?"
-- **Real answer from:** Renewal decision open item (December 30, 2026)
-- **Watch:** cross-AI proof. Needs two real runs.
-
-### 60. One question, the whole rental
-- **Save:** all of the above
-- **Who:** the owner, with Claude
-- **Recall:** "Give me the full picture on Maple Street: tenant, rent, repairs, costs and what's due."
-- **Real answer from:** Status summary; rent collected; repair costs; 2025 income and expenses; renewal open item
-- **Watch:** series closer.
-
+### 50. How healthy is the rental, really?
+- **Hook:** "Is your rental a good tenant?"
+- **Question:** "Give me an honest read: income, costs, repairs, tenant and what's open."
+- **Real answer from:** rent; costs; repairs; Status summary
+- **Send to:** your spouse
 
 ---
 
-**Overlaps to mark:** 12/55, 40/56, 51/52, 47 and LAN-001.
-**Thin, likely cuts or merges:** 32 (fridge age), 46 (grill).
+## F. Check the work (51–60)
+
+### 51. The garage door invoice
+- **Hook:** "The phone quote was $240. The invoice says something else."
+- **Slide 2:** 📎 invoice: "$385."
+- **Question:** "Does this garage door invoice match what we were told?"
+- **Real answer from:** Repair — garage door spring ($240 quoted; no invoice on file)
+- **Send to:** your spouse
+- **Watch:** strongest Check the work story.
+
+### 52. The renewal letter
+- **Hook:** "Read the renewal letter before it goes out."
+- **Slide 2:** 📎 draft: "Lease March 1, 2027 to January 31, 2028."
+- **Question:** "Check this renewal letter against our lease terms."
+- **Real answer from:** Lease terms (12-month term); Lease 2 (ends February 28, 2027)
+- **Send to:** your spouse
+
+### 53. The move-out deductions
+- **Hook:** "Deposit deductions need to hold up."
+- **Slide 2:** 📎 draft deduction list
+- **Question:** "Check our deposit deduction list against the move-in record and the rules."
+- **Real answer from:** Move-in inspection; Security deposit (30 days, itemized); last return
+- **Send to:** a first-time landlord
+
+### 54. The tenant's insurance proof
+- **Hook:** "The tenant sent proof of insurance. Is it what the lease needs?"
+- **Slide 2:** 📎 renters policy page
+- **Question:** "What does the lease require for renters insurance?"
+- **Real answer from:** Tenant renters insurance requirement
+- **Send to:** your spouse
+
+### 55. The insurance renewal
+- **Hook:** "January renewal. Same coverage?"
+- **Slide 2:** 📎 renewal: "Furnishings $15,000."
+- **Question:** "Does this renewal match our current policy?"
+- **Real answer from:** Landlord insurance ($25,000 furnishings; $1,380)
+- **Send to:** your spouse
+
+### 56. The accountant's summary
+- **Hook:** "The accountant's numbers should match yours."
+- **Slide 2:** 📎 summary: "2025 rent $24,000."
+- **Question:** "Check the accountant's rent figure against ours."
+- **Real answer from:** Rent collected — 2025 ($24,225)
+- **Send to:** your accountant
+
+### 57. The listing draft
+- **Hook:** "The new listing should say what the lease says."
+- **Slide 2:** 📎 draft listing: "Pets welcome. Tenant pays all utilities."
+- **Question:** "Check this listing against our lease terms."
+- **Real answer from:** Lease terms (no pets); Utilities split
+- **Send to:** your spouse
+
+### 58. The HVAC tune-up bill
+- **Hook:** "Tune-ups have a price. Is that the price?"
+- **Slide 2:** 📎 invoice: "$189."
+- **Question:** "What do we usually pay for a tune-up?"
+- **Real answer from:** HVAC tune-ups ($129)
+- **Send to:** your spouse
+
+### 59. The move-out checklist
+- **Hook:** "Count the dishes before the deposit."
+- **Slide 2:** 📸 move-out notes: "Dishes for six."
+- **Question:** "What should be in the kitchen at move-out?"
+- **Real answer from:** Kitchen — dishes and glassware (for eight); cookware; small appliances
+- **Send to:** a first-time landlord
+
+### 60. The year-end numbers
+- **Hook:** "Before you send the year to your accountant, check it."
+- **Slide 2:** 2026 totals
+- **Question:** "Check our 2026 rent and repair totals for gaps."
+- **Real answer from:** Rent collected — 2026; Repair costs by year (garage door quote only)
+- **Send to:** your accountant
+- **Watch:** series closer.
+
+---
+
+**Strongest:** #1 (the renewal deadline), #11 (the renewal decision), #31 (the tenant gives notice), #41 (what a turnover really costs), #43 (the missing invoice), #51 (the garage door invoice).
+**Shareable formats:** #12 (turnover checklist), #13 (landlord's year), #20 (repair response times).
+**Overlaps to mark:** 1/11/44, 12/31, 43/51/60, 42/46.
+
+---
+
+## Draft records (NEW): not saved until the founder confirms
+
+**1. Plan — turnover checklist** (note, open, December 3, 2026)
+Final checklist, built from the February 2026 turnover: (1) move-out walkthrough against the move-in inventory, with photos; (2) itemized deposit return within 30 days; (3) change the smart lock code (never stored here); (4) repaint as needed, deep clean, carpet clean; (5) replace worn housewares and linens; new mattress protectors; (6) test smoke and CO detectors, new batteries; (7) list furnished, with photos; (8) move-in walkthrough with signed condition notes.
+
+**2. Plan — yearly landlord calendar** (note, open, December 3, 2026)
+January: landlord insurance renews; furnace filter. February: send income, expenses and receipts to the accountant. April: spring AC tune-up; filter; lawn service starts. Spring and summer: property tax bills. July: filter. October: fall furnace tune-up; filter; owner walkthrough with 24 hours' notice; lawn service ends. November: winter prep (hose bibs, gutters). 60 days before the lease ends: renewal offer or notice.
