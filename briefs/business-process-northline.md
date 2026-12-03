@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/northline
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. BIZ-001 (Work Trip Ready) is already parked; it's #1. The December 2 version (every record verified) is in git history.
-- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
+- **Records added:** none needed; the Item already had the plan records these stories use.
 
 **Cast** (made up)
 - Northline Travel is a luggage brand. The Brand Lead owns voice and standards (NLT-045); Product Marketing verifies product facts (NLT-047); a performance marketer runs the channels; creative producers make the assets.
