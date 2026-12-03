@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/elm-street
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. DEA-001 ("Which cap rate did we assume, and why?") is an older text draft; it's #1. The December 2 version (84 records read) is in git history.
-- **New records needed:** none. The Item already has the master underwriting, a due diligence plan, a timeline and one record per assumption.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The deal** (made up)
 - 12-unit garden apartments at 610 Elm St, Lancaster, PA. Built 1972. 8 two-beds and 4 one-beds. 11 of 12 occupied (4A vacant since September 1).

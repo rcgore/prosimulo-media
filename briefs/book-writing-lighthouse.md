@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/series-bible
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. WRI-001 (Nora's eye color) is already built; it's #1. The December 2 version (every record verified) is in git history.
-- **New records needed:** none. The bible already has a book structure, chapter timelines, a revision plan and a submission plan.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **Cast** (made up)
 - The author is a novelist, unnamed in the stories.

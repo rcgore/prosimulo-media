@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/farmhouse
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. HOM-001 (the furnace tune-up and flame sensor) is already parked; it's #1. The December 2 version is in git history. All 131 records read December 3.
-- **New records needed:** three (marked **NEW**), drafted at the end.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The house** (made up)
 - A 1938 farmhouse on 5.2 acres in Bedford, NY: 2,850 sq ft, 4 bed, 2.5 bath, fieldstone foundation, detached 2-car garage, barn with a water line.
@@ -130,26 +130,26 @@
 - **Real answer from:** Planned improvement (scope, $9,750 with contingency, verify list)
 - **Send to:** your partner
 
-### 12. One spring visit, three jobs **(NEW record)**
+### 12. One spring visit, three jobs
 - **Hook:** "Three things need the HVAC tech in April. Most people book three visits."
-- **Slide 1:** chat: "Final: one April visit for the AC service, the flame sensor and the filter." → **Plan — spring 2027 HVAC visit** *(NEW)*
+- **Slide 1:** chat: "Final: one April visit for the AC service, the flame sensor and the filter." → **Plan — spring 2027 HVAC visit**
 - **Slide 2:** AI drafts the visit plan. → same
 - **Question:** "It's March 20. What do we book with North County for April?"
 - **Real answer from:** the new plan; Open: furnace flame sensor; HVAC filter schedule; spring AC service April 2026
 - **Send to:** your partner
 
-### 13. Sorting out the old records **(NEW record)**
+### 13. Sorting out the old records
 - **Hook:** "You inherited the previous owner's records. Half of them don't make sense."
-- **Slide 1:** chat: "Final: verify by system, owner's records win, nothing imported counts until checked." → **Plan — reconcile the imported history** *(NEW)*
+- **Slide 1:** chat: "Final: verify by system, owner's records win, nothing imported counts until checked." → **Plan — reconcile the imported history**
 - **Slide 2:** AI drafts the plan, one system at a time. → same; **About the imported history**
 - **Question:** "What's our plan for the imported records, and which system is first?"
 - **Real answer from:** the new plan; About the imported history; Status summary
 - **Send to:** anyone who bought a house with "records included"
 - **Watch:** strong honesty story.
 
-### 14. The maintenance year **(NEW record)**
+### 14. The maintenance year
 - **Hook:** "A house this old has a job for almost every month."
-- **Slide 1:** chat: "Let's put every recurring job on one calendar." → **Plan — yearly maintenance calendar** *(NEW)*
+- **Slide 1:** chat: "Let's put every recurring job on one calendar." → **Plan — yearly maintenance calendar**
 - **Slide 2:** AI lays out the months. → same
 - **Question:** "It's December 3. What's coming up on the house in the next three months?"
 - **Real answer from:** the new calendar; Owner's upcoming maintenance list
@@ -266,7 +266,7 @@
 
 ### 28. Re-reading the old records
 - **Hook:** "Trying to decode the previous owner's records, one by one."
-- **Slide 1:** → **Plan — reconcile the imported history** *(NEW)*
+- **Slide 1:** → **Plan — reconcile the imported history**
 - **Slide 2:** a chat puzzling over legacy records
 - **Question:** "What did we decide about the imported records, and which system are we on?"
 - **Real answer from:** the plan; About the imported history
@@ -515,7 +515,7 @@
 
 ---
 
-## Draft records (NEW): not saved until the founder confirms
+## Records added for these stories (saved December 3, 2026)
 
 **1. Plan — spring 2027 HVAC visit** (note, open, December 3, 2026)
 Final plan: book one visit with North County HVAC in April 2027 for three jobs: (1) spring air-conditioning service, as in April 2026; (2) replace the furnace flame sensor (quoted $95; parts are under warranty to June 2031, labor is billed); (3) change the 16 x 25 x 4 MERV 11 filter, due April 2027. Book by March 20.

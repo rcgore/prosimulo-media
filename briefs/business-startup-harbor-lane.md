@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/harbor-lane
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. STA-001 (the formation filing and where the papers are) is already parked; it's #1. The December 2 version (87 records read) is in git history.
-- **New records needed:** one (marked **NEW**), drafted at the end.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The business** (made up)
 - A one-person, home-based product photography and design studio in Mystic, CT. Single-member LLC, formed September 2026.
@@ -143,9 +143,9 @@
 - **Real answer from:** compliance calendar; insurance; website; license
 - **Send to:** your accountant
 
-### 14. Year-end close **(NEW record)**
+### 14. Year-end close
 - **Hook:** "Your first December in business has a checklist."
-- **Slide 1:** chat: "Final year-end list." → **Plan — first year-end close** *(NEW)*
+- **Slide 1:** chat: "Final year-end list." → **Plan — first year-end close**
 - **Slide 2:** AI drafts it. → same
 - **Question:** "It's December 10. What has to happen before year end?"
 - **Real answer from:** the new plan; November books; retirement plan open item; January estimate guidance
@@ -509,7 +509,7 @@
 
 ---
 
-## Draft record (NEW): not saved until the founder confirms
+## Records added for these stories (saved December 3, 2026)
 
 **Plan — first year-end close** (note, open, December 3, 2026)
 Final list for December, after going over it with the accountant's notes: (1) close November's books; (2) close December's books in the first week of January; (3) ask Marsh & Pell about a retirement plan before December 31; (4) gather what the accountant needs for the January estimated payment, as their guidance says; (5) send the brand kit price change notice for January 1, honoring proposals already out; (6) total business mileage and the home office share for the year.

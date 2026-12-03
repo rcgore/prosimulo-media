@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/coffee-prospects
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. The December 2 version (83 records read) is in git history.
-- **New records needed:** one (marked **NEW**), drafted at the end.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The business** (made up)
 - Fieldstone Packaging sells compostable kraft coffee bags (12 oz, 2 lb, 5 lb) with a one-way valve and zipper. Up to 3-color print.
@@ -153,9 +153,9 @@
 - **Real answer from:** trip plan; open items
 - **Send to:** your sales manager
 
-### 15. The next quarter **(NEW record)**
+### 15. The next quarter
 - **Hook:** "Three more accounts by March. Plan how."
-- **Slide 1:** chat: "Final Q1 plan." → **Plan — Q1 2027 pipeline** *(NEW)*
+- **Slide 1:** chat: "Final Q1 plan." → **Plan — Q1 2027 pipeline**
 - **Slide 2:** AI drafts it. → same
 - **Question:** "What's the plan to reach five accounts by March?"
 - **Real answer from:** the new plan; goal tracking; next quarter plan
@@ -509,7 +509,7 @@
 
 ---
 
-## Draft record (NEW): not saved until the founder confirms
+## Records added for these stories (saved December 3, 2026)
 
 **Plan — Q1 2027 pipeline** (note, open, December 3, 2026)
 Final plan to reach five accounts by March 2027: (1) close the overdue Ridgeback follow-up first; (2) send the Cobblestone quote within two days of confirming print colors; (3) third touch for Brandywine, then move on; (4) contact the five untouched prospects by volume, starting with Shenandoah Valley (angle: national online sales); (5) call Pine Barrens the first week of January; (6) prepare Capitol Hill's January reorder (plates on file; offer 2 lb bags); (7) revisit Second Street in June.

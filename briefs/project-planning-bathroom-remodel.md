@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/bathroom-remodel
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. REN-001 (the drain location and the shower base) is already parked; it's #1. The December 2 version is in git history. All 101 records read December 3.
-- **New records needed:** one (marked **NEW**), drafted at the end. Stories set after demolition (December 7) put the date in the question (STORY_SPEC section 3) and may need result records added once those dates pass.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The project** (made up)
 - Gut remodel of a 5 × 8 ft upstairs hall bathroom in a 1994 colonial in Doylestown, PA. Tub out; 60 × 30 walk-in shower with a niche; new vanity, toilet, tile, lighting and a fan vented outdoors. Target: done before mid-January 2027.
@@ -140,9 +140,9 @@
 - **Send to:** a friend getting bids
 - **Watch:** facts only; no contractor recommendation.
 
-### 13. Demolition-day checklist **(NEW record)**
+### 13. Demolition-day checklist
 - **Hook:** "Some decisions can only be made once the walls are open. Plan them before."
-- **Slide 1:** chat: "Final: six things to check when the floor and walls come out." → **Plan — demolition-day checks** *(NEW)*
+- **Slide 1:** chat: "Final: six things to check when the floor and walls come out." → **Plan — demolition-day checks**
 - **Slide 2:** AI drafts the checklist. → same
 - **Question:** "It's December 7. What do we have to check before drywall goes up?"
 - **Real answer from:** the new plan; subfloor; niche wall; medicine cabinet; GFCI outlet; accessory blocking
@@ -514,7 +514,7 @@
 
 ---
 
-## Draft record (NEW): not saved until the founder confirms
+## Records added for these stories (saved December 3, 2026)
 
 **Plan — demolition-day checks** (note, open, December 3, 2026)
 Final list of what to check on December 7, when the floor and walls are open and before drywall goes up: (1) the subfloor at the toilet: photos, square footage, and a written change order before any repair (up to about $900 at $85 per sq ft); (2) whether the shower back wall is exterior; if so, move the niche to the interior side wall; (3) whether there's an empty stud bay behind the vanity for a recessed medicine cabinet; (4) the drain location for the left-drain base; (5) the new GFCI outlet at about 42 inches on the right side of the mirror; (6) blocking for the towel bar, ring, paper holder and robe hook.

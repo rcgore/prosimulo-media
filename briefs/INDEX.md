@@ -2,9 +2,9 @@
 
 Rebuilt December 3, 2026 on the six story structures in `STORY_SPEC.md` (section 2a): **Remember it, Map it out, Stay on course, Change it once, Connect the dots, Check the work**, 10 of each. Every brief has a hook and a "send to" line. All 20 files: 60 briefs each, 1,200 in all.
 
-**Draft records:** 31 new records across 17 silos, listed at the end of each file. None are saved. Each needs the founder's Confirm before the stories that use it can be filmed.
+**Added records:** 31 records across 17 silos were saved December 3, 2026 (listed at the end of each file).
 
-| Priority | Silo | File | Draft records | Strongest |
+| Priority | Silo | File | Records added | Strongest |
 |---|---|---|---|---|
 | 1 | Estate Records | `estate-records-family.md` | 3 | #12, #31, #41, #42, #46, #51 |
 | 1 | Moving | `moving-family-move.md` | 1 | #31, #37, #41, #42, #51, #59 |
@@ -31,6 +31,5 @@ Priority 1 follows STORY_SPEC section 0. Priorities 2 and 3 are a suggestion for
 
 **Still to do**
 - Founder review of overlaps and cuts (each file ends with "Overlaps to mark").
-- Confirm the draft records, silo by silo.
 - Newsletter Launch Plan (AIP) and possibly Statistics 101 have no brief file yet.
 - Wine: remove "Specimen test data" from the 992 bottle records before filming.

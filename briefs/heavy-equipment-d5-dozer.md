@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/d5-dozer
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. EQP-001 ("Is this the same leak we fixed?") is an older text draft; it's #1. The December 2 version (129 records read) is in git history.
-- **New records needed:** one (marked **NEW**), drafted at the end.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The machine** (made up owner; real equipment names as recorded)
 - A 2024 Caterpillar D5 Next Generation grading dozer, bought new March 1, 2024 for $397,850. VPAT blade, ripper, HDXL undercarriage. Topcon MC-Max 3D grade control ($41,650).
@@ -132,9 +132,9 @@
 - **Real answer from:** PM history (PM1 250 through PM4 2,004)
 - **Send to:** your mechanic
 
-### 12. The seep, planned **(NEW record)**
+### 12. The seep, planned
 - **Hook:** "Before you call the dealer, know what to ask."
-- **Slide 1:** chat: "Final: inspect, photograph, ask what's covered, decide." → **Plan — left blade-angle seep** *(NEW)*
+- **Slide 1:** chat: "Final: inspect, photograph, ask what's covered, decide." → **Plan — left blade-angle seep**
 - **Slide 2:** AI drafts the plan. → same
 - **Question:** "What's our plan for the seep, and what do we ask the dealer about coverage?"
 - **Real answer from:** the new plan; seep; June hose; protection plan (wear items excluded)
@@ -515,7 +515,7 @@
 
 ---
 
-## Draft record (NEW): not saved until the founder confirms
+## Records added for these stories (saved December 3, 2026)
 
 **Plan — left blade-angle seep** (note, open, December 3, 2026)
 Final plan for the seep found October 4: (1) photograph the connection at each walkaround and note any change; (2) before the dealer visit, pull the June hose repair ($980) and the 2024 right blade-lift seep (warranty); (3) ask the dealer whether the connection and fitting fall under the Cat Equipment Protection Plan's hydraulics coverage or are a wear item; (4) get a written estimate before any work; (5) save the repair and invoice the same day.

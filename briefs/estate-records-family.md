@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/family-records
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. Model silo for the others. The December 2 remember-only version is in git history; its best 10 are section A. All 83 records read December 3.
-- **New records needed:** three plan records (marked **NEW**), drafted at the end of this file. Nothing is saved until the founder confirms.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The household** (made up)
 - A retired couple in Glastonbury, CT (married 1984; house bought 1994, mortgage paid off 2021). Three adult children within two hours; the older son is backup executor and power of attorney.
@@ -146,9 +146,9 @@
 - **Real answer from:** Purpose of this Item; Document checklist; Status summary
 - **Send to:** your siblings, to start your parents' version
 
-### 12. The family walkthrough **(NEW record)**
+### 12. The family walkthrough
 - **Hook:** "You got everything organized. The kids still don't know where any of it is."
-- **Slide 1:** chat after many rounds: "Final: all three, December 27, box first, then the cabinet, then the bank box." → **Plan — walking the kids through this Item** *(NEW)*
+- **Slide 1:** chat after many rounds: "Final: all three, December 27, box first, then the cabinet, then the bank box." → **Plan — walking the kids through this Item**
 - **Slide 2:** AI drafts the plan with the order of stops and what's not shared (numbers, codes, passwords). → same
 - **Slide 3:** Confirm
 - **Question:** "We're walking the kids through on December 27. What's the order, and what do we not hand over?"
@@ -156,18 +156,18 @@
 - **Send to:** your partner, to agree on the plan
 - **Watch:** strongest Map it out story for this audience.
 
-### 13. The December review **(NEW record)**
+### 13. The December review
 - **Hook:** "A once-a-year review only works if you know what you're reviewing."
-- **Slide 1:** chat: "Final list for the December review, done by December 20." → **Plan — December 2026 review** *(NEW)*
+- **Slide 1:** chat: "Final list for the December review, done by December 20." → **Plan — December 2026 review**
 - **Slide 2:** AI drafts the six steps and what's out of scope this time. → same
 - **Slide 3:** Confirm
 - **Question:** "It's December 5. What's step 1 of our review, and what are we not doing this time?"
 - **Real answer from:** the new plan record; Annual review — June 2026; Document checklist
 - **Send to:** your partner
 
-### 14. The photo albums **(NEW record)**
+### 14. The photo albums
 - **Hook:** "Fifteen albums in the hall closet, and the only people who can name the faces are getting older."
-- **Slide 1:** chat: "Nine left. Oldest first, one a week, names written while we can still ask." → **Plan — photo album scanning** *(NEW)*
+- **Slide 1:** chat: "Nine left. Oldest first, one a week, names written while we can still ask." → **Plan — photo album scanning**
 - **Slide 2:** AI drafts the roadmap: order by decade, pace, where scans go. → same; **Photo scanning progress**
 - **Slide 3:** Confirm
 - **Question:** "Which album is next, and when do we finish at this pace?"
@@ -238,7 +238,7 @@
 
 ### 21. The scanner rabbit hole
 - **Hook:** "You set out to scan the family albums and spent the evening comparing scanners."
-- **Slide 1:** the plan → **Plan — photo album scanning** *(NEW)*
+- **Slide 1:** the plan → **Plan — photo album scanning**
 - **Slide 2:** long chat about dpi settings and scanner models
 - **Question:** "I've spent an hour on scanner settings. Does our plan already say how we scan?"
 - **Real answer from:** the plan; Photo scanning progress (600 dpi flatbed, already decided)
@@ -256,7 +256,7 @@
 
 ### 23. The recipe project
 - **Hook:** "Typing up Grandma's recipes feels important. So does the thing you keep putting off."
-- **Slide 1:** → **Plan — December 2026 review** *(NEW)*
+- **Slide 1:** → **Plan — December 2026 review**
 - **Slide 2:** a long chat formatting recipe cards
 - **Question:** "Recipes are on my mind. What's actually on our December review?"
 - **Real answer from:** the review plan (recipes not on it); Family recipe box (30 already typed)
@@ -264,7 +264,7 @@
 
 ### 24. Shopping for insurance in December
 - **Hook:** "It's easy to spend the year-end review comparing insurance quotes."
-- **Slide 1:** → **Plan — December 2026 review** *(NEW)*
+- **Slide 1:** → **Plan — December 2026 review**
 - **Slide 2:** a chat comparing homeowners quotes
 - **Question:** "Is insurance part of this month's review, or is that another month?"
 - **Real answer from:** review plan (out of scope); Annual bills calendar (renews March)
@@ -280,7 +280,7 @@
 
 ### 26. Relabeling the file cabinet
 - **Hook:** "Relabeling the folders feels productive. Is it the point?"
-- **Slide 1:** → **Plan — December 2026 review** *(NEW)*
+- **Slide 1:** → **Plan — December 2026 review**
 - **Slide 2:** a chat about color-coding drawers
 - **Question:** "What was this review supposed to accomplish?"
 - **Real answer from:** review plan; Document checklist
@@ -296,7 +296,7 @@
 
 ### 28. The walkthrough turns into a reorganization
 - **Hook:** "You meant to show the kids where things are, and you're rebuilding the whole system first."
-- **Slide 1:** → **Plan — walking the kids through this Item** *(NEW)*
+- **Slide 1:** → **Plan — walking the kids through this Item**
 - **Slide 2:** a chat redesigning every folder before the visit
 - **Question:** "Do we need to reorganize before December 27, or does the plan work as is?"
 - **Real answer from:** walkthrough plan; Document checklist (everything already located)
@@ -304,7 +304,7 @@
 
 ### 29. Travel plans in the middle of the review
 - **Hook:** "The review turned into planning a 2027 trip."
-- **Slide 1:** → **Plan — December 2026 review** *(NEW)*
+- **Slide 1:** → **Plan — December 2026 review**
 - **Slide 2:** a chat about destinations
 - **Question:** "Is the passport renewal part of this review?"
 - **Real answer from:** review plan; Passport renewal timing (plan renewals in 2027)
@@ -553,7 +553,7 @@
 
 ### 60. The review, checked
 - **Hook:** "You finished the December review. Did it actually do what you planned?"
-- **Slide 1:** → **Plan — December 2026 review** *(NEW)*
+- **Slide 1:** → **Plan — December 2026 review**
 - **Slide 2:** the review notes: "Checked the papers, updated the summary, gave to the food bank."
 - **Question:** "Here's what we did in the review. What did we skip from the plan?"
 - **Real answer from:** the review plan (property tax check, January agendas and backup update not listed as done)
@@ -568,7 +568,7 @@
 
 ---
 
-## Draft records (NEW): not saved until the founder confirms
+## Records added for these stories (saved December 3, 2026)
 
 **1. Plan — walking the kids through this Item** (note, open, December 3, 2026)
 Final plan, after several rounds of planning in chat: walk all three adult children through this Item on Sunday, December 27, 2026, when they're home for the holidays. Order: (1) the fireproof box, office closet, top shelf: what's inside (the combination stays with the older son, as now); (2) the file cabinet, drawer by drawer; (3) the green binder; (4) the safe deposit box at First Valley: what's in it and where the two keys are; (5) who to call first; (6) how to ask questions about this Item from their own phones. Not shared or written down: account numbers, ID numbers, passwords, the alarm code, the box combination. Afterward: close the open item "tell the kids where this list is."

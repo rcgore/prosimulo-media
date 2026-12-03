@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/airstream
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. VEH-001 ("Before the first trip of the season") is an older text draft; it's #1. The December 2 version (83 records read) is in git history.
-- **New records needed:** one (marked **NEW**), drafted at the end.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The trailer** (made up owner; real model name)
 - A 2021 Airstream Flying Cloud 25FB bought used March 18, 2023 for $78,500. Covered storage near Clarks Summit, PA, November to April ($840). Half-ton pickup with a weight-distribution hitch.
@@ -122,9 +122,9 @@
 
 ## B. Map it out (11–20)
 
-### 11. The 2027 season, start to finish **(NEW record)**
+### 11. The 2027 season, start to finish
 - **Hook:** "A great camping year is planned in December."
-- **Slide 1:** end of a chat: "Final: service, shakedown, Acadia, Finger Lakes, Smokies." → **Plan — 2027 season roadmap** *(NEW)*
+- **Slide 1:** end of a chat: "Final: service, shakedown, Acadia, Finger Lakes, Smokies." → **Plan — 2027 season roadmap**
 - **Slide 2:** AI drafts the season with dates and the 300-mile rule. → same
 - **Question:** "Walk me through the 2027 season, from storage to the last trip."
 - **Real answer from:** the new plan; Acadia reservation; trip ideas; appointment
@@ -219,7 +219,7 @@
 
 ### 22. Solar upgrades
 - **Hook:** "Researching more solar before the anode is replaced."
-- **Slide 1:** → **Plan — 2027 season roadmap** *(NEW)*
+- **Slide 1:** → **Plan — 2027 season roadmap**
 - **Slide 2:** a chat about panels
 - **Question:** "What's actually on our spring list?"
 - **Real answer from:** spring to-do; open issues
@@ -515,7 +515,7 @@
 
 ---
 
-## Draft record (NEW): not saved until the founder confirms
+## Records added for these stories (saved December 3, 2026)
 
 **Plan — 2027 season roadmap** (note, open, December 3, 2026)
 Final plan for 2027: resolve the conflict between the April 6 dealer service and the mid-April storage pickup; at the service, have the dealer check the front window leak (gasket or frame sealant) and replace the water heater anode; order the $24 drawer latch part; reinstall the lithium batteries and de-winterize; shakedown trip in mid-May; Acadia June 14–21 (booked; plan the drive by the 300-mile-a-day rule); Finger Lakes in August; Smokies in October; back to storage in November.

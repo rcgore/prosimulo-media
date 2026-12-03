@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/family-move
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. The December 2 remember-only version is in git history. All 84 records read December 3.
-- **New records needed:** one (marked **NEW**), drafted at the end.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The move** (made up)
 - A family of four and a dog moving from Hilliard, OH (near Columbus) to Raleigh, NC for a new job starting May 24, 2027. Packing May 12–13; load May 14; drive May 15.
@@ -161,9 +161,9 @@
 - **Real answer from:** Moving-day plan; Buckeye schedule; Driving route; Dog — travel plan
 - **Send to:** your partner
 
-### 16. The first ten days **(NEW record)**
+### 16. The first ten days
 - **Hook:** "You arrive May 15 and start work May 24. Nine days disappear fast."
-- **Slide 1:** chat: "Final: utilities, licenses, school paperwork, dog, unpack the essentials." → **Plan — first ten days in Raleigh** *(NEW)*
+- **Slide 1:** chat: "Final: utilities, licenses, school paperwork, dog, unpack the essentials." → **Plan — first ten days in Raleigh**
 - **Slide 2:** AI drafts the day-by-day plan. → same
 - **Question:** "It's May 16. What's on today's list, and what has to be done before I start work?"
 - **Real answer from:** the new plan; NC driver's licenses; Onboarding
@@ -513,7 +513,7 @@
 
 ---
 
-## Draft record (NEW): not saved until the founder confirms
+## Records added for these stories (saved December 3, 2026)
 
 **Plan — first ten days in Raleigh** (note, open, December 3, 2026)
 Final plan for May 15–24, 2027, between the drive and the first day of work. May 15: arrive, unpack the car boxes, essentials delivery to the rental. May 16–17: confirm utilities and internet; set up renters insurance. May 18: book NC driver's license appointments for both adults. May 19–20: register the children for the fall term with proof of residence (the lease). May 21: find a vet; check the rabies tag. May 22–23: rest, groceries, drive the commute at rush hour. May 24: orientation at 8:30 a.m. Within 60 days: title and register both cars, then rewrite the auto insurance for NC.

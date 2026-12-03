@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/home-inventory
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. INV-001 (snapping the office) is already parked; it's #1. The December 2 version is in git history. 210 records on file; totals below are from the verified December 2 read.
-- **New records needed:** two (marked **NEW**), drafted at the end.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The household** (made up)
 - A 1928 colonial at 87 Cliff Rd, Wellesley, MA: 4,200 sq ft, 5 bed, 4.5 bath.
@@ -133,17 +133,17 @@
 - **Send to:** your parents
 - **Watch:** strongest share for this silo.
 
-### 12. Filling the gaps **(NEW record)**
+### 12. Filling the gaps
 - **Hook:** "Your inventory is done. Now make it hold up."
-- **Slide 1:** chat: "Final plan: close-ups for the big guesses, find receipts, count the collections." → **Plan — strengthen the inventory** *(NEW)*
+- **Slide 1:** chat: "Final plan: close-ups for the big guesses, find receipts, count the collections." → **Plan — strengthen the inventory**
 - **Slide 2:** AI drafts the plan in order. → same
 - **Question:** "What's our plan to firm up the inventory, and what's first?"
 - **Real answer from:** the new plan; low-confidence records
 - **Send to:** your partner
 
-### 13. Questions for the agent **(NEW record)**
+### 13. Questions for the agent
 - **Hook:** "Renewal is a once-a-year chance to ask your agent the right questions."
-- **Slide 1:** chat: "Final list of what to ask before January 1." → **Plan — questions for the insurer at renewal** *(NEW)*
+- **Slide 1:** chat: "Final list of what to ask before January 1." → **Plan — questions for the insurer at renewal**
 - **Slide 2:** AI drafts the list from the records. → same
 - **Question:** "What did we want to ask the insurer before the renewal?"
 - **Real answer from:** the new plan; renewal notice; "verify" item; wine not scheduled
@@ -221,7 +221,7 @@
 
 ### 22. Photographing every book
 - **Hook:** "You started photographing book spines one by one."
-- **Slide 1:** → **Plan — strengthen the inventory** *(NEW)*
+- **Slide 1:** → **Plan — strengthen the inventory**
 - **Slide 2:** a chat cataloging books
 - **Question:** "Is cataloging books on our plan, or is there something bigger first?"
 - **Real answer from:** the plan; book record (count not verified); top low-confidence items
@@ -269,7 +269,7 @@
 
 ### 28. The deductible debate
 - **Hook:** "You meant to update the list and ended up debating deductibles."
-- **Slide 1:** → **Plan — questions for the insurer at renewal** *(NEW)*
+- **Slide 1:** → **Plan — questions for the insurer at renewal**
 - **Slide 2:** a chat about deductibles
 - **Question:** "What did we decide to ask the agent, and is the deductible on it?"
 - **Real answer from:** the questions plan; renewal notice
@@ -277,7 +277,7 @@
 
 ### 29. Re-photographing everything
 - **Hook:** "Starting the whole inventory over is not the plan."
-- **Slide 1:** → **Plan — strengthen the inventory** *(NEW)*
+- **Slide 1:** → **Plan — strengthen the inventory**
 - **Slide 2:** a chat about reshooting every room
 - **Question:** "Which records actually need better photos?"
 - **Real answer from:** records whose notes ask for close-ups or confirmation
@@ -516,7 +516,7 @@
 
 ---
 
-## Draft records (NEW): not saved until the founder confirms
+## Records added for these stories (saved December 3, 2026)
 
 **1. Plan — strengthen the inventory** (note, open, December 3, 2026)
 Final plan, in order: (1) close-up photos and any paperwork for the four biggest low-confidence items: closet cabinetry, wine racking, office cabinetry and the shoe collection; (2) look for receipts for the Great Room sofa, armchairs and any other purchase since 2020; (3) count the collections whose quantities were never verified (shoes, handbags, books, glassware); (4) settle the one "verify" item with the insurer; (5) save every new purchase, sale or move the same day. Not part of this plan: wine, the car and jewelry.

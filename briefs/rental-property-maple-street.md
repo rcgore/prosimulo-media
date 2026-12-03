@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/maple-street
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. LAN-001 (the lease and its renewal deadline) is already parked; it's #1. The December 2 version is in git history. All 83 records read December 3.
-- **New records needed:** two (marked **NEW**), drafted at the end.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The property** (made up)
 - A furnished 3-bed, 2-bath house in Lititz, PA, built 1978. Bought 2019 for $285,000; rented furnished since February 2024.
@@ -131,17 +131,17 @@
 - **Send to:** your spouse
 - **Watch:** numbers only; the owner decides.
 
-### 12. The turnover checklist **(NEW record)**
+### 12. The turnover checklist
 - **Hook:** "Every tenant turnover costs a month. A checklist saves some of it."
-- **Slide 1:** chat: "Final checklist from last February's turnover." → **Plan — turnover checklist** *(NEW)*
+- **Slide 1:** chat: "Final checklist from last February's turnover." → **Plan — turnover checklist**
 - **Slide 2:** AI drafts it in order. → same
 - **Question:** "If the tenant leaves February 28, what's the turnover plan?"
 - **Real answer from:** the new plan; Turnover work — February 2026; Move-out inspection; Deposit rules
 - **Send to:** a first-time landlord
 
-### 13. The landlord's year **(NEW record)**
+### 13. The landlord's year
 - **Hook:** "Owning a rental is a calendar more than a job."
-- **Slide 1:** chat: "Put every recurring task on one calendar." → **Plan — yearly landlord calendar** *(NEW)*
+- **Slide 1:** chat: "Put every recurring task on one calendar." → **Plan — yearly landlord calendar**
 - **Slide 2:** AI lays out the months. → same
 - **Question:** "It's December 3. What's coming up in the next three months?"
 - **Real answer from:** the new calendar; renewal deadline; insurance renewal; tax records
@@ -515,7 +515,7 @@
 
 ---
 
-## Draft records (NEW): not saved until the founder confirms
+## Records added for these stories (saved December 3, 2026)
 
 **1. Plan — turnover checklist** (note, open, December 3, 2026)
 Final checklist, built from the February 2026 turnover: (1) move-out walkthrough against the move-in inventory, with photos; (2) itemized deposit return within 30 days; (3) change the smart lock code (never stored here); (4) repaint as needed, deep clean, carpet clean; (5) replace worn housewares and linens; new mattress protectors; (6) test smoke and CO detectors, new batteries; (7) list furnished, with photos; (8) move-in walkthrough with signed condition notes.

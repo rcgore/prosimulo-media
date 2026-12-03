@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/cedar-pine
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. FRE-001 ("Was that in scope?") is an older text draft; it's #1. The December 2 version (83 records read) is in git history.
-- **New records needed:** one (marked **NEW**), drafted at the end.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The project** (made up)
 - A freelance designer rebrands Cedar & Pine, a bakery in Beacon, NY. Owners: Marta (design approvals) and Dev (anything that costs money).
@@ -164,9 +164,9 @@
 - **Real answer from:** guidelines plan (December 6); open item
 - **Send to:** the client
 
-### 16. Final delivery **(NEW record)**
+### 16. Final delivery
 - **Hook:** "The last week of a project is where things get dropped."
-- **Slide 1:** chat: "Final delivery plan for December 4–11." → **Plan — final delivery week** *(NEW)*
+- **Slide 1:** chat: "Final delivery plan for December 4–11." → **Plan — final delivery week**
 - **Slide 2:** AI drafts it. → same
 - **Question:** "It's December 4. What's left before delivery on December 11?"
 - **Real answer from:** the new plan; status summary; delivery list; invoice
@@ -274,7 +274,7 @@
 
 ### 29. Portfolio site redesign
 - **Hook:** "Redesigning your own portfolio during final week."
-- **Slide 1:** → **Plan — final delivery week** *(NEW)*
+- **Slide 1:** → **Plan — final delivery week**
 - **Slide 2:** a chat about your own site
 - **Question:** "What's due this week on Cedar & Pine?"
 - **Real answer from:** the delivery plan; guidelines; sign artwork
@@ -512,7 +512,7 @@
 
 ---
 
-## Draft record (NEW): not saved until the founder confirms
+## Records added for these stories (saved December 3, 2026)
 
 **Plan — final delivery week** (note, open, December 3, 2026)
 Final plan for December 4–11: December 4, send sign artwork (round 2) if round 1 feedback is in, and follow up with the sign shop for specs; December 6, send the brand guidelines; December 9, assemble the delivery package against the delivery list; December 11, deliver and invoice the $4,400 balance (due December 26). Instagram templates stay a separate project until the client answers the $900 quote.

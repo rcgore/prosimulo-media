@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/sabre-45
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. BOA-001 ("What does an hour at the helm cost in fuel?") is an older text draft; it's #1. The December 2 version is in git history. 189 records; the non-fuel records were re-read December 3.
-- **New records needed:** two (marked **NEW**), drafted at the end.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The boat** (made up owner; real equipment names as recorded)
 - "Cool Change," a 2023 Sabre 45 Salon Express bought new June 1, 2023. Home slip at Cap Sante Marina, Anacortes, WA; cruises the San Juan and Gulf Islands.
@@ -123,17 +123,17 @@
 
 ## B. Map it out (11–20)
 
-### 11. Spring 2027, before launch **(NEW record)**
+### 11. Spring 2027, before launch
 - **Hook:** "Launch day goes smoothly when the spring list was made in December."
-- **Slide 1:** end of a chat: "Final plan: coolant, commissioning, watermaker, safety, spares, renewals." → **Plan — spring 2027 commissioning** *(NEW)*
+- **Slide 1:** end of a chat: "Final plan: coolant, commissioning, watermaker, safety, spares, renewals." → **Plan — spring 2027 commissioning**
 - **Slide 2:** AI drafts it in order. → same
 - **Question:** "What has to happen before the 2027 season starts?"
 - **Real answer from:** the new plan; coolant (May 2027); past commissioning records
 - **Send to:** your mechanic
 
-### 12. The last season under warranty **(NEW record)**
+### 12. The last season under warranty
 - **Hook:** "Your warranty ends in June 2028. Use the last season wisely."
-- **Slide 1:** chat: "Final: list everything to check before June 2028." → **Plan — before the warranty ends** *(NEW)*
+- **Slide 1:** chat: "Final: list everything to check before June 2028." → **Plan — before the warranty ends**
 - **Slide 2:** AI drafts it. → same
 - **Question:** "What did we plan to check before the warranty ends?"
 - **Real answer from:** the new plan; warranty records; four warranty repairs
@@ -218,7 +218,7 @@
 
 ### 22. Electronics shopping
 - **Hook:** "New radar or the coolant service?"
-- **Slide 1:** → **Plan — spring 2027 commissioning** *(NEW)*
+- **Slide 1:** → **Plan — spring 2027 commissioning**
 - **Slide 2:** a chat about radar
 - **Question:** "What's on our spring list?"
 - **Real answer from:** spring plan
@@ -513,7 +513,7 @@
 
 ---
 
-## Draft records (NEW): not saved until the founder confirms
+## Records added for these stories (saved December 3, 2026)
 
 **1. Plan — spring 2027 commissioning** (note, open, December 3, 2026)
 Final plan for the 2027 season, in order: (1) book the Volvo two-year coolant service for May 2027; (2) spring launch and commissioning with exterior detail and teak; (3) flush and recommission the watermaker; (4) annual safety inspection, extinguishers and life-raft check; (5) replenish spares (filters, impellers, anodes, prefilters); (6) June 1 renewals: insurance, slip, registration, Starlink. Watch hours: the propulsion service is due by October 1, 2027 or 811 hours, whichever comes first.

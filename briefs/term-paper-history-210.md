@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/history-paper
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. STU-001 (saving the extension reports as sources) is already parked; it's #1. The December 2 version (84 records read) is in git history.
-- **New records needed:** one (marked **NEW**), drafted at the end.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The paper** (made up)
 - A History 210 paper on the 1930s Dust Bowl at Lakeview Community College (fictional). Professor Alvarez. 8–10 pages, at least 6 sources, Chicago style. Peer review December 3; final paper due December 12.
@@ -131,9 +131,9 @@
 - **Send to:** your study group
 - **Watch:** strongest Map it out story; the outline is the student's.
 
-### 12. The last ten days **(NEW record)**
+### 12. The last ten days
 - **Hook:** "Ten days, six open items, one deadline."
-- **Slide 1:** chat: "Final plan for December 3–12." → **Plan — last ten days before submission** *(NEW)*
+- **Slide 1:** chat: "Final plan for December 3–12." → **Plan — last ten days before submission**
 - **Slide 2:** AI saves the plan. → same
 - **Question:** "It's December 4. What's on today's plan, and what's left after it?"
 - **Real answer from:** the new plan; open items; key dates
@@ -513,7 +513,7 @@
 
 ---
 
-## Draft record (NEW): not saved until the founder confirms
+## Records added for these stories (saved December 3, 2026)
 
 **Plan — last ten days before submission** (note, open, December 3, 2026)
 The student's plan for December 3–12, worked out over a few rounds: December 3, peer review with two printed copies; December 4, write section 4 (about 450 words); December 5, writing center at 11:00 with section 4 and the conclusion; December 6, write the conclusion (about 200 words) and trim to the 3,000-word guide; December 7, library: committee minutes, Box 5, folder 4; December 8, check the Hale quote and the Ochoa page; December 9, bibliography; December 10, photo credit line and the AI-use note; December 11, final checklist; December 12, submit.

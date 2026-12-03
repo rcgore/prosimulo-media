@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/wine-cellar
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. COL-001 ("Which bottles are past their window?") is an older text draft; it's #1. The December 2 version (1,012 records read) is in git history.
-- **New records needed:** one (marked **NEW**), drafted at the end.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The cellar** (made up)
 - Same example house as Home Furnishings (87 Cliff Rd, Wellesley, MA). Basement wine room at about 55°F and 65% humidity, racks A–D, an upper cabinet and two off-site lockers.
@@ -133,9 +133,9 @@
 - **Real answer from:** totals by count, value and region
 - **Send to:** a friend who just started collecting
 
-### 12. Cellar housekeeping for 2027 **(NEW record)**
+### 12. Cellar housekeeping for 2027
 - **Hook:** "A cellar needs a yearly checkup, like a house."
-- **Slide 1:** chat: "Final: past-window, drink-soon, lockers, insurer questions." → **Plan — cellar housekeeping for 2027** *(NEW)*
+- **Slide 1:** chat: "Final: past-window, drink-soon, lockers, insurer questions." → **Plan — cellar housekeeping for 2027**
 - **Slide 2:** AI drafts it in order. → same
 - **Question:** "What's on our cellar plan for 2027?"
 - **Real answer from:** the new plan; windows; locker records
@@ -229,7 +229,7 @@
 
 ### 23. Vintage charts
 - **Hook:** "Reading vintage charts for wines you don't own."
-- **Slide 1:** → **Plan — cellar housekeeping for 2027** *(NEW)*
+- **Slide 1:** → **Plan — cellar housekeeping for 2027**
 - **Slide 2:** a chat about vintage charts
 - **Question:** "What did we plan to do with the cellar this year?"
 - **Real answer from:** the plan
@@ -519,7 +519,7 @@
 
 ---
 
-## Draft record (NEW): not saved until the founder confirms
+## Records added for these stories (saved December 3, 2026)
 
 **Plan — cellar housekeeping for 2027** (note, open, December 3, 2026)
 Final plan for the year: (1) move the 13 past-window Chardonnays out of the main racks and decide what to do with them; (2) move the 7 bottles closing by 2028 to the upper cabinet so they're opened in time; (3) review both off-site lockers and bring home anything in its window; (4) ask the insurer what records they would want for the wine, since it isn't scheduled; (5) add a tasting note whenever a bottle is opened.

@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/website-relaunch
 - **Rules:** follow `STORY_SPEC.md`: section 2a (six structures) and the real-dialog rule.
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. The December 1 version is in git history. All 96 records read December 3.
-- **New records needed:** eight (marked **NEW**): a sprint master, a sprint roadmap and one record per script, drafted at the end. They make the "Map it out" structure real: plan the whole sprint in chat over many rounds, save only the final version, and don't start coding until every script is outlined.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The idea behind this silo** (founder, December 3, 2026)
 - Nobody's first draft of a coding prompt is the one worth sending to a coding agent. It takes 20–30 rounds with a chat AI to map it out; ProSimulo saves only the final version.
@@ -136,10 +136,10 @@
 
 *Plan in chat over many rounds; save only the final version; nothing starts until the whole sprint is outlined.*
 
-### 11. The sprint, mapped before a single prompt **(NEW records)**
+### 11. The sprint, mapped before a single prompt
 - **Hook:** "Twenty-five rounds of planning in chat. One clean sprint saved."
-- **Slide 1:** the end of a long planning chat: "Final: six scripts, in this order, with these checks." → **Sprint — pre-launch fixes (master)** *(NEW)*
-- **Slide 2:** AI drafts the master, the roadmap and one record per script. → **Sprint roadmap** *(NEW)*; **Script 1–6** *(NEW)*
+- **Slide 1:** the end of a long planning chat: "Final: six scripts, in this order, with these checks." → **Sprint — pre-launch fixes (master)**
+- **Slide 2:** AI drafts the master, the roadmap and one record per script. → **Sprint roadmap**; **Script 1–6**
 - **Slide 3:** "8 records ready. Nothing has been saved. Confirm to save, Edit to revise, or Cancel to discard."
 - **Question (in Cursor, a new session):** "Read the sprint. What's script 1, and what must it not do?"
 - **Real answer from:** sprint master; roadmap; Script 1
@@ -148,15 +148,15 @@
 
 ### 12. Don't start until it's outlined
 - **Hook:** "Starting the agent before the plan is done costs more than the plan."
-- **Slide 1:** chat: "Is every script outlined?" → roadmap *(NEW)*
-- **Slide 2:** AI checks each script for goal, inputs and acceptance checks. → Script 1–6 *(NEW)*
+- **Slide 1:** chat: "Is every script outlined?" → roadmap
+- **Slide 2:** AI checks each script for goal, inputs and acceptance checks. → Script 1–6
 - **Question:** "Is every script in the sprint ready to hand to Cursor, or is anything blocked?"
 - **Real answer from:** roadmap (Scripts 5 and 6 wait on Maya's decisions)
 - **Send to:** your developer
 
-### 13. One script, one record **(NEW)**
+### 13. One script, one record
 - **Hook:** "One prompt per job. Saved where every agent can read it."
-- **Slide 1:** chat: "Final Script 1: prices from one data file, plus a check that fails the build." → **Script 1 — one price source** *(NEW)*
+- **Slide 1:** chat: "Final Script 1: prices from one data file, plus a check that fails the build." → **Script 1 — one price source**
 - **Slide 2:** same
 - **Question (in Cursor):** "What does Script 1 change, and how do I know it worked?"
 - **Real answer from:** Script 1; Class price list; Site brief v2 rule
@@ -226,7 +226,7 @@
 
 ### 21. Switching frameworks mid-sprint
 - **Hook:** "Two hours into planning, the chat is debating a framework rewrite."
-- **Slide 1:** → **Sprint — pre-launch fixes (master)** *(NEW)*
+- **Slide 1:** → **Sprint — pre-launch fixes (master)**
 - **Slide 2:** a long chat comparing frameworks
 - **Question:** "Is a framework change part of this sprint?"
 - **Real answer from:** sprint master (out of scope); Decision — rebuild on the existing site
@@ -275,7 +275,7 @@
 
 ### 27. Perfect performance scores
 - **Hook:** "Chasing a perfect score instead of the launch list."
-- **Slide 1:** → roadmap *(NEW)*
+- **Slide 1:** → roadmap
 - **Slide 2:** a chat about performance tuning
 - **Question:** "What's next on the roadmap?"
 - **Real answer from:** roadmap
@@ -315,7 +315,7 @@
 - **Hook:** "One owner decision rewrites a script and the roadmap."
 - **Slide 1:** "Maya: split the pieces; 12 stay on Etsy, 12 on the site."
 - **Question:** "If Maya splits the pieces, which records and scripts change?"
-- **Real answer from:** Open — pieces on both Etsy and the new shop; Script 5 *(NEW)*; roadmap; Inventory spreadsheet
+- **Real answer from:** Open — pieces on both Etsy and the new shop; Script 5; roadmap; Inventory spreadsheet
 - **Slide 3:** the real review drafting the amended Script 5 and roadmap; stop at Confirm/Edit/Cancel
 - **Send to:** your developer
 - **Watch:** the hero ripple story.
@@ -324,7 +324,7 @@
 - **Hook:** "One new price. How many places does it live?"
 - **Slide 1:** "Wheel class goes to $80."
 - **Question:** "If the wheel price changes, where does it need to change?"
-- **Real answer from:** Class price list; Script 1 *(NEW)* (one source); copy and checkout checks
+- **Real answer from:** Class price list; Script 1 (one source); copy and checkout checks
 - **Send to:** your developer
 
 ### 33. Launch moves a week
@@ -345,7 +345,7 @@
 - **Hook:** "An answer arrives. One script unblocks."
 - **Slide 1:** "Accountant: pickup orders get the 8%."
 - **Question:** "If pickup orders are taxed, which records and scripts change?"
-- **Real answer from:** Theo question — tax on pickup; Grok tax check; Script 6 *(NEW)*; production settings
+- **Real answer from:** Theo question — tax on pickup; Grok tax check; Script 6; production settings
 - **Send to:** your developer
 
 ### 36. A session sells out
@@ -461,7 +461,7 @@
 - **Hook:** "The agent says done. Done against what?"
 - **Slide 2:** 📎 Cursor's report for Script 1
 - **Question:** "Check this build report against Script 1's acceptance checks."
-- **Real answer from:** Script 1 *(NEW)*; price list
+- **Real answer from:** Script 1; price list
 - **Send to:** your developer
 - **Watch:** strongest Check the work story.
 
@@ -536,7 +536,7 @@
 
 ---
 
-## Draft records (NEW): not saved until the founder confirms
+## Records added for these stories (saved December 3, 2026)
 
 **1. Sprint — pre-launch fixes (master)** (note, open, December 3, 2026)
 Final sprint plan, after about 25 rounds of planning with Claude. Goal: close every mismatch found by the November 30 sweep and the open launch issues, so the January 18 launch matches the records. Rules: prices come only from the class price list; no deploys December 5–14; every script reports gaps before coding; Cursor reports back in chat and Claude saves the results. In scope: Scripts 1–6. Out of scope: framework changes, the calendar library upgrade (stay on version 4), gift cards (March 2027), live chat, new features. Done when the whole-site check shows zero mismatches and every script's acceptance checks pass.

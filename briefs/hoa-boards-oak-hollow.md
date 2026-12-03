@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/oak-hollow
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. The December 2 version is in git history. All 83 records read December 3.
-- **New records needed:** one (marked **NEW**), drafted at the end.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The association** (made up)
 - 86 homes in Frederick, MD: clubhouse, pool, two ponds, 1.4 miles of private road. Five-member volunteer board; meets the second Tuesday at 7 p.m.
@@ -131,9 +131,9 @@
 - **Send to:** the incoming officers
 - **Watch:** strongest Map it out story.
 
-### 12. The paving project, start to finish **(NEW record)**
+### 12. The paving project, start to finish
 - **Hook:** "A $176,500 project has a dozen steps. Map them before the first truck."
-- **Slide 1:** chat: "Final plan from signers to final walk-through." → **Plan — paving project, start to finish** *(NEW)*
+- **Slide 1:** chat: "Final plan from signers to final walk-through." → **Plan — paving project, start to finish**
 - **Slide 2:** AI drafts the steps with dates. → same
 - **Question:** "What has to happen before and during the paving, and by when?"
 - **Real answer from:** the new plan; contract terms; project schedule; notify owners; bank signers
@@ -512,7 +512,7 @@
 
 ---
 
-## Draft record (NEW): not saved until the founder confirms
+## Records added for these stories (saved December 3, 2026)
 
 **Plan — paving project, start to finish** (note, open, December 3, 2026)
 Final plan for the Valley Paving road resurfacing, after several rounds at the board: January 2027, update bank signature cards so two current officers can sign the $158,850 completion payment; by early March, send owners the section map and dates (at least 30 days before work); April, work one of four sections at a time for about three weeks, with access kept for every home; on completion, a final walk-through with Valley Paving before the balance is paid from reserves; afterward, file the 5-year warranty on the surface and curbs in the shared drive.

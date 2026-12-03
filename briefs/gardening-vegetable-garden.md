@@ -5,7 +5,7 @@
 - **Landing:** prosimulo.ai/vegetable-garden
 - **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
 - **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. HOB-001 ("Which tomatoes did best last year?") is an older text draft; it's #1. The December 2 version is in git history. All 83 records read December 3.
-- **New records needed:** one (marked **NEW**), drafted at the end.
+- **Records added:** the plan records listed at the end were saved to the Item on December 3, 2026.
 
 **The garden** (made up)
 - Six 4 × 8 ft raised beds in West Chester, PA (zone 7a). Drip irrigation on a timer. Average last frost April 20.
@@ -121,9 +121,9 @@
 
 ## B. Map it out (11–20)
 
-### 11. The 2027 season, before ordering seed **(NEW record)**
+### 11. The 2027 season, before ordering seed
 - **Hook:** "Most gardens are planned in the seed catalog. That's backwards."
-- **Slide 1:** end of a chat: "Final plan for 2027, February through October." → **Plan — 2027 season roadmap** *(NEW)*
+- **Slide 1:** end of a chat: "Final plan for 2027, February through October." → **Plan — 2027 season roadmap**
 - **Slide 2:** AI drafts the roadmap with dates. → same
 - **Question:** "Walk me through the 2027 garden plan, month by month."
 - **Real answer from:** the new roadmap; 2027 seed-start date; Winter tasks
@@ -509,7 +509,7 @@
 
 ---
 
-## Draft record (NEW): not saved until the founder confirms
+## Records added for these stories (saved December 3, 2026)
 
 **Plan — 2027 season roadmap** (note, open, December 3, 2026)
 Final plan for 2027, after a few rounds of planning: by February 1, place the seed order (check leftover seed first; decide on Brandywine); about March 6, start tomatoes and peppers under lights on the heat mat; early April, cut the winter rye in beds 1–5; April 20–29, harden off; late April, transplant after the April 20 average last frost, tomatoes moved off beds 4–5 (bed map to be finalized in winter); at planting, row cover over the zucchini until flowering; early July, harvest garlic in bed 6 and sow a second zucchini round; October, plant garlic and sow the cover crop again.
