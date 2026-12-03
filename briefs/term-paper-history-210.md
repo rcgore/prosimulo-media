@@ -3,551 +3,517 @@
 - **Silo:** Students
 - **Item:** History 210 Research Paper (Showcase, `70785d17-4a1e-4918-9f1f-1b9151cd9163`)
 - **Landing:** prosimulo.ai/history-paper
-- **Rules:** follow `STORY_SPEC.md`.
-- **Status:** full briefs, December 2, 2026, for founder review. STU-001 (saving the extension reports as sources) is already parked; #1 below is that story. All 84 records read December 2.
+- **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
+- **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. STU-001 (saving the extension reports as sources) is already parked; it's #1. The December 2 version (84 records read) is in git history.
+- **New records needed:** one (marked **NEW**), drafted at the end.
 
 **The paper** (made up)
-- A History 210 research paper on the 1930s Dust Bowl at Lakeview Community College (fictional). Professor Alvarez (fictional). 8–10 pages, at least 6 sources, Chicago style. Final paper due December 12; peer review December 3.
-- Thesis: "Federal soil conservation programs changed farming practice faster than market forces did," scoped to fictional Lakeview County. Thesis grade 14/15; source list 9/10.
-- 11 sources (7 primary, 4 secondary), each saved with why it's in the paper. Three sources rejected, each with a reason. Reyes dropped for length.
-- Key evidence: adoption rose from 61 of 412 farms (14.8%) in 1936 to 287 of 398 (72.1%) in 1939, with a caveat (different counting and fewer farms surveyed). Demonstration townships about 40% vs. about 10% elsewhere by late 1937. Tenant farms lagged about two years.
-- Drafted: about 2,410 words (intro, sections 1–3). Still to draft: section 4 (target November 29) and the conclusion (target December 1); neither is on record as done. Planned 450 + 200 words would land about 60 over the 3,000-word guide.
-- Open: one more primary source (committee minutes lead); Ochoa page number; Hale quote check; photo credit; bibliography; AI-use note.
-- Time: about 26.5 hours so far.
+- A History 210 paper on the 1930s Dust Bowl at Lakeview Community College (fictional). Professor Alvarez. 8–10 pages, at least 6 sources, Chicago style. Peer review December 3; final paper due December 12.
+- Thesis: federal soil conservation programs changed farming practice faster than market forces did, in fictional Lakeview County. Thesis 14/15; source list 9/10.
+- 11 sources (7 primary, 4 secondary), each saved with why it's in the paper. Three rejected, each with a reason. Reyes dropped.
+- Evidence: adoption 61 of 412 farms (14.8%) in 1936 to 287 of 398 (72.1%) in 1939, with a caveat (different counting, fewer farms). Demonstration townships about 40% vs. about 10% by late 1937. Tenant farms about two years later.
+- Drafted about 2,410 words. Section 4 (target November 29) and the conclusion (December 1) not on record as done. Planned 450 + 200 words, about 60 over the 3,000-word guide.
+- Open: one more primary source (committee minutes lead), Ochoa page, Hale quote, photo credit, bibliography, AI-use note. About 26.5 hours so far.
 
 **Hard rules for this silo**
-- **Academic integrity first.** The course policy allows AI for brainstorming, organizing notes and finding sources, but not for writing submitted text. No story may show the AI writing paper text. The AI organizes, reminds, checks and lays out; the student writes.
-- Every story that touches drafting must make clear the words are the student's.
+- **Academic integrity first.** The course allows AI for brainstorming, organizing notes and finding sources, not for writing submitted text. No story shows the AI writing paper text. The student writes; the AI organizes, reminds, checks and lays out.
 - The student is never named or shown. College, county, authors, titles and archives are fictional.
 
-**How to use a brief**
-- **Slides 1–2 are staged.** They may show only what's in the named records.
-- **Slide 4 must be real.**
-- **Save types:** *Casual* means it comes up while studying. *Intentional* means a source, quote, rubric, feedback or grade is saved on purpose.
-- **Modes:** 💬 Chat it, 📸 Snap it (a page in the archive, a microfilm frame), 📎 Attach it (syllabus, rubric).
-- **Who:** "the student" unless noted.
+**Who forwards these:** a student to a classmate, a study group, a parent or a tutor.
+
+**Brief format** (STORY_SPEC 2a): Structure · Hook · Save · Slides · Question · Real answer from · Send to · Watch.
 
 ---
 
-## A. Sources
+## A. Remember it (1–10)
 
 ### 1. The extension reports *(already built: STU-001)*
+- **Hook:** "Two weeks before the deadline, you can't remember why you picked your sources."
 - **Save:** casual · 💬
-- **Slide 1:** "1936 extension report: 61 of 412 farms using contour plowing." → **Source 4 — Lakeview County Extension annual report, 1936**
-- **Slide 2:** "1939 report: 287 of 398. Same tables." → **Source 5 — Lakeview County Extension annual report, 1939**
-- **Gap:** drafting, weeks later
-- **Recall:** "Which primary sources am I using, and why?"
-- **Real answer from:** the 7 primary source records, each with why it's in the paper
-- **Watch:** already built; keep as the silo opener.
+- **Slide 1:** "1936 report: 61 of 412 farms using contour plowing." → **Source 4 — 1936 extension report**
+- **Slide 2:** "1939 report: 287 of 398. Same tables." → **Source 5 — 1939 extension report**
+- **Question:** "Which primary sources am I using, and why?"
+- **Real answer from:** the 7 primary source records
+- **Send to:** a classmate
 
-### 2. Why each source is in the paper
-- **Save:** intentional · 💬 (each source as it's found)
-- **Slide 1:** "Morrow, pages 44–51: county acreage before and after 1935." → **Source 1 — Morrow, Wind and Wheat (2009)**
-- **Slide 2:** "Main evidence for the thesis." → same
-- **Gap:** writing the bibliography
-- **Recall:** "Which sources am I using, and why did I choose them?"
-- **Real answer from:** 11 source records — a landing question
+### 2. The AI policy
+- **Hook:** "Your syllabus has an AI policy. Do you know what it says?"
+- **Save:** intentional · 📎 (syllabus)
+- **Slide 1:** "AI can help brainstorm, organize notes, find sources." → Course AI policy
+- **Slide 2:** "It can't write any text I submit." → same
+- **Question:** "What does the syllabus allow AI to do on this paper?"
+- **Real answer from:** AI policy
+- **Send to:** your study group
+- **Watch:** the most important story in the silo.
 
-### 3. The opposing view
-- **Save:** intentional · 💬
-- **Slide 1:** "Ochoa argues wheat prices, not programs, drove recovery." → **Source 9 — Ochoa, journal article (2018)**
-- **Slide 2:** "Strongest counterargument." → same
-- **Gap:** drafting section 4
-- **Recall:** "What's my reply to Ochoa's argument?"
-- **Real answer from:** Ochoa; Finding — wheat prices timeline (adoption jumped 1936–38; prices rose mainly after 1937)
-- **Watch:** the AI lays out the evidence; the student writes the reply.
+### 3. The key dates
+- **Hook:** "Four deadlines in one syllabus."
+- **Save:** intentional · 📎 (syllabus)
+- **Slide 1:** "Topic Oct 2, sources Oct 23, thesis Nov 20." → Key dates
+- **Slide 2:** "Peer review Dec 3; final Dec 12." → same
+- **Question:** "What are the remaining deadlines?"
+- **Real answer from:** key dates; writing center; peer review
+- **Send to:** a classmate
 
 ### 4. Sources I rejected
+- **Hook:** "Your professor asks why you didn't use a source."
 - **Save:** casual · 💬
-- **Slide 1:** "Skipping the history website: no author, wrong dates." → **Rejected source — popular history website**
-- **Slide 2:** "And the documentary covers the whole region." → **Rejected source — documentary film**
-- **Gap:** the instructor asks about sources
-- **Recall:** "Which sources did I reject, and why?"
+- **Slide 1:** "Skipping the history website: no author, wrong dates." → rejected website
+- **Slide 2:** "And the documentary covers the whole region." → rejected documentary
+- **Question:** "Which sources did I reject, and why?"
 - **Real answer from:** three rejected sources
-- **Watch:** strong research-skills story.
+- **Send to:** a classmate
 
-### 5. Dropping a source
-- **Save:** casual · 💬
-- **Slide 1:** "Reyes is interesting but doesn't support the thesis." → **Decision — drop Reyes source**
-- **Slide 2:** "And I'm near the page limit." → same
-- **Gap:** a week later
-- **Recall:** "Why isn't Reyes in my bibliography?"
-- **Real answer from:** decision record
-
-### 6. Primary vs. secondary count
-- **Save:** casual · 💬
-- **Slide 1:** "11 sources: 7 primary, 4 secondary." → **Sources by type**
-- **Slide 2:** "Meets the minimum and the two-primary rule." → same
-- **Gap:** before submitting
-- **Recall:** "Do my sources meet the assignment and rubric requirements?"
-- **Real answer from:** sources by type; Assignment requirements; Grading rubric
-
-### 7. The missing source
-- **Save:** casual · 💬
-- **Slide 1:** "Still need a primary source outside the demonstration townships." → **Open: one more primary source**
-- **Slide 2:** "Librarian says try the committee minutes, Box 5, folder 4." → **Lead for the missing primary source**
-- **Gap:** this week
-- **Recall:** "What source am I still missing, and where should I look?"
-- **Real answer from:** open item; lead; instructor's source-list comment
-
-### 8. The photo
-- **Save:** intentional · 📸 (the 1936 photograph)
-- **Slide 1:** photo of contour rows; "One 1936 photo as Figure 1." → **Decision — one figure**
-- **Slide 2:** "Figures don't count toward length." → same
-- **Gap:** before submitting
-- **Recall:** "What do I need for the photo before I submit?"
-- **Real answer from:** figure decision; Open: figure permission and credit
-
-## B. Quotes and evidence
-
-### 9. Checked quotes
-- **Save:** intentional · 📸 (the report page)
-- **Slide 1:** photo; "1936 report, page 14: 61 of 412 farms." → **Quote — Extension report 1936, p. 14**
-- **Slide 2:** "Checked against the original." → same
-- **Gap:** final checks
-- **Recall:** "Which quotes are checked, and which still need checking?"
-- **Real answer from:** quote records (Hale and Ochoa still to check)
-
-### 10. The Hale quote
-- **Save:** casual · 💬
-- **Slide 1:** "Hale page 112: 'Contour plowing spread by demonstration, not decree.'" → **Source 2 — Hale, The Conservation Years (2015)**
-- **Slide 2:** "Need to check it against the book." → same
-- **Gap:** final week
-- **Recall:** "Is the Hale quote verified?"
-- **Real answer from:** Hale source (to do: check)
-
-### 11. The adoption numbers
-- **Save:** casual · 💬
-- **Slide 1:** "14.8% in 1936 to 72.1% in 1939." → **Adoption rate calculation**
-- **Slide 2:** "Roughly fivefold." → same
-- **Gap:** writing the introduction
-- **Recall:** "What are the adoption numbers, and what's the catch?"
-- **Real answer from:** adoption rate; Note — caveat on 1936 vs 1939 data
-- **Watch:** strong honesty story: the caveat travels with the number.
-
-### 12. The demonstration effect
-- **Save:** casual · 💬
-- **Slide 1:** "Townships near the demo farm hit 40% by late 1937." → **Finding — demonstration townships adopted first**
-- **Slide 2:** "Others near 10%." → same
-- **Gap:** drafting section 1
-- **Recall:** "What's my strongest evidence for the demonstration effect?"
-- **Real answer from:** finding; Interview 14
-
-### 13. Tenant farms
-- **Save:** casual · 💬
-- **Slide 1:** "Tenants adopted about two years later." → **Finding — tenant farms adopted later**
-- **Slide 2:** "Landlords controlled planting." → **Quote — Interview 22, p. 7**
-- **Gap:** after the thesis feedback
-- **Recall:** "I got feedback that tenant farms need more weight. What did I decide, and what's left before I submit?"
-- **Real answer from:** the landing example (21 records)
-- **Watch:** the hero story.
-
-### 14. The vote
-- **Save:** intentional · 📸 (microfilm frame)
-- **Slide 1:** photo; "Gazette, March 18, 1937: 212 to 41 for the district." → **Quote — Gazette, March 1937**
-- **Slide 2:** "Checked on microfilm." → same
-- **Gap:** drafting section 3
-- **Recall:** "What changed between the 1936 editorial and the 1937 vote?"
-- **Real answer from:** both Gazette sources; outline section 3
-
-### 15. The timeline
-- **Save:** intentional · 💬
-- **Slide 1:** "1935 storms, 1936 demo farm, 1937 vote." → **Note — timeline of key events**
-- **Slide 2:** "1938 tenants adopt; 1939 report." → same
-- **Gap:** drafting
-- **Recall:** "Give me the timeline of key events in order."
-- **Real answer from:** timeline
-
-## C. The argument
-
-### 16. How the thesis changed
-- **Save:** casual · 💬 (each version)
-- **Slide 1:** "Version 1: 'Federal programs ended the Dust Bowl.' Too broad." → **Thesis — version 1**
-- **Slide 2:** "Version 2 doesn't say compared with what." → **Thesis — version 2**
-- **Gap:** after the thesis grade
-- **Recall:** "How did my thesis change, and why?"
-- **Real answer from:** thesis versions; Thesis submitted
-- **Watch:** strong learning story; all three versions are the student's.
-
-### 17. The research question
-- **Save:** casual · 💬
-- **Slide 1:** "Did programs or markets change farming faster?" → **Note — research question**
-- **Slide 2:** "Lakeview County, 1935–1940." → same
-- **Gap:** writing the conclusion
-- **Recall:** "What was my research question?"
-- **Real answer from:** research question
-
-### 18. Narrowing the topic
-- **Save:** casual · 💬
-- **Slide 1:** "Professor said narrow to one county." → **Topic approved**
-- **Slide 2:** "So the primary sources carry the argument." → same
-- **Gap:** the conclusion's limits paragraph
-- **Recall:** "Why did I focus on one county?"
-- **Real answer from:** topic approval; Topic brainstorm
-
-### 19. Instructor feedback
-- **Save:** intentional · 💬
-- **Slide 1:** "Thesis: strong and arguable. 14 of 15." → **Instructor feedback on thesis**
-- **Slide 2:** "Define 'faster' with numbers; give tenants more space." → same
-- **Gap:** revising
-- **Recall:** "What did the professor ask me to fix?"
-- **Real answer from:** feedback; decision to move tenant farms
-
-### 20. Terms to define
-- **Save:** casual · 💬
-- **Slide 1:** "Define contour plowing, strip cropping, terracing." → **Note — terms to define**
-- **Slide 2:** "Plus conservation district and demonstration farm." → same
-- **Gap:** revising
-- **Recall:** "Which terms do I need to define on first use?"
-- **Real answer from:** terms note
-
-## D. Outline and drafting
-
-### 21. The outline
-- **Save:** intentional · 💬 (each section)
-- **Slide 1:** "Section 1: seeing is believing." → **Outline — section 1: demonstration**
-- **Slide 2:** "Section 2: payments made the change pay." → **Outline — section 2: payments**
-- **Gap:** drafting
-- **Recall:** "What's in each section, and which sources go where?"
-- **Real answer from:** five outline records
-
-### 22. Word count
-- **Save:** casual · 💬 (after each session)
-- **Slide 1:** "Section 3 done, about 520 words." → **Draft progress — section 3**
-- **Slide 2:** "About 2,410 total." → same
-- **Gap:** drafting section 4
-- **Recall:** "How many words do I have left before the page limit?"
-- **Real answer from:** Length target; drafted sections; planned section 4 and conclusion (about 60 over)
-- **Watch:** check the arithmetic.
-
-### 23. When is section 4 due?
-- **Save:** casual · 💬
-- **Slide 1:** "Section 4 on markets and tenants, about 450 words." → **Open: draft section 4**
-- **Slide 2:** "Target November 29." → same
-- **Gap:** a week later
-- **Recall:** "It's November 24. When is section 4 due, and how long should it be?"
-- **Real answer from:** open item (November 29, about 450 words) — a landing question
-
-### 24. The conclusion
-- **Save:** casual · 💬
-- **Slide 1:** "Conclusion: programs that showed and paid moved faster." → **Outline — conclusion**
-- **Slide 2:** "Draft by December 1." → **Open: draft conclusion**
-- **Gap:** late November
-- **Recall:** "What's my conclusion supposed to cover?"
-- **Real answer from:** conclusion outline; open item
-- **Watch:** the student writes it; the AI only lays out the plan.
-
-### 25. A classmate's note
-- **Save:** casual · 💬
-- **Slide 1:** "Classmate says add when the interview was recorded." → **Feedback — classmate on introduction**
-- **Slide 2:** "Fixed: 1978." → **Fix — added interview date**
-- **Gap:** peer review
-- **Recall:** "What feedback did I already act on?"
-- **Real answer from:** classmate feedback; fix
-
-### 26. Footnotes so far
-- **Save:** casual · 💬
-- **Slide 1:** "23 footnotes so far." → **Footnote count**
-- **Slide 2:** "By section." → same
-- **Gap:** final checks
-- **Recall:** "How many footnotes do I have, and what's the Chicago rule for repeats?"
-- **Real answer from:** footnote count; Chicago style notes
-
-## E. Deadlines and checks
-
-### 27. What's left before I submit?
-- **Save:** casual · 💬
-- **Slide 1:** "Final checklist before December 12." → **Reminder — final checks before submitting**
-- **Slide 2:** "Quotes, footnotes, length, AI note, credit, bibliography, filename." → same
-- **Gap:** December 10
-- **Recall:** "What's left before I submit?"
-- **Real answer from:** final checklist; open items — a landing question
-
-### 28. Peer review prep
-- **Save:** casual · 💬
-- **Slide 1:** "Peer review December 3. Bring two printed copies." → **Peer review plan**
-- **Slide 2:** "Print by December 2." → **Reminder — print copies for peer review**
-- **Gap:** a week later
-- **Recall:** "Peer review is December 3. What do I need to bring?"
-- **Real answer from:** peer review plan; print reminder
-
-### 29. The key dates
-- **Save:** intentional · 📎 (syllabus)
-- **Slide 1:** PDF chip "History210-Syllabus.pdf"; "Topic Oct 2, sources Oct 23, thesis Nov 20." → **Key dates**
-- **Slide 2:** "Peer review Dec 3; final Dec 12." → same
-- **Gap:** November
-- **Recall:** "What are the remaining deadlines?"
-- **Real answer from:** key dates; writing center; peer review
-
-### 30. The writing center
-- **Save:** casual · 💬
-- **Slide 1:** "Writing center December 5 at 11." → **Writing center appointment**
-- **Slide 2:** "Section 4 and the conclusion." → same
-- **Gap:** December 4
-- **Recall:** "When is my writing center appointment, and what should I bring?"
-- **Real answer from:** appointment
-
-### 31. The Ochoa page number
-- **Save:** casual · 💬
-- **Slide 1:** "Paraphrasing Ochoa, page 161." → **Quote — Ochoa, p. 161**
-- **Slide 2:** "Need to confirm the page." → **Open: confirm Ochoa page number**
-- **Gap:** final checks
-- **Recall:** "Which citations still need a page check?"
-- **Real answer from:** Ochoa; Hale
-
-### 32. The bibliography
-- **Save:** casual · 💬
-- **Slide 1:** "Need the Chicago bibliography, 11 entries." → **Open: bibliography**
-- **Slide 2:** "Alphabetical by author." → **Chicago style notes**
-- **Gap:** final week
-- **Recall:** "Which entries go in the bibliography, and how do I format a newspaper?"
-- **Real answer from:** bibliography item; Chicago notes
-- **Watch:** the AI lists entries and rules; the student formats.
-
-## F. Course rules
-
-### 33. The AI policy
-- **Save:** intentional · 📎 (syllabus)
-- **Slide 1:** "AI can help brainstorm, organize notes, find sources." → **Course AI policy**
-- **Slide 2:** "It can't write any text I submit." → same
-- **Gap:** before submitting
-- **Recall:** "What does the syllabus allow AI to do on this paper?"
-- **Real answer from:** AI policy
-- **Watch:** the most important story in the silo; shows ProSimulo used the right way.
-
-### 34. The AI-use note
-- **Save:** casual · 💬
-- **Slide 1:** "Need the AI disclosure note at the end." → **Open: AI use note**
-- **Slide 2:** "Draft: organized notes, kept a source log, suggested where to look." → same
-- **Gap:** final week
-- **Recall:** "What did I say I used AI for, and is that accurate?"
-- **Real answer from:** AI-use note draft; AI policy
-- **Watch:** the note's draft wording is the student's, saved in their words.
-
-### 35. The rubric
+### 5. The rubric
+- **Hook:** "Where are the points? Know before you write."
 - **Save:** intentional · 📎 (rubric)
-- **Slide 1:** "Evidence 30%, analysis 25%, thesis 15%." → **Grading rubric**
+- **Slide 1:** "Evidence 30%, analysis 25%, thesis 15%." → Grading rubric
 - **Slide 2:** "Two primary sources for full evidence credit." → same
-- **Gap:** before submitting
-- **Recall:** "Where are most of the points on the rubric?"
+- **Question:** "Where are most of the points on the rubric?"
 - **Real answer from:** rubric
+- **Send to:** your study group
 
-### 36. Grades so far
-- **Save:** intentional · 💬
-- **Slide 1:** "Source list 9/10; thesis 14/15." → **Grades so far**
-- **Slide 2:** "Final paper is 30% of the course." → same
-- **Gap:** end of term
-- **Recall:** "How am I doing on this assignment so far?"
-- **Real answer from:** grades
-
-### 37. Office hours
+### 6. Office hours
+- **Hook:** "You have a question. When can you ask it?"
 - **Save:** casual · 💬
-- **Slide 1:** "Office hours Tuesdays 2 to 3:30, Humanities 214." → **Instructor office hours**
+- **Slide 1:** "Tuesdays 2 to 3:30, Humanities 214." → office hours
 - **Slide 2:** "Or by appointment." → same
-- **Gap:** a question about figures
-- **Recall:** "When are office hours?"
+- **Question:** "When are office hours?"
 - **Real answer from:** office hours
+- **Send to:** a classmate
 
-## G. Time and research
-
-### 38. How many hours so far?
-- **Save:** casual · 💬 (after each session)
-- **Slide 1:** "Three hours in Special Collections today." → **Study session — Special Collections**
-- **Slide 2:** "Add it to my total." → **Time spent total**
-- **Gap:** end of the semester
-- **Recall:** "How many hours have I spent so far?"
-- **Real answer from:** time total (about 26.5 hours) — a landing question
-
-### 39. The library appointment
+### 7. The writing center
+- **Hook:** "You booked the writing center. What are you bringing?"
 - **Save:** casual · 💬
-- **Slide 1:** "Extension reports are in Special Collections, Boxes 3 to 5." → **Library research appointment**
-- **Slide 2:** "Oral histories are online." → same
-- **Gap:** going back to the archive
-- **Recall:** "Where are the extension reports, and where are the interviews?"
-- **Real answer from:** library appointment; source records (box numbers)
+- **Slide 1:** "December 5 at 11." → writing center appointment
+- **Slide 2:** "Section 4 and the conclusion." → same
+- **Question:** "When is my writing center appointment, and what should I bring?"
+- **Real answer from:** appointment
+- **Send to:** a classmate
 
-### 40. Where's that table?
-- **Save:** intentional · 📸 (a table page)
-- **Slide 1:** photo; "1939 report, Box 4, pages 9 to 15." → **Source 5 — Lakeview County Extension annual report, 1939**
+### 8. Peer review prep
+- **Hook:** "Peer review tomorrow. Two printed copies?"
+- **Save:** casual · 💬
+- **Slide 1:** "Peer review December 3. Bring two copies." → peer review plan
+- **Slide 2:** "Ask if the timing argument beats Ochoa." → same
+- **Question:** "Peer review is December 3. What do I need to bring, and what do I want feedback on?"
+- **Real answer from:** peer review plan; print reminder
+- **Send to:** your peer review partner
+
+### 9. Where's that table?
+- **Hook:** "Back at the archive, which box was it?"
+- **Save:** intentional · 📸 (table page)
+- **Slide 1:** "1939 report, Box 4, pages 9 to 15." → Source 5
 - **Slide 2:** "Same tables as 1936." → same
-- **Gap:** re-checking a number
-- **Recall:** "Which box and pages is the 1939 table on?"
-- **Real answer from:** source 5
+- **Question:** "Which box and pages is the 1939 table on?"
+- **Real answer from:** Source 5; library appointment
+- **Send to:** a classmate
 
-### 41. Topic choices
-- **Save:** casual · 💬
-- **Slide 1:** "Three ideas: Dust Bowl, WPA murals, the 1937 flood." → **Topic brainstorm**
-- **Slide 2:** "Dust Bowl, because the library has the archive." → same
-- **Gap:** the next paper
-- **Recall:** "Why did I pick the Dust Bowl?"
-- **Real answer from:** brainstorm
-
-## H. Interviews
-
-### 42. The opening scene
-- **Save:** casual · 💬
-- **Slide 1:** "Interview 14: 'Dad said he'd believe it when he saw it.'" → **Quote — Interview 14, p. 5**
-- **Slide 2:** "Checked." → same
-- **Gap:** revising the introduction
-- **Recall:** "What's my opening quote, and when was it recorded?"
-- **Real answer from:** quote; Source 6 (recorded 1978); classmate fix
-
-### 43. The counter-evidence interview
-- **Save:** casual · 💬
-- **Slide 1:** "Interview 22: waited until 1938 because of cost and the landlord." → **Source 7 — Plains Voices oral history, interview 22**
-- **Slide 2:** "Keeps the argument honest." → same
-- **Gap:** drafting section 4
-- **Recall:** "What evidence works against my thesis?"
-- **Real answer from:** Interview 22; Ochoa; Gazette 1936 editorial
-
-## I. More than one AI and people
-
-### 44. Saved in one AI, checked in another
-- **Save:** casual · 💬 in ChatGPT (a quote)
-- **Slide 1:** "Brandt page 97 on payments." → **Quote — Brandt, p. 97**
-- **Slide 2:** "Checked against the library copy." → same
-- **Gap:** final checks
-- **Recall (in Claude):** "Which quotes have I checked against the original?"
-- **Real answer from:** quote records
-
-### 45. The peer reviewer's question
-- **Save:** casual · 💬
-- **Slide 1:** "Ask my partner if the timing argument beats Ochoa." → **Peer review plan**
-- **Slide 2:** "Print two copies." → same
-- **Gap:** December 3
-- **Recall:** "What did I want my peer reviewer to look at?"
-- **Real answer from:** peer review plan
-
-### 46. A study group asks
-- **Save:** all of the above
-- **Who:** the student, with a classmate
-- **Slide 1:** "Chicago: full note first, short note after." → **Chicago style notes**
-- **Slide 2:** "Bibliography alphabetical." → same
-- **Gap:** study group
-- **Recall:** "How do short notes work in Chicago style?"
-- **Real answer from:** Chicago notes
-- **Watch:** shows the saved rule, not a lesson from memory.
-
-### 47. When the chat gets summarized
-- **Save:** intentional · 💬 (sources saved as records, not just chat)
-- **Slide 1:** "Saving each source with why it's in the paper." → source records
-- **Slide 2:** "Not just in this chat." → same
-- **Gap:** a long chat gets summarized
-- **Recall (in a fresh chat):** "What's the caveat on my 1936 vs. 1939 numbers?"
-- **Real answer from:** caveat note
-- **Watch:** ties to the AIP silo theme; details survive because they're records.
-
-## J. Small and specific
-
-### 48. Which counts as primary?
-- **Save:** casual · 💬
-- **Slide 1:** "Photo file counts as primary." → **Source 11 — demonstration farm photographs**
-- **Slide 2:** "Box 5, folder 2." → same
-- **Gap:** checking the count
-- **Recall:** "Which of my sources are primary?"
-- **Real answer from:** sources by type
-
-### 49. The page-length math
-- **Save:** casual · 💬
-- **Slide 1:** "8 to 10 pages is about 2,400 to 3,000 words." → **Length target**
-- **Slide 2:** "About 600 words left." → same
-- **Gap:** drafting
-- **Recall:** "Will section 4 and the conclusion fit?"
-- **Real answer from:** length target; planned word counts
-
-### 50. The 1936 editorial
-- **Save:** casual · 📸 (microfilm)
-- **Slide 1:** photo; "Gazette editorial, April 1936, against federal programs." → **Source 3 — Lakeview Gazette editorial, April 1936**
-- **Slide 2:** "Used as the counterargument." → same
-- **Gap:** drafting section 3
-- **Recall:** "What did the 1936 editorial argue?"
-- **Real answer from:** source 3
-
-### 51. Brandt's mechanism
-- **Save:** casual · 💬
-- **Slide 1:** "Brandt explains payments tied to conservation after 1936." → **Source 8 — Brandt, Dust and Policy (2011)**
-- **Slide 2:** "Chapter 4." → same
-- **Gap:** drafting section 2
-- **Recall:** "Which source explains why adoption was fast?"
-- **Real answer from:** Brandt; outline section 2
-
-### 52. Drafting hours
-- **Save:** casual · 💬
-- **Slide 1:** "Five evenings drafting, about 9 hours." → **Study session — drafting**
-- **Slide 2:** "November 12 to 22." → same
-- **Gap:** planning the last week
-- **Recall:** "How long did drafting take, so I can plan the rest?"
-- **Real answer from:** drafting sessions; word counts
-
-### 53. The deadline I beat
-- **Save:** casual · 💬
-- **Slide 1:** "Submitted the thesis a day early." → **Thesis submitted**
-- **Slide 2:** "With three supporting points." → same
-- **Gap:** grade day
-- **Recall:** "What were my three supporting points?"
-- **Real answer from:** thesis submitted (demonstration, payments, local buy-in)
-
-### 54. Source list feedback
+### 10. Grades so far
+- **Hook:** "Halfway through, how are you doing?"
 - **Save:** intentional · 💬
-- **Slide 1:** "Source list in: 10 sources, 4 primary." → **Annotated source list submitted**
-- **Slide 2:** "Professor wants one more primary source." → same
-- **Gap:** a month later
-- **Recall:** "What did the professor say about my source list?"
-- **Real answer from:** source list feedback
+- **Slide 1:** "Source list 9/10; thesis 14/15." → Grades so far
+- **Slide 2:** "Final paper is 30% of the course." → same
+- **Question:** "How am I doing on this assignment so far?"
+- **Real answer from:** grades
+- **Send to:** a parent
 
-## K. Wrapping up
+---
 
-### 55. Is the photo credit done?
-- **Save:** casual · 💬
-- **Slide 1:** "Ask Special Collections for the credit line." → **Open: figure permission and credit**
-- **Slide 2:** "Before December 12." → same
-- **Gap:** final week
-- **Recall:** "Did I get the photo credit line?"
-- **Real answer from:** open item (not on record as done)
+## B. Map it out (11–20)
 
-### 56. Final file name
-- **Save:** casual · 💬
-- **Slide 1:** "File named per the syllabus." → **Reminder — final checks before submitting**
-- **Slide 2:** "Last item on the list." → same
-- **Gap:** submission day
-- **Recall:** "What's on the final checklist I haven't done?"
-- **Real answer from:** final checklist; open items
+### 11. The paper, mapped before drafting
+- **Hook:** "Most papers are written in order. Good ones are outlined first."
+- **Slide 1:** end of a long chat (the student's own outline, worked out over many rounds): "Five sections, sources assigned." → outline records
+- **Slide 2:** AI saves the outline as one record per section. → five outline records
+- **Question (new chat):** "What's in each section, and which sources go where?"
+- **Real answer from:** five outline records
+- **Send to:** your study group
+- **Watch:** strongest Map it out story; the outline is the student's.
 
-### 57. What I'd do differently
-- **Save:** casual · 💬 (end of semester)
-- **Recall:** "Looking back, what slowed me down on this paper?"
-- **Slide 1:** "Thesis took three tries." → **Thesis — version 2**
-- **Slide 2:** "Missing source still open." → **Open: one more primary source**
-- **Gap:** next semester
-- **Real answer from:** thesis versions; open items; time spent
+### 12. The last ten days **(NEW record)**
+- **Hook:** "Ten days, six open items, one deadline."
+- **Slide 1:** chat: "Final plan for December 3–12." → **Plan — last ten days before submission** *(NEW)*
+- **Slide 2:** AI saves the plan. → same
+- **Question:** "It's December 4. What's on today's plan, and what's left after it?"
+- **Real answer from:** the new plan; open items; key dates
+- **Send to:** a classmate
 
-### 58. Next semester's paper
-- **Save:** all of the above
-- **Slide 1:** "Narrow scope, primary sources, save why each source matters." → topic approval; source records
-- **Slide 2:** "Log hours." → time records
-- **Gap:** next semester
-- **Recall:** "What worked on my History 210 paper that I should repeat?"
+### 13. The research question to the thesis
+- **Hook:** "A thesis is a research question that found its answer."
+- **Slide 1:** chat: "Question, then three thesis versions." → research question
+- **Slide 2:** AI maps the path. → thesis versions; thesis submitted
+- **Question:** "How did I get from my research question to my thesis?"
+- **Real answer from:** research question; thesis versions; submitted thesis
+- **Send to:** your study group
+
+### 14. The source plan
+- **Hook:** "Eleven sources, each with a job."
+- **Slide 1:** chat: "Why each source is in the paper." → source records
+- **Slide 2:** AI lists them by type. → sources by type
+- **Question:** "Which sources am I using, and why did I choose them?"
+- **Real answer from:** 11 source records — a landing question
+- **Send to:** a classmate
+
+### 15. The final checklist
+- **Hook:** "Submission day is a checklist, not a prayer."
+- **Slide 1:** chat: "Quotes, footnotes, length, AI note, credit, bibliography, filename." → final checklist
+- **Slide 2:** AI maps it. → open items
+- **Question:** "What's left before I submit?"
+- **Real answer from:** final checklist; open items — a landing question
+- **Send to:** a classmate
+
+### 16. The timeline of events
+- **Hook:** "1935 to 1939 in one place."
+- **Slide 1:** chat: "Key events in order." → timeline note
+- **Slide 2:** AI lays it out. → same
+- **Question:** "Give me the timeline of key events in order."
+- **Real answer from:** timeline
+- **Send to:** your study group
+
+### 17. Chicago style, once
+- **Hook:** "Footnotes have rules. Save them once."
+- **Slide 1:** chat: "Full note first, short note after." → Chicago style notes
+- **Slide 2:** AI maps the rules. → footnote count
+- **Question:** "How do short notes work in Chicago style?"
+- **Real answer from:** Chicago notes
+- **Send to:** your study group
+
+### 18. Terms to define
+- **Hook:** "Define it once, on first use."
+- **Slide 1:** chat: "Terms list." → terms note
+- **Slide 2:** same
+- **Question:** "Which terms do I need to define on first use?"
+- **Real answer from:** terms note
+- **Send to:** a classmate
+
+### 19. The missing source plan
+- **Hook:** "You need one more primary source. Where do you look?"
+- **Slide 1:** chat: "Committee minutes, Box 5, folder 4." → lead
+- **Slide 2:** AI maps it. → open item; source list feedback
+- **Question:** "What source am I still missing, and where should I look?"
+- **Real answer from:** open item; lead; instructor's comment
+- **Send to:** a classmate
+
+### 20. Next semester's paper
+- **Hook:** "What worked this time? Do it again."
+- **Slide 1:** chat: "Narrow scope, primary sources, save why each matters." → decisions
+- **Slide 2:** AI maps what worked. → feedback; grades
+- **Question:** "What worked on this paper that I should repeat?"
 - **Real answer from:** decisions; feedback; grades
+- **Send to:** your study group
 
-### 59. Two weeks out
-- **Save:** casual · 💬
-- **Slide 1:** "Section 4 and conclusion still open." → **Open: draft section 4**; **Open: draft conclusion**
-- **Slide 2:** "Peer review Wednesday." → **Peer review plan**
-- **Gap:** late November
-- **Recall:** "It's November 28. What's left before the December 12 deadline, and when is each piece due?"
+---
+
+## C. Stay on course (21–30)
+
+### 21. A new topic, three weeks out
+- **Hook:** "Suddenly the WPA murals look more interesting."
+- **Slide 1:** → topic approval
+- **Slide 2:** a chat about switching topics
+- **Question:** "Why did I pick the Dust Bowl?"
+- **Real answer from:** topic brainstorm; topic approval
+- **Send to:** a classmate
+
+### 22. Reading one more book
+- **Hook:** "One more source would make it perfect."
+- **Slide 1:** → sources by type
+- **Slide 2:** a chat about another book
+- **Question:** "Do my sources already meet the requirements?"
+- **Real answer from:** sources by type; assignment requirements; rubric
+- **Send to:** a classmate
+
+### 23. Formatting the title page
+- **Hook:** "An hour on the title page font."
+- **Slide 1:** → final checklist
+- **Slide 2:** a chat about fonts
+- **Question:** "What actually needs doing before submission?"
+- **Real answer from:** final checklist; open items
+- **Send to:** a classmate
+
+### 24. Rewriting the thesis again
+- **Hook:** "The thesis was graded 14/15. You're rewriting it."
+- **Slide 1:** → thesis submitted
+- **Slide 2:** a chat reworking the thesis
+- **Question:** "What did the professor say to fix in the thesis?"
+- **Real answer from:** instructor feedback (define 'faster'; tenants)
+- **Send to:** a classmate
+
+### 25. Down a research rabbit hole
+- **Hook:** "Three hours on wheat futures in 1937."
+- **Slide 1:** → outline section 4
+- **Slide 2:** a chat deep in price data
+- **Question:** "What does section 4 need, and what do I already have for it?"
+- **Real answer from:** outline section 4; wheat price timeline finding
+- **Send to:** a classmate
+
+### 26. Making a chart
+- **Hook:** "Designing a chart the paper doesn't need."
+- **Slide 1:** → decision — one figure
+- **Slide 2:** a chat about charts
+- **Question:** "How many figures did I decide on?"
+- **Real answer from:** Decision — one figure
+- **Send to:** a classmate
+
+### 27. Reading about the 1937 flood
+- **Hook:** "The other topic is still calling."
+- **Slide 1:** → research question
+- **Slide 2:** a chat about the flood
+- **Question:** "What's my research question?"
+- **Real answer from:** research question
+- **Send to:** a classmate
+
+### 28. Polishing the introduction
+- **Hook:** "The intro's been rewritten four times. Section 4 isn't written."
+- **Slide 1:** → draft progress
+- **Slide 2:** a chat about the opening line
+- **Question:** "Which sections are drafted, and which aren't?"
+- **Real answer from:** draft progress; open items
+- **Send to:** a classmate
+
+### 29. Citation manager shopping
+- **Hook:** "Comparing citation apps with 11 sources."
+- **Slide 1:** → bibliography open item
+- **Slide 2:** a chat about citation apps
+- **Question:** "Which entries go in the bibliography?"
+- **Real answer from:** bibliography item; Chicago notes
+- **Send to:** a classmate
+
+### 30. Two weeks out: on track?
+- **Hook:** "Two weeks left. Honest check."
+- **Slide 1:** → key dates
+- **Slide 2:** a sprawling chat
+- **Question:** "It's November 28. What's left before the December 12 deadline, and when is each piece due?"
 - **Real answer from:** open items; key dates
+- **Send to:** a parent
 
-### 60. One question, the whole paper
-- **Save:** all of the above
-- **Slide 1:** "Thesis submitted." → **Thesis submitted**
-- **Slide 2:** "2,410 words drafted." → **Draft progress — section 3**
-- **Gap:** December 10
-- **Recall:** "Give me the whole paper in one answer: thesis, sources, drafting, feedback and what's left."
+---
+
+## D. Change it once (31–40)
+
+### 31. Moving tenants into section 4
+- **Hook:** "One feedback note moves a whole section."
+- **Slide 1:** "Professor wants tenants to get more weight."
+- **Question:** "I got feedback that tenant farms need more weight. What did I decide, and what's left before I submit?"
+- **Real answer from:** the landing example (21 records)
+- **Send to:** a classmate
+- **Watch:** the hero story for this silo.
+
+### 32. Finding the committee minutes
+- **Hook:** "A new source changes the count and the argument."
+- **Slide 1:** "Found the committee minutes."
+- **Question:** "If I add the committee minutes, what changes?"
+- **Real answer from:** missing source open item; sources by type; rubric
+- **Send to:** a classmate
+
+### 33. The deadline moves up
+- **Hook:** "Final due December 10 instead."
+- **Slide 1:** "Professor moved the deadline to December 10."
+- **Question:** "What has to happen by December 10?"
+- **Real answer from:** open items; writing center; peer review
+- **Send to:** a classmate
+
+### 34. Dropping a section
+- **Hook:** "Over the page limit. Something has to go."
+- **Slide 1:** "Thinking of cutting section 3."
+- **Question:** "What's in section 3, and which sources would lose their place?"
+- **Real answer from:** outline section 3; source records
+- **Send to:** a classmate
+
+### 35. Ochoa's page is wrong
+- **Hook:** "One page number, three footnotes."
+- **Slide 1:** "Ochoa's quote is on 163, not 161."
+- **Question:** "Where do I cite Ochoa?"
+- **Real answer from:** Ochoa records; footnote count
+- **Send to:** a classmate
+
+### 36. No figure after all
+- **Hook:** "No permission, no photo."
+- **Slide 1:** "Couldn't get the photo credit."
+- **Question:** "What depends on the figure?"
+- **Real answer from:** figure decision; open credit item
+- **Send to:** a classmate
+
+### 37. The thesis needs 'faster' defined
+- **Hook:** "One word, defined with numbers."
+- **Slide 1:** "Define 'faster' with the adoption numbers."
+- **Question:** "Which numbers define 'faster,' and what's their caveat?"
+- **Real answer from:** adoption rate; caveat note
+- **Send to:** a classmate
+
+### 38. A second peer reviewer
+- **Hook:** "Two reviewers, two sets of notes."
+- **Slide 1:** "Added a second reader."
+- **Question:** "What feedback have I already acted on?"
+- **Real answer from:** classmate feedback; fix
+- **Send to:** your peer review partner
+
+### 39. Reyes back in
+- **Hook:** "You dropped Reyes. Do you need it now?"
+- **Slide 1:** "Maybe Reyes helps section 4."
+- **Question:** "Why did I drop Reyes?"
+- **Real answer from:** decision — drop Reyes
+- **Send to:** a classmate
+
+### 40. AI note rewritten
+- **Hook:** "Your AI-use note has to match what you actually did."
+- **Slide 1:** "Updating my AI note."
+- **Question:** "What did I say I used AI for, and is that accurate?"
+- **Real answer from:** AI-use note draft; AI policy
+- **Send to:** your study group
+- **Watch:** the note's wording is the student's.
+
+---
+
+## E. Connect the dots (41–50)
+
+### 41. The number and its catch
+- **Hook:** "A great statistic with a footnote you'd rather ignore."
+- **Question:** "What are the adoption numbers, and what's the catch?"
+- **Real answer from:** adoption rate; caveat note
+- **Send to:** a classmate
+- **Watch:** strongest Connect the dots story.
+
+### 42. The word count math
+- **Hook:** "You think you have room. Do the math."
+- **Question:** "Will section 4 and the conclusion fit?"
+- **Real answer from:** length target; drafted words; planned sections (about 60 over)
+- **Send to:** a classmate
+
+### 43. The counterargument chain
+- **Hook:** "Your strongest opponent and your answer."
+- **Question:** "What evidence works against my thesis, and what's my reply?"
+- **Real answer from:** Ochoa; Interview 22; 1936 editorial; wheat price timeline
+- **Send to:** a classmate
+- **Watch:** the AI lays out evidence; the student writes the reply.
+
+### 44. How the thesis changed
+- **Hook:** "Three versions, each better."
+- **Question:** "How did my thesis change, and why?"
+- **Real answer from:** thesis versions; submitted thesis
+- **Send to:** your study group
+
+### 45. What's unchecked
+- **Hook:** "Two quotes you meant to check."
+- **Question:** "Which quotes and citations still need checking?"
+- **Real answer from:** quote records (Hale and Ochoa)
+- **Send to:** a classmate
+
+### 46. Time spent vs. left
+- **Hook:** "26.5 hours in. How many left?"
+- **Question:** "How long did drafting take, so I can plan the rest?"
+- **Real answer from:** time total; drafting sessions; word counts
+- **Send to:** a parent
+
+### 47. Demonstration vs. tenants
+- **Hook:** "Two findings that tell one story."
+- **Question:** "What do the demonstration and tenant findings show together?"
+- **Real answer from:** demonstration finding; tenant finding; Interview 22
+- **Send to:** a classmate
+
+### 48. Feedback, all of it
+- **Hook:** "Professor, classmate, writing center."
+- **Question:** "What feedback have I gotten, and what's done?"
+- **Real answer from:** instructor feedback; classmate feedback; fix
+- **Send to:** a classmate
+
+### 49. What slowed me down
+- **Hook:** "Looking back, where did the time go?"
+- **Question:** "What slowed me down on this paper?"
+- **Real answer from:** thesis versions; open items; time spent
+- **Send to:** your study group
+
+### 50. The whole paper
+- **Hook:** "One question, the whole paper."
+- **Question:** "Give me the whole paper in one answer: thesis, sources, drafting, feedback and what's left."
 - **Real answer from:** everything
+- **Send to:** a parent
+
+---
+
+## F. Check the work (51–60)
+
+### 51. My draft paragraph against the sources
+- **Hook:** "You wrote it. Now check the facts in it."
+- **Slide 2:** 📎 the student's paragraph: "Adoption rose from 15% to 75%."
+- **Question:** "Check the numbers in my paragraph against my sources."
+- **Real answer from:** adoption rate (14.8% to 72.1%); caveat
+- **Send to:** a classmate
+- **Watch:** strongest Check the work story; the paragraph is the student's own.
+
+### 52. The bibliography draft
+- **Hook:** "Eleven entries. Did you list twelve?"
+- **Slide 2:** 📎 bibliography draft
+- **Question:** "Does my bibliography match my source list?"
+- **Real answer from:** source records; Reyes dropped
+- **Send to:** a classmate
+
+### 53. A quote check
+- **Hook:** "The quote in your draft vs. the book."
+- **Slide 2:** 📸 the draft quote
+- **Question:** "Does this Hale quote match what I saved?"
+- **Real answer from:** Hale source (still to check against the book)
+- **Send to:** a classmate
+
+### 54. The AI-use note
+- **Hook:** "Does your note match the policy?"
+- **Slide 2:** 📎 the student's note
+- **Question:** "Check my AI note against the course policy."
+- **Real answer from:** AI policy; AI-use note draft
+- **Send to:** your study group
+
+### 55. The footnotes
+- **Hook:** "Twenty-three footnotes, one style."
+- **Slide 2:** 📎 footnote list
+- **Question:** "Do my repeat citations follow the Chicago rule?"
+- **Real answer from:** Chicago notes
+- **Send to:** a classmate
+
+### 56. The peer reviewer's comments
+- **Hook:** "Your partner's notes vs. what you already fixed."
+- **Slide 2:** 📎 reviewer comments: "Add when the interview happened."
+- **Question:** "Which of these comments have I already handled?"
+- **Real answer from:** classmate feedback; fix (1978)
+- **Send to:** your peer review partner
+
+### 57. The page count
+- **Hook:** "Is it 8 pages or 11?"
+- **Slide 2:** 📎 word count screenshot
+- **Question:** "What's the length target?"
+- **Real answer from:** length target
+- **Send to:** a classmate
+
+### 58. The filename
+- **Hook:** "Wrong filename, lost points."
+- **Slide 2:** 📸 the file
+- **Question:** "What's on the final checklist I haven't done?"
+- **Real answer from:** final checklist; open items
+- **Send to:** a classmate
+
+### 59. The photo credit
+- **Hook:** "The figure caption needs a credit line."
+- **Slide 2:** 📎 caption draft
+- **Question:** "Did I get the photo credit line?"
+- **Real answer from:** open credit item (not on record as done)
+- **Send to:** a classmate
+
+### 60. The paper, checked
+- **Hook:** "Before you submit, one last check."
+- **Slide 2:** the final checklist
+- **Question:** "It's December 11. What's done and what isn't?"
+- **Real answer from:** final checklist; open items
+- **Send to:** a parent
 - **Watch:** series closer.
 
 ---
 
-**Overlaps to mark:** 1/2, 7/54, 9/10/31, 22/49, 23/24/59, 27/56, 33/34.
-**Strongest:** #4 (rejected sources), #11 (the number with its caveat), #13 (the hero question), #16 (how the thesis changed), #33 (the AI policy), #47 (summarized chat, details survive).
-**Dates:** recall questions that depend on "today" state the date in the question (see `STORY_SPEC.md`), so any brief can be run any time.
+**Strongest:** #2 (the AI policy), #4 (rejected sources), #31 (tenants move into section 4), #41 (the number and its catch), #43 (the counterargument chain), #51 (my draft paragraph).
+**Shareable formats:** #15 (final checklist), #17 (Chicago style), #2 (AI policy).
+**Overlaps to mark:** 1/14, 2/40/54, 12/30/60, 41/37/51, 45/53.
+
+---
+
+## Draft record (NEW): not saved until the founder confirms
+
+**Plan — last ten days before submission** (note, open, December 3, 2026)
+The student's plan for December 3–12, worked out over a few rounds: December 3, peer review with two printed copies; December 4, write section 4 (about 450 words); December 5, writing center at 11:00 with section 4 and the conclusion; December 6, write the conclusion (about 200 words) and trim to the 3,000-word guide; December 7, library: committee minutes, Box 5, folder 4; December 8, check the Hale quote and the Ochoa page; December 9, bibliography; December 10, photo credit line and the AI-use note; December 11, final checklist; December 12, submit.
