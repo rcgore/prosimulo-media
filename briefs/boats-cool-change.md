@@ -3,546 +3,520 @@
 - **Silo:** Boats
 - **Item:** Boat — 2023 Sabre 45 Salon Express (Showcase, `7b271366-5319-4861-885b-3c6f97c196cc`)
 - **Landing:** prosimulo.ai/sabre-45
-- **Rules:** follow `STORY_SPEC.md`.
-- **Status:** full briefs, December 2, 2026, for founder review. BOA-001 ("What does an hour at the helm cost in fuel?") is an older text draft in the Story Library, not yet built on Template B; #1 below is that story. All 189 records read December 2.
+- **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
+- **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. BOA-001 ("What does an hour at the helm cost in fuel?") is an older text draft; it's #1. The December 2 version is in git history. 189 records; the non-fuel records were re-read December 3.
+- **New records needed:** two (marked **NEW**), drafted at the end.
 
 **The boat** (made up owner; real equipment names as recorded)
-- "Cool Change," a 2023 Sabre 45 Salon Express bought new June 1, 2023 for $1,450,000. Home slip at Cap Sante Marina, Anacortes, WA; cruises the San Juan and Gulf Islands.
-- Twin Volvo Penta IPS 600s (warranty through June 2028), Seakeeper 6, Northern Lights 12 kW generator, Spectra watermaker, Garmin suite, Starlink, tender with a 30 hp outboard.
-- Seasons: 2023 142 hours; 2024 159; 2025 165 (busiest); 2026 145. Cumulative 611 propulsion hours, 552 Seakeeper hours, 102.9 generator hours.
-- Fuel: 44 diesel fill-ups with gallons, price and hour meter. 2026: 3,325 gallons for $23,847, average about $7.17 a gallon (2025: $4.76). Fewer gallons, much higher bill.
-- 2026 dated costs: $84,977 (diesel, maintenance, insurance $12,100, slip $7,200, winter storage $10,850, upgrade $3,400 and more). About $586 per engine hour.
-- Warranty repairs at $0: shade limit switch, water pump controller, Seakeeper flow sensor, IPS steering sensor. Paid repair: ice maker $485.
-- Open loop: the port cabin AC "not cooling" issue is still marked open, though a $285 strainer cleaning fixed it. Both records are undated.
-- Next: coolant service May 2027; annual propulsion service by October 1, 2027 or 811 hours.
+- "Cool Change," a 2023 Sabre 45 Salon Express bought new June 1, 2023. Home slip at Cap Sante Marina, Anacortes, WA; cruises the San Juan and Gulf Islands.
+- Twin Volvo Penta IPS 600s and hull warranty through June 2028; Seakeeper 6; Northern Lights 12 kW generator; Spectra watermaker; Starlink; tender with a 30 hp outboard.
+- Seasons: 142, 159, 165 (2025, busiest), 145 hours. Cumulative 611 propulsion, 552 Seakeeper, 102.9 generator hours.
+- Fuel: 44 fill-ups. 2026: 3,325 gallons for $23,847, about $7.17 a gallon (2025: $4.76).
+- 2026 dated costs $84,977, about $586 per engine hour. Winter storage $9,600 → $10,000 → $10,400 → $10,850.
+- Warranty repairs at $0: shade switch, water pump controller, Seakeeper flow sensor, IPS steering sensor. Paid: ice maker $485.
+- Open loop: the port cabin AC "not cooling" issue is still open, though a $285 strainer cleaning fixed it. Both undated.
+- Next: coolant service May 2027; propulsion service by October 1, 2027 or 811 hours.
 
 **Hard rules for this silo**
 - No financial or insurance advice. Lay out the records.
-- Owner is never named or shown. Marinas and fuel docks are as recorded.
+- Owner never named or shown. Marinas and fuel docks as recorded.
 
-**How to use a brief**
-- **Slides 1–2 are staged.** They may show only what's in the named records.
-- **Slide 4 must be real.**
-- **Save types:** *Casual* means it comes up at the dock or the helm. *Intentional* means a fuel receipt, invoice, service report or contract is saved on purpose.
-- **Modes:** 💬 Chat it, 📸 Snap it, 📎 Attach it. 📸 fits fuel receipts, hour meters and equipment labels.
-- **Who:** "the owner" unless noted.
+**Who forwards these:** a boat owner to their cruising partner, their mechanic or a friend who just bought a boat.
+
+**Brief format** (STORY_SPEC 2a): Structure · Hook · Save · Slides · Question · Real answer from · Send to · Watch.
 
 ---
 
-## A. Fuel
+## A. Remember it (1–10)
 
 ### 1. What does an hour at the helm cost in fuel? *(BOA-001 draft; rebuild on Template B)*
-- **Save:** intentional · 📸 (fuel receipt and hour meter)
-- **Slide 1:** receipt photo; "359 gallons at $5.06, meter at 285." → **Marine diesel purchase — 2024-09-20**
-- **Slide 2:** "16 hours since the last fill." → same (22.44 gallons per hour)
-- **Gap:** a season later
-- **Recall:** "What does an hour at the helm cost in fuel?"
-- **Real answer from:** 44 fuel records (gallons per hour and price per gallon by year)
+- **Hook:** "Every boat owner knows what fuel costs per gallon. Almost nobody knows per hour."
+- **Save:** casual · 📸 (fuel receipt and hour meter)
+- **Slide 1:** "301 gallons at $7.71, Cap Sante, October 1." → **Marine diesel purchase — 2026-10-01**
+- **Slide 2:** "Hour meter at 611." → **Propulsion hours — 2026 season end**
+- **Question:** "What does an hour at the helm cost in fuel?"
+- **Real answer from:** 44 fuel records (gallons per hour; price per gallon by year)
+- **Send to:** your cruising partner
 
 ### 2. Fuel this year
-- **Save:** intentional · 📸 (each receipt)
-- **Slide 1:** "Topped up at Roche Harbor, $7.92 a gallon." → **Marine diesel purchase — 2026-09-17**
-- **Slide 2:** "Log it with the meter reading." → same
-- **Gap:** after the season
-- **Recall:** "What did we spend on fuel in 2026?"
+- **Hook:** "You fueled up a dozen times. What did it add up to?"
+- **Save:** casual · 📸 (each receipt)
+- **Slide 1:** "298 gallons at $6.28, Cap Sante, June 20." → that fill-up
+- **Slide 2:** "318 at $7.92, Roche Harbor, September 17." → that fill-up
+- **Question:** "What did we spend on fuel in 2026?"
 - **Real answer from:** 2026 fuel records ($23,847; 3,325 gallons) — a landing question
+- **Send to:** your cruising partner
 
-### 3. Fewer gallons, bigger bill
-- **Save:** casual · 💬
-- **Slide 1:** "Diesel was $4.76 on average last year." → 2025 fuel records
-- **Slide 2:** "This year it's over $7." → 2026 fuel records
-- **Gap:** budgeting next season
-- **Recall:** "Why did fuel cost more this year when we ran fewer hours?"
-- **Real answer from:** 2025 vs. 2026 gallons and price per gallon
-- **Watch:** check the arithmetic.
-
-### 4. Cheapest fuel dock
-- **Save:** casual · 💬
-- **Slide 1:** "Filled at Cap Sante, our home dock." → a Cap Sante fuel record
-- **Slide 2:** "And at Friday Harbor last week." → a Friday Harbor fuel record
-- **Gap:** planning a route
-- **Recall:** "Which fuel dock has been cheapest this year?"
-- **Real answer from:** 2026 fuel records by dock
-
-### 5. How big are the tanks?
-- **Save:** intentional · 💬
-- **Slide 1:** "Two 225-gallon tanks, 450 total." → **Fuel system and tankage**
-- **Slide 2:** "Racor separators on each." → same
-- **Gap:** planning a long run
-- **Recall:** "How far can we go on a full load at cruise?"
-- **Real answer from:** tankage; gallons per hour; specs (cruise 25 kn)
-- **Watch:** the answer works out range from records; check the math. No navigation or safety advice.
-
-## B. Engine hours and service
-
-### 6. How hard did we use her?
-- **Save:** intentional · 💬 (end of season)
-- **Slide 1:** "Season's done: 145 hours, about 1,930 miles, 26 nights." → **2026 cruising-season usage summary**
-- **Slide 2:** "Meter at 611." → **Propulsion hours — 2026 season end**
-- **Gap:** winter
-- **Recall:** "How hard did we use Cool Change this season, and what did that use cost us?"
-- **Real answer from:** the landing example (58 records)
-- **Watch:** the hero story.
-
-### 7. Hours by season
-- **Save:** casual · 📸 (hour meter)
-- **Slide 1:** photo of the meter; "611 at season end." → **Propulsion hours — 2026 season end**
-- **Slide 2:** "Both engines within an hour." → same
-- **Gap:** next spring
-- **Recall:** "How many engine hours did we run each season?"
-- **Real answer from:** season-end hour records (142, 159, 165, 145) — a landing question
-
-### 8. The 600-hour service
-- **Save:** intentional · 📎 (service invoice)
-- **Slide 1:** "600-hour and annual service done at 611." → **Volvo IPS 600-hour/annual service — 611 hours**
-- **Slide 2:** "Oil, filters, drive oil, raw-water pumps." → same
-- **Gap:** next season
-- **Recall:** "When is the next engine service due?"
-- **Real answer from:** 600-hour service; propulsion system schedule (by October 1, 2027 or 811 hours)
-
-### 9. Coolant
-- **Save:** intentional · 💬
-- **Slide 1:** "Coolant renewed on both engines at 301 hours." → **Volvo two-year coolant service — 301 hours**
-- **Slide 2:** "Every two years." → same
-- **Gap:** spring commissioning
-- **Recall:** "Is the coolant due this spring?"
-- **Real answer from:** coolant service (May 2025; next May 2027)
-
-### 10. What was done before haul-out?
-- **Save:** intentional · 📎 (yard invoices)
-- **Slide 1:** "Seakeeper serviced, HVAC and diesel heat serviced." → **Seakeeper annual inspection — 2026**; **HVAC and diesel-heat annual service — 2026**
-- **Slide 2:** "Watermaker pickled." → **Watermaker fall pickling — 2026**
-- **Gap:** winter
-- **Recall:** "What service was done before haul-out?"
+### 3. Before haul-out
+- **Hook:** "In May, you'll wonder what the yard did in September."
+- **Save:** intentional · 📎 (service invoices)
+- **Slide 1:** "600-hour Volvo service at 611." → **Volvo IPS 600-hour/annual service**
+- **Slide 2:** "Seakeeper, HVAC, generator, tender, watermaker pickled." → the September service records
+- **Question:** "What service was done before haul-out?"
 - **Real answer from:** September 2026 service records — a landing question
+- **Send to:** your mechanic
 
-### 11. The generator
-- **Save:** casual · 📸 (generator meter)
-- **Slide 1:** "Generator at 102.9 hours." → **Generator hours — 2026-09-19**
-- **Slide 2:** "Did the 100-hour service." → **Generator 100-hour service — 102.9 hours**
-- **Gap:** next season
-- **Recall:** "When is the generator due next, and how many hours did it run this year?"
-- **Real answer from:** generator records; generator system (every 200 hours after 100)
+### 4. Coolant
+- **Hook:** "The coolant service is every two years. Which year is this?"
+- **Save:** intentional · 📎
+- **Slide 1:** "Coolant renewed May 2025 at 301 hours." → **Volvo two-year coolant service**
+- **Slide 2:** "Next May 2027." → same
+- **Question:** "When is the coolant due?"
+- **Real answer from:** coolant service
+- **Send to:** your mechanic
 
-### 12. The Seakeeper
+### 5. Winter storage
+- **Hook:** "Winter storage creeps up every year."
+- **Save:** intentional · 📎 (contract)
+- **Slide 1:** "2026/27 storage, haul-out and launch included." → **Winter storage contract — 2026/27**
+- **Slide 2:** compared with last year → **Winter storage — 2025/26**
+- **Question:** "What does winter storage cost this year, and how has it changed?"
+- **Real answer from:** storage records — a landing question
+- **Send to:** your cruising partner
+
+### 6. The Seakeeper zinc
+- **Hook:** "One small zinc keeps a gyro running."
 - **Save:** casual · 💬
-- **Slide 1:** "Seakeeper at 552 hours." → **Seakeeper hours — 2026 season end**
-- **Slide 2:** "132 this season." → same
-- **Gap:** spring
-- **Recall:** "How many hours on the Seakeeper, and when is the zinc due?"
-- **Real answer from:** Seakeeper hours; zinc schedule (200 h or 3 months); midseason zinc records
-
-### 13. Tender service
-- **Save:** intentional · 📎 (invoice)
-- **Slide 1:** "Tender outboard serviced." → **Tender annual service — 2026**
-- **Slide 2:** "Oil, gear oil, prop checked." → same
-- **Gap:** next September
-- **Recall:** "When was the tender last serviced?"
-- **Real answer from:** tender service records
-
-### 14. Every service, one season
-- **Save:** intentional · 📎 (each invoice)
-- **Slide 1:** "Spring commissioning done." → **Spring commissioning and exterior detail — 2026**
-- **Slide 2:** "Safety inspection and life-raft service." → **Annual safety-system inspection and life-raft service — 2026**
-- **Gap:** next spring
-- **Recall:** "List every service done in 2026, in order."
-- **Real answer from:** 2026 maintenance records
-
-## C. Problems and repairs
-
-### 15. Under warranty, $0
-- **Save:** casual · 💬 (each time)
-- **Slide 1:** "Starboard IPS steering fault in close quarters." → **Starboard IPS steering-position fault**
-- **Slide 2:** "Volvo replaced the sensor under warranty." → **Starboard IPS steering sensor replaced under Volvo warranty**
-- **Gap:** a new problem
-- **Recall:** "What has been fixed under warranty so far?"
-- **Real answer from:** four warranty repairs at $0 (shade switch, water pump controller, Seakeeper flow sensor, IPS steering sensor)
-
-### 16. The repair we paid for
-- **Save:** casual · 💬
-- **Slide 1:** "Ice maker stopped filling." → **Ice maker stopped filling with water**
-- **Slide 2:** "Inlet solenoid replaced, $485." → **Ice-maker inlet solenoid replaced**
-- **Gap:** next season
-- **Recall:** "What repairs have we paid for out of pocket?"
-- **Real answer from:** ice maker repair; port cabin AC strainer ($285)
-
-### 17. The issue that's still open
-- **Save:** casual · 💬
-- **Slide 1:** "Port cabin AC isn't cooling." → **Port cabin AC not cooling normally**
-- **Slide 2:** "Yard cleaned the strainer; it works now. $285." → **Port cabin AC seawater strainer cleaned**
-- **Gap:** spring
-- **Recall:** "Is anything still open on the boat?"
-- **Real answer from:** the AC issue (still marked open) and its repair
-- **Watch:** strong honesty story: the AI notices the issue was fixed but never closed.
-
-### 18. The Seakeeper alarm
-- **Save:** casual · 💬
-- **Slide 1:** "Intermittent Seakeeper cooling alarm." → **Intermittent Seakeeper cooling-flow alarm**
-- **Slide 2:** "Dealer replaced the flow sensor under warranty." → **Seakeeper flow sensor replaced under warranty**
-- **Gap:** the alarm comes back
-- **Recall:** "Has the Seakeeper cooling alarm happened before? What fixed it?"
-- **Real answer from:** both records (August 2024)
-
-### 19. Warranties that ended
-- **Save:** intentional · 💬
-- **Slide 1:** "Seakeeper and watermaker warranties ended June 2025." → **Stabilization system — Seakeeper 6**; **Watermaker — Spectra**
-- **Slide 2:** "FLIR ended June 2026." → **Thermal imaging — FLIR camera**
-- **Gap:** something fails
-- **Recall:** "Which systems are still under warranty?"
-- **Real answer from:** system records (Volvo through June 2028; hull structure 5 years)
-
-## D. Costs
-
-### 20. What did the season cost?
-- **Save:** intentional · 📎 (each invoice)
-- **Slide 1:** "Insurance renewed, $12,100." → **Marine insurance premium — 2026/27**
-- **Slide 2:** "Slip $7,200." → **Seasonal home slip — 2026**
-- **Gap:** year-end
-- **Recall:** "What did the boat cost us in 2026, by category?"
-- **Real answer from:** 2026 expense records ($84,977 dated)
-
-### 21. Cost per hour
-- **Save:** casual · 💬
-- **Slide 1:** "145 hours this season." → **Propulsion hours — 2026 season end**
-- **Slide 2:** "Every bill is in here." → 2026 expenses
-- **Gap:** winter
-- **Recall:** "What does Cool Change cost per engine hour, all in?"
-- **Real answer from:** 2026 costs ÷ hours (about $586)
-- **Watch:** check the arithmetic.
-
-### 22. Winter storage
-- **Save:** intentional · 📎 (storage contract)
-- **Slide 1:** "Winter storage signed, $10,850." → **Winter storage contract — 2026/27**
-- **Slide 2:** "Haul-out and launch included." → same
-- **Gap:** budgeting
-- **Recall:** "What does winter storage cost this year, and how has it changed?"
-- **Real answer from:** storage records ($9,600 → $10,000 → $10,400 → $10,850) — a landing question
-
-### 23. Fixed costs creeping up
-- **Save:** casual · 💬
-- **Slide 1:** "Insurance $10,900 the first year." → **Marine insurance premium — 2023/24**
-- **Slide 2:** "Now $12,100." → **Marine insurance premium — 2026/27**
-- **Gap:** budgeting
-- **Recall:** "How have insurance, slip and storage changed since we bought the boat?"
-- **Real answer from:** insurance, slip and storage by year
-
-### 24. Undated expenses
-- **Save:** casual · 💬
-- **Slide 1:** "Bought two dock lines and two fenders, $420." → **Dock lines and fenders purchase**
-- **Slide 2:** "Didn't note the date." → same
-- **Gap:** year-end totals
-- **Recall:** "Are there any expenses without a date?"
-- **Real answer from:** two undated records ($705: dock lines and the AC strainer)
-- **Watch:** honest bookkeeping story.
-
-### 25. Upgrades
-- **Save:** intentional · 📎 (invoices)
-- **Slide 1:** "Starlink installed." → **Starlink marine connectivity upgrade**
-- **Slide 2:** "Lithium house batteries last year; more anchor chain this year." → **House battery bank upgraded to LiFePO4**; **Ground-tackle upgrade**
-- **Gap:** thinking about the next upgrade
-- **Recall:** "What upgrades have we made since we bought her?"
-- **Real answer from:** upgrade records (Starlink, enclosure, batteries, docking camera, ground tackle)
-
-### 26. Subscriptions
-- **Save:** casual · 💬
-- **Slide 1:** "Starlink season plan." → **Starlink service — 2026 season**
-- **Slide 2:** "Charts and weather apps." → **Navigation data and marine subscriptions — 2026**
-- **Gap:** next June
-- **Recall:** "What subscriptions does the boat need each season?"
-- **Real answer from:** subscription records
-
-## E. Systems
-
-### 27. The specs
-- **Save:** intentional · 📎 (builder's spec sheet)
-- **Slide 1:** "45 ft, beam 14.67, draft 3.75." → **Vessel specifications and capacities**
-- **Slide 2:** "Bridge clearance 14.17." → same
-- **Gap:** a new marina
-- **Recall:** "What's our draft and bridge clearance?"
-- **Real answer from:** specs
-
-### 28. Fresh water
-- **Save:** casual · 💬
-- **Slide 1:** "150 gallons fresh water; 11-gallon heater." → **Fresh-water and hot-water system**
-- **Slide 2:** "Watermaker for longer trips." → **Watermaker — Spectra**
-- **Gap:** a week at anchor
-- **Recall:** "How much fresh water do we carry, and when does the watermaker need service?"
-- **Real answer from:** water system; watermaker records
-
-### 29. Holding tank
-- **Save:** casual · 💬
-- **Slide 1:** "65-gallon holding tank, two electric heads." → **Sanitation system**
-- **Slide 2:** "Inspect hoses each season." → same
-- **Gap:** planning pump-outs
-- **Recall:** "How big is the holding tank?"
-- **Real answer from:** sanitation system
-
-### 30. Power
-- **Save:** casual · 💬
-- **Slide 1:** "50-amp shore power with Iso-Boost." → **Electrical power**
-- **Slide 2:** "Victron inverter and solar." → same
-- **Gap:** a marina with 30-amp only
-- **Recall:** "What shore power do we need?"
-- **Real answer from:** electrical power record
-
-### 31. Heat and AC
-- **Save:** casual · 💬
-- **Slide 1:** "Four-zone reverse-cycle AC and Webasto diesel heat." → **Climate systems**
-- **Slide 2:** "Strainers monthly in season." → same
-- **Gap:** a cold spring trip
-- **Recall:** "What heats the boat, and when were the strainers last serviced?"
-- **Real answer from:** climate systems; HVAC service records; the port AC strainer
-
-### 32. Safety gear
-- **Save:** intentional · 📎 (inspection report)
-- **Slide 1:** "Annual safety inspection and life-raft service." → **Annual safety-system inspection and life-raft service — 2026**
-- **Slide 2:** "Flares and PFD lights replaced." → **Safety consumables refresh — 2026**
-- **Gap:** next June
-- **Recall:** "When was the life raft serviced, and are the flares current?"
-- **Real answer from:** safety records
-- **Watch:** no safety advice beyond the records.
-
-### 33. The tender
-- **Save:** casual · 💬
-- **Slide 1:** "Walker Bay tender with a 30 hp Tohatsu." → **Tender — Walker Bay Generation LTE**
-- **Slide 2:** "On the FreedomLift." → **Tender lift — Freedom Lift**
-- **Gap:** a lift issue
-- **Recall:** "What's the tender setup, and what's still under warranty?"
-- **Real answer from:** tender; lift (2-year); outboard (5-year)
-
-### 34. Electronics
-- **Save:** casual · 💬
-- **Slide 1:** "Garmin glass bridge, radar, AIS." → **Navigation and communications — Garmin suite**
-- **Slide 2:** "Added a stern docking camera." → **Aft docking camera added to Garmin network**
-- **Gap:** a software update
-- **Recall:** "What electronics are on the boat?"
-- **Real answer from:** electronics records; FLIR
-
-### 35. Spare propellers
-- **Save:** casual · 💬
-- **Slide 1:** "Two spare bronze props in the forward bilge." → **Propulsion spares**
-- **Slide 2:** "Custom bracket." → same
-- **Gap:** a prop strike
-- **Recall:** "Do we carry spare props, and where?"
-- **Real answer from:** propulsion spares
-- **Watch:** strong practical story.
-
-### 36. The galley
-- **Save:** casual · 💬
-- **Slide 1:** "Fridge, freezer, ice maker, cooktop, dishwasher drawer." → **Galley and refrigeration systems**
-- **Slide 2:** "The ice maker needed a solenoid this year." → **Ice-maker inlet solenoid replaced**
-- **Gap:** guests aboard
-- **Recall:** "What galley appliances do we have, and any repairs?"
-- **Real answer from:** galley; ice maker
-
-## F. Seasons
-
-### 37. Season comparison
-- **Save:** intentional · 💬 (each season's summary)
-- **Slide 1:** "2025: 165 hours, 2,220 miles, 31 nights." → **2025 cruising-season usage summary**
-- **Slide 2:** "2026: 145, 1,930, 26." → **2026 cruising-season usage summary**
-- **Gap:** winter
-- **Recall:** "Compare our four seasons."
-- **Real answer from:** four season summaries
-
-### 38. Spring commissioning
-- **Save:** intentional · 📎 (yard invoice)
-- **Slide 1:** "Launched and commissioned May 22." → **Spring commissioning and exterior detail — 2026**
-- **Slide 2:** "Watermaker back in service." → **Watermaker spring commissioning — 2026**
-- **Gap:** next spring
-- **Recall:** "What has to happen before launch?"
-- **Real answer from:** past commissioning records; coolant due May 2027
-
-### 39. Bottom paint
-- **Save:** intentional · 📎 (invoice)
-- **Slide 1:** "Full antifouling repaint." → **Bottom paint and underwater service — 2025**
-- **Slide 2:** "Anodes and through-hulls too." → same
-- **Gap:** next haul-out
-- **Recall:** "When was the bottom last painted?"
-- **Real answer from:** 2025 bottom paint; 2023–24 touch-ups
-
-### 40. Transient moorage
-- **Save:** casual · 💬
-- **Slide 1:** "Transient moorage and pump-outs this season." → **Transient moorage and cruising dockage — 2026**
-- **Slide 2:** "Logged at season end." → same
-- **Gap:** planning
-- **Recall:** "What did we spend on moorage away from home?"
-- **Real answer from:** transient moorage by year
-
-### 41. Tender fuel
-- **Save:** casual · 💬
-- **Slide 1:** "Tender gas this season, $410." → **Tender gasoline — 2026 season**
-- **Slide 2:** "Aggregated." → same
-- **Gap:** year-end
-- **Recall:** "What does the tender cost us in gas?"
-- **Real answer from:** tender gasoline by year
-
-## G. The purchase and the big picture
-
-### 42. The purchase
-- **Save:** intentional · 📎 (bill of sale)
-- **Slide 1:** "Bought Cool Change new June 1, 2023." → **Purchase of Cool Change**
-- **Slide 2:** "$1,450,000." → same
-- **Gap:** years later
-- **Recall:** "What did we pay for the boat, and when?"
-- **Real answer from:** purchase record
-- **Watch:** no resale talk.
-
-### 43. Initial outfitting
-- **Save:** intentional · 📎 (receipts)
-- **Slide 1:** "Initial spares, lines, fenders, filters, tools." → **Initial cruising spares and supplies**
-- **Slide 2:** "Safety gear checked at delivery." → **Safety equipment commissioning inspection**
-- **Gap:** a new boater asks
-- **Recall:** "What did we buy to get the boat ready the first season?"
-- **Real answer from:** initial spares; commissioning
-
-### 44. Spares on board
-- **Save:** intentional · 📎 (spares order)
-- **Slide 1:** "Replenished filters, impellers, anodes." → **Annual spares replenishment — 2026**
-- **Slide 2:** "Watermaker prefilters too." → same
-- **Gap:** at anchor
-- **Recall:** "Do we have spare impellers and fuel filters aboard?"
-- **Real answer from:** spares records (2024, 2025, 2026)
-
-## H. More than one AI and crew
-
-### 45. Fuel logged in one AI, totaled in another
-- **Save:** intentional · 📸 in ChatGPT (fuel receipt)
-- **Slide 1:** "Friday Harbor, 300 gallons." → a Friday Harbor fuel record
-- **Slide 2:** "Meter reading too." → same
-- **Gap:** year-end
-- **Recall (in Claude):** "Total our 2026 fuel by dock."
-- **Real answer from:** 2026 fuel records
-
-### 46. The mechanic's AI
-- **Save:** all of the above
-- **Who:** the boat's mechanic, with their own AI
-- **Slide 1:** "Here's the service history." → maintenance records
-- **Slide 2:** "Volvo warranty to June 2028." → **Propulsion system — twin Volvo Penta IPS 600**
-- **Gap:** spring
-- **Recall:** "What's due on the engines and IPS this spring?"
-- **Real answer from:** coolant schedule; 600-hour service
-- **Watch:** needs a shared Item.
-
-### 47. A partner asks from home
-- **Save:** all of the above
-- **Who:** the owner's spouse
-- **Slide 1:** "Storage is $10,850 this winter." → **Winter storage contract — 2026/27**
-- **Slide 2:** "Launch in May." → same
-- **Gap:** winter
-- **Recall:** "When does the boat go back in the water, and what's due before then?"
-- **Real answer from:** storage; coolant; commissioning
-
-## I. Small and specific
-
-### 48. Zinc schedule
-- **Save:** casual · 💬
-- **Slide 1:** "Seakeeper zinc replaced midseason." → **Seakeeper midseason zinc service**
-- **Slide 2:** "Every 200 hours or 3 months." → **Stabilization system — Seakeeper 6**
-- **Gap:** July
-- **Recall:** "When is the Seakeeper zinc due?"
+- **Slide 1:** "Midseason zinc July 16; cooling flow confirmed." → **Seakeeper midseason zinc service**
+- **Slide 2:** "Every 200 hours or 3 months." → zinc schedule
+- **Question:** "When was the Seakeeper zinc last done?"
 - **Real answer from:** zinc records
+- **Send to:** your mechanic
 
-### 49. Watermaker prefilters
+### 7. The repair we paid for
+- **Hook:** "Most repairs were free under warranty. One wasn't."
+- **Save:** casual · 📸 (the ice maker)
+- **Slide 1:** "Ice maker cycling but not filling." → **Ice maker stopped filling with water**
+- **Slide 2:** "Inlet solenoid replaced, $485." → **Ice-maker inlet solenoid replaced**
+- **Question:** "What repairs have we paid for, and which were under warranty?"
+- **Real answer from:** ice maker; four warranty repairs at $0
+- **Send to:** your cruising partner
+
+### 8. The watermaker
+- **Hook:** "Pickle it in fall, flush it in spring, or replace the membrane."
 - **Save:** casual · 💬
-- **Slide 1:** "Replaced watermaker prefilters in August." → **Watermaker prefilter replacement — 2026**
-- **Slide 2:** "Pickled in September." → **Watermaker fall pickling — 2026**
-- **Gap:** spring
-- **Recall:** "What's the watermaker routine each year?"
+- **Slide 1:** "Pickled September 30." → **Watermaker fall pickling — 2026**
+- **Slide 2:** "Commissioned May 24 last spring." → **Watermaker spring commissioning — 2026**
+- **Question:** "What's the watermaker's status for winter?"
 - **Real answer from:** watermaker records
+- **Send to:** your mechanic
 
-### 50. The shade
+### 9. Hours by season
+- **Hook:** "How much did you actually use the boat?"
+- **Save:** casual · 📸 (hour meter)
+- **Slide 1:** "611 hours at season end; 145 this year." → **Propulsion hours — 2026 season end**
+- **Slide 2:** "552 on the Seakeeper." → **Seakeeper hours — 2026 season end**
+- **Question:** "How many engine hours did we run this season?"
+- **Real answer from:** season-end hour records — a landing question
+- **Send to:** your cruising partner
+
+### 10. Safety gear
+- **Hook:** "Flares expire. Do you know when yours do?"
 - **Save:** casual · 💬
-- **Slide 1:** "Shade stopped six inches short." → **SureShade stopped short of full extension**
-- **Slide 2:** "Limit switch adjusted under warranty." → **SureShade limit switch adjusted under warranty**
-- **Gap:** it happens again
-- **Recall:** "Has the cockpit shade had problems before?"
-- **Real answer from:** both SureShade records
+- **Slide 1:** "Replaced dated flares, PFD lights, first aid." → **Safety consumables refresh — 2026**
+- **Slide 2:** "Annual safety inspection and life raft." → safety inspection 2026
+- **Question:** "When was safety gear last refreshed and inspected?"
+- **Real answer from:** the two records
+- **Send to:** your cruising partner
 
-### 51. The water pump
-- **Save:** casual · 💬
-- **Slide 1:** "Fresh-water pump short-cycling." → **Fresh-water pressure pump cycled rapidly**
-- **Slide 2:** "Pressure controller replaced, $0." → **Fresh-water pump pressure controller replaced under warranty**
-- **Gap:** it happens again
-- **Recall:** "What fixed the water pump last time?"
-- **Real answer from:** both records
+---
 
-### 52. Registration fees
-- **Save:** casual · 💬
-- **Slide 1:** "Paid the documentation and registration fees." → **Vessel documentation and registration fees — 2026**
-- **Slide 2:** "Boat and tender." → same
-- **Gap:** next June
-- **Recall:** "When are the registration fees due each year?"
-- **Real answer from:** fee records (every June)
+## B. Map it out (11–20)
 
-### 53. The enclosure
-- **Save:** casual · 💬
-- **Slide 1:** "Added clear cockpit enclosure panels." → **Cockpit weather enclosure upgrade**
-- **Slide 2:** "For shoulder-season trips." → same
-- **Gap:** an October trip
-- **Recall:** "Do we have a cockpit enclosure, and where are the panels stored?"
-- **Real answer from:** enclosure upgrade (storage bags)
+### 11. Spring 2027, before launch **(NEW record)**
+- **Hook:** "Launch day goes smoothly when the spring list was made in December."
+- **Slide 1:** end of a chat: "Final plan: coolant, commissioning, watermaker, safety, spares, renewals." → **Plan — spring 2027 commissioning** *(NEW)*
+- **Slide 2:** AI drafts it in order. → same
+- **Question:** "What has to happen before the 2027 season starts?"
+- **Real answer from:** the new plan; coolant (May 2027); past commissioning records
+- **Send to:** your mechanic
 
-### 54. Anchor setup
-- **Save:** casual · 💬
-- **Slide 1:** "Quick windlass with a chain counter." → **Anchoring system**
-- **Slide 2:** "Added chain this spring." → **Ground-tackle upgrade**
-- **Gap:** anchoring in deep water
-- **Recall:** "What anchoring gear do we have now?"
-- **Real answer from:** anchoring system; upgrade
+### 12. The last season under warranty **(NEW record)**
+- **Hook:** "Your warranty ends in June 2028. Use the last season wisely."
+- **Slide 1:** chat: "Final: list everything to check before June 2028." → **Plan — before the warranty ends** *(NEW)*
+- **Slide 2:** AI drafts it. → same
+- **Question:** "What did we plan to check before the warranty ends?"
+- **Real answer from:** the new plan; warranty records; four warranty repairs
+- **Send to:** your mechanic
+- **Watch:** strongest Map it out story.
 
-### 55. Fuel efficiency by season
-- **Save:** casual · 💬
-- **Slide 1:** "22 gallons an hour on that run." → a fuel record
-- **Slide 2:** "Track it every fill." → same
-- **Gap:** winter
-- **Recall:** "Are we burning more fuel per hour than we used to?"
-- **Real answer from:** gallons per hour by year
+### 13. The fall layup routine
+- **Hook:** "Six systems to lay up every fall. Same order every year."
+- **Slide 1:** chat: "Engines, Seakeeper, HVAC, generator, tender, watermaker." → September 2026 service records
+- **Slide 2:** AI maps the routine from three falls. → 2024 and 2025 fall records
+- **Question:** "What's our fall layup routine, from the last three years?"
+- **Real answer from:** fall service records 2024–2026
+- **Send to:** your mechanic
 
-### 56. Fuel docks visited
-- **Save:** casual · 💬
-- **Slide 1:** "First time at La Conner's fuel dock." → a La Conner fuel record
-- **Slide 2:** "Log it." → same
-- **Gap:** planning
-- **Recall:** "Which fuel docks have we used, and how often?"
-- **Real answer from:** fuel records by dock (seven docks)
-
-### 57. Laundry aboard
-- **Save:** casual · 💬
-- **Slide 1:** "Washer and dryer in the utility room." → **Laundry system**
-- **Slide 2:** "Clean the dryer lint screen." → same
-- **Gap:** a long trip
-- **Recall:** "What laundry setup do we have?"
-- **Real answer from:** laundry system
-- **Watch:** thin; could cut.
-
-### 58. Hull warranty
-- **Save:** casual · 💬
-- **Slide 1:** "Five-year structural hull warranty." → **Hull, deck, bottom and exterior teak**
-- **Slide 2:** "Flag Blue hull." → same
-- **Gap:** a gelcoat crack
-- **Recall:** "Is the hull still under warranty?"
-- **Real answer from:** hull record (through June 2028)
-
-### 59. What's due next season?
-- **Save:** all of the above
-- **Slide 1:** "Coolant due May 2027." → **Volvo two-year coolant service — 301 hours**
-- **Slide 2:** "Annual service by October or 811 hours." → **Volvo IPS 600-hour/annual service — 611 hours**
-- **Gap:** spring
-- **Recall:** "What maintenance is due in 2027?"
+### 14. Every service schedule
+- **Hook:** "Hours, months or both. Each system has its own clock."
+- **Slide 1:** chat: "Put every service interval in one place." → system records
+- **Slide 2:** AI maps them. → service schedules
+- **Question:** "What's due next season, by hours and by date?"
 - **Real answer from:** service schedules and last-done records
+- **Send to:** your mechanic
 
-### 60. One question, the whole boat
-- **Save:** all of the above
-- **Slide 1:** "Season summary saved." → **2026 cruising-season usage summary**
-- **Slide 2:** "Storage signed." → **Winter storage contract — 2026/27**
-- **Gap:** winter
-- **Recall:** "Give me Cool Change in one answer: use, costs, service, what's open and what's due."
-- **Real answer from:** usage; costs; service; open AC issue; schedules
+### 15. The season's cost, laid out
+- **Hook:** "What does a season of boating really cost?"
+- **Slide 1:** chat: "Every 2026 cost by category." → 2026 expense records
+- **Slide 2:** AI lays it out. → same
+- **Question:** "What did the 2026 season cost, by category?"
+- **Real answer from:** 2026 expense records ($84,977 dated)
+- **Send to:** your cruising partner
+
+### 16. Fuel, planned
+- **Hook:** "Where you fuel up matters as much as how much."
+- **Slide 1:** chat: "Compare docks before next season." → 2026 fuel records
+- **Slide 2:** AI lays out docks and prices. → same
+- **Question:** "Which fuel docks were cheapest and most expensive this year?"
+- **Real answer from:** 2026 fuel records by dock (seven docks)
+- **Send to:** your cruising partner
+
+### 17. Spares on board
+- **Hook:** "The part you need is always the one you didn't bring."
+- **Slide 1:** chat: "Filters, impellers, anodes, prefilters." → **Annual spares replenishment — 2026**
+- **Slide 2:** AI maps spares by system. → spares records
+- **Question:** "What spares are on board?"
+- **Real answer from:** spares records (2024–2026)
+- **Send to:** your mechanic
+
+### 18. The tender, its own boat
+- **Hook:** "The tender has its own engine, service and fuel bill."
+- **Slide 1:** chat: "Tender, outboard, lift, gas." → tender records
+- **Slide 2:** AI maps it. → **Tender annual service — 2026**; tender gasoline
+- **Question:** "What's the tender's service history and fuel?"
+- **Real answer from:** tender records
+- **Send to:** your cruising partner
+
+### 19. Upgrades, before and after
+- **Hook:** "Upgrades add up. Track them like the boat."
+- **Slide 1:** chat: "Starlink, enclosure, batteries, camera, anchor." → upgrade records
+- **Slide 2:** AI lays them out by year. → same
+- **Question:** "What upgrades have we done, and when?"
+- **Real answer from:** upgrade records
+- **Send to:** your cruising partner
+
+### 20. Insurance, slip and renewals
+- **Hook:** "Three bills land every June 1."
+- **Slide 1:** chat: "Insurance, slip, registration, Starlink." → June 1 records
+- **Slide 2:** AI maps the June renewals. → same
+- **Question:** "What renews every June?"
+- **Real answer from:** insurance, slip, registration, Starlink records
+- **Send to:** your cruising partner
+
+---
+
+## C. Stay on course (21–30)
+
+### 21. A bigger boat, already?
+- **Hook:** "Browsing 55-footers in December."
+- **Slide 1:** → **Ownership status — retained for private use**
+- **Slide 2:** a chat about bigger boats
+- **Question:** "What's due on our boat before next season?"
+- **Real answer from:** service schedules; spring plan
+- **Send to:** your cruising partner
+
+### 22. Electronics shopping
+- **Hook:** "New radar or the coolant service?"
+- **Slide 1:** → **Plan — spring 2027 commissioning** *(NEW)*
+- **Slide 2:** a chat about radar
+- **Question:** "What's on our spring list?"
+- **Real answer from:** spring plan
+- **Send to:** your cruising partner
+
+### 23. Fuel additive research
+- **Hook:** "An hour reading about diesel additives."
+- **Slide 1:** → fuel records
+- **Slide 2:** a chat about additives
+- **Question:** "What's our actual fuel use per hour?"
+- **Real answer from:** fuel records (gallons per hour by year)
+- **Send to:** your cruising partner
+
+### 24. Cruise planning to Alaska
+- **Hook:** "Dreaming about Alaska. Still haven't booked the coolant."
+- **Slide 1:** → **Volvo two-year coolant service**
+- **Slide 2:** a chat about Alaska
+- **Question:** "What service comes due before a long cruise next summer?"
+- **Real answer from:** coolant (May 2027); propulsion service by October 1, 2027 or 811 hours
+- **Send to:** your cruising partner
+
+### 25. Teak debates
+- **Hook:** "Oil the teak or let it go gray? An hour."
+- **Slide 1:** → spring commissioning records
+- **Slide 2:** a chat about teak
+- **Question:** "What's included in spring commissioning?"
+- **Real answer from:** spring commissioning records (teak service included)
+- **Send to:** your cruising partner
+
+### 26. The AC issue, again
+- **Hook:** "Troubleshooting an AC problem that's already been fixed."
+- **Slide 1:** → AC issue record
+- **Slide 2:** a chat about AC diagnostics
+- **Question:** "Is the port cabin AC problem actually fixed?"
+- **Real answer from:** AC issue (still open); strainer repair ($285)
+- **Send to:** your mechanic
+
+### 27. Marina hopping
+- **Hook:** "Researching new marinas for a slip you already have."
+- **Slide 1:** → **Seasonal home slip — 2026**
+- **Slide 2:** a chat about marinas
+- **Question:** "What does our slip cost and cover?"
+- **Real answer from:** slip records
+- **Send to:** your cruising partner
+
+### 28. Generator upgrade
+- **Hook:** "A bigger generator for a generator at 103 hours."
+- **Slide 1:** → **Generator 100-hour service — 102.9 hours**
+- **Slide 2:** a chat about generators
+- **Question:** "How much is the generator used, and when's its next service?"
+- **Real answer from:** generator hours by year; service schedule
+- **Send to:** your mechanic
+
+### 29. Bottom paint brands
+- **Hook:** "Comparing antifouling for a bottom painted last year."
+- **Slide 1:** → **Bottom paint and underwater service — 2025**
+- **Slide 2:** a chat about paint
+- **Question:** "When was the bottom painted, and what did the 2026 inspection say?"
+- **Real answer from:** bottom paint 2025; End-of-season underwater inspection 2026
+- **Send to:** your mechanic
+
+### 30. Off-season check-in
+- **Hook:** "February: are we ready for May?"
+- **Slide 1:** → spring plan
+- **Slide 2:** a sprawling chat
+- **Question:** "It's February 15. What has to be booked for spring?"
+- **Real answer from:** spring plan; coolant; commissioning history
+- **Send to:** your mechanic
+
+---
+
+## D. Change it once (31–40)
+
+### 31. Moving the home port
+- **Hook:** "A new marina changes the slip, the fuel dock and the yard."
+- **Slide 1:** "We may move to Bellingham."
+- **Question:** "What's tied to Cap Sante Marina in our records?"
+- **Real answer from:** home slip; winter storage; fuel at Cap Sante; Home port and location
+- **Send to:** your cruising partner
+
+### 32. A longer season
+- **Hook:** "Extending the season by a month moves every service."
+- **Slide 1:** "Season through October 31 next year."
+- **Question:** "If we cruise through October, what changes?"
+- **Real answer from:** slip (June 1–October 1); winter storage; propulsion service (by October 1 or 811 hours); watermaker pickling
+- **Send to:** your cruising partner
+- **Watch:** strongest ripple.
+
+### 33. Selling the boat
+- **Hook:** "A buyer asks for everything."
+- **Slide 1:** "Thinking about selling in 2028."
+- **Question:** "What records would a buyer want, and what's still open?"
+- **Real answer from:** service records; warranty (through June 2028; transfer not recorded); AC issue open; hours
+- **Send to:** your broker
+
+### 34. A new mechanic
+- **Hook:** "New yard, same boat. What should they know?"
+- **Slide 1:** "Switching service yards."
+- **Question:** "Give a new mechanic the service history and what's due."
+- **Real answer from:** service records; schedules
+- **Send to:** your new mechanic
+
+### 35. Dropping Starlink
+- **Hook:** "Cut one subscription, what else changes?"
+- **Slide 1:** "Thinking of canceling Starlink."
+- **Question:** "What subscriptions do we pay, and when do they renew?"
+- **Real answer from:** Starlink; navigation subscriptions
+- **Send to:** your cruising partner
+
+### 36. Replacing the tender
+- **Hook:** "New tender, new outboard, new lift?"
+- **Slide 1:** "Replacing the tender."
+- **Question:** "What do we know about the tender, lift and outboard warranties?"
+- **Real answer from:** tender; lift (2-year); outboard (5-year)
+- **Send to:** your cruising partner
+
+### 37. A 200-hour season
+- **Hook:** "A big cruise year hits the 811-hour service early."
+- **Slide 1:** "Planning a 200-hour season."
+- **Question:** "If we run 200 hours next season, which services come due mid-season?"
+- **Real answer from:** propulsion (811 hours); Seakeeper zinc (200 hours or 3 months); generator schedule
+- **Send to:** your mechanic
+
+### 38. Fuel prices drop
+- **Hook:** "If diesel goes back to $4.76, what changes?"
+- **Slide 1:** "Diesel at $5 next year."
+- **Question:** "What would 2026's gallons have cost at 2025's price?"
+- **Real answer from:** 2026 gallons; 2025 average price
+- **Send to:** your cruising partner
+
+### 39. Indoor storage vs. in-water
+- **Hook:** "Storing in the water changes three bills."
+- **Slide 1:** "Thinking about wintering in the water."
+- **Question:** "What does our storage contract include?"
+- **Real answer from:** winter storage (haul-out, blocking, spring launch); fall haul records
+- **Send to:** your cruising partner
+
+### 40. Closing the AC issue
+- **Hook:** "One fix should close one open item."
+- **Slide 1:** "The AC's been fine all season."
+- **Question:** "Which issues are still open, and do any have a fix on record?"
+- **Real answer from:** AC issue (open); strainer repair ($285)
+- **Send to:** your mechanic
+
+---
+
+## E. Connect the dots (41–50)
+
+### 41. Fewer gallons, bigger bill
+- **Hook:** "You used less fuel and paid way more."
+- **Question:** "Compare fuel use and fuel cost in 2025 and 2026."
+- **Real answer from:** 2025 vs. 2026 gallons and price per gallon
+- **Send to:** your cruising partner
+- **Watch:** strongest Connect the dots story.
+
+### 42. Cost per hour
+- **Hook:** "What does an hour on your boat really cost, all in?"
+- **Question:** "What did each engine hour cost us in 2026, counting everything?"
+- **Real answer from:** 2026 costs ÷ hours (about $586)
+- **Send to:** your cruising partner
+
+### 43. The open issue that isn't
+- **Hook:** "Your records say a problem is open. Your boat says it's fixed."
+- **Question:** "Is anything marked open that has a repair on record?"
+- **Real answer from:** AC issue; strainer repair (both undated)
+- **Send to:** your mechanic
+
+### 44. What the warranty has saved
+- **Hook:** "Four repairs, zero dollars. And the clock is running."
+- **Question:** "What has the warranty covered, and when does it end?"
+- **Real answer from:** four warranty repairs; Volvo and hull through June 2028
+- **Send to:** your mechanic
+
+### 45. Fixed costs creeping
+- **Hook:** "Insurance, slip and storage all went up. How much?"
+- **Question:** "How have insurance, slip and storage changed by year?"
+- **Real answer from:** fixed cost records by year
+- **Send to:** your cruising partner
+
+### 46. The busiest season vs. this one
+- **Hook:** "2025 was the big year. How does 2026 compare?"
+- **Question:** "Compare the four seasons: hours, miles and nights."
+- **Real answer from:** four season summaries
+- **Send to:** your cruising partner
+
+### 47. What's undated
+- **Hook:** "Two expenses with no date can't be put in a season."
+- **Question:** "Which records are missing dates?"
+- **Real answer from:** undated records ($705: dock lines and the AC strainer)
+- **Send to:** your cruising partner
+
+### 48. The gyro's workload
+- **Hook:** "The Seakeeper ran almost as much as the engines."
+- **Question:** "How do Seakeeper hours compare with engine hours each season?"
+- **Real answer from:** Seakeeper and propulsion hours by year
+- **Send to:** your cruising partner
+
+### 49. Everything due in 2027
+- **Hook:** "Next year's boat calendar, from three years of records."
+- **Question:** "List everything due in 2027, by date or hours."
+- **Real answer from:** coolant; propulsion; generator; zinc; watermaker; renewals; storage
+- **Send to:** your mechanic
+
+### 50. How's the boat, really?
+- **Hook:** "Three years in, is the boat in great shape or just new?"
+- **Question:** "How hard did we use Cool Change this season, and what did that use cost us?"
+- **Real answer from:** the landing example (58 records)
+- **Send to:** your cruising partner
+
+---
+
+## F. Check the work (51–60)
+
+### 51. The yard's spring invoice
+- **Hook:** "The spring bill lists work you didn't ask for."
+- **Slide 2:** 📎 invoice: "Coolant service, bottom paint."
+- **Question:** "Check this invoice against what's due."
+- **Real answer from:** coolant (due May 2027); bottom paint (2025; 2026 inspection)
+- **Send to:** your mechanic
+- **Watch:** strongest Check the work story.
+
+### 52. The storage contract
+- **Hook:** "Renewal storage price up again."
+- **Slide 2:** 📎 contract: "$11,900."
+- **Question:** "How does this storage price compare with past years?"
+- **Real answer from:** storage records
+- **Send to:** your cruising partner
+
+### 53. A fuel receipt
+- **Hook:** "The fuel dock charged for 380 gallons."
+- **Slide 2:** 📸 receipt: 380 gallons
+- **Question:** "Is 380 gallons possible for our tanks?"
+- **Real answer from:** tankage; largest past fill-ups
+- **Send to:** your cruising partner
+
+### 54. The Volvo service report
+- **Hook:** "The dealer's report should match the schedule."
+- **Slide 2:** 📎 report: "Next service at 700 hours."
+- **Question:** "Does this match our propulsion schedule?"
+- **Real answer from:** propulsion system schedule (by October 1, 2027 or 811 hours)
+- **Send to:** your mechanic
+
+### 55. The insurance renewal
+- **Hook:** "June 1 renewal. Same coverage?"
+- **Slide 2:** 📎 renewal
+- **Question:** "Compare this renewal with last year's premium."
+- **Real answer from:** insurance records by year
+- **Send to:** your cruising partner
+- **Watch:** facts only.
+
+### 56. The warranty claim form
+- **Hook:** "Filing a warranty claim? Get the history right."
+- **Slide 2:** 📎 claim form
+- **Question:** "What past warranty repairs and hours should go on this claim?"
+- **Real answer from:** four warranty repairs; hours
+- **Send to:** your mechanic
+
+### 57. The tender service bill
+- **Hook:** "Tender service invoice. Same work as last year?"
+- **Slide 2:** 📎 invoice
+- **Question:** "Compare this tender service with 2025 and 2026."
+- **Real answer from:** tender service records
+- **Send to:** your mechanic
+
+### 58. A buyer's survey list
+- **Hook:** "A surveyor asks for records. Do you have them?"
+- **Slide 2:** 📎 survey request
+- **Question:** "Which of these records do we have?"
+- **Real answer from:** service, warranty and upgrade records
+- **Send to:** your broker
+
+### 59. The spares checklist
+- **Hook:** "Before a long trip, check the spares list."
+- **Slide 2:** 📸 the spares locker
+- **Question:** "Compare what's in the locker with what we replenished."
+- **Real answer from:** Annual spares replenishment — 2026
+- **Send to:** your cruising partner
+
+### 60. The season, checked
+- **Hook:** "End of season: did everything get done?"
+- **Slide 2:** the season summary
+- **Question:** "Compare what was due this season with what got done."
+- **Real answer from:** schedules; 2026 service records
+- **Send to:** your mechanic
 - **Watch:** series closer.
 
 ---
 
-**Overlaps to mark:** 1/55, 2/3, 6/20/21, 8/59, 14/10, 37/6.
-**Thin, likely cuts:** 57 (laundry).
-**Strongest:** #3 (fewer gallons, bigger bill), #6 (the hero question), #17 (the issue fixed but never closed), #24 (undated expenses), #35 (spare props).
+**Strongest:** #1 (fuel per hour), #12 (last season under warranty), #32 (a longer season), #41 (fewer gallons, bigger bill), #43 (the open issue that isn't), #51 (the yard's spring invoice).
+**Shareable formats:** #13 (fall layup routine), #14 (service schedules), #42 (cost per hour).
+**Overlaps to mark:** 1/16/41, 12/44/56, 26/40/43, 11/22/30, 37/49.
+
+---
+
+## Draft records (NEW): not saved until the founder confirms
+
+**1. Plan — spring 2027 commissioning** (note, open, December 3, 2026)
+Final plan for the 2027 season, in order: (1) book the Volvo two-year coolant service for May 2027; (2) spring launch and commissioning with exterior detail and teak; (3) flush and recommission the watermaker; (4) annual safety inspection, extinguishers and life-raft check; (5) replenish spares (filters, impellers, anodes, prefilters); (6) June 1 renewals: insurance, slip, registration, Starlink. Watch hours: the propulsion service is due by October 1, 2027 or 811 hours, whichever comes first.
+
+**2. Plan — before the warranty ends** (note, open, December 3, 2026)
+The Volvo Penta IPS and hull warranties run through June 2028, so the 2027 season is the last full season covered. Plan: log any intermittent fault the day it happens; ask the Volvo dealer for a full inspection at the 2027 fall service; list anything that has repeated (the IPS steering fault in 2025, the Seakeeper alarm in 2024) and have it checked before June 2028; close or confirm the port cabin AC issue.
