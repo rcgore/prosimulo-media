@@ -3,553 +3,519 @@
 - **Silo:** Vehicles & RVs
 - **Item:** Travel Trailer — 2021 Airstream Flying Cloud 25 (Showcase, `89a0971c-1fff-4a54-b266-49311b1e2211`)
 - **Landing:** prosimulo.ai/airstream
-- **Rules:** follow `STORY_SPEC.md`.
-- **Status:** full briefs, December 2, 2026, for founder review. VEH-001 ("Before the first trip of the season") is an older text draft in the Story Library, not yet built on Template B; #1 below is that story. All 83 records read December 2.
+- **Rules:** follow `STORY_SPEC.md`: section 0 (audience and reach) and section 2a (six structures).
+- **Status:** rebuilt December 3, 2026 on the six structures, 10 of each, for founder review. VEH-001 ("Before the first trip of the season") is an older text draft; it's #1. The December 2 version (83 records read) is in git history.
+- **New records needed:** one (marked **NEW**), drafted at the end.
 
 **The trailer** (made up owner; real model name)
-- A 2021 Airstream Flying Cloud 25FB bought used March 18, 2023 for $78,500. Kept near Clarks Summit, PA; covered storage November to April ($840 a winter). Towed by a half-ton pickup with a weight-distribution hitch.
-- Seasons: 2023 11 nights; 2024 18; 2025 24; 2026 20 (Shenandoah, Outer Banks, Adirondacks). About 8,900 towed miles.
-- 2026 costs about $5,915 ($296 a night), including $1,480 lithium batteries. Solar panel ($320) counted separately.
-- Service: dealer annual service $595 → $640 → $710. Next: April 6, 2027.
-- Open: front window leak (gasket or frame sealant, dealer to check April 6); kitchen drawer latch (part found, $24, not ordered); water heater anode (replace at service); insurance agreed value ($72,000) vs. market ($64,000–$70,000).
-- 2027: Acadia June 14–21 booked ($120 deposit); shakedown in mid-May; Finger Lakes in August; Smokies in October.
-- Two things the real answers catch:
-  - The awning arm squeak was only mentioned in a trip note and never became an open issue. The records say so.
-  - Storage pickup is planned for mid-April, but the dealer service is booked for April 6.
+- A 2021 Airstream Flying Cloud 25FB bought used March 18, 2023 for $78,500. Covered storage near Clarks Summit, PA, November to April ($840). Half-ton pickup with a weight-distribution hitch.
+- Nights: 11, 18, 24, 20 (2023–2026). About 8,900 towed miles.
+- 2026 costs about $5,915 ($296 a night), including $1,480 lithium batteries.
+- Dealer service $595 → $640 → $710. Next: April 6, 2027.
+- Open: front window leak (dealer to check gasket or sealant April 6); drawer latch part ($24, not ordered); water heater anode; insurance agreed value $72,000 vs. market $64,000–$70,000.
+- 2027: shakedown mid-May; Acadia June 14–21 booked ($120 deposit); Finger Lakes in August; Smokies in October.
+- Catches: the awning squeak never became an open issue; storage pickup is planned for mid-April but the dealer service is April 6.
 
 **Hard rules for this silo**
-- No insurance or financial advice. Lay out the records.
-- No towing or safety advice beyond what the owner saved.
-- Owner is never named or shown. Campgrounds are named by area only.
+- No insurance or financial advice. No towing or safety advice beyond what the owner saved.
+- Owner never named or shown. Campgrounds by area only. Storage gate code never shown.
 
-**How to use a brief**
-- **Slides 1–2 are staged.** They may show only what's in the named records.
-- **Slide 4 must be real.**
-- **Save types:** *Casual* means it comes up on the road or at the campsite. *Intentional* means a service invoice, policy, registration or reservation is saved on purpose.
-- **Modes:** 💬 Chat it, 📸 Snap it, 📎 Attach it. 📸 fits leaks, latches and tire date codes.
-- **Who:** "the owner" unless noted.
+**Who forwards these:** an RV owner to their travel partner, a friend who just bought a trailer, a camping group.
+
+**Brief format** (STORY_SPEC 2a): Structure · Hook · Save · Slides · Question · Real answer from · Send to · Watch.
 
 ---
 
-## A. Problems on the road
+## A. Remember it (1–10)
 
-### 1. Before the first trip of the season *(VEH-001 draft; rebuild on Template B)*
-- **Save:** casual · 📸 (the drawer hanging open on the road)
-- **Slide 1:** photo; "Kitchen drawer latch popped open twice on rough road." → **Issue — kitchen drawer latch**
-- **Slide 2:** "Taping it on travel days for now." → same
-- **Gap:** next spring
-- **Recall:** "What do I need to fix before the first trip?"
-- **Real answer from:** open issues (window leak, drawer latch); spring to-do order
+### 1. Before the first trip *(VEH-001 draft; rebuild on Template B)*
+- **Hook:** "The first trip of the season is when you find out what you forgot last fall."
+- **Save:** casual · 📸 (the window stain)
+- **Slide 1:** "Water stain under the front window." → window issue
+- **Slide 2:** "Drawer latch broke; tape for now." → drawer latch
+- **Question:** "What needs fixing before the first trip?"
+- **Real answer from:** open issues; spring to-do order
+- **Send to:** your travel partner
 
-### 2. The window stain
-- **Save:** casual · 📸 (water stain under the window)
-- **Slide 1:** photo; "Water stain under the front window after the rain." → **Issue — front window gasket leak**
-- **Slide 2:** "Probably the gasket." → same
-- **Gap:** booking service
-- **Recall:** "What did the dealer say about the window leak?"
-- **Real answer from:** window issue; Possible link: window leak and sealant (dealer will check both April 6) — a landing question
-
-### 3. The squeak that slipped through
-- **Save:** casual · 💬 (a trip note)
-- **Slide 1:** "Outer Banks: AC ran great; awning arm squeaks." → **Trip — Outer Banks, July 2026**
-- **Slide 2:** "Too windy for the awning anyway." → **Campground notes — Outer Banks**
-- **Gap:** November
-- **Recall:** "What problems from this season are still open?"
-- **Real answer from:** open issues; Lesson — log problems on the road (the awning squeak never became an issue)
-- **Watch:** the strongest teaching story: logged issues survive; trip-note mentions get lost.
-
-### 4. The water pump
-- **Save:** casual · 💬
-- **Slide 1:** "Water pump quit on the Finger Lakes trip." → **Repair — water pump replaced 2025**
-- **Slide 2:** "Local shop replaced it, $189." → same
-- **Gap:** the next time water pressure drops
-- **Recall:** "Has the water pump failed before, and what did we add after?"
-- **Real answer from:** water pump; Upgrade — water pressure regulator (set to 50 psi)
-
-### 5. Every repair since we bought it
-- **Save:** casual · 💬 (each repair)
-- **Slide 1:** "Bathroom vent fan motor replaced, $145." → **Repair — bathroom vent fan 2024**
-- **Slide 2:** "Step squeak fixed with lube, free." → **Repair — entry step adjusted 2024**
-- **Gap:** deciding on an extended warranty
-- **Recall:** "What have unplanned repairs cost since we bought the trailer?"
-- **Real answer from:** Repair spend total ($334); warranty status (no extended warranty)
-
-### 6. The drawer latch part
-- **Save:** casual · 💬
-- **Slide 1:** "Found a matching push-button latch online, $24." → **Drawer latch part identified**
-- **Slide 2:** "Haven't ordered it." → same
-- **Gap:** March
-- **Recall:** "Did I ever order the drawer latch?"
-- **Real answer from:** part identified (not ordered)
-
-## B. Service and seasons
-
-### 7. When is the dealer service?
-- **Save:** intentional · 💬
-- **Slide 1:** "Booked annual service for April 6." → **Dealer service appointment**
-- **Slide 2:** "Asked them to look at the front window." → same
-- **Gap:** March
-- **Recall:** "When is the dealer service, and what am I asking them to check?"
+### 2. When is the dealer service?
+- **Hook:** "The service appointment is in April. What's on the list?"
+- **Save:** intentional · 📎 (appointment confirmation)
+- **Slide 1:** "Dealer service April 6." → appointment
+- **Slide 2:** "Ask about the window and the anode." → window note; anode
+- **Question:** "When is the dealer service, and what are we asking them to check?"
 - **Real answer from:** appointment; window note; anode — a landing question
+- **Send to:** your travel partner
 
-### 8. Plan my spring
-- **Save:** all of the above
-- **Slide 1:** "Spring order: storage pickup, de-winterize, service." → **Spring 2027 to-do order**
-- **Slide 2:** "Shakedown in May, then Acadia." → **First trip of 2027**
-- **Gap:** February
-- **Recall:** "Plan my spring so the trailer is ready for Acadia."
-- **Real answer from:** the landing example (24 records), including the storage/service date conflict
-- **Watch:** the hero story.
+### 3. Tire age
+- **Hook:** "Trailer tires age out before they wear out."
+- **Save:** casual · 📸 (date code)
+- **Slide 1:** photo of the date code → date codes
+- **Slide 2:** "Replaced the old set at five years, $860." → Tires replaced
+- **Question:** "How old are the tires, and when were they replaced?"
+- **Real answer from:** date codes; Tires replaced
+- **Send to:** a friend who just bought a trailer
 
-### 9. The date conflict
-- **Save:** intentional · 💬
-- **Slide 1:** "Pick up from storage mid-April." → **Spring 2027 to-do order**
-- **Slide 2:** "Service April 6." → **Dealer service appointment**
-- **Gap:** March
-- **Recall:** "Does my spring plan work as scheduled?"
-- **Real answer from:** both records (service before pickup)
-- **Watch:** overlaps #8; use as the short "catch" version.
-
-### 10. Service costs rising
-- **Save:** intentional · 📎 (each invoice)
-- **Slide 1:** "Annual service $710 with the roof reseal." → **Annual service — 2026**
-- **Slide 2:** "Last year was $640." → **Annual service — 2025**
-- **Gap:** budgeting
-- **Recall:** "How has the annual service cost changed?"
-- **Real answer from:** Service costs by year ($595, $640, $710)
-
-### 11. The roof
-- **Save:** intentional · 💬
-- **Slide 1:** "Dealer resealed two spots on the roof." → **Roof sealant inspection**
-- **Slide 2:** "Check again at next service, and after heavy rain." → same
-- **Gap:** after a storm
-- **Recall:** "When was the roof last resealed?"
-- **Real answer from:** roof sealant; window leak note (sealant possibility)
-
-### 12. The anode
+### 4. Tire pressure and lug nuts
+- **Hook:** "Two numbers you should never guess on a trailer."
 - **Save:** casual · 💬
-- **Slide 1:** "Water heater anode about half gone." → **Water heater anode**
-- **Slide 2:** "Replace at the 2027 service, about $25." → same
-- **Gap:** April
-- **Recall:** "What small parts should the dealer replace this time?"
-- **Real answer from:** anode; drawer latch
+- **Slide 1:** tire pressure → tire pressure record
+- **Slide 2:** lug nut torque → lug nut torque record
+- **Question:** "What tire pressure and lug torque do we use?"
+- **Real answer from:** tire pressure; lug nut torque
+- **Send to:** your travel partner
 
-### 13. Winterizing
-- **Save:** intentional · 💬
-- **Slide 1:** "Drained tanks, blew out lines at 40 psi, bypassed the water heater." → **Winterizing steps used**
-- **Slide 2:** "Pumped antifreeze through every faucet." → same
-- **Gap:** next October
-- **Recall:** "Walk me through winterizing the way I did it last year."
-- **Real answer from:** winterizing steps; supplies ($38)
-
-### 14. De-winterizing
+### 5. Winterizing
+- **Hook:** "One missed step in the fall is a cracked pipe in the spring."
 - **Save:** casual · 💬
-- **Slide 1:** "Flushed antifreeze, sanitized the tank." → **De-winterized — spring 2026**
-- **Slide 2:** "No leaks." → same
-- **Gap:** April
-- **Recall:** "What did I do to de-winterize last spring?"
-- **Real answer from:** de-winterize record
+- **Slide 1:** winterizing steps → winterizing record
+- **Slide 2:** "Supplies $38." → same
+- **Question:** "How did we winterize, step by step?"
+- **Real answer from:** winterizing steps; supplies
+- **Send to:** a friend who just bought a trailer
 
-### 15. The storage check
+### 6. The batteries in the basement
+- **Hook:** "Lithium batteries spend the winter in your house, not the trailer."
 - **Save:** casual · 💬
-- **Slide 1:** "Check on it at the lot in January." → **Storage check visit**
-- **Slide 2:** "Covers, tires, rodents, leaks." → same
-- **Gap:** January
-- **Recall:** "What should I look at when I visit the storage lot?"
-- **Real answer from:** storage check; storage record (gate code not stored)
+- **Slide 1:** "Removed the lithium batteries and charged them at home." → batteries
+- **Slide 2:** "Reinstall in spring." → spring to-do
+- **Question:** "Where are the batteries, and when do they go back in?"
+- **Real answer from:** batteries; spring to-do
+- **Send to:** your travel partner
 
-## C. Tires, towing and specs
+### 7. Which trips are booked?
+- **Hook:** "Campgrounds book up a year out. What's already reserved?"
+- **Save:** intentional · 📎 (reservation)
+- **Slide 1:** "Acadia June 14–21, $120 deposit." → Acadia reservation
+- **Slide 2:** "Ideas: Finger Lakes in August, Smokies in October." → 2027 trip ideas
+- **Question:** "Which trips are booked for next year?"
+- **Real answer from:** Acadia reservation; trip ideas — a landing question
+- **Send to:** your travel partner
 
-### 16. Tire pressure
-- **Save:** casual · 📸 (tire placard)
-- **Slide 1:** photo; "50 psi cold, all four." → **Maintenance spec — tire pressure**
-- **Slide 2:** "Check before every trip." → same
-- **Gap:** departure morning
-- **Recall:** "What pressure do the trailer tires take?"
-- **Real answer from:** tire pressure
-
-### 17. Tire age
-- **Save:** intentional · 📸 (sidewall date code)
-- **Slide 1:** photo; "Date code week 08, 2025." → **Tire date codes**
-- **Slide 2:** "Plan to replace around 2030." → same
-- **Gap:** years later
-- **Recall:** "How old are the tires, and when should they be replaced?"
-- **Real answer from:** date codes; Tires replaced ($860, old set was 5 years old)
-
-### 18. Lug nut torque
+### 8. The water pressure regulator
+- **Hook:** "Campground water pressure can blow a fitting."
 - **Save:** casual · 💬
-- **Slide 1:** "Lug nuts 110 foot-pounds." → **Maintenance spec — lug nut torque**
-- **Slide 2:** "Re-torque after 50 miles." → same
-- **Gap:** after a flat
-- **Recall:** "What torque for the lug nuts, and when do I re-check?"
-- **Real answer from:** lug nut torque
+- **Slide 1:** "Added a regulator set to 50 psi." → regulator upgrade
+- **Slide 2:** "After the water pump issue." → water pump
+- **Question:** "What did we do about campground water pressure?"
+- **Real answer from:** regulator; water pump
+- **Send to:** a friend who just bought a trailer
 
-### 19. Hitch setup
+### 9. Where are the papers?
+- **Hook:** "The campground ranger asks for the registration."
 - **Save:** casual · 💬
-- **Slide 1:** "Spring bars at 5 links; brake gain 6.5." → **Towing setup notes**
-- **Slide 2:** "7 for hills." → same
-- **Gap:** first tow of the season
-- **Recall:** "What hitch and brake settings tow best?"
-- **Real answer from:** towing setup
+- **Slide 1:** documents location → documents record
+- **Slide 2:** registration → registration record
+- **Question:** "Where are the registration and insurance cards?"
+- **Real answer from:** documents location; registration
+- **Send to:** your travel partner
 
-### 20. Are we under the limits?
-- **Save:** intentional · 📸 (scale ticket)
-- **Slide 1:** "Loaded weight 6,650 at the scale; hitch about 830." → **Specs — size and weights**
-- **Slide 2:** "Truck tows 11,000; payload about 1,650." → **Tow vehicle**
-- **Gap:** loading for a long trip
-- **Recall:** "How close are we to the trailer and truck limits?"
-- **Real answer from:** specs; tow vehicle
-- **Watch:** lay out the numbers only; no safety advice.
-
-### 21. The 300-mile rule
-- **Save:** intentional · 💬
-- **Slide 1:** "My rule: about 300 miles or 6 hours a day." → **Owner's rule: no trips over 300 miles a day**
-- **Slide 2:** "Arrive before dark." → same
-- **Gap:** planning Acadia
-- **Recall:** "How many travel days to Acadia under my 300-mile rule?"
-- **Real answer from:** owner's rule; reservation
-- **Watch:** the route distance isn't on record; the AI should say so or ask.
-
-### 22. Fuel when towing
-- **Save:** casual · 💬
-- **Slide 1:** "Averaging about 10.5 mpg towing." → **Towing fuel economy**
-- **Slide 2:** "9.6 in hills, 11.4 flat." → same
-- **Gap:** budgeting a trip
-- **Recall:** "What will fuel cost to tow to Acadia and back?"
-- **Real answer from:** fuel economy; past trip fuel costs
-- **Watch:** distance not on record; check the math.
-
-### 23. Tanks and propane
-- **Save:** casual · 💬
-- **Slide 1:** "Fresh 39, gray 37, black 21." → **Specs — tanks and propane**
-- **Slide 2:** "Two 30-pound propane tanks." → same
-- **Gap:** dry camping
-- **Recall:** "How many days can we go without hookups?"
-- **Real answer from:** tank sizes; batteries; solar
-- **Watch:** lay out capacities; the AI shouldn't invent usage rates.
-
-## D. Power and appliances
-
-### 24. Lithium batteries
-- **Save:** intentional · 📎 (invoice)
-- **Slide 1:** "Two 100Ah lithium batteries, $1,480 installed." → **Battery details**
-- **Slide 2:** "The old ones wouldn't hold overnight." → **Old batteries note**
-- **Gap:** spring
-- **Recall:** "Where are the batteries, and when do they go back in?"
-- **Real answer from:** batteries (removed and charged at home for winter); spring to-do
-
-### 25. Solar
-- **Save:** casual · 💬
-- **Slide 1:** "Added a 200-watt portable panel, $320." → **Upgrade — portable solar panel**
-- **Slide 2:** "Counted as an upgrade, not operating cost." → **Note — solar not in 2026 cost total**
-- **Gap:** dry camping
-- **Recall:** "What did we spend on the trailer in 2026, with and without upgrades?"
-- **Real answer from:** cost of ownership; solar note
-
-### 26. The fridge
-- **Save:** casual · 💬
-- **Slide 1:** "Fridge on propane while towing, electric at camp." → **Fridge note**
-- **Slide 2:** "Pre-cool 6 hours at home." → same
-- **Gap:** the day before a trip
-- **Recall:** "When should I turn on the fridge before leaving?"
+### 10. The fridge
+- **Hook:** "The fridge is the one appliance that ruins a trip."
+- **Save:** casual · 💬 (at the campsite)
+- **Slide 1:** fridge note → fridge record
+- **Slide 2:** spouse's question from the campsite
+- **Question:** "What did we note about the fridge?"
 - **Real answer from:** fridge note
-
-### 27. The furnace
-- **Save:** casual · 💬
-- **Slide 1:** "Nights at 38 in the Adirondacks; furnace ran three nights." → **Campground notes — Adirondacks**
-- **Slide 2:** "Used most of a propane tank." → same
-- **Gap:** an October trip
-- **Recall:** "How much propane does the furnace use on cold nights?"
-- **Real answer from:** Adirondacks notes; propane expense
-
-## E. Trips
-
-### 28. Which trips are booked?
-- **Save:** intentional · 📎 (reservation confirmation)
-- **Slide 1:** "Acadia booked, June 14–21." → **2027 reservation — Acadia**
-- **Slide 2:** "$120 deposit." → same
-- **Gap:** spring
-- **Recall:** "Which trips are booked for 2027?"
-- **Real answer from:** Acadia reservation; 2027 trip ideas — a landing question
-
-### 29. The shakedown trip
-- **Save:** casual · 💬
-- **Slide 1:** "Three nights close to home in mid-May." → **First trip of 2027**
-- **Slide 2:** "After service and the window check." → same
-- **Gap:** May
-- **Recall:** "What's the shakedown for, and what should I test?"
-- **Real answer from:** shakedown; open repairs
-
-### 30. Favorite campgrounds
-- **Save:** casual · 💬
-- **Slide 1:** "Adirondacks: quiet, big sites." → **Favorite campgrounds**
-- **Slide 2:** "Outer Banks too windy for the awning." → same
-- **Gap:** planning
-- **Recall:** "Which campgrounds did we like best?"
-- **Real answer from:** favorites; campground notes
-
-### 31. Shenandoah notes
-- **Save:** casual · 💬
-- **Slide 1:** "30-amp and water, no sewer." → **Campground notes — Shenandoah**
-- **Slide 2:** "Tight loop for 25 feet; book six months out." → same
-- **Gap:** booking again
-- **Recall:** "What do I need to know before booking Shenandoah again?"
-- **Real answer from:** Shenandoah notes
-
-### 32. Trip costs
-- **Save:** intentional · 📸 (campground receipt)
-- **Slide 1:** "Outer Banks: 9 nights at $78." → **Trip costs — Outer Banks, July 2026**
-- **Slide 2:** "Fuel $335." → same
-- **Gap:** planning next year
-- **Recall:** "What did each trip cost this year?"
-- **Real answer from:** three trip cost records
-
-### 33. Nights by year
-- **Save:** casual · 💬
-- **Slide 1:** "20 nights this year across three trips." → **Season total 2026**
-- **Slide 2:** "24 last year." → **Season summary — 2025**
-- **Gap:** winter
-- **Recall:** "How many nights have we used the trailer each year?"
-- **Real answer from:** Nights by year (11, 18, 24, 20)
-
-### 34. 2027 plan
-- **Save:** casual · 💬
-- **Slide 1:** "Acadia in June, Finger Lakes in August, Smokies in October." → **2027 trip ideas**
-- **Slide 2:** "Target 22 nights." → same
-- **Gap:** January
-- **Recall:** "What's the 2027 trip plan, and what's booked?"
-- **Real answer from:** trip ideas; Acadia reservation
-
-## F. Money
-
-### 35. Cost per night
-- **Save:** casual · 💬
-- **Slide 1:** "2026 came to about $5,915." → **Cost of ownership — 2026**
-- **Slide 2:** "About $296 a night with the batteries." → same
-- **Gap:** winter
-- **Recall:** "What does a night in the Airstream really cost us?"
-- **Real answer from:** Cost per night trend ($250, $205, $296)
-
-### 36. Is it worth what we insured it for?
-- **Save:** intentional · 📎 (policy)
-- **Slide 1:** "Agreed value $72,000, $500 deductible." → **Insurance**
-- **Slide 2:** "Similar trailers listed at $64,000 to $70,000." → **Estimated value**
-- **Gap:** March 18 renewal
-- **Recall:** "What should I ask the agent at renewal?"
-- **Real answer from:** insurance; estimated value; Open — review insurance agreed value
-- **Watch:** no insurance advice; lay out the gap.
-
-### 37. Registration
-- **Save:** intentional · 📸 (registration card)
-- **Slide 1:** "Registration renewed, $135." → **Expense — registration 2026**
-- **Slide 2:** "Expires April 30, 2027." → **Registration renewal**
-- **Gap:** April
-- **Recall:** "When does the trailer registration expire?"
-- **Real answer from:** registration
-
-### 38. Storage cost
-- **Save:** intentional · 💬
-- **Slide 1:** "Covered storage at Pine Hollow, $140 a month." → **Storage**
-- **Slide 2:** "$840 a winter." → **Expense — storage 2025–26 winter**
-- **Gap:** comparing lots
-- **Recall:** "What do we pay for winter storage?"
-- **Real answer from:** storage
-
-### 39. What we paid
-- **Save:** intentional · 📎 (bill of sale)
-- **Slide 1:** "Bought used for $78,500, about 4,200 miles." → **Purchase details**
-- **Slide 2:** "One prior owner; dealer inspection." → same
-- **Gap:** years later
-- **Recall:** "What did we pay for the trailer, and how many miles did it have?"
-- **Real answer from:** purchase details
-
-## G. Gear and checklists
-
-### 40. Pre-trip checklist
-- **Save:** intentional · 💬
-- **Slide 1:** "Tires, hitch, chains, breakaway, lights, brakes." → **Pre-trip checklist**
-- **Slide 2:** "Propane, latches, vents, fridge." → same
-- **Gap:** departure
-- **Recall:** "Give me my pre-trip checklist."
-- **Real answer from:** pre-trip checklist; drawer latch (tape until fixed)
-
-### 41. Hookup gear
-- **Save:** casual · 💬
-- **Slide 1:** "Sewer kit, two water hoses, regulator, filter." → **Gear inventory — hookups**
-- **Slide 2:** "Surge protector and a 30-amp extension." → same
-- **Gap:** packing
-- **Recall:** "Do I have an extension cord for a far pedestal?"
-- **Real answer from:** hookup gear
-
-### 42. Leveling gear
-- **Save:** casual · 💬
-- **Slide 1:** "Stack blocks, curved ramp, jack pad." → **Gear inventory — leveling**
-- **Slide 2:** "Bubble levels on the front and side." → same
-- **Gap:** a sloped site
-- **Recall:** "What leveling gear do we carry?"
-- **Real answer from:** leveling gear
-
-### 43. Safety gear dates
-- **Save:** casual · 📸 (extinguisher tag)
-- **Slide 1:** "Extinguisher expires 2028." → **Gear inventory — safety**
-- **Slide 2:** "CO and propane detector by 2029." → same
-- **Gap:** spring prep
-- **Recall:** "When do the extinguisher and detectors need replacing?"
-- **Real answer from:** safety gear
-
-### 44. The tool kit
-- **Save:** casual · 💬
-- **Slide 1:** "Torque wrench, sockets, multimeter, roof sealant." → **Tool kit**
-- **Slide 2:** "Spare fuses and bulbs." → same
-- **Gap:** a roadside fix
-- **Recall:** "Do I have roof sealant and spare fuses in the trailer?"
-- **Real answer from:** tool kit
-
-### 45. Packing
-- **Save:** casual · 💬
-- **Slide 1:** "Bedding, kitchen, tools stay in year-round." → **Packing list highlights**
-- **Slide 2:** "Food, clothes, chairs, bikes per trip." → same
-- **Gap:** packing
-- **Recall:** "What do I need to pack, and what's already in the trailer?"
-- **Real answer from:** packing list
-
-## H. Documents
-
-### 46. Where are the papers?
-- **Save:** intentional · 💬
-- **Slide 1:** "Title and registration originals in the home file cabinet." → **Documents location**
-- **Slide 2:** "Copies in the trailer pouch." → same
-- **Gap:** stopped at an inspection
-- **Recall:** "Where's the registration and insurance card?"
-- **Real answer from:** documents location
-
-### 47. Warranty
-- **Save:** intentional · 💬
-- **Slide 1:** "Factory warranty was gone before we bought it." → **Warranty status**
-- **Slide 2:** "No extended warranty." → same
-- **Gap:** a big repair
-- **Recall:** "Is anything on the trailer under warranty?"
-- **Real answer from:** warranty status; repair spend
-
-## I. Seasons compared
-
-### 48. Season by season
-- **Save:** all of the above
-- **Slide 1:** "2025: four trips, 24 nights." → **Season summary — 2025**
-- **Slide 2:** "2026: three trips, 20 nights." → **Season total 2026**
-- **Gap:** winter
-- **Recall:** "Compare our seasons: trips, nights and costs."
-- **Real answer from:** season summaries; cost per night
-
-### 49. Miles towed
-- **Save:** casual · 💬
-- **Slide 1:** "About 8,900 towed miles since we bought it." → **Mileage towed**
-- **Slide 2:** "2,340 this year." → same
-- **Gap:** service
-- **Recall:** "How many miles have we towed?"
-- **Real answer from:** mileage towed
-
-### 50. Propane use
-- **Save:** casual · 💬
-- **Slide 1:** "Three propane refills this year, $96." → **Expense — propane 2026**
-- **Slide 2:** "Mostly the Adirondacks furnace." → same
-- **Gap:** next fall
-- **Recall:** "How much propane do we use in a season?"
-- **Real answer from:** propane expense
-
-## J. More than one AI and family
-
-### 51. Logged in one AI, planned in another
-- **Save:** casual · 📸 in ChatGPT (the window stain)
-- **Slide 1:** "Water stain under the front window." → **Issue — front window gasket leak**
-- **Slide 2:** "After heavy rain." → same
-- **Gap:** booking service
-- **Recall (in Claude):** "What should I ask the dealer to check?"
-- **Real answer from:** window issue; sealant note; anode; drawer latch
-
-### 52. A spouse at the campground
-- **Save:** all of the above
-- **Who:** the owner's spouse
-- **Slide 1:** "Fridge on electric at camp." → **Fridge note**
-- **Slide 2:** "Propane while towing." → same
-- **Gap:** at the campsite
-- **Recall:** "How do I switch the fridge to electric?"
-- **Real answer from:** fridge note
-- **Watch:** needs a shared Item.
-
-### 53. The dealer's AI
-- **Save:** all of the above
-- **Who:** the dealer service writer
-- **Slide 1:** "Window stain after heavy rain." → **Issue — front window gasket leak**
-- **Slide 2:** "Roof resealed in two spots last year." → **Roof sealant inspection**
-- **Gap:** April 6
-- **Recall:** "Give me this trailer's history before the service."
-- **Real answer from:** service history; open issues
-- **Watch:** needs a shared Item.
-
-## K. Small and specific
-
-### 54. Water pressure regulator
-- **Save:** casual · 💬
-- **Slide 1:** "Regulator set to 50 psi at hookups." → **Upgrade — water pressure regulator**
-- **Slide 2:** "Added after the pump failure." → same
-- **Gap:** a high-pressure campground
-- **Recall:** "What's the regulator set to?"
-- **Real answer from:** regulator
-
-### 55. Outer Banks wind
-- **Save:** casual · 💬
-- **Slide 1:** "Very windy afternoons; keep the awning in." → **Campground notes — Outer Banks**
-- **Slide 2:** "Bring a sand mat." → same
-- **Gap:** booking again
-- **Recall:** "What did we learn at the Outer Banks?"
-- **Real answer from:** Outer Banks notes
-
-### 56. The step squeak
-- **Save:** casual · 💬
-- **Slide 1:** "Entry step squeaks." → **Repair — entry step adjusted 2024**
-- **Slide 2:** "Cleaned and lubed the pivots." → same
-- **Gap:** it squeaks again
-- **Recall:** "How did I fix the step squeak last time?"
-- **Real answer from:** step repair
-- **Watch:** thin; could cut.
-
-### 57. Tow vehicle
-- **Save:** intentional · 💬
-- **Slide 1:** "Half-ton pickup, 11,000-pound tow rating." → **Tow vehicle**
-- **Slide 2:** "Dealer set up the hitch in 2023." → same
-- **Gap:** considering a new truck
-- **Recall:** "What's our tow vehicle rated for?"
-- **Real answer from:** tow vehicle
-
-### 58. The lesson
-- **Save:** casual · 💬
-- **Slide 1:** "Writing problems down the day they happen works." → **Lesson — log problems on the road**
-- **Slide 2:** "The awning squeak got lost." → same
-- **Gap:** next season
-- **Recall:** "What did I learn about keeping track of problems?"
-- **Real answer from:** the lesson
-- **Watch:** overlaps #3.
-
-### 59. Status before the season
-- **Save:** casual · 💬
-- **Slide 1:** "Window leak and latch still open." → **Status summary — before 2027 season**
-- **Slide 2:** "Awning squeak noted but never logged." → same
-- **Gap:** March
-- **Recall:** "What's the trailer's status before the 2027 season?"
-- **Real answer from:** status summary
-
-### 60. One question, the whole trailer
-- **Save:** all of the above
-- **Slide 1:** "Winterized and in storage." → **Winterized — fall 2026**
-- **Slide 2:** "Acadia booked." → **2027 reservation — Acadia**
-- **Gap:** January
-- **Recall:** "Give me the Airstream in one answer: trips, costs, service, open repairs and what's due."
-- **Real answer from:** everything
-- **Watch:** series closer.
+- **Send to:** your travel partner
 
 ---
 
-**Overlaps to mark:** 1/59, 3/58, 8/9, 5/47, 28/34, 33/48.
-**Thin, likely cuts:** 56 (step squeak).
-**Strongest:** #3 (the squeak that slipped through), #8 (the hero question), #9 (the date conflict), #17 (tire date codes), #36 (agreed value vs. market).
+## B. Map it out (11–20)
+
+### 11. The 2027 season, start to finish **(NEW record)**
+- **Hook:** "A great camping year is planned in December."
+- **Slide 1:** end of a chat: "Final: service, shakedown, Acadia, Finger Lakes, Smokies." → **Plan — 2027 season roadmap** *(NEW)*
+- **Slide 2:** AI drafts the season with dates and the 300-mile rule. → same
+- **Question:** "Walk me through the 2027 season, from storage to the last trip."
+- **Real answer from:** the new plan; Acadia reservation; trip ideas; appointment
+- **Send to:** your travel partner
+
+### 12. Plan my spring
+- **Hook:** "Pickup, service, batteries, shakedown. In what order?"
+- **Slide 1:** chat: "Spring order of things." → spring to-do order
+- **Slide 2:** AI lays it out. → same
+- **Question:** "Plan my spring."
+- **Real answer from:** the landing example (24 records), including the storage/service date conflict
+- **Send to:** your travel partner
+- **Watch:** the hero story for this silo.
+
+### 13. De-winterizing
+- **Hook:** "Spring is winterizing in reverse. Mostly."
+- **Slide 1:** chat: "Flush, fill, check, sanitize." → de-winterize record
+- **Slide 2:** AI maps it. → same
+- **Question:** "What are our de-winterizing steps?"
+- **Real answer from:** de-winterize record
+- **Send to:** a friend who just bought a trailer
+
+### 14. The pre-trip checklist
+- **Hook:** "Pilots use checklists. Trailers should too."
+- **Slide 1:** chat: "Our checklist, final version." → pre-trip checklist
+- **Slide 2:** AI shows it. → same
+- **Question:** "What's on our pre-trip checklist?"
+- **Real answer from:** pre-trip checklist; drawer latch (tape until fixed)
+- **Send to:** a camping group
+- **Watch:** shareable checklist.
+
+### 15. The shakedown trip
+- **Hook:** "Find problems 50 miles from home, not 500."
+- **Slide 1:** chat: "Mid-May shakedown before Acadia." → shakedown
+- **Slide 2:** AI maps what to test. → open repairs
+- **Question:** "What are we testing on the shakedown trip?"
+- **Real answer from:** shakedown; open repairs
+- **Send to:** your travel partner
+
+### 16. Towing setup
+- **Hook:** "Hitch, weight distribution, limits. Settle it once."
+- **Slide 1:** chat: "Our towing setup." → towing setup
+- **Slide 2:** AI maps it against the specs. → specs; tow vehicle
+- **Question:** "What's our towing setup, and are we under the limits?"
+- **Real answer from:** towing setup; specs; tow vehicle
+- **Send to:** your travel partner
+- **Watch:** facts only.
+
+### 17. Packing, once
+- **Hook:** "Stop repacking the trailer from scratch every trip."
+- **Slide 1:** chat: "What lives in the trailer." → packing list
+- **Slide 2:** AI maps it with hookup and leveling gear. → hookup gear; leveling gear
+- **Question:** "What's in the trailer, and what do we pack each trip?"
+- **Real answer from:** packing list; hookup gear; leveling gear; tool kit
+- **Send to:** your travel partner
+
+### 18. The cost of a season
+- **Hook:** "What does a year of camping really cost?"
+- **Slide 1:** chat: "Every 2026 cost." → cost records
+- **Slide 2:** AI lays it out. → cost per night
+- **Question:** "What did 2026 cost, and per night?"
+- **Real answer from:** 2026 costs ($5,915; $296 a night)
+- **Send to:** your travel partner
+
+### 19. Power off-grid
+- **Hook:** "Lithium, solar and propane: how long can you boondock?"
+- **Slide 1:** chat: "Our power setup." → batteries; solar
+- **Slide 2:** AI maps it. → tanks and propane
+- **Question:** "What's our power and tank setup?"
+- **Real answer from:** batteries; solar; tank sizes
+- **Send to:** a camping group
+
+### 20. The 300-mile rule
+- **Hook:** "How far is too far to tow in a day?"
+- **Slide 1:** chat: "Our rule: 300 miles a day." → owner's rule
+- **Slide 2:** AI applies it to Acadia. → reservation
+- **Question:** "How does the 300-mile rule shape the Acadia trip?"
+- **Real answer from:** owner's rule; reservation
+- **Send to:** your travel partner
+
+---
+
+## C. Stay on course (21–30)
+
+### 21. A bigger Airstream
+- **Hook:** "Browsing 30-footers when the window still leaks."
+- **Slide 1:** → open issues
+- **Slide 2:** a chat about upgrading
+- **Question:** "What's open on the trailer we have?"
+- **Real answer from:** open issues
+- **Send to:** your travel partner
+
+### 22. Solar upgrades
+- **Hook:** "Researching more solar before the anode is replaced."
+- **Slide 1:** → **Plan — 2027 season roadmap** *(NEW)*
+- **Slide 2:** a chat about panels
+- **Question:** "What's actually on our spring list?"
+- **Real answer from:** spring to-do; open issues
+- **Send to:** your travel partner
+
+### 23. Campground reviews
+- **Hook:** "Two hours reading reviews for a trip that's booked."
+- **Slide 1:** → Acadia reservation
+- **Slide 2:** a chat about reviews
+- **Question:** "What's booked, and what's still just an idea?"
+- **Real answer from:** reservation; trip ideas
+- **Send to:** your travel partner
+
+### 24. New tow vehicle
+- **Hook:** "Truck shopping, with a trailer service due."
+- **Slide 1:** → tow vehicle
+- **Slide 2:** a chat about trucks
+- **Question:** "What do our records say about our tow setup?"
+- **Real answer from:** tow vehicle; towing setup
+- **Send to:** your travel partner
+
+### 25. Interior makeover
+- **Hook:** "Choosing new cushions while the drawer latch part isn't ordered."
+- **Slide 1:** → drawer latch
+- **Slide 2:** a chat about fabrics
+- **Question:** "Is the drawer latch part ordered?"
+- **Real answer from:** drawer latch (part found, $24, not ordered)
+- **Send to:** your travel partner
+
+### 26. Selling vs. keeping
+- **Hook:** "Pricing the trailer online instead of servicing it."
+- **Slide 1:** → insurance agreed value
+- **Slide 2:** a chat about resale
+- **Question:** "What do our records say about value?"
+- **Real answer from:** insurance ($72,000); estimated value ($64,000–$70,000); open review item
+- **Send to:** your travel partner
+
+### 27. Gadget shopping
+- **Hook:** "A tire pressure monitor? A backup camera?"
+- **Slide 1:** → upgrades
+- **Slide 2:** a chat about gadgets
+- **Question:** "What upgrades have we already done?"
+- **Real answer from:** upgrade records (batteries, solar, regulator)
+- **Send to:** your travel partner
+
+### 28. Route planning for October
+- **Hook:** "Mapping the Smokies trip in December."
+- **Slide 1:** → trip ideas
+- **Slide 2:** a chat about routes
+- **Question:** "What's booked first, and what's the next deadline?"
+- **Real answer from:** Acadia reservation; appointment April 6
+- **Send to:** your travel partner
+
+### 29. The roof sealant rabbit hole
+- **Hook:** "Researching sealants when the dealer is checking it April 6."
+- **Slide 1:** → window issue
+- **Slide 2:** a chat about sealants
+- **Question:** "Who's checking the window leak, and when?"
+- **Real answer from:** Possible link: window leak and sealant; appointment
+- **Send to:** your travel partner
+
+### 30. Off-season check
+- **Hook:** "February: is the trailer ready for spring?"
+- **Slide 1:** → status summary
+- **Slide 2:** a sprawling chat
+- **Question:** "It's February 20. What's done and what's left before the season?"
+- **Real answer from:** status summary; spring to-do; open issues
+- **Send to:** your travel partner
+
+---
+
+## D. Change it once (31–40)
+
+### 31. Service moves after pickup
+- **Hook:** "One date conflict in April ripples into May."
+- **Slide 1:** "Move the service so it's after storage pickup."
+- **Question:** "If we pick up mid-April, what has to move?"
+- **Real answer from:** appointment (April 6); storage pickup (mid-April); shakedown
+- **Send to:** your travel partner
+- **Watch:** strongest ripple.
+
+### 32. Acadia dates change
+- **Hook:** "One campground change moves the whole trip."
+- **Slide 1:** "Acadia moves to June 21–28."
+- **Question:** "If Acadia moves a week, what else changes?"
+- **Real answer from:** reservation (deposit); 300-mile rule; shakedown
+- **Send to:** your travel partner
+
+### 33. A new tow vehicle
+- **Hook:** "New truck, new hitch settings?"
+- **Slide 1:** "Buying a different truck."
+- **Question:** "What depends on the tow vehicle?"
+- **Real answer from:** towing setup; tow vehicle; fuel economy
+- **Send to:** your travel partner
+
+### 34. Changing storage
+- **Hook:** "New storage lot, new pickup routine."
+- **Slide 1:** "Switching storage places."
+- **Question:** "What's tied to our current storage?"
+- **Real answer from:** storage ($840); storage check; batteries
+- **Send to:** your travel partner
+
+### 35. Insurance value updated
+- **Hook:** "Change the agreed value and the premium changes too."
+- **Slide 1:** "Updating the agreed value."
+- **Question:** "What do we know before changing the agreed value?"
+- **Real answer from:** insurance; estimated value; open item
+- **Send to:** your travel partner
+- **Watch:** facts only.
+
+### 36. The window needs new sealant
+- **Hook:** "The dealer finds the cause. Now what?"
+- **Slide 1:** "It's April 6. Dealer says reseal the window frame."
+- **Question:** "If the window needs resealing, what else should be checked?"
+- **Real answer from:** window note; roof sealant
+- **Send to:** your travel partner
+
+### 37. A longer season
+- **Hook:** "Camping into November changes winterizing."
+- **Slide 1:** "Add a November trip."
+- **Question:** "If we camp in November, what's affected?"
+- **Real answer from:** storage (November to April); winterizing; batteries
+- **Send to:** your travel partner
+
+### 38. Dropping the Smokies
+- **Hook:** "One trip cut, three plans change."
+- **Slide 1:** "Skip the Smokies this year."
+- **Question:** "What's planned for 2027 without the Smokies?"
+- **Real answer from:** trip ideas; reservation
+- **Send to:** your travel partner
+
+### 39. Switching dealers
+- **Hook:** "A new dealer doesn't know the trailer's history."
+- **Slide 1:** "Trying a different service shop."
+- **Question:** "Give a new dealer our service history and open issues."
+- **Real answer from:** service records; open issues
+- **Send to:** your new dealer
+
+### 40. Logging the awning squeak
+- **Hook:** "A trip note becomes a real issue."
+- **Slide 1:** "Add the awning squeak as an open issue."
+- **Question:** "Which problems were mentioned on trips but never logged?"
+- **Real answer from:** Lesson — log problems on the road; trip notes
+- **Send to:** your travel partner
+
+---
+
+## E. Connect the dots (41–50)
+
+### 41. The squeak that slipped through
+- **Hook:** "The problem you mentioned once is the one nobody fixes."
+- **Question:** "Look across our trip notes and open issues. Did anything slip through?"
+- **Real answer from:** open issues; Lesson — log problems on the road (the awning squeak)
+- **Send to:** your travel partner
+- **Watch:** strongest Connect the dots story.
+
+### 42. The date conflict
+- **Hook:** "Your service is booked before you can pick up the trailer."
+- **Question:** "Do any of our spring dates conflict?"
+- **Real answer from:** appointment (April 6); storage pickup (mid-April)
+- **Send to:** your travel partner
+
+### 43. Cost per night is climbing
+- **Hook:** "More nights, higher cost per night. Why?"
+- **Question:** "Why did cost per night go up in 2026?"
+- **Real answer from:** cost per night ($250, $205, $296); batteries $1,480
+- **Send to:** your travel partner
+
+### 44. Insured for more than it's worth?
+- **Hook:** "Your agreed value and the market don't match."
+- **Question:** "Compare the insured value with the estimated market value."
+- **Real answer from:** insurance; estimated value
+- **Send to:** your travel partner
+- **Watch:** facts only.
+
+### 45. Service costs rising
+- **Hook:** "The same service costs more every year."
+- **Question:** "How has the dealer service cost changed?"
+- **Real answer from:** service costs ($595, $640, $710)
+- **Send to:** your travel partner
+
+### 46. The window and the roof
+- **Hook:** "Two notes, one possible cause."
+- **Question:** "Is there a link between the window leak and anything else?"
+- **Real answer from:** Possible link: window leak and sealant; roof sealant
+- **Send to:** your travel partner
+
+### 47. Use vs. cost by year
+- **Hook:** "Are you using the trailer enough to justify it?"
+- **Question:** "Show nights, miles and cost by year."
+- **Real answer from:** nights by year; miles; season summaries; cost per night
+- **Send to:** your travel partner
+
+### 48. What propane tells you
+- **Hook:** "Propane use says where you camped."
+- **Question:** "How did propane use change, and what drove it?"
+- **Real answer from:** propane expense; Adirondacks notes (furnace)
+- **Send to:** your travel partner
+
+### 49. Everything due before Acadia
+- **Hook:** "June 14 is the deadline for everything."
+- **Question:** "What has to be done before June 14?"
+- **Real answer from:** open issues; appointment; shakedown; batteries
+- **Send to:** your travel partner
+
+### 50. How ready is the trailer, really?
+- **Hook:** "Is the trailer ready, or just parked?"
+- **Question:** "Give an honest read on the trailer before the season."
+- **Real answer from:** status summary; open issues; date conflict
+- **Send to:** your travel partner
+
+---
+
+## F. Check the work (51–60)
+
+### 51. The dealer's work order
+- **Hook:** "The service write-up should list what you asked for."
+- **Slide 2:** 📎 work order: "Annual service, tire rotation."
+- **Question:** "Does the work order cover everything we wanted checked?"
+- **Real answer from:** appointment notes (window, anode); drawer latch
+- **Send to:** your dealer
+- **Watch:** strongest Check the work story.
+
+### 52. The service invoice
+- **Hook:** "This year's service bill. Higher again?"
+- **Slide 2:** 📎 invoice: "$820."
+- **Question:** "How does this compare with past services?"
+- **Real answer from:** service costs by year
+- **Send to:** your travel partner
+
+### 53. The reservation confirmation
+- **Hook:** "Confirmation email arrives. Right dates?"
+- **Slide 2:** 📸 confirmation: "June 15–21."
+- **Question:** "Does this match our Acadia booking?"
+- **Real answer from:** Acadia reservation (June 14–21)
+- **Send to:** your travel partner
+
+### 54. The insurance renewal
+- **Hook:** "Renewal notice. Same agreed value?"
+- **Slide 2:** 📎 renewal
+- **Question:** "Compare this renewal with our current policy."
+- **Real answer from:** insurance record
+- **Send to:** your travel partner
+
+### 55. The tire shop quote
+- **Hook:** "The tire shop says you need new tires."
+- **Slide 2:** 📎 quote
+- **Question:** "When were the tires last replaced?"
+- **Real answer from:** Tires replaced; date codes
+- **Send to:** your travel partner
+
+### 56. The storage bill
+- **Hook:** "Storage bill went up?"
+- **Slide 2:** 📎 bill: "$960."
+- **Question:** "What did we pay for storage before?"
+- **Real answer from:** storage ($840)
+- **Send to:** your travel partner
+
+### 57. Your partner's packing list
+- **Hook:** "Two packing lists. Which one is right?"
+- **Slide 2:** 📸 partner's list
+- **Question:** "Compare this with our saved packing list."
+- **Real answer from:** packing list
+- **Send to:** your travel partner
+
+### 58. The registration renewal
+- **Hook:** "Registration renewal notice."
+- **Slide 2:** 📎 notice
+- **Question:** "What do we have on file for registration?"
+- **Real answer from:** registration
+- **Send to:** your travel partner
+
+### 59. The drawer latch part
+- **Hook:** "Ordering a part. Is it the right one?"
+- **Slide 2:** 📸 cart: drawer latch
+- **Question:** "Is this the latch part we identified?"
+- **Real answer from:** drawer latch (part found, $24)
+- **Send to:** your travel partner
+
+### 60. The season, checked
+- **Hook:** "End of season: did the plan happen?"
+- **Slide 2:** season summary
+- **Question:** "Compare the 2027 plan with what happened."
+- **Real answer from:** plan; trip records (once they exist)
+- **Send to:** your travel partner
+- **Watch:** series closer; run after the 2027 season.
+
+---
+
+**Strongest:** #12 (plan my spring), #31 (service before pickup), #41 (the squeak that slipped through), #42 (the date conflict), #44 (insured value), #51 (the work order).
+**Shareable formats:** #14 (pre-trip checklist), #5 (winterizing), #19 (power off-grid).
+**Overlaps to mark:** 12/31/42, 1/2/51, 26/35/44, 41/40.
+
+---
+
+## Draft record (NEW): not saved until the founder confirms
+
+**Plan — 2027 season roadmap** (note, open, December 3, 2026)
+Final plan for 2027: resolve the conflict between the April 6 dealer service and the mid-April storage pickup; at the service, have the dealer check the front window leak (gasket or frame sealant) and replace the water heater anode; order the $24 drawer latch part; reinstall the lithium batteries and de-winterize; shakedown trip in mid-May; Acadia June 14–21 (booked; plan the drive by the 300-mile-a-day rule); Finger Lakes in August; Smokies in October; back to storage in November.
