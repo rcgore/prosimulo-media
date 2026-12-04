@@ -14,8 +14,8 @@
       "b": "with who and when.",
       "step": 1,
       "title": "Fernwood Studio",
-      "fs": 42,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 14, 2026</span><br><b>Decision — seat check at checkout</b><br>Decided by Maya after Theo's question, November 14: the booking form checks seats again at the moment of payment, and holds the seat for 10 minutes while the student checks out. If time runs out, the seat is released.</div>"
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 14, 2026</span><br><b>Decision — seat check at checkout</b><br>Decided by Maya after Theo's question, November 14: the booking form checks seats again at the moment of payment, and holds the seat for 10 minutes while the student checks out.<br><br>If time runs out, the seat is released.</div>"
     },
     {
       "a": "Ten minutes or fifteen?",
@@ -30,15 +30,15 @@
       "b": "Why not 15 minutes?",
       "step": 2,
       "title": "Cursor",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's the seat hold, and why wasn't Grok's suggestion taken?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">10 minutes (decision, November 14): the seat is held while the student checks out and released if time runs out.<br><br>Grok suggested 15 minutes for slower phone users on November 28. Cursor kept 10 because the saved decision says 10 and the record wins until Maya decides otherwise.<br><br>The question is still open for Maya.</div>"
+      "fs": 53,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's the seat hold, and why wasn't Grok's suggestion taken?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">10 minutes (decision, November 14): the seat is held while the student checks out and released if time runs out.<br><br>Grok suggested 15 minutes for slower phone users on November 28.<br><br>Cursor kept 10 because the saved decision says 10 and the record wins until Maya decides otherwise.<br><br>The question is still open for Maya.</div>"
     },
     {
       "a": "Back on track.",
       "b": "What's next on the plan?",
       "step": 3,
       "title": "Cursor",
-      "fs": 40,
+      "fs": 79,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's next on the plan?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Script 1, one price source, on staging.<br><br>The seat hold stays at 10 minutes; Cursor flagged Grok's 15-minute suggestion for Maya at the Friday check-in.</div>",
       "hfs": 46
     },

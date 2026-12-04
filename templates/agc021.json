@@ -14,7 +14,7 @@
       "b": "Scripts 1–6 are the job.",
       "step": 1,
       "title": "Fernwood Studio",
-      "fs": 42,
+      "fs": 58,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved December 3, 2026</span><br><b>Sprint — pre-launch fixes (master)</b><br>Goal: close every mismatch found by the November 30 sweep and the open launch issues, so the January 18 launch matches the records.<br><br>In scope: Scripts 1–6.<br><br>Out of scope: framework changes, the calendar library upgrade (stay on version 4), gift cards (March 2027), live chat, new features.</div>"
     },
     {
@@ -31,7 +31,7 @@
       "b": "Is a rewrite in the sprint?",
       "step": 2,
       "title": "Cursor",
-      "fs": 40,
+      "fs": 57,
       "hfs": 46,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is a framework change part of this sprint?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No.<br><br>The sprint master lists framework changes as out of scope, and Maya decided on October 14 to rebuild on the existing site because the class booking code already works.<br><br>The sprint's job is to close the November 30 mismatches and the open launch issues before January 18.</div>"
     },
@@ -40,7 +40,7 @@
       "b": "What's next on the sprint?",
       "step": 3,
       "title": "Cursor",
-      "fs": 40,
+      "fs": 66,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">So what's next on the sprint?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Script 1, one price source: make one data file the only source of prices for session pages, the calendar, the cart and the shop, and add a check that fails the build on any price that isn't in that file.<br><br>Build it on staging; nothing deploys December 5–14.</div>",
       "hfs": 46
     },

@@ -14,8 +14,8 @@
       "b": "what's in, what's out.",
       "step": 1,
       "title": "Fernwood Studio",
-      "fs": 42,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved December 3, 2026</span><br><b>Sprint — pre-launch fixes (master)</b><br>Goal: close every mismatch found by the November 30 sweep and the open launch issues, so the January 18 launch matches the records.<br>In scope: Scripts 1–6.<br>Out of scope: framework changes, the calendar library upgrade (stay on version 4), gift cards (March 2027), live chat, new features.</div>"
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved December 3, 2026</span><br><b>Sprint — pre-launch fixes (master)</b><br>Goal: close every mismatch found by the November 30 sweep and the open launch issues, so the January 18 launch matches the records.<br><br>In scope: Scripts 1–6.<br><br>Out of scope: framework changes, the calendar library upgrade (stay on version 4), gift cards (March 2027), live chat, new features.</div>"
     },
     {
       "a": "A new feature idea,",
@@ -30,7 +30,7 @@
       "b": "Where do new ideas go?",
       "step": 2,
       "title": "Cursor",
-      "fs": 40,
+      "fs": 57,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's in scope for launch, and where do new ideas go?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">For launch (brief v2): a page per class session plus the /classes calendar, a shop for 24 pieces with Stripe checkout, newsletter signup and visit counting without cookies.<br><br>The sprint adds only Scripts 1–6 and lists new features as out of scope.<br><br>Ideas outside that wait for Maya; gift cards, for example, were parked until March 2027.</div>",
       "hfs": 46
     },
@@ -39,7 +39,7 @@
       "b": "What's next on the roadmap?",
       "step": 3,
       "title": "Cursor",
-      "fs": 40,
+      "fs": 62,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Got it. What's next on the roadmap?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Script 1, one price source, comes first because it prevents the repeat price mismatches.<br><br>Scripts 2–4 follow in any order.<br><br>Scripts 5 and 6 wait on Maya's Etsy decision and the accountant's tax answer.</div>",
       "hfs": 44
     },

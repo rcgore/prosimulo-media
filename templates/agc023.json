@@ -14,9 +14,9 @@
       "b": "They wait until March 2027.",
       "step": 1,
       "title": "Fernwood Studio",
-      "fs": 42,
+      "fs": 72,
       "hfs": 46,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 9, 2026</span><br><b>Decision — gift cards wait until after launch</b><br>Decided by Maya, November 9: gift cards are not part of the January launch. They add a second checkout flow and Theo's estimate doesn't include them. Revisit in March 2027.</div>"
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 9, 2026</span><br><b>Decision — gift cards wait until after launch</b><br>Decided by Maya, November 9: gift cards are not part of the January launch.<br><br>They add a second checkout flow and Theo's estimate doesn't include them.<br><br>Revisit in March 2027.</div>"
     },
     {
       "a": "Now the chat",
@@ -31,7 +31,7 @@
       "b": "Are gift cards in scope?",
       "step": 2,
       "title": "Cursor",
-      "fs": 40,
+      "fs": 86,
       "hfs": 46,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Are gift cards in scope?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No.<br><br>Gift cards wait until March 2027 (decision, November 9), and the sprint lists them as out of scope.</div>"
     },
@@ -40,7 +40,7 @@
       "b": "What should we do instead?",
       "step": 3,
       "title": "Cursor",
-      "fs": 40,
+      "fs": 66,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What should we be working on instead?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The sprint: close the November 30 mismatches and the open launch issues before January 18.<br><br>Next is Script 1, one price source.<br><br>Gift cards come back for review in March 2027.</div>",
       "hfs": 44
     },

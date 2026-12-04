@@ -14,9 +14,9 @@
       "b": "Save what was decided.",
       "step": 1,
       "title": "Fernwood Studio",
-      "fs": 42,
+      "fs": 51,
       "hfs": 46,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 29, 2026</span><br><b>Note — calendar library stays on version 4</b><br>Cursor tried updating the calendar library from version 4 to 5 on November 29. Version 5 changed how dates are compared, and the past-session redirect to /classes stopped working in testing. Rolled back. Decision (Theo, approved by Maya): stay on version 4 until after the January 18 launch; revisit in February.</div>"
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 29, 2026</span><br><b>Note — calendar library stays on version 4</b><br>Cursor tried updating the calendar library from version 4 to 5 on November 29.<br><br>Version 5 changed how dates are compared, and the past-session redirect to /classes stopped working in testing.<br><br>Rolled back.<br><br>Decision (Theo, approved by Maya): stay on version 4 until after the January 18 launch; revisit in February.</div>"
     },
     {
       "a": "The changelog looks great.",
@@ -32,7 +32,7 @@
       "b": "Is the upgrade in it?",
       "step": 2,
       "title": "Cursor",
-      "fs": 40,
+      "fs": 72,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is upgrading the calendar library in this sprint?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No, it's out of scope.<br><br>Version 5 broke the past-session redirect on November 29, so the decision is to stay on version 4 until after the January 18 launch and revisit in February.</div>"
     },
     {
@@ -40,7 +40,7 @@
       "b": "What's next, then?",
       "step": 3,
       "title": "Cursor",
-      "fs": 40,
+      "fs": 82,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's next, then?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Script 1, one price source, on staging.<br><br>The calendar library stays on version 4 until after the January 18 launch; version 5 gets another look in February.</div>"
     },
     {

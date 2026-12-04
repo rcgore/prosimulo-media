@@ -14,9 +14,9 @@
       "b": "Rebuild on the existing site.",
       "step": 1,
       "title": "Fernwood Studio",
-      "fs": 42,
+      "fs": 57,
       "hfs": 46,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved October 14, 2026</span><br><b>Decision — rebuild on the existing site, not Shopify</b><br>Decided by Maya, October 14: rebuild on the existing site rather than moving to Shopify.<br><br>Why: the class booking code already works, and Shopify would cost about $39 a month plus about $25 a month for a booking app. Theo can extend the current site.<br><br>Ruled out: Shopify, Squarespace.</div>"
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved October 14, 2026</span><br><b>Decision — rebuild on the existing site, not Shopify</b><br>Decided by Maya, October 14: rebuild on the existing site rather than moving to Shopify.<br><br>Why: the class booking code already works, and Shopify would cost about $39 a month plus about $25 a month for a booking app.<br><br>Theo can extend the current site.<br><br>Ruled out: Shopify, Squarespace.</div>"
     },
     {
       "a": "Someone suggests",
@@ -31,7 +31,7 @@
       "b": "Why not Shopify?",
       "step": 2,
       "title": "Cursor",
-      "fs": 40,
+      "fs": 66,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Why aren't we on Shopify?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Maya decided on October 14 to rebuild on the existing site.<br><br>The class booking code already works, and Shopify would cost about $39 a month plus about $25 a month for a booking app.<br><br>Shopify and Squarespace were both ruled out.</div>"
     },
     {
@@ -39,7 +39,7 @@
       "b": "OK. What's next?",
       "step": 3,
       "title": "Cursor",
-      "fs": 40,
+      "fs": 72,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">OK. What's next?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Script 1, one price source, then Scripts 2–4 in any order: the privacy sentence and footer links, the sold-out label and image text, and the Pay button on small phones.<br><br>Staging only until December 15.</div>"
     },
     {

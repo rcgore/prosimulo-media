@@ -14,7 +14,7 @@
       "b": "Goal, scope, and what's out.",
       "step": 1,
       "title": "Fernwood Studio",
-      "fs": 42,
+      "fs": 58,
       "hfs": 46,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved December 3, 2026</span><br><b>Sprint — pre-launch fixes (master)</b><br>Goal: close every mismatch found by the November 30 sweep and the open launch issues, so the January 18 launch matches the records.<br><br>In scope: Scripts 1–6.<br><br>Out of scope: framework changes, the calendar library upgrade (stay on version 4), gift cards (March 2027), live chat, new features.</div>"
     },
@@ -32,7 +32,7 @@
       "b": "What's in it for phones?",
       "step": 2,
       "title": "Cursor",
-      "fs": 40,
+      "fs": 55,
       "hfs": 46,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's in the sprint for phones?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Script 4: on small-screen phones, keep the Pay button visible without scrolling past the cancellation text, while the cancellation line stays on the page.<br><br>Maya found the problem testing staging on her phone on November 25, and 62% of visits are on phones.<br><br>It doesn't depend on the other scripts, so it can be built any time on staging.</div>"
     },
@@ -41,7 +41,7 @@
       "b": "What should I build next?",
       "step": 3,
       "title": "Cursor",
-      "fs": 40,
+      "fs": 62,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">So what should I build next?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Script 1 goes first, because it stops the repeat price mismatches.<br><br>Script 4, the Pay button, can follow any time; it doesn't depend on the others.<br><br>It's done when the Pay button shows on load on the smallest test phone and the cancellation line still shows.</div>",
       "hfs": 44
     },

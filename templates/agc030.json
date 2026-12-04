@@ -14,8 +14,8 @@
       "b": "before the sprint.",
       "step": 1,
       "title": "Fernwood Studio",
-      "fs": 42,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved December 3, 2026</span><br><b>Sprint roadmap — pre-launch fixes</b><br>Script 1 (one price source) first, because it prevents the repeat mismatches.<br>Scripts 2–4 next and independent.<br>Script 5 waits on Maya's Etsy decision.<br>Script 6 waits on the accountant's answer on pickup tax.<br>Build on staging only until December 15; production deploy after the freeze, then the deploy checklist.</div>"
+      "fs": 53,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved December 3, 2026</span><br><b>Sprint roadmap — pre-launch fixes</b><br>Script 1 (one price source) first, because it prevents the repeat mismatches.<br><br>Scripts 2–4 next and independent.<br><br>Script 5 waits on Maya's Etsy decision.<br><br>Script 6 waits on the accountant's answer on pickup tax.<br><br>Build on staging only until December 15; production deploy after the freeze, then the deploy checklist.</div>"
     },
     {
       "a": "An hour on the signup.",
@@ -30,7 +30,7 @@
       "b": "Is the signup in the sprint?",
       "step": 2,
       "title": "Cursor",
-      "fs": 40,
+      "fs": 72,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">We've spent an hour redesigning the newsletter signup. Is that in the sprint?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No.<br><br>Newsletter signup is already in brief v2's launch scope, and the sprint covers only Scripts 1–6; new features are out of scope.</div>",
       "hfs": 42
     },
@@ -39,7 +39,7 @@
       "b": "Done, blocked, and next.",
       "step": 3,
       "title": "Cursor",
-      "fs": 40,
+      "fs": 64,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which scripts are done, which are blocked, and what's next?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No script has a build report on record yet, so none is done.<br><br>Ready to build: Scripts 1–4, with Script 1 first.<br><br>Blocked: Script 5 (waiting on Maya's Etsy decision) and Script 6 (waiting on the accountant's pickup-tax answer).</div>"
     },
     {
