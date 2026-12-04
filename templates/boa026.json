@@ -13,8 +13,9 @@
       "a": "The AC issue is still open.",
       "b": "No fix on that record.",
       "step": 1,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Cool Change.</span><br><br><b>Port cabin AC not cooling normally</b><br>During winterization, the port cabin air-conditioning unit was observed not cooling normally. No diagnosis, repair, or cause has been established yet.</div>",
+      "title": "Cool Change",
+      "fs": 70,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved — no date</span><br><br><b>Port cabin AC not cooling normally</b><br><br>During winterization, the port cabin air-conditioning unit was observed not cooling normally.<br><br>No diagnosis, repair, or cause has been established yet.</div>",
       "hfs": 44
     },
     {
@@ -22,24 +23,24 @@
       "b": "Diagnosing it again.",
       "step": 2,
       "title": "Port cabin AC",
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The port cabin AC isn't cooling.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Is it blowing air, just not cold air?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Air's moving. Just not cold.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Does the unit run steadily, or cut out?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">It runs. Where do I even start?</div>"
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The port cabin AC isn't cooling.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Air's moving. Just not cold.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">It runs. Where do I even start?</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
     },
     {
       "a": "Are we still on plan?",
       "b": "Already diagnosed?",
       "step": 2,
       "title": "New chat",
-      "fs": 42,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Did anyone already diagnose the port cabin AC?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Yes. The yard found a clogged seawater strainer, cleaned it and confirmed normal cooling ($285). Neither that repair nor the issue has a date.</div>"
+      "fs": 78,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Did anyone already diagnose the port cabin AC?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Yes.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The yard found a clogged seawater strainer, cleaned it and confirmed normal cooling ($285).</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Neither that repair nor the issue has a date.</div>"
     },
     {
       "a": "Back on track.",
       "b": "Is it actually fixed?",
       "step": 3,
       "title": "New chat",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is the port cabin AC problem actually fixed?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The repair says so: the yard cleaned a clogged seawater strainer and confirmed normal cooling ($285). But the issue is still marked open, and neither record has a date. The warranty plan says to close or confirm it before June 2028.</div>"
+      "fs": 70,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is the port cabin AC problem actually fixed?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The repair says so: the yard cleaned a clogged seawater strainer and confirmed normal cooling ($285).</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">But the issue is still marked open, and neither record has a date.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The warranty plan says to close or confirm it before June 2028.</div>"
     },
     {
       "a": "Find your example.",

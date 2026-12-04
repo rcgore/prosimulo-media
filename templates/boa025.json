@@ -13,8 +13,9 @@
       "a": "Spring commissioning is saved.",
       "b": "Teak is already in it.",
       "step": 1,
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Cool Change.</span><br><br><b>Spring commissioning and exterior detail — 2026</b><br>May 22, 2026 · $3,050<br>Commissioned vessel for 2026 boating season. Work performed: Launch inspection; Hull/topside polish and wax; Teak service; Deck hardware and rub rail inspection.<br><br>Earlier springs included teak too: May 23, 2025 (teak care) and May 24, 2024 (exterior teak cleaned and treated).</div>",
+      "title": "Cool Change",
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved May 22, 2026</span><br><br><b>Spring commissioning and exterior detail — 2026</b><br><br>May 22, 2026 · $3,050<br><br>Commissioned vessel for 2026 boating season.<br><br>Work performed: Launch inspection; Hull/topside polish and wax; Teak service; Deck hardware and rub rail inspection.<br><br>Earlier springs included teak too: May 23, 2025 (teak care) and May 24, 2024 (exterior teak cleaned and treated).</div>",
       "hfs": 44
     },
     {
@@ -22,24 +23,24 @@
       "b": "Oil the teak, or not.",
       "step": 2,
       "title": "Teak",
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Oil the teak, or let it go gray?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Which look do you like better?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Golden looks great. Gray is less work.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">How much upkeep are you up for each season?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">No idea. I've been reading about it for an hour.</div>"
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Oil the teak, or let it go gray?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Golden looks great. Gray is less work.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">No idea. I've been reading about it for an hour.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
     },
     {
       "a": "Are we still on plan?",
       "b": "Redo the teak?",
       "step": 2,
       "title": "New chat",
-      "fs": 42,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is redoing the teak in our plans?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Teak care is already part of spring commissioning. It was done each spring (2024, 2025 and 2026), and it's on the 2027 spring plan as \"exterior detail and teak.\"</div>"
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is redoing the teak in our plans?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Teak care is already part of spring commissioning.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">It was done each spring (2024, 2025 and 2026), and it's on the 2027 spring plan as \"exterior detail and teak.\"</div>"
     },
     {
       "a": "Back on track.",
       "b": "What's in commissioning?",
       "step": 3,
       "title": "New chat",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's included in spring commissioning?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Launch inspection, systems recommissioned, hull and topsides polished and waxed, teak service, and deck hardware and rub-rail inspection: $3,050 in 2026. The watermaker is recommissioned separately.</div>"
+      "fs": 70,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's included in spring commissioning?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Launch inspection, systems recommissioned, hull and topsides polished and waxed, teak service, and deck hardware and rub-rail inspection: $3,050 in 2026.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The watermaker is recommissioned separately.</div>"
     },
     {
       "a": "Find your example.",

@@ -13,32 +13,33 @@
       "a": "The fuel plan is saved.",
       "b": "Filters, not additives.",
       "step": 1,
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Cool Change.</span><br><br><b>Fuel system and tankage</b><br>Twin 225-gallon diesel tanks with Racor 900MA primary fuel/water separators; 450 gallons total capacity.<br><br>Scheduled service:<br>Drain/check fuel-water separator bowls: routinely<br>Replace Racor elements: annually or on restriction<br>Inspect fuel hoses, deck fills, vents and clamps: annually<br>Check tanks for water or microbial contamination: each season</div>"
+      "title": "Cool Change",
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved June 1, 2023</span><br><br><b>Fuel system and tankage</b><br><br>Twin 225-gallon diesel tanks with Racor 900MA primary fuel/water separators; 450 gallons total capacity.<br><br>Scheduled service:<br>Drain/check fuel-water separator bowls: routinely<br>Replace Racor elements: annually or on restriction<br>Inspect fuel hoses, deck fills, vents and clamps: annually<br>Check tanks for water or microbial contamination: each season</div>"
     },
     {
       "a": "Down the rabbit hole.",
       "b": "Reading about additives.",
       "step": 2,
       "title": "Diesel additives",
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">An hour into diesel additive threads.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">What got you started on additives?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Stories about stuff growing in fuel tanks.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Is that something you've seen, or just reading?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Just reading. So many opinions.</div>"
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">An hour into diesel additive threads.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Stories about stuff growing in fuel tanks.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Just reading. So many opinions.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
     },
     {
       "a": "Are we still on plan?",
       "b": "A fuel additive?",
       "step": 2,
       "title": "New chat",
-      "fs": 42,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is a fuel additive anywhere in our plans or records?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No. Neither plan mentions one, and no fuel record shows a problem. The fuel system schedule: drain the separator bowls routinely, change the Racor elements annually and check the tanks for water or contamination each season.</div>"
+      "fs": 70,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is a fuel additive anywhere in our plans or records?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Neither plan mentions one, and no fuel record shows a problem.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The fuel system schedule: drain the separator bowls routinely, change the Racor elements annually and check the tanks for water or contamination each season.</div>"
     },
     {
       "a": "Back on track.",
       "b": "Fuel use per hour?",
       "step": 3,
       "title": "New chat",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's our actual fuel use per hour?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">About 22.5 gallons an hour, and steady: 22.5 in 2023, 2024 and 2025, and 22.9 in 2026. That's 13,800 gallons over 611 hours.</div>"
+      "fs": 96,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's our actual fuel use per hour?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">About 22.5 gallons an hour, and steady: 22.5 in 2023, 2024 and 2025, and 22.9 in 2026.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">That's 13,800 gallons over 611 hours.</div>"
     },
     {
       "a": "Find your example.",

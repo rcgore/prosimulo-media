@@ -13,32 +13,33 @@
       "a": "Coolant service is saved.",
       "b": "Done May 30, 2025.",
       "step": 1,
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Cool Change.</span><br><br><b>Volvo two-year coolant service — 301 hours</b><br>May 30, 2025.<br>Completed the two-year coolant service before the 2025 operating season. Drained and renewed engine coolant on both Volvo Penta D6-440 propulsion engines, inspected expansion tanks, caps, hoses and clamps, pressure-checked the cooling systems and confirmed normal operating temperature. Propulsion hour meters remained at 301 hours from the end of the 2024 season.</div>"
+      "title": "Cool Change",
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved May 30, 2025</span><br><br><b>Volvo two-year coolant service — 301 hours</b><br><br>May 30, 2025.<br><br>Completed the two-year coolant service before the 2025 operating season.<br><br>Drained and renewed engine coolant on both Volvo Penta D6-440 propulsion engines, inspected expansion tanks, caps, hoses and clamps, pressure-checked the cooling systems and confirmed normal operating temperature.<br><br>Propulsion hour meters remained at 301 hours from the end of the 2024 season.</div>"
     },
     {
       "a": "Down the rabbit hole.",
       "b": "Dreaming about Alaska.",
       "step": 2,
       "title": "Alaska",
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Can't stop thinking about Alaska.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">What's pulling you north?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Glaciers. Whales. A whole summer of it.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Would you go up and back in one season?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Maybe. Just dreaming for now.</div>"
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Can't stop thinking about Alaska.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Glaciers. Whales. A whole summer of it.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Maybe. Just dreaming for now.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
     },
     {
       "a": "Are we still on plan?",
       "b": "A long cruise?",
       "step": 2,
       "title": "New chat",
-      "fs": 42,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is a long cruise in our plans for next summer?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Not yet. The saved plans cover spring commissioning and the last full season under warranty; no long cruise is on record. Past seasons were the San Juan and Gulf Islands, Puget Sound and British Columbia.</div>"
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is a long cruise in our plans for next summer?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Not yet.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The saved plans cover spring commissioning and the last full season under warranty; no long cruise is on record.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Past seasons were the San Juan and Gulf Islands, Puget Sound and British Columbia.</div>"
     },
     {
       "a": "Back on track.",
       "b": "What's due before summer?",
       "step": 3,
       "title": "New chat",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What service comes due before a long cruise next summer?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The two-year coolant service, due May 2027. Then the annual propulsion service by October 1, 2027 or 811 hours, whichever comes first; a long cruise brings the 811 hours sooner. The Seakeeper zinc is every 200 hours or 3 months.</div>"
+      "fs": 70,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What service comes due before a long cruise next summer?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The two-year coolant service, due May 2027.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Then the annual propulsion service by October 1, 2027 or 811 hours, whichever comes first; a long cruise brings the 811 hours sooner.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The Seakeeper zinc is every 200 hours or 3 months.</div>"
     },
     {
       "a": "Find your example.",

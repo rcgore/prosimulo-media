@@ -13,32 +13,33 @@
       "a": "The bottom paint is saved.",
       "b": "October 9, 2025.",
       "step": 1,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Cool Change.</span><br><br><b>Bottom paint and underwater service — 2025</b><br>October 9, 2025 · $5,350<br>Renewed antifouling coating and serviced underwater hardware. Work performed: Full antifouling repaint; Anodes replaced; IPS pods/props inspected; Through-hulls serviced; Boot stripe and underwater surfaces inspected.</div>"
+      "title": "Cool Change",
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved October 9, 2025</span><br><br><b>Bottom paint and underwater service — 2025</b><br><br>October 9, 2025 · $5,350<br><br>Renewed antifouling coating and serviced underwater hardware.<br><br>Work performed: Full antifouling repaint; Anodes replaced; IPS pods/props inspected; Through-hulls serviced; Boot stripe and underwater surfaces inspected.</div>"
     },
     {
       "a": "Down the rabbit hole.",
       "b": "Comparing antifouling.",
       "step": 2,
       "title": "Antifouling",
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Comparing antifouling paints all evening.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">What are you weighing between them?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Hard versus ablative. How long each lasts.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">How long would you want a coat to last?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">As long as possible. So many opinions.</div>"
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Comparing antifouling paints all evening.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Hard versus ablative. How long each lasts.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">As long as possible. So many opinions.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
     },
     {
       "a": "Are we still on plan?",
       "b": "Due this year?",
       "step": 2,
       "title": "New chat",
-      "fs": 42,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is bottom paint due this year?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Not on record. The bottom was fully repainted October 9, 2025, and the schedule is to inspect the antifouling every year and renew it as needed.</div>"
+      "fs": 88,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is bottom paint due this year?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Not on record.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The bottom was fully repainted October 9, 2025, and the schedule is to inspect the antifouling every year and renew it as needed.</div>"
     },
     {
       "a": "Back on track.",
       "b": "What did 2026 show?",
       "step": 3,
       "title": "New chat",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">When was the bottom painted, and what did the 2026 inspection say?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">A full antifouling repaint on October 9, 2025 ($5,350), with new anodes. The September 30, 2026 inspection checked the pods, props, anodes, through-hulls and sea valves and documented the bottom for the winter haul; it records no repaint.</div>"
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">When was the bottom painted, and what did the 2026 inspection say?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">A full antifouling repaint on October 9, 2025 ($5,350), with new anodes.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The September 30, 2026 inspection checked the pods, props, anodes, through-hulls and sea valves and documented the bottom for the winter haul; it records no repaint.</div>"
     },
     {
       "a": "Find your example.",
