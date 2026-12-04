@@ -12,30 +12,30 @@
     {
       "a": "The delivery specs are saved.",
       "b": "On record since June 2023.",
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Cool Change</span><br><br><b>Vessel specifications and capacities</b><br>Manufacturer/listing baseline for Cool Change: Sabre 45 Salon Express; length 45 ft, LOA 49 ft, beam 14.67 ft, max draft 3.75 ft, bridge clearance 14.17 ft, dry weight 37,000 lb, cruise 25 kn, max 32 kn, 450-gallon fuel capacity, 150-gallon fresh water, 65-gallon holding tank.</div>",
+      "fs": 68,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:48px;font-weight:600\">Saved June 1, 2023</div><b>Vessel specifications and capacities</b><br>Manufacturer/listing baseline for Cool Change: Sabre 45 Salon Express; length 45 ft, LOA 49 ft, beam 14.67 ft, max draft 3.75 ft, bridge clearance 14.17 ft, dry weight 37,000 lb, cruise 25 kn, max 32 kn, 450-gallon fuel capacity, 150-gallon fresh water, 65-gallon holding tank.</div>",
       "hfs": 46,
       "step": 1
     },
     {
       "a": "The survey request arrives.",
       "b": "Do you have the records?",
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;width:820px;box-sizing:border-box;padding:30px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"flex:none;width:110px;height:136px;border-radius:14px;background:#d93025;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f\">Survey-request.pdf</div><div style=\"color:#6e6e73;font-size:38px;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">A surveyor asked for records.</div>",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:742px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Survey-request.pdf</div><div style=\"color:#6e6e73;font-size:0.85em;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">A surveyor asked for records.</div>",
       "step": 2
     },
     {
       "a": "Check it against the records.",
       "b": "What's on record, and what's not.",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which of these records do we have?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">On record: the delivery specs and every system's equipment and schedule; Volvo services at 142, 301, 466 and 611 hours, with the 600-hour inspection; coolant in 2025; yearly Seakeeper, generator, HVAC and watermaker services; each fall haul and the 2025 bottom paint; four warranty repairs and one paid repair; five upgrades; season hours and usage.<br><br>Not on record: whether the warranties transfer, and dates for the AC issue and its repair.</div>",
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which of these records do we have?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">On record: the delivery specs and every system's equipment and schedule; Volvo services at 142, 301, 466 and 611 hours, with the 600-hour inspection; coolant in 2025; yearly Seakeeper, generator, HVAC and watermaker services; each fall haul and the 2025 bottom paint; four warranty repairs and two paid repairs; five upgrades; season hours and usage.<br><br>Not on record: whether the warranties transfer, and dates for the AC issue and its repair.</div>",
       "hfs": 46,
       "step": 2
     },
     {
       "a": "Catch it now.",
       "b": "What's missing?",
-      "fs": 48,
+      "fs": 78,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's missing?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Dates for the AC issue and its strainer repair (the issue is still open), and anything on warranty transfer.<br><br>Also note that one engine reads 610 hours and the other 611.</div>",
       "step": 3
     },

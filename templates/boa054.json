@@ -13,21 +13,21 @@
       "a": "The schedule is saved.",
       "b": "Oct 1, 2027, or 811 hours.",
       "hfs": 46,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Cool Change</span><br><br><b>Propulsion system — twin Volvo Penta IPS 600</b><br>Engine oil and filter: 200 h or 12 months<br>IPS drive oil and filter: 400 h or annually<br>Coolant: 24 months<br>Next due: October 1, 2027 or 811 hours</div>",
+      "fs": 80,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:56px;font-weight:600\">Saved June 1, 2023</div><b>Propulsion system — twin Volvo Penta IPS 600</b><br>Engine oil and filter: 200&nbsp;h or 12 months<br>IPS drive oil and filter: 400&nbsp;h or annually<br>Coolant: 24 months<br>Next due: October 1, 2027 or 811 hours</div>",
       "step": 1
     },
     {
       "a": "The dealer's report arrives.",
       "b": "Next service at 700 hours?",
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;width:820px;box-sizing:border-box;padding:30px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"flex:none;width:110px;height:136px;border-radius:14px;background:#d93025;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f\">Volvo-service-report.pdf</div><div style=\"color:#6e6e73;font-size:38px;margin-top:8px\">Next service at 700 hours.</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The dealer's service report came in.</div>",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:662px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Volvo-service-report.pdf</div><div style=\"color:#6e6e73;font-size:0.85em;margin-top:8px\">Next service at 700 hours.</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The dealer's service report came in.</div>",
       "step": 2
     },
     {
       "a": "Check it against the schedule.",
       "b": "700 hours isn't on record.",
-      "fs": 46,
+      "fs": 62,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Does this match our propulsion schedule?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No. The schedule is engine oil and filters every 200 hours or 12 months and the IPS drive every 400 hours or annually, so after the 611-hour service the next one is due by October 1, 2027 or 811 hours, whichever comes first.<br><br>700 hours isn't an interval on record.</div>",
       "hfs": 46,
       "step": 2
@@ -35,7 +35,7 @@
     {
       "a": "Catch it now.",
       "b": "What do I tell the dealer?",
-      "fs": 50,
+      "fs": 78,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do I tell the dealer?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Ask where 700 hours comes from.<br><br>Our records put the next service at 811 hours or October 1, 2027, whichever comes first, and the coolant in May 2027.</div>",
       "step": 3
     },

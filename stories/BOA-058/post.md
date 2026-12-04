@@ -12,7 +12,7 @@ In our Cool Change example, a made-up 2023 Sabre 45, the delivery specs, every s
 
 • On record: the delivery specs and every system's equipment and schedule.
 • Volvo services at 142, 301, 466 and 611 hours, with the 600-hour inspection; coolant in 2025.
-• Yearly Seakeeper, generator, HVAC and watermaker services; each fall haul and the 2025 bottom paint; four warranty repairs and one paid repair; five upgrades; season hours and usage.
+• Yearly Seakeeper, generator, HVAC and watermaker services; each fall haul and the 2025 bottom paint; four warranty repairs and two paid repairs; five upgrades; season hours and usage.
 • Not on record: whether the warranties transfer, and dates for the AC issue and its repair.
 
 The gaps showed up before the surveyor found them.

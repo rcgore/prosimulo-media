@@ -12,29 +12,29 @@
     {
       "a": "Last year's premium is saved.",
       "b": "$12,100 for 2026/27.",
-      "fs": 46,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Cool Change</span><br><br><b>Marine insurance premium — 2026/27</b><br>June 1, 2026. Annual marine insurance premium renewal. $12,100.<br><br><b>Marine insurance premium — 2023/24</b><br>June 1, 2023. Annual marine insurance premium for agreed-value coverage on the vessel. $10,900.</div>",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:45px;font-weight:600\">Saved June 1, 2026</div><b>Marine insurance premium — 2026/27</b><br>June 1, 2026. Annual marine insurance premium renewal. $12,100.<br><br><div style=\"color:#8e8e93;font-size:45px;font-weight:600\">Saved June 1, 2023</div><b>Marine insurance premium — 2023/24</b><br>June 1, 2023. Annual marine insurance premium for agreed-value coverage on the vessel. $10,900.</div>",
       "hfs": 46,
       "step": 1
     },
     {
       "a": "The renewal arrives.",
       "b": "June 1. Same coverage?",
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;width:820px;box-sizing:border-box;padding:30px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"flex:none;width:110px;height:136px;border-radius:14px;background:#d93025;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f\">Insurance-renewal.pdf</div><div style=\"color:#6e6e73;font-size:38px;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The June 1 insurance renewal came in.</div>",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:662px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Insurance-renewal.pdf</div><div style=\"color:#6e6e73;font-size:0.85em;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The June 1 insurance renewal came in.</div>",
       "step": 2
     },
     {
       "a": "Check it against last year.",
       "b": "Compare with $12,100.",
-      "fs": 46,
+      "fs": 64,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Compare this renewal with last year's premium.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Last year's premium was $12,100 for 2026/27.<br><br>Earlier: $10,900 (agreed-value coverage, 2023/24), $11,250 and $11,650, up $350 to $450 a year.<br><br>Compare the new premium with $12,100, and check that it's still agreed-value coverage.</div>",
       "step": 2
     },
     {
       "a": "Catch it now.",
       "b": "What to check before June 1.",
-      "fs": 48,
+      "fs": 78,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do I check before June 1?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">That the coverage is still agreed value, and how much the premium changed from $12,100.<br><br>Insurance, the slip, registration and Starlink all renew June 1.</div>",
       "step": 3
     },
