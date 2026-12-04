@@ -96,7 +96,7 @@
 - **Slide 2:** "Inlet solenoid replaced, $485." → **Ice-maker inlet solenoid replaced**
 - **Question:** "What repairs have we paid for, and which were under warranty?"
 - **Real answer from:** ice maker; four warranty repairs at $0
-- **Real answer** (captured December 3, 2026): One paid repair: the ice maker's inlet solenoid, $485, on July 20, 2026. Four were under warranty at $0: the SureShade limit switch (July 2023), the fresh-water pump pressure controller (June 2024), the Seakeeper flow sensor (August 2024) and the starboard IPS steering sensor (July 2025). The $285 AC strainer cleaning has no date.
+- **Real answer** (captured December 3, 2026): Two paid: the ice maker's inlet solenoid, $485, on July 20, 2026, and the port cabin AC strainer cleaning, $285, which has no date. Four were under warranty at $0: the SureShade limit switch (July 2023), the fresh-water pump pressure controller (June 2024), the Seakeeper flow sensor (August 2024) and the starboard IPS steering sensor (July 2025).
 - **Send to:** your cruising partner
 
 ### 8. The watermaker
@@ -609,7 +609,7 @@
 - **Slide 2:** 📎 survey request
 - **Question:** "Which of these records do we have?"
 - **Real answer from:** service, warranty and upgrade records
-- **Real answer** (captured December 3, 2026): On record: the delivery specs and every system's equipment and schedule; Volvo services at 142, 301, 466 and 611 hours, with the 600-hour inspection; coolant in 2025; yearly Seakeeper, generator, HVAC and watermaker services; each fall haul and the 2025 bottom paint; four warranty repairs and one paid repair; five upgrades; season hours and usage. Not on record: whether the warranties transfer, and dates for the AC issue and its repair.
+- **Real answer** (captured December 3, 2026): On record: the delivery specs and every system's equipment and schedule; Volvo services at 142, 301, 466 and 611 hours, with the 600-hour inspection; coolant in 2025; yearly Seakeeper, generator, HVAC and watermaker services; each fall haul and the 2025 bottom paint; four warranty repairs and two paid repairs; five upgrades; season hours and usage. Not on record: whether the warranties transfer, and dates for the AC issue and its repair.
 - **Slide 4 question:** "What's missing?"
 - **Slide 4 answer** (captured December 3, 2026): Dates for the AC issue and its strainer repair (the issue is still open), and anything on warranty transfer. Also note that one engine reads 610 hours and the other 611.
 - **Send to:** your broker
