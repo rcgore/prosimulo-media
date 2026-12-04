@@ -1,0 +1,57 @@
+{
+  "id": "BOA-050",
+  "link": "prosimulo.ai/sabre-45",
+  "chat_title": "Cool Change",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "A season of records.",
+      "b": "Hours, issues, service.",
+      "step": 1,
+      "fs": 51,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Cool Change:</span><br><b>2026 cruising-season usage summary</b><br><b>2025 cruising-season usage summary</b><br><b>Propulsion hours — 2026 season end</b><br><b>Seakeeper hours — 2026 season end</b><br><b>Port cabin AC not cooling normally</b><br><b>Port cabin AC seawater strainer cleaned</b><br><b>Volvo two-year coolant service — 301 hours</b><br><b>Propulsion system — twin Volvo Penta IPS 600</b><br><b>Volvo IPS 600-hour/annual service — 611 hours</b><br><b>Plan — spring 2027 commissioning</b></div>"
+    },
+    {
+      "a": "How hard did we use it?",
+      "b": "And what did it cost?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">How hard did we use Cool Change this season, and what did that use cost us?</div>"
+    },
+    {
+      "a": "145 hours.",
+      "b": "About $586 an hour.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">How hard did we use Cool Change this season, and what did that use cost us?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">145 propulsion hours, about 1,930 nautical miles and 26 nights aboard: 20 fewer hours, 290 fewer miles and 5 fewer nights than 2025.<br><br>Diesel cost $23,847.19 for 3,325 gallons, 385 fewer gallons than 2025 but $6,183.87 more.<br><br>Dated 2026 costs total $84,977.19, about $586 per propulsion hour.<br><br>The port cabin AC issue is still open despite a $285 repair.</div>"
+    },
+    {
+      "a": "What's next?",
+      "b": "Coolant, May 2027.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 92,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What's next for the boat?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Coolant in May 2027, then the annual propulsion service by October 1, 2027 or 811 cumulative hours, whichever comes first.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
