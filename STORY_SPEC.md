@@ -77,7 +77,7 @@ Never describe an intentional save as casual; nobody casually happens to mention
 
 Each silo gets **60 stories: 10 of each structure.** Remembering is only one thing the AI and ProSimulo do together; the other five show planning, focus, keeping a plan consistent, insight and checking.
 
-Slide 5 is always the standard close. Slides 1–4 and the step strip depend on the structure. In every structure, any answer shown is real; save steps may be staged (section 2).
+The last slide is always the standard close (slide 5; slide 4 in Map it out). The slides before it and the step strip depend on the structure. In every structure, any answer shown is real; save steps may be staged (section 2).
 
 | # | Structure | What it shows | Habit line |
 |---|---|---|---|
@@ -91,11 +91,11 @@ Slide 5 is always the standard close. Slides 1–4 and the step strip depend on 
 **Slides 1–4 by structure:**
 
 1. **Remember it:** Capture → Add what matters → Confirm → Recall (section 3).
-2. **Map it out:**
-   1. *Think it through.* Explainer: "Rounds of back-and-forth? / Save only the final." The phone shows the end of a long planning chat and the AI's summary of the final version.
-   2. *Lay it out.* The AI drafts the master record, the roadmap and one record per part: "Here are the N records I'd save to [Item]: …".
-   3. *Confirm.* The Confirm/Edit/Cancel line, as in section 3.
-   4. *Start from the plan.* A new chat, or a different AI or helper: "Read the plan. What's step 1, and what must it not do?" Real answer.
+2. **Map it out** (4 slides; Roger, December 3: the record list belongs on slide 1, not on a slide of its own):
+   1. *Think it through, lay it out.* Explainer: "Rounds of back-and-forth? / Save only the final." The phone shows the end of a long planning chat, the AI's summary of the final version and, under it, the records it would save: "Here are the N records I'd save to [Item]: …".
+   2. *Confirm.* The Confirm/Edit/Cancel line, as in section 3.
+   3. *Start from the plan.* A new chat, or a different AI or helper: "Read the plan. What's step 1, and what must it not do?" Real answer.
+   4. The standard close.
 3. **Stay on course:**
    1. *The plan is saved.* The master record, staged.
    2. *Down the rabbit hole.* A long chat about a detail. No save.
@@ -116,6 +116,24 @@ Slide 5 is always the standard close. Slides 1–4 and the step strip depend on 
    2. *The work arrives.* Snap it or Attach it: a draft, quote, invoice, delivery or build report.
    3. *"Check this against what we decided."* Real answer listing what matches and what doesn't.
    4. *Catch it now.* Real answer to "What do I need to tell them?" or "What still has to change?"
+
+**Step strip by structure** (three steps; the active one is lit):
+
+| Structure | Steps | Lit on slides 1 / 2 / 3 / 4 |
+|---|---|---|
+| Remember it | Chat it. / Confirm it. / Forget it. (or Snap it. / Attach it.) | 1 / 1 / 2 / 3 |
+| Map it out | Think it through. / Save the final. / Then start. | 1 / 2 / 3 / close |
+| Stay on course | Save the plan. / Ask if you're on it. / Back on track. | 1 / 2 / 2 / 3 |
+| Change it once | Change it once. / Find what it touches. / Update it everywhere. | 1 / 2 / 3 / 3 |
+| Connect the dots | Save it all. / Ask what you're missing. / Act on it. | 1 / 2 / 2 / 3 |
+| Check the work | Save the decision. / Check the work. / Catch it now. | 1 / 2 / 2 / 3 |
+
+**"How it works" sentence for the long post, by structure** (section 4, item 3):
+- Map it out: "You don't hand [a helper] the first draft. You think it through, then save only the final version. Nothing is saved until you confirm."
+- Stay on course: "Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages."
+- Change it once: "When one thing changes, ask what it touches. Your AI finds every record and drafts the updates together. Nothing is saved until you confirm."
+- Connect the dots: "Save things as they happen. Then ask your AI to look across all of it for what no single record shows."
+- Check the work: "Save what you decided. When the work arrives, ask your AI to check it against the decision."
 
 **Brief format (all structures):**
 - **Structure** (1–6) · **Hook** (the recognition line that opens the post) · **Save** (type and mode, if any) · **Who** · **Slides 1–4**, each staged slide pointing to a named record · **Gap** (if any) · **Question(s)** · **Real answer from** · **Send to** (who the reader would forward it to) · **Watch** (optional).

@@ -251,6 +251,8 @@
 - **Question:** "Is a framework change part of this sprint?"
 - **Real answer from:** sprint master (out of scope); Decision — rebuild on the existing site
 - **Real answer** (captured December 3, 2026): No. The sprint master lists framework changes as out of scope, and Maya decided on October 14 to rebuild on the existing site because the class booking code already works. The sprint's job is to close the November 30 mismatches and the open launch issues before January 18.
+- **Slide 4 question:** "So what's next on the sprint?"
+- **Slide 4 answer** (captured December 3, 2026): Script 1, one price source: make one data file the only source of prices for session pages, the calendar, the cart and the shop, and add a check that fails the build on any price that isn't in that file. Build it on staging; nothing deploys December 5–14.
 - **Send to:** your developer
 - **Watch:** strongest Stay on course story.
 
@@ -261,6 +263,8 @@
 - **Question:** "What's in the sprint for phones?"
 - **Real answer from:** Script 4 (Pay button); checkout issue
 - **Real answer** (captured December 3, 2026): Script 4: on small-screen phones, keep the Pay button visible without scrolling past the cancellation text, while the cancellation line stays on the page. Maya found the problem testing staging on her phone on November 25, and 62% of visits are on phones. It doesn't depend on the other scripts, so it can be built any time on staging.
+- **Slide 4 question:** "So what should I build next?"
+- **Slide 4 answer** (captured December 3, 2026): Script 1 goes first, because it stops the repeat price mismatches. Script 4, the Pay button, can follow any time; it doesn't depend on the others. It's done when the Pay button shows on load on the smallest test phone and the cancellation line still shows.
 - **Send to:** your developer
 
 ### 23. Gift cards, again
@@ -270,6 +274,8 @@
 - **Question:** "Are gift cards in scope?"
 - **Real answer from:** gift-card decision (revisit March 2027); sprint master
 - **Real answer** (captured December 3, 2026): No. Gift cards wait until March 2027 (decision, November 9), and the sprint lists them as out of scope.
+- **Slide 4 question:** "What should we be working on instead?"
+- **Slide 4 answer** (captured December 3, 2026): The sprint: close the November 30 mismatches and the open launch issues before January 18. Next is Script 1, one price source. Gift cards come back for review in March 2027.
 - **Send to:** your developer
 
 ### 24. A chat widget
@@ -279,6 +285,8 @@
 - **Question:** "Did we decide on live chat?"
 - **Real answer from:** Decision — no live chat at launch
 - **Real answer** (captured December 3, 2026): Yes: no live chat at launch (decision, November 18). Nobody can staff it during classes. The site gets a contact form instead, and Maya answers within one business day.
+- **Slide 4 question:** "What's next on the plan?"
+- **Slide 4 answer** (captured December 3, 2026): Scripts 1–4 are ready to build on staging, Script 1 first. Instead of chat, the site gets a contact form, and Maya answers within one business day.
 - **Send to:** your developer
 
 ### 25. Shopify, one more time
@@ -288,6 +296,8 @@
 - **Question:** "Why aren't we on Shopify?"
 - **Real answer from:** Decision — rebuild on the existing site
 - **Real answer** (captured December 3, 2026): Maya decided on October 14 to rebuild on the existing site. The class booking code already works, and Shopify would cost about $39 a month plus about $25 a month for a booking app. Shopify and Squarespace were both ruled out.
+- **Slide 4 question:** "OK. What's next?"
+- **Slide 4 answer** (captured December 3, 2026): Script 1, one price source, then Scripts 2–4 in any order: the privacy sentence and footer links, the sold-out label and image text, and the Pay button on small phones. Staging only until December 15.
 - **Send to:** your developer
 
 ### 26. The library upgrade
@@ -297,6 +307,8 @@
 - **Question:** "Is upgrading the calendar library in this sprint?"
 - **Real answer from:** library note; sprint master
 - **Real answer** (captured December 3, 2026): No, it's out of scope. Version 5 broke the past-session redirect on November 29, so the decision is to stay on version 4 until after the January 18 launch and revisit in February.
+- **Slide 4 question:** "What's next, then?"
+- **Slide 4 answer** (captured December 3, 2026): Script 1, one price source, on staging. The calendar library stays on version 4 until after the January 18 launch; version 5 gets another look in February.
 - **Send to:** your developer
 
 ### 27. Perfect performance scores
@@ -306,6 +318,8 @@
 - **Question:** "What's next on the roadmap?"
 - **Real answer from:** roadmap
 - **Real answer** (captured December 3, 2026): Script 1, one price source, comes first because it prevents the repeat price mismatches. Then Scripts 2–4 in any order: the privacy sentence and footer links, the sold-out label and alt text, and the Pay button on small phones. Scripts 5 and 6 wait on Maya's Etsy decision and the accountant's tax answer. Staging only until December 15.
+- **Slide 3 question:** "Is chasing perfect performance scores part of this sprint?"
+- **Slide 3 answer** (captured December 3, 2026): No. The sprint covers Scripts 1–6 and lists new features as out of scope; none of the scripts is about performance scores. The phone work in the sprint is Script 4, the Pay button below the fold on small phones.
 - **Send to:** your developer
 
 ### 28. A wishlist feature
@@ -315,6 +329,8 @@
 - **Question:** "What's in scope for launch, and where do new ideas go?"
 - **Real answer from:** sprint master; Site brief v2 scope
 - **Real answer** (captured December 3, 2026): For launch (brief v2): a page per class session plus the /classes calendar, a shop for 24 pieces with Stripe checkout, newsletter signup and visit counting without cookies. The sprint adds only Scripts 1–6 and lists new features as out of scope. New ideas get saved as a record for Maya to decide after launch, the way gift cards were parked for March 2027.
+- **Slide 4 question:** "Got it. What's next on the roadmap?"
+- **Slide 4 answer** (captured December 3, 2026): Script 1, one price source, comes first because it prevents the repeat price mismatches. Scripts 2–4 follow in any order. Scripts 5 and 6 wait on Maya's Etsy decision and the accountant's tax answer.
 - **Send to:** your team
 
 ### 29. Re-arguing the seat hold
@@ -324,6 +340,8 @@
 - **Question:** "What's the seat hold, and why wasn't Grok's suggestion taken?"
 - **Real answer from:** seat-check decision; Cursor's response
 - **Real answer** (captured December 3, 2026): 10 minutes (decision, November 14): the seat is held while the student checks out and released if time runs out. Grok suggested 15 minutes for slower phone users on November 28. Cursor kept 10 because the saved decision says 10 and the record wins until Maya decides otherwise. The question is still open for Maya.
+- **Slide 4 question:** "What's next on the plan?"
+- **Slide 4 answer** (captured December 3, 2026): Script 1, one price source, on staging. The seat hold stays at 10 minutes; Cursor flagged Grok's 15-minute suggestion for Maya at the Friday check-in.
 - **Send to:** your developer
 
 ### 30. Mid-sprint check
@@ -333,6 +351,8 @@
 - **Question:** "Which scripts are done, which are blocked, and what's next?"
 - **Real answer from:** roadmap; scripts
 - **Real answer** (captured December 3, 2026): No script has a build report on record yet, so none is done. Ready to build: Scripts 1–4, with Script 1 first. Blocked: Script 5 (waiting on Maya's Etsy decision) and Script 6 (waiting on the accountant's pickup-tax answer).
+- **Slide 3 question:** "We've spent an hour redesigning the newsletter signup. Is that in the sprint?"
+- **Slide 3 answer** (captured December 3, 2026): No. Newsletter signup is already in brief v2's launch scope, and the sprint covers only Scripts 1–6; new features are out of scope.
 - **Send to:** your team
 
 ---
@@ -434,6 +454,8 @@
 - **Question:** "Look across every check and review. Is anything going wrong more than once?"
 - **Real answer from:** session copy check; homepage check; Grok review ("third time"); shop check ($40 vs. $42); whole-site check
 - **Real answer** (captured December 3, 2026): Yes. Decisions keep getting undone by text someone typed by hand. The old $65 wheel price was flagged three times (the November 18 copy check, the November 22 check and Grok's November 28 review, which called it the third time). Gift cards, deferred November 9, showed up on the homepage draft and as a checkout field. And a mug shows $40 on staging but $42 in the spreadsheet. Each time, the fix was to read from the record instead of typing: the session page template and the price data file.
+- **Slide 4 question:** "Which of these do we fix first?"
+- **Slide 4 answer** (captured December 3, 2026): The price problem, with Script 1: one data file becomes the only source of prices, and the build fails on any other price, so $65 can't come back. The mug needs Theo to confirm $40 or $42 first.
 - **Insight to expect:** old prices and ruled-out features keep coming back in hand-typed text.
 - **Send to:** your developer
 - **Watch:** the strongest story in the silo; it leads to Script 1.
@@ -443,6 +465,8 @@
 - **Question:** "What are we paying for this project outside the $4,500 budget?"
 - **Real answer from:** Site hosting and domain ($96 a year); shipping supplies ($84, studio budget); Stripe fees (about 3%); email service ($15 a month above 1,000); Budget status
 - **Real answer** (captured December 3, 2026): Outside the $4,500: hosting and domain, $96 a year (renews February 2027); shipping boxes and supplies, $84 (from the studio's supplies budget); Stripe fees, about 3% of sales ($38.40 on $1,280 in October); and the email service, $15 a month once the list passes 1,000. Inside the budget, the projection is $4,200 (Theo's 48 hours, $3,600, plus $600 for photos), leaving $300.
+- **Slide 4 question:** "What's coming due?"
+- **Slide 4 answer** (captured December 3, 2026): Hosting and the domain renew in February 2027, $96. The email service's $15 a month starts only if the list passes 1,000. Inside the budget, the $300 margin is 4 developer hours at $75.
 - **Send to:** the owner
 - **Watch:** check the arithmetic; no financial advice.
 
@@ -451,6 +475,8 @@
 - **Question:** "Theo's waiting on the pickup-tax question. Does anything in the records already address it?"
 - **Real answer from:** Grok check — sales tax ("picked up or delivered"; verify with the accountant); Theo question
 - **Real answer** (captured December 3, 2026): Possibly. Grok's November 19 check (to verify with the studio's accountant) says orders picked up or delivered in Columbia County carry the 8% rate, and Claude's November 27 checkout handoff repeats it: "shipped to or picked up in Columbia County." Theo read Grok's check as covering deliveries only. The accountant still has to confirm before Script 6 goes ahead.
+- **Slide 4 question:** "Who do we ask, and what exactly?"
+- **Slide 4 answer** (captured December 3, 2026): Maya's accountant: do studio pickup orders carry Columbia County's 8% rate, as Grok's November 19 check says ("picked up or delivered")? Once answered, Script 6 sets tax in checkout to match and adds a test order for each case.
 - **Send to:** your developer
 - **Watch:** facts only; the accountant confirms.
 
@@ -459,6 +485,8 @@
 - **Question:** "What do our records say about phone users, across everything?"
 - **Real answer from:** background (62%); Theo's audit (4.8 s); checkout decision; Pay button issue; Grok's seat-hold note
 - **Real answer** (captured December 3, 2026): 62% of visits are on phones (studio background). Class pages take about 4.8 seconds to load on a phone because of uncompressed photos (Theo's audit). That's why checkout is one page, not three (November 26). The first Stripe test checkout passed on a phone (November 30). Still open: the Pay button sits below the fold on small phones (Script 4), and Grok's suggestion of a longer seat hold for slower phone users is waiting on Maya.
+- **Slide 4 question:** "Which of these has a deadline?"
+- **Slide 4 answer** (captured December 3, 2026): The Pay button (Script 4) has to be fixed before the January 18 launch, and it can be built now on staging. The 10- or 15-minute seat hold waits on Maya; Cursor flagged it for the Friday check-in.
 - **Send to:** your developer
 
 ### 45. What's overdue
@@ -466,6 +494,8 @@
 - **Question:** "It's December 3. Which decisions were due and aren't on record?"
 - **Real answer from:** Makers Guild options (due November 30); Guild rules (December 1)
 - **Real answer** (captured December 3, 2026): One is overdue: the Makers Guild listing, Option A or B, was due November 30, and the Guild needed the January class listing by December 1. No choice is on record. Coming up: photos due December 6 and the newsletter name by December 10. Also waiting on Maya: the announcement email date, the Etsy overlap, the 10- or 15-minute seat hold and the privacy sentence; the pickup tax waits on her accountant.
+- **Slide 4 question:** "What do I ask Maya first?"
+- **Slide 4 answer** (captured December 3, 2026): The Makers Guild listing, since it's past due. Option A: link to the current site's home page now and update it after launch. Option B: a simple January class list page on the current site before December 5, when the freeze starts.
 - **Send to:** the owner
 
 ### 46. Double-selling
@@ -473,6 +503,8 @@
 - **Question:** "Where could the shop and Etsy collide?"
 - **Real answer from:** pieces on both; keep Etsy open until April 18; inventory
 - **Real answer** (captured December 3, 2026): All 24 pieces imported into the new shop are also listed on Etsy, which stays open until April 18, and nothing syncs stock between them, so a one-of-a-kind piece could sell twice. The options on record: split the pieces between the shops, or remove an Etsy listing by hand when a piece sells on the site. And Etsy's rules don't let a listing send shoppers to the new shop; only the shop profile can mention the website.
+- **Slide 4 question:** "What has to happen before the shop goes live?"
+- **Slide 4 answer** (captured December 3, 2026): Maya chooses one of the two options; the open item says it needs a decision before the shop goes live. Then Script 5 is written to match and the roadmap updated. The shop can't go live before December 15 anyway.
 - **Send to:** the owner
 
 ### 47. Subscribers vs. the free plan
@@ -480,6 +512,8 @@
 - **Question:** "Compare the newsletter goal with the email plan."
 - **Real answer from:** goals (1,200 by June); email decision (free to 1,000; $15 a month above); subscriber count (874)
 - **Real answer** (captured December 3, 2026): The goal is 1,200 subscribers by June 30, 2027, and the list was 874 on November 24. The free plan covers up to 1,000; above that it's $15 a month, which isn't in the project budget. At the recent pace, about 14 sign-ups a month, the list would be near 970 by June 30, short of the goal.
+- **Slide 4 question:** "When does the $15 a month start?"
+- **Slide 4 answer** (captured December 3, 2026): When the list passes 1,000. At about 14 sign-ups a month, that's around August 2027, after the June 30 goal date. Claude checks progress against the goals after launch.
 - **Send to:** the owner
 
 ### 48. Which AI touched what
@@ -487,6 +521,8 @@
 - **Question:** "Which assistant did what, and where did their work conflict?"
 - **Real answer from:** activity log; copy checks; Grok review; Cursor's response
 - **Real answer** (captured December 3, 2026): Claude: the overview, kickoff summary, both briefs, copy checks, check-in summaries, the risk list and Guild options. ChatGPT: session descriptions and template, homepage draft, welcome email, Instagram plan, and it flagged the email date. Cursor (Theo): the pre-build review and the staging build. Grok: Guild rules, local prices, sales tax and the checkout review. Maya: every decision. Where they conflicted, the record won: Claude caught ChatGPT's old prices and gift card line, Grok caught Cursor's gift card field and $65 price, and Cursor kept the 10-minute hold over Grok's suggestion.
+- **Slide 4 question:** "Where should the next conflict get caught?"
+- **Slide 4 answer** (captured December 3, 2026): Before it reaches the site. Script 1's check fails the build on any price not in the price data file, and the deploy checklist requires every price to match the November 1 price list. Gift cards and the seat hold stay as Maya's saved decisions say.
 - **Send to:** your team
 
 ### 49. The freeze and the photos
@@ -494,6 +530,8 @@
 - **Question:** "Do any of our dates conflict?"
 - **Real answer from:** photos due December 6; freeze December 5–14; risk list
 - **Real answer** (captured December 3, 2026): Yes. Photos are due December 6, inside the December 5–14 freeze, so the shop can't go live until December 15. The January 11 announcement email links to pages that won't exist until January 18. The Makers Guild needed the January listing by December 1, long before launch, which is why there are Options A and B. And four January sessions (January 9–16) come before the new site launches.
+- **Slide 4 question:** "Which one needs a decision soonest?"
+- **Slide 4 answer** (captured December 3, 2026): The announcement email. It's set for January 11, and ChatGPT suggested January 18, after Theo confirms the site is live. It's waiting on Maya.
 - **Send to:** your team
 
 ### 50. Launch readiness, honestly
@@ -501,6 +539,8 @@
 - **Question:** "Give an honest read on launch readiness across all the records."
 - **Real answer from:** whole-site check; open items; risk list; sign-off; budget
 - **Real answer** (captured December 3, 2026): Solid: the calendar and 8 session pages show current prices and seats; sold-out sessions can't be booked; the cancellation line is on session pages and checkout; the Stripe test checkout passed on a phone; checkout is signed off. Still mismatched (November 30): the privacy sentence, the $40 vs. $42 mug and footer links to the old class pages. Open decisions: the Etsy overlap, pickup tax, the seat hold, the email date, the newsletter name and the overdue Guild listing. Risks: photos land inside the freeze, and the budget has $300 of margin.
+- **Slide 4 question:** "What has to happen before January 18?"
+- **Slide 4 answer** (captured December 3, 2026): Scripts 1–4: one price source (with the mug price), the privacy sentence and footer links, the sold-out label and image text, and the Pay button. Maya's decisions on Etsy, the seat hold, the email date and the newsletter name, and the accountant's pickup-tax answer. Then the deploy checklist, after December 14.
 - **Send to:** your team
 
 ---
@@ -513,6 +553,8 @@
 - **Question:** "Check this build report against Script 1's acceptance checks."
 - **Real answer from:** Script 1; price list
 - **Real answer** (captured December 3, 2026): Script 1's acceptance checks: no page shows $65; the blue-rim mug matches the spreadsheet once Theo confirms which price is right; the check fails when a test price is hard-coded. The report should say the price data file is now the only source for session pages, the calendar, the cart and the shop, and show the check failing on a hard-coded test price. If it doesn't mention the mug, that check is still open.
+- **Slide 4 question:** "What do I tell Cursor?"
+- **Slide 4 answer** (captured December 3, 2026): Report each acceptance check separately: no page shows $65; the blue-rim mug price, once Theo confirms $40 or $42; and the check failing on a hard-coded test price. Report back in chat so Claude can save the results.
 - **Send to:** your developer
 - **Watch:** strongest Check the work story.
 
@@ -522,6 +564,8 @@
 - **Question:** "Check this change against our price rule."
 - **Real answer from:** Site brief v2 rule (prices only from the price list); price list ($75)
 - **Real answer** (captured December 3, 2026): That line breaks two rules. Brief v2 says prices come from the price list and are never typed into pages, and $65 is the old price: Intro to the wheel has been $75 since November 1. Script 1's check should fail the build on it.
+- **Slide 4 question:** "What do I tell Cursor?"
+- **Slide 4 answer** (captured December 3, 2026): Remove the hard-coded 65 and read the wheel price from the price data file ($75). Prices come only from the class price list, and Script 1's check should fail the build on any price that isn't in that file.
 - **Send to:** your developer
 
 ### 53. Grok's review of checkout
@@ -530,6 +574,8 @@
 - **Question:** "Which review comments match our decisions, and which were declined?"
 - **Real answer from:** Grok review; Cursor's response; seat-check decision
 - **Real answer** (captured December 3, 2026): Grok's review (November 28) confirmed the one-page layout, the seat check with a 10-minute hold, $12 flat shipping and free pickup. Its issues: the cancellation line was missing at checkout, a gift card field was still there, and the cart showed the wheel class at $65. Cursor accepted all three on November 29. Grok's fourth comment, a 15-minute seat hold, was declined because the saved decision says 10; it's waiting on Maya.
+- **Slide 4 question:** "What's still open after the review?"
+- **Slide 4 answer** (captured December 3, 2026): Only the seat hold: 10 minutes stands until Maya decides on Grok's 15. Cursor flagged it for Friday's check-in. The other three issues were fixed on November 29.
 - **Send to:** your developer
 
 ### 54. ChatGPT's homepage draft
@@ -538,6 +584,8 @@
 - **Question:** "Check this homepage copy against our decisions and style notes."
 - **Real answer from:** homepage check; gift-card decision; style notes
 - **Real answer** (captured December 3, 2026): One line conflicts: "Gift cards available" in the shop section, but gift cards were deferred to March 2027 on November 9. Everything else matches the records, including the calendar wording and the monthly newsletter. The style notes also apply: warm and plain, short sentences, "class" not "workshop", no "artisanal" or "handcrafted with love", and never type a price.
+- **Slide 4 question:** "What do I tell ChatGPT?"
+- **Slide 4 answer** (captured December 3, 2026): Remove "Gift cards available" from the shop section before Maya reviews it; gift cards come back for review in March 2027. And keep prices out of the copy; they come from the price list.
 - **Send to:** your copywriter
 
 ### 55. The staging sweep
@@ -546,6 +594,8 @@
 - **Question:** "What still doesn't match before launch?"
 - **Real answer from:** whole-site check (privacy sentence, mug price, footer links)
 - **Real answer** (captured December 3, 2026): From Claude's November 30 check, three things still don't match: the privacy page is missing the sentence about counting visits without cookies; one shop mug shows $40 on staging but $42 in the spreadsheet; and the homepage footer still links to the old class-type pages. Everything else matches: the 8 session pages and calendar, sold-out booking, the cancellation line and no gift card mentions.
+- **Slide 4 question:** "Which scripts close these?"
+- **Slide 4 answer** (captured December 3, 2026): Script 2 adds the privacy sentence, once Maya approves ChatGPT's draft, and points the footer links to /classes. Script 1 takes the mug price from one data file, once Theo confirms whether it's $40 or $42.
 - **Send to:** your developer
 
 ### 56. Production settings
@@ -554,6 +604,8 @@
 - **Question:** "Are all the settings production needs present?"
 - **Real answer from:** settings list
 - **Real answer** (captured December 3, 2026): Production needs: the Stripe publishable and secret keys, the site address (fernwoodstudio.com), the email service list for signups, the 8% Columbia County tax rate, the 10-minute seat hold and $12 flat US shipping. Check that each is set in the host's panel; the secret values themselves are never saved in the records.
+- **Slide 4 question:** "What else has to pass before it goes live?"
+- **Slide 4 answer** (captured December 3, 2026): The deploy checklist: not December 5–14; all automated checks pass; every price matches the November 1 price list; a test checkout on a phone works; back up the current site; Maya approves; deploy on a weekday morning, not a Friday.
 - **Send to:** your developer
 
 ### 57. Session copy
@@ -562,6 +614,8 @@
 - **Question:** "Check session copy against the price list and the cancellation rule."
 - **Real answer from:** copy check; price list; cancellation decision
 - **Real answer** (captured December 3, 2026): Prices from the November 1 list: Intro to the wheel $75, Handbuilding $60, Kids clay $40, Glaze night $45. Every session page has to end with the cancellation line: full refund up to 48 hours before, studio credit after. On November 18, four of nine drafts had old prices ($65 wheel, $35 kids); by November 30 all 8 session pages showed current prices and the cancellation line.
+- **Slide 4 question:** "What do I tell ChatGPT for the next drafts?"
+- **Slide 4 answer** (captured December 3, 2026): Never type a price; session pages read it from the price list. End every session page with the cancellation line. Warm and plain, short sentences, and say "class", not "workshop".
 - **Send to:** your copywriter
 
 ### 58. Theo's invoice
@@ -570,6 +624,8 @@
 - **Question:** "Check this invoice against Theo's logged hours."
 - **Real answer from:** Theo hours (30 through November 25); invoices
 - **Real answer** (captured December 3, 2026): Theo's log shows 30 hours through November 25. Of those, 26 hours were invoiced and paid ($1,950), so 4 hours ($300) were logged but not yet invoiced. An invoice bringing the total to 34 hours would cover 4 hours after November 25 that aren't on record yet. His projected total is 48 hours ($3,600).
+- **Slide 4 question:** "What do I ask Theo?"
+- **Slide 4 answer** (captured December 3, 2026): What the 4 hours after November 25 were for, so they can be logged. 30 hours are on record through November 25, and 26 were paid. His estimate keeps the projected total at 48 hours ($3,600).
 - **Send to:** the owner
 
 ### 59. The announcement email
@@ -578,6 +634,8 @@
 - **Question:** "Check the announcement against launch date, links and name."
 - **Real answer from:** announcement; launch date; newsletter name item
 - **Real answer** (captured December 3, 2026): The launch is January 18, but the email is scheduled for January 11 and links to the shop and calendar a week before they exist; ChatGPT suggested moving it to January 18, and it's waiting on Maya. The newsletter name isn't chosen yet (Kiln Notes or Fernwood Letters, by December 10). The list was 874 subscribers on November 24.
+- **Slide 4 question:** "What do I need from Maya?"
+- **Slide 4 answer** (captured December 3, 2026): Two decisions: send the email January 18, after Theo confirms the site is live, or keep January 11; and the newsletter name, Kiln Notes or Fernwood Letters, by December 10 so ChatGPT can finish the welcome email.
 - **Send to:** your copywriter
 
 ### 60. The sprint, closed out
@@ -586,6 +644,8 @@
 - **Question:** "Compare each script's acceptance checks with what's been reported."
 - **Real answer from:** sprint master; roadmap; scripts; build reports
 - **Real answer** (captured December 3, 2026): No script has a build report on record yet, so none of the acceptance checks can be marked as passed. The sprint is done when the whole-site check shows zero mismatches and every script's acceptance checks pass. Next up is Script 1.
+- **Slide 4 question:** "What's left before the sprint can close?"
+- **Slide 4 answer** (captured December 3, 2026): All six scripts: 1–4 are ready to build on staging, Script 5 waits on Maya's Etsy choice and Script 6 on the accountant. Then the whole-site check has to show zero mismatches.
 - **Send to:** your team
 - **Watch:** series closer.
 
