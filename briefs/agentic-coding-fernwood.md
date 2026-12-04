@@ -328,7 +328,7 @@
 - **Slide 2:** a chat about wishlists
 - **Question:** "What's in scope for launch, and where do new ideas go?"
 - **Real answer from:** sprint master; Site brief v2 scope
-- **Real answer** (captured December 3, 2026): For launch (brief v2): a page per class session plus the /classes calendar, a shop for 24 pieces with Stripe checkout, newsletter signup and visit counting without cookies. The sprint adds only Scripts 1–6 and lists new features as out of scope. New ideas get saved as a record for Maya to decide after launch, the way gift cards were parked for March 2027.
+- **Real answer** (captured December 3, 2026): For launch (brief v2): a page per class session plus the /classes calendar, a shop for 24 pieces with Stripe checkout, newsletter signup and visit counting without cookies. The sprint adds only Scripts 1–6 and lists new features as out of scope. Ideas outside that wait for Maya; gift cards, for example, were parked until March 2027.
 - **Slide 4 question:** "Got it. What's next on the roadmap?"
 - **Slide 4 answer** (captured December 3, 2026): Script 1, one price source, comes first because it prevents the repeat price mismatches. Scripts 2–4 follow in any order. Scripts 5 and 6 wait on Maya's Etsy decision and the accountant's tax answer.
 - **Send to:** your team
