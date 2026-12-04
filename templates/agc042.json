@@ -13,29 +13,29 @@
       "a": "Months of records.",
       "b": "Saved as they happened.",
       "step": 1,
-      "fs": 36,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved on Fernwood Studio:<br><b>Site hosting and domain</b><br><b>Expense — shipping boxes and packing supplies</b><br><b>Stripe fees on in-studio card sales — October</b><br><b>Decision — keep the current email service</b><br><b>Budget status</b><br><b>Invoice — Theo, October hours</b><br><b>Invoice — Theo, November 1–20</b><br><b>Deposit — product photographer</b><br><b>Theo hours — week of November 23</b></div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved on Fernwood Studio:<br><b>Site hosting and domain</b><br><b>Expense — shipping boxes and packing supplies</b><br><b>Stripe fees on in-studio card sales — October</b><br><b>Decision — keep the current email service</b><br><b>Budget status</b><br><b>Invoice — Theo, November 1–20</b><br><b>Deposit — product photographer</b><br><b>Theo hours — week of November 23</b></div>"
     },
     {
       "a": "What are we paying",
       "b": "outside the $4,500 budget?",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What are we paying for this project outside the $4,500 budget?</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">What are we paying for this project outside the $4,500 budget?</div>"
     },
     {
       "a": "Four costs",
       "b": "outside the budget.",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What are we paying for this project outside the $4,500 budget?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Outside the $4,500: hosting and domain, $96 a year (renews February 2027); shipping boxes and supplies, $84 (from the studio's supplies budget); Stripe fees, about 3% of sales ($38.40 on $1,280 in October); and the email service, $15 a month once the list passes 1,000. Inside the budget, the projection is $4,200 (Theo's 48 hours, $3,600, plus $600 for photos), leaving $300.</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What are we paying for this project outside the $4,500 budget?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Outside the $4,500: hosting and domain, $96 a year (renews February 2027); shipping boxes and supplies, $84 (from the studio's supplies budget); Stripe fees, about 3% of sales ($38.40 on $1,280 in October); and the email service, $15 a month once the list passes 1,000.<br><br>Inside the budget, the projection is $4,200 (Theo's 48 hours, $3,600, plus $600 for photos), leaving $300.</div>"
     },
     {
       "a": "What's coming due?",
       "b": "Hosting renews in February.",
       "step": 3,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's coming due?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Hosting and the domain renew in February 2027, $96. The email service's $15 a month starts only if the list passes 1,000. Inside the budget, the $300 margin is 4 developer hours at $75.</div>"
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's coming due?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Hosting and the domain renew in February 2027, $96.<br><br>The email service's $15 a month starts only if the list passes 1,000.<br><br>Inside the budget, the $300 margin is 4 developer hours at $75.</div>"
     },
     {
       "a": "Find your example.",

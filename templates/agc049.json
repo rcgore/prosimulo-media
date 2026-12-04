@@ -13,29 +13,29 @@
       "a": "Months of records.",
       "b": "Saved as they happened.",
       "step": 1,
-      "fs": 36,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved on Fernwood Studio:<br><b>Open — product photos</b><br><b>Holiday sale on the current site</b><br><b>Risk list — November 25</b><br><b>Newsletter announcement email — scheduled</b><br><b>Open — announcement email date</b><br><b>Makers Guild listing — options for December 1</b><br><b>Grok check — Makers Guild listing rules</b><br><b>Class schedule — January 2027</b><br><b>Site brief v2</b></div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved on Fernwood Studio:<br><b>Open — product photos</b><br><b>Holiday sale on the current site</b><br><b>Risk list — November 25</b><br><b>Newsletter announcement email — scheduled</b><br><b>Open — announcement email date</b><br><b>Makers Guild listing — options for December 1</b><br><b>Grok check — Makers Guild listing rules</b><br><b>Class schedule — January 2027</b></div>"
     },
     {
       "a": "Look at every date.",
       "b": "Do any conflict?",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Do any of our dates conflict?</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">Do any of our dates conflict?</div>"
     },
     {
       "a": "Photos are due",
       "b": "inside the freeze.",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Do any of our dates conflict?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Yes. Photos are due December 6, inside the December 5–14 freeze, so the shop can't go live until December 15. The January 11 announcement email links to pages that won't exist until January 18. The Makers Guild needed the January listing by December 1, long before launch, which is why there are Options A and B.</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Do any of our dates conflict?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Yes.<br><br>Photos are due December 6, inside the December 5–14 freeze, so the shop can't go live until December 15.<br><br>The January 11 announcement email links to pages that won't exist until January 18.<br><br>The Makers Guild needed the January listing by December 1, long before launch, which is why there are Options A and B.<br><br>And four January sessions (January 9–16) come before the new site launches.</div>"
     },
     {
       "a": "Which needs a decision soonest?",
       "b": "The announcement email.",
       "step": 3,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which one needs a decision soonest?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The announcement email. It's set for January 11, and ChatGPT suggested January 18, after Theo confirms the site is live. It's waiting on Maya.</div>"
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which one needs a decision soonest?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The announcement email.<br><br>It's set for January 11, and ChatGPT suggested January 18, after Theo confirms the site is live.<br><br>It's waiting on Maya.</div>"
     },
     {
       "a": "Find your example.",

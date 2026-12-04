@@ -13,29 +13,29 @@
       "a": "Months of records.",
       "b": "Saved as they happened.",
       "step": 1,
-      "fs": 36,
+      "fs": 48,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved on Fernwood Studio:<br><b>Check — session page copy against the records</b><br><b>Check — homepage copy v1 against the records</b><br><b>Grok review — checkout build against the decisions</b><br><b>Claude check — shop pages on staging</b><br><b>Check — whole site against the records, before launch</b><br><b>Decision — gift cards wait until after launch</b><br><b>Class price list — updated November 1</b><br><b>Script 1 — one price source</b></div>"
     },
     {
       "a": "Look across every check.",
       "b": "Anything wrong more than once?",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Look across every check and review. Is anything going wrong more than once?</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">Look across every check and review. Is anything going wrong more than once?</div>"
     },
     {
       "a": "Decisions keep getting undone",
       "b": "by text typed by hand.",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Look across every check and review. Is anything going wrong more than once?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Yes. Decisions keep getting undone by text someone typed by hand. The old $65 wheel price was flagged three times (the November 18 copy check, the November 22 check and Grok's November 28 review, which called it the third time). Gift cards, deferred November 9, showed up on the homepage draft and as a checkout field. And a mug shows $40 on staging but $42 in the spreadsheet.</div>"
+      "fs": 44,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Look across every check and review. Is anything going wrong more than once?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Yes.<br><br>Decisions keep getting undone by text someone typed by hand.<br><br>The old $65 wheel price was flagged three times (the November 18 copy check, the November 22 check and Grok's November 28 review, which called it the third time).<br><br>Gift cards, deferred November 9, showed up on the homepage draft and as a checkout field.<br><br>And a mug shows $40 on staging but $42 in the spreadsheet.</div>"
     },
     {
       "a": "Which do we fix first?",
       "b": "The price, with Script 1.",
       "step": 3,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which of these do we fix first?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The price problem, with Script 1: one data file becomes the only source of prices, and the build fails on any other price, so $65 can't come back. The mug needs Theo to confirm $40 or $42 first.</div>"
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which of these do we fix first?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The price problem, with Script 1: one data file becomes the only source of prices, and the build fails on any other price, so $65 can't come back.<br><br>The mug needs Theo to confirm $40 or $42 first.</div>"
     },
     {
       "a": "Find your example.",

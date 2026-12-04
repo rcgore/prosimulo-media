@@ -13,29 +13,29 @@
       "a": "Months of records.",
       "b": "Saved as they happened.",
       "step": 1,
-      "fs": 36,
+      "fs": 48,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved on Fernwood Studio:<br><b>Grok check — sales tax on shop orders</b><br><b>Theo question — tax on pickup orders</b><br><b>Handoff — checkout work, where Claude left off</b><br><b>Script 6 — pickup tax (blocked on the accountant)</b><br><b>Weekly check-in — November 27 agenda</b><br><b>Decision — shipping and pickup</b></div>"
     },
     {
       "a": "Theo's waiting on pickup tax.",
       "b": "Do the records address it?",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Theo's waiting on the pickup-tax question. Does anything in the records already address it?</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">Theo's waiting on the pickup-tax question. Does anything in the records already address it?</div>"
     },
     {
       "a": "Possibly, in Grok's check.",
       "b": "The accountant has to confirm.",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Theo's waiting on the pickup-tax question. Does anything in the records already address it?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Possibly. Grok's November 19 check (to verify with the studio's accountant) says orders picked up or delivered in Columbia County carry the 8% rate, and Claude's November 27 checkout handoff repeats it: \"shipped to or picked up in Columbia County.\" Theo read Grok's check as covering deliveries only. The accountant still has to confirm before Script 6 goes ahead.</div>"
+      "fs": 44,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Theo's waiting on the pickup-tax question. Does anything in the records already address it?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Possibly.<br><br>Grok's November 19 check (to verify with the studio's accountant) says orders picked up or delivered in Columbia County carry the 8% rate, and Claude's November 27 checkout handoff repeats it: \"shipped to or picked up in Columbia County.\"<br><br>Theo read Grok's check as covering deliveries only.<br><br>The accountant still has to confirm before Script 6 goes ahead.</div>"
     },
     {
       "a": "Who do we ask?",
       "b": "Maya's accountant.",
       "step": 3,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Who do we ask, and what exactly?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Maya's accountant: do studio pickup orders carry Columbia County's 8% rate, as Grok's November 19 check says (\"picked up or delivered\")? Once answered, Script 6 sets tax in checkout to match and adds a test order for each case.</div>"
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Who do we ask, and what exactly?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Maya's accountant: do studio pickup orders carry Columbia County's 8% rate, as Grok's November 19 check says (\"picked up or delivered\")?<br><br>Once answered, Script 6 sets tax in checkout to match and adds a test order for each case.</div>"
     },
     {
       "a": "Find your example.",

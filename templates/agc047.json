@@ -13,29 +13,29 @@
       "a": "Months of records.",
       "b": "Saved as they happened.",
       "step": 1,
-      "fs": 36,
+      "fs": 48,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved on Fernwood Studio:<br><b>Goals and success measures</b><br><b>Decision — keep the current email service</b><br><b>Newsletter subscriber count</b><br><b>Budget status</b><br><b>Risk list — November 25</b><br><b>Newsletter announcement email — scheduled</b></div>"
     },
     {
       "a": "The newsletter goal",
       "b": "vs. the email plan.",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Compare the newsletter goal with the email plan.</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">Compare the newsletter goal with the email plan.</div>"
     },
     {
       "a": "Goal: 1,200 subscribers.",
       "b": "Free plan: up to 1,000.",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Compare the newsletter goal with the email plan.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The goal is 1,200 subscribers by June 30, 2027, and the list was 874 on November 24. The free plan covers up to 1,000; above that it's $15 a month, which isn't in the project budget. At the recent pace, about 14 sign-ups a month, the list would be near 970 by June 30, short of the goal.</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Compare the newsletter goal with the email plan.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The goal is 1,200 subscribers by June 30, 2027, and the list was 874 on November 24.<br><br>The free plan covers up to 1,000; above that it's $15 a month, which isn't in the project budget.<br><br>At the recent pace, 14 sign-ups between October 10 and November 24 (about 9 a month), the list would be near 940 by June 30, short of the goal.</div>"
     },
     {
       "a": "When does $15 a month start?",
       "b": "When the list passes 1,000.",
       "step": 3,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">When does the $15 a month start?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">When the list passes 1,000. At about 14 sign-ups a month, that's around August 2027, after the June 30 goal date. Claude checks progress against the goals after launch.</div>"
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">When does the $15 a month start?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">When the list passes 1,000.<br><br>At about 9 sign-ups a month, that's around January 2028, well after the June 30 goal date.<br><br>Claude checks progress against the goals after launch.</div>"
     },
     {
       "a": "Find your example.",

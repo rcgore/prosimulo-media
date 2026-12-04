@@ -13,29 +13,29 @@
       "a": "Months of records.",
       "b": "Saved as they happened.",
       "step": 1,
-      "fs": 36,
+      "fs": 48,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved on Fernwood Studio:<br><b>Studio background</b><br><b>Theo's audit of the current site</b><br><b>Decision — one-page checkout, not three steps</b><br><b>Sign-off — checkout changes</b><br><b>Issue — checkout button below the fold on small phones</b><br><b>Script 4 — Pay button on small phones</b><br><b>Grok review — checkout build against the decisions</b><br><b>Decision — seat check at checkout</b></div>"
     },
     {
       "a": "What do the records say",
       "b": "about phone users?",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do our records say about phone users, across everything?</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">What do our records say about phone users, across everything?</div>"
     },
     {
       "a": "62% of visits are on phones.",
       "b": "So checkout is one page.",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do our records say about phone users, across everything?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">62% of visits are on phones (studio background). Class pages take about 4.8 seconds to load on a phone because of uncompressed photos (Theo's audit). That's why checkout is one page, not three (November 26). The first Stripe test checkout passed on a phone (November 30).</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do our records say about phone users, across everything?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">62% of visits are on phones (studio background).<br><br>Class pages take about 4.8 seconds to load on a phone because of uncompressed photos (Theo's audit).<br><br>That's why checkout is one page, not three (November 26).<br><br>The first Stripe test checkout passed on a phone (November 30).</div>"
     },
     {
       "a": "Which has a deadline?",
       "b": "The Pay button, before launch.",
       "step": 3,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which of these has a deadline?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The Pay button (Script 4) has to be fixed before the January 18 launch, and it can be built now on staging. The 10- or 15-minute seat hold waits on Maya; Cursor flagged it for the Friday check-in.</div>"
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which of these has a deadline?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The Pay button (Script 4) has to be fixed before the January 18 launch, and it can be built now on staging.<br><br>The 10- or 15-minute seat hold waits on Maya; Cursor flagged it for the Friday check-in.</div>"
     },
     {
       "a": "Find your example.",

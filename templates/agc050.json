@@ -13,29 +13,29 @@
       "a": "Months of records.",
       "b": "Saved as they happened.",
       "step": 1,
-      "fs": 36,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved on Fernwood Studio:<br><b>Check — whole site against the records, before launch</b><br><b>Sign-off — checkout changes</b><br><b>Risk list — November 25</b><br><b>Budget status</b><br><b>Open — pieces listed on both Etsy and the new shop</b><br><b>Theo question — tax on pickup orders</b><br><b>Open — announcement email date</b><br><b>Open — newsletter name</b><br><b>Makers Guild listing — options for December 1</b><br><b>Script 1 — one price source</b></div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved on Fernwood Studio:<br><b>Check — whole site against the records, before launch</b><br><b>Sign-off — checkout changes</b><br><b>Risk list — November 25</b><br><b>Budget status</b><br><b>Open — pieces listed on both Etsy and the new shop</b><br><b>Theo question — tax on pickup orders</b><br><b>Open — announcement email date</b><br><b>Makers Guild listing — options for December 1</b></div>"
     },
     {
       "a": "An honest read",
       "b": "on launch readiness.",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Give an honest read on launch readiness across all the records.</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">Give an honest read on launch readiness across all the records.</div>"
     },
     {
       "a": "Some of it is solid.",
       "b": "Some still doesn't match.",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Give an honest read on launch readiness across all the records.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Solid: the calendar and 8 session pages show current prices and seats; sold-out sessions can't be booked; the cancellation line is on session pages and checkout; the Stripe test checkout passed on a phone; checkout is signed off. Still mismatched (November 30): the privacy sentence, the $40 vs. $42 mug and footer links to the old class pages.</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Give an honest read on launch readiness across all the records.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Solid: the calendar and 8 session pages show current prices and seats; sold-out sessions can't be booked; the cancellation line is on session pages and checkout; the Stripe test checkout passed on a phone; checkout is signed off.<br><br>Still mismatched (November 30): the privacy sentence, the $40 vs. $42 mug and footer links to the old class pages.<br><br>Open decisions: the Etsy overlap, pickup tax, the seat hold, the email date, the newsletter name and the overdue Guild listing.</div>"
     },
     {
       "a": "What has to happen",
       "b": "before January 18?",
       "step": 3,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What has to happen before January 18?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Scripts 1–4: one price source (with the mug price), the privacy sentence and footer links, the sold-out label and image text, and the Pay button. Maya's decisions on Etsy, the seat hold, the email date and the newsletter name, and the accountant's pickup-tax answer. Then the deploy checklist, after December 14.</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What has to happen before January 18?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Scripts 1–4: one price source (with the mug price), the privacy sentence and footer links, the sold-out label and image text, and the Pay button.<br><br>Maya's decisions on Etsy, the seat hold, the email date and the newsletter name, and the accountant's pickup-tax answer.<br><br>Then the deploy checklist, after December 14.</div>"
     },
     {
       "a": "Find your example.",

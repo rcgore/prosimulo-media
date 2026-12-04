@@ -12,7 +12,7 @@ In our Fernwood Studio example, a made-up pottery studio's website relaunch, the
 
 • The goal is 1,200 subscribers by June 30, 2027, and the list was 874 on November 24.
 • The free plan covers up to 1,000; above that it's $15 a month, which isn't in the project budget.
-• At the recent pace, about 14 sign-ups a month, the list would be near 970 by June 30, short of the goal.
+• At the recent pace, 14 sign-ups between October 10 and November 24 (about 9 a month), the list would be near 940 by June 30, short of the goal.
 
 The gap was on record before the list hit the limit.
 

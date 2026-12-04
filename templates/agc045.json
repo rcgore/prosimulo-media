@@ -13,29 +13,29 @@
       "a": "Months of records.",
       "b": "Saved as they happened.",
       "step": 1,
-      "fs": 36,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved on Fernwood Studio:<br><b>Makers Guild listing — options for December 1</b><br><b>Grok check — Makers Guild listing rules</b><br><b>Open — product photos</b><br><b>Open — newsletter name</b><br><b>Open — announcement email date</b><br><b>Open — pieces listed on both Etsy and the new shop</b><br><b>Sign-off — checkout changes</b><br><b>Open — privacy page sentence</b><br><b>Theo question — tax on pickup orders</b></div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved on Fernwood Studio:<br><b>Makers Guild listing — options for December 1</b><br><b>Grok check — Makers Guild listing rules</b><br><b>Open — product photos</b><br><b>Open — newsletter name</b><br><b>Open — announcement email date</b><br><b>Open — pieces listed on both Etsy and the new shop</b><br><b>Open — privacy page sentence</b><br><b>Theo question — tax on pickup orders</b></div>"
     },
     {
       "a": "It's December 3.",
       "b": "Which decisions are overdue?",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">It's December 3. Which decisions were due and aren't on record?</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">It's December 3. Which decisions were due and aren't on record?</div>"
     },
     {
       "a": "One is overdue.",
       "b": "The Makers Guild listing.",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">It's December 3. Which decisions were due and aren't on record?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">One is overdue: the Makers Guild listing, Option A or B, was due November 30, and the Guild needed the January class listing by December 1. No choice is on record. Coming up: photos due December 6 and the newsletter name by December 10.</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">It's December 3. Which decisions were due and aren't on record?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">One is overdue: the Makers Guild listing, Option A or B, was due November 30, and the Guild needed the January class listing by December 1.<br><br>No choice is on record.<br><br>Coming up: photos due December 6 and the newsletter name by December 10.<br><br>Also waiting on Maya: the announcement email date, the Etsy overlap, the 10- or 15-minute seat hold and the privacy sentence; the pickup tax waits on her accountant.</div>"
     },
     {
       "a": "What do I ask Maya first?",
       "b": "The Guild listing: A or B.",
       "step": 3,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do I ask Maya first?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The Makers Guild listing, since it's past due. Option A: link to the current site's home page now and update it after launch. Option B: a simple January class list page on the current site before December 5, when the freeze starts.</div>"
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do I ask Maya first?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The Makers Guild listing, since it's past due.<br><br>Option A: link to the current site's home page now and update it after launch.<br><br>Option B: a simple January class list page on the current site before December 5, when the freeze starts.</div>"
     },
     {
       "a": "Find your example.",

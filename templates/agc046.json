@@ -13,29 +13,29 @@
       "a": "Months of records.",
       "b": "Saved as they happened.",
       "step": 1,
-      "fs": 36,
+      "fs": 48,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved on Fernwood Studio:<br><b>Open — pieces listed on both Etsy and the new shop</b><br><b>Decision — keep Etsy open for three months</b><br><b>Inventory spreadsheet — summary</b><br><b>Grok check — Etsy and the new shop</b><br><b>Script 5 — Etsy overlap (blocked on Maya)</b><br><b>Claude check — shop pages on staging</b></div>"
     },
     {
       "a": "The new shop and Etsy.",
       "b": "Where could they collide?",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Where could the shop and Etsy collide?</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">Where could the shop and Etsy collide?</div>"
     },
     {
       "a": "24 pieces, two shops.",
       "b": "Nothing syncs stock.",
       "step": 2,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Where could the shop and Etsy collide?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">All 24 pieces imported into the new shop are also listed on Etsy, which stays open until April 18, and nothing syncs stock between them, so a one-of-a-kind piece could sell twice. The options on record: split the pieces between the shops, or remove an Etsy listing by hand when a piece sells on the site.</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Where could the shop and Etsy collide?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">All 24 pieces imported into the new shop are also listed on Etsy, which stays open until April 18, and nothing syncs stock between them, so a one-of-a-kind piece could sell twice.<br><br>The options on record: split the pieces between the shops, or remove an Etsy listing by hand when a piece sells on the site.<br><br>And Etsy's rules don't let a listing send shoppers to the new shop; only the shop profile can mention the website.</div>"
     },
     {
       "a": "Before the shop goes live:",
       "b": "Maya picks an option.",
       "step": 3,
-      "fs": 34,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What has to happen before the shop goes live?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Maya chooses one of the two options; the open item says it needs a decision before the shop goes live. Then Script 5 is written to match and the roadmap updated. The shop can't go live before December 15 anyway.</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What has to happen before the shop goes live?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Maya chooses one of the two options; the open item says it needs a decision before the shop goes live.<br><br>Then Script 5 is written to match and the roadmap updated.<br><br>The shop can't go live before December 15 anyway.</div>"
     },
     {
       "a": "Find your example.",
