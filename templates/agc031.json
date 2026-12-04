@@ -1,0 +1,62 @@
+{
+  "id": "AGC-031",
+  "link": "prosimulo.ai/website-relaunch",
+  "chat_title": "Fernwood Studio",
+  "step1": "Change it once.",
+  "step2": "Find what it touches.",
+  "step3": "Update it everywhere.",
+  "strip_fs": 31,
+  "strip_gap": 20,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "One thing changed.",
+      "b": "12 on Etsy, 12 on the site.",
+      "step": 1,
+      "fs": 64,
+      "strip_fs": 26,
+      "strip_gap": 16,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:48px 60px\">Maya: split the pieces; 12 stay on Etsy, 12 on the site.</div>"
+    },
+    {
+      "a": "What else does it touch?",
+      "b": "Which records and scripts change?",
+      "step": 2,
+      "fs": 57,
+      "strip_fs": 26,
+      "strip_gap": 16,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">If Maya splits the pieces, which records and scripts change?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Records that change: the open item on pieces listed on both Etsy and the new shop (resolved by her decision); Script 5, rewritten to build the split; the sprint roadmap, where Script 5 is no longer blocked; brief v2's shop of 24 pieces, which becomes 12; and ChatGPT's product descriptions, which shrink to the 12 on the site.<br><br>The decision to keep Etsy open until April 18 stays as it is.</div>"
+    },
+    {
+      "a": "Update them together.",
+      "b": "Nothing is saved until you say so.",
+      "step": 3,
+      "fs": 48,
+      "strip_fs": 26,
+      "strip_gap": 16,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:24px\"><b>Open — pieces listed on both Etsy and the new shop</b>&nbsp;— resolved by Maya's decision.</div><div style=\"margin-bottom:24px\"><b>Script 5 — Etsy overlap (blocked on Maya)</b>&nbsp;— rewritten to build the split: 12 on Etsy, 12 on the site.</div><div style=\"margin-bottom:24px\"><b>Sprint roadmap — pre-launch fixes</b>&nbsp;— Script 5 no longer blocked.</div><div style=\"margin-bottom:24px\"><b>Site brief v2</b>&nbsp;— shop of 24 pieces becomes 12.</div><div style=\"margin-bottom:24px\"><b>ChatGPT draft — shop product descriptions</b>&nbsp;— shrink to the 12 on the site.</div><div style=\"margin-top:26px\">5 records ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div></div>"
+    },
+    {
+      "a": "Consistent again.",
+      "b": "Every record it touched.",
+      "step": 3,
+      "fs": 59,
+      "strip_fs": 26,
+      "strip_gap": 16,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:30px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 5 records.</span></div><div style=\"margin-bottom:24px\"><b>Open — pieces listed on both Etsy and the new shop</b>&nbsp;— resolved by Maya's decision.</div><div style=\"margin-bottom:24px\"><b>Script 5 — Etsy overlap (blocked on Maya)</b>&nbsp;— rewritten to build the split: 12 on Etsy, 12 on the site.</div><div style=\"margin-bottom:24px\"><b>Sprint roadmap — pre-launch fixes</b>&nbsp;— Script 5 no longer blocked.</div><div style=\"margin-bottom:24px\"><b>Site brief v2</b>&nbsp;— shop of 24 pieces becomes 12.</div><div style=\"margin-bottom:24px\"><b>ChatGPT draft — shop product descriptions</b>&nbsp;— shrink to the 12 on the site.</div></div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

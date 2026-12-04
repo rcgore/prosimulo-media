@@ -1,0 +1,62 @@
+{
+  "id": "AGC-036",
+  "link": "prosimulo.ai/website-relaunch",
+  "chat_title": "Fernwood Studio",
+  "step1": "Change it once.",
+  "step2": "Find what it touches.",
+  "step3": "Update it everywhere.",
+  "strip_fs": 31,
+  "strip_gap": 20,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "One thing changed.",
+      "b": "January 9 wheel class sold out.",
+      "step": 1,
+      "fs": 64,
+      "strip_fs": 26,
+      "strip_gap": 16,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:48px 60px\">January 9 wheel class just sold out.</div>"
+    },
+    {
+      "a": "What else does it touch?",
+      "b": "What happens on the site?",
+      "step": 2,
+      "fs": 56,
+      "strip_fs": 26,
+      "strip_gap": 16,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What happens on the site when a session sells out?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The session's page and the calendar show \"Sold out\" and the Book button disappears, as with the January 16 Kids clay session in Cursor's November 24 report.<br><br>The seat check at payment stops a last-second double booking.<br><br>One fix is still open: the \"Sold out\" label is light gray on gray and should be charcoal on light gray (Script 3).</div>"
+    },
+    {
+      "a": "Update them together.",
+      "b": "Nothing is saved until you say so.",
+      "step": 3,
+      "fs": 55,
+      "strip_fs": 26,
+      "strip_gap": 16,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:24px\"><b>Class schedule — January 2027</b> — January 9 wheel class sold out: its page and the calendar show \"Sold out\" and the Book button disappears.</div><div style=\"margin-bottom:24px\"><b>Decision — seat check at checkout</b> — the seat check at payment stops a last-second double booking.</div><div style=\"margin-bottom:24px\"><b>Script 3 — sold-out label and image text</b> — still open: light gray on gray should be charcoal on light gray.</div><div style=\"margin-top:26px\">3 records ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div></div>"
+    },
+    {
+      "a": "Consistent again.",
+      "b": "Every record it touched.",
+      "step": 3,
+      "fs": 61,
+      "strip_fs": 26,
+      "strip_gap": 16,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:30px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 3 records.</span></div><div style=\"margin-bottom:24px\"><b>Class schedule — January 2027</b> — January 9 wheel class sold out: its page and the calendar show \"Sold out\" and the Book button disappears.</div><div style=\"margin-bottom:24px\"><b>Decision — seat check at checkout</b> — the seat check at payment stops a last-second double booking.</div><div style=\"margin-bottom:24px\"><b>Script 3 — sold-out label and image text</b> — still open: light gray on gray should be charcoal on light gray.</div></div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
