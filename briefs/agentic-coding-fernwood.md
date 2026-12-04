@@ -328,7 +328,7 @@
 - **Slide 2:** a chat about wishlists
 - **Question:** "What's in scope for launch, and where do new ideas go?"
 - **Real answer from:** sprint master; Site brief v2 scope
-- **Real answer** (captured December 3, 2026): For launch (brief v2): a page per class session plus the /classes calendar, a shop for 24 pieces with Stripe checkout, newsletter signup and visit counting without cookies. The sprint adds only Scripts 1–6 and lists new features as out of scope. New ideas get saved as a record for Maya to decide after launch, the way gift cards were parked for March 2027.
+- **Real answer** (captured December 3, 2026): For launch (brief v2): a page per class session plus the /classes calendar, a shop for 24 pieces with Stripe checkout, newsletter signup and visit counting without cookies. The sprint adds only Scripts 1–6 and lists new features as out of scope. Ideas outside that wait for Maya; gift cards, for example, were parked until March 2027.
 - **Slide 4 question:** "Got it. What's next on the roadmap?"
 - **Slide 4 answer** (captured December 3, 2026): Script 1, one price source, comes first because it prevents the repeat price mismatches. Scripts 2–4 follow in any order. Scripts 5 and 6 wait on Maya's Etsy decision and the accountant's tax answer.
 - **Send to:** your team
@@ -511,9 +511,9 @@
 - **Hook:** "Your growth goal is above your free tier."
 - **Question:** "Compare the newsletter goal with the email plan."
 - **Real answer from:** goals (1,200 by June); email decision (free to 1,000; $15 a month above); subscriber count (874)
-- **Real answer** (captured December 3, 2026): The goal is 1,200 subscribers by June 30, 2027, and the list was 874 on November 24. The free plan covers up to 1,000; above that it's $15 a month, which isn't in the project budget. At the recent pace, about 14 sign-ups a month, the list would be near 970 by June 30, short of the goal.
+- **Real answer** (captured December 3, 2026): The goal is 1,200 subscribers by June 30, 2027, and the list was 874 on November 24. The free plan covers up to 1,000; above that it's $15 a month, which isn't in the project budget. At the recent pace, 14 sign-ups between October 10 and November 24 (about 9 a month), the list would be near 940 by June 30, short of the goal.
 - **Slide 4 question:** "When does the $15 a month start?"
-- **Slide 4 answer** (captured December 3, 2026): When the list passes 1,000. At about 14 sign-ups a month, that's around August 2027, after the June 30 goal date. Claude checks progress against the goals after launch.
+- **Slide 4 answer** (captured December 3, 2026): When the list passes 1,000. At about 9 sign-ups a month, that's around January 2028, well after the June 30 goal date. Claude checks progress against the goals after launch.
 - **Send to:** the owner
 
 ### 48. Which AI touched what
