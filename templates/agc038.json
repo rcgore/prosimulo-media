@@ -13,16 +13,16 @@
       "a": "One thing changed.",
       "b": "The newsletter is Kiln Notes.",
       "step": 1,
-      "fs": 52,
+      "fs": 64,
       "strip_fs": 26,
       "strip_gap": 16,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">It's Kiln Notes.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Noted: it's Kiln Notes.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:48px 60px\">It's Kiln Notes.</div>"
     },
     {
       "a": "What else does it touch?",
       "b": "Where does the name go?",
       "step": 2,
-      "fs": 46,
+      "fs": 71,
       "strip_fs": 26,
       "strip_gap": 16,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Where does the newsletter name need to go?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Three places: the open item on the newsletter name (decide by December 10); ChatGPT's welcome email, where the name is left as [NAME]; and the announcement email.<br><br>The shortlist was Kiln Notes or Fernwood Letters.</div>"
@@ -31,7 +31,7 @@
       "a": "Update them together.",
       "b": "Nothing is saved until you say so.",
       "step": 3,
-      "fs": 46,
+      "fs": 62,
       "strip_fs": 26,
       "strip_gap": 16,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:24px\"><b>Open — newsletter name</b> — decided: Kiln Notes.</div><div style=\"margin-bottom:24px\"><b>ChatGPT draft — newsletter welcome email</b> — [NAME] becomes Kiln Notes.</div><div style=\"margin-bottom:24px\"><b>Newsletter announcement email — scheduled</b> — add the name: Kiln Notes.</div><div style=\"margin-top:26px\">3 records ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div></div>"
@@ -40,10 +40,10 @@
       "a": "Consistent again.",
       "b": "Every record it touched.",
       "step": 3,
-      "fs": 46,
+      "fs": 64,
       "strip_fs": 26,
       "strip_gap": 16,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:30px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 3 records.</span></div><div style=\"margin-bottom:24px\"><b>Open — newsletter name</b> — decided: Kiln Notes.</div><div style=\"margin-bottom:24px\"><b>ChatGPT draft — newsletter welcome email</b> — [NAME] becomes Kiln Notes.</div><div style=\"margin-bottom:24px\"><b>Newsletter announcement email — scheduled</b> — add the name: Kiln Notes.</div></div>"
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:78px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 3 records.</span></div><div style=\"margin-bottom:72px\"><b>Open — newsletter name</b> — decided: Kiln Notes.</div><div style=\"margin-bottom:72px\"><b>ChatGPT draft — newsletter welcome email</b> — [NAME] becomes Kiln Notes.</div><div style=\"margin-bottom:72px\"><b>Newsletter announcement email — scheduled</b> — add the name: Kiln Notes.</div></div>"
     },
     {
       "a": "Find your example.",

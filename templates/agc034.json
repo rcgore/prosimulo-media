@@ -13,16 +13,16 @@
       "a": "One thing changed.",
       "b": "Announcement on January 18.",
       "step": 1,
-      "fs": 52,
+      "fs": 64,
       "strip_fs": 26,
       "strip_gap": 16,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Send the announcement January 18.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Noted: send the announcement January 18.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:48px 60px\">Send the announcement January 18.</div>"
     },
     {
       "a": "What else does it touch?",
       "b": "What changes if it moves?",
       "step": 2,
-      "fs": 44,
+      "fs": 59,
       "strip_fs": 26,
       "strip_gap": 16,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What changes if the email moves to launch day?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">It closes the open item on the announcement email date and removes risk 3 on the November 25 risk list, the email pointing to pages that don't exist yet.<br><br>The announcement record moves from January 11 to January 18, sent after Theo confirms the site is live.<br><br>The Instagram teaser still runs the week before.</div>"
@@ -31,7 +31,7 @@
       "a": "Update them together.",
       "b": "Nothing is saved until you say so.",
       "step": 3,
-      "fs": 44,
+      "fs": 57,
       "strip_fs": 26,
       "strip_gap": 16,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:24px\"><b>Open — announcement email date</b> — closed.</div><div style=\"margin-bottom:24px\"><b>Risk list — November 25</b> — risk 3 removed: the email pointing to pages that don't exist yet.</div><div style=\"margin-bottom:24px\"><b>Newsletter announcement email — scheduled</b> — moves from January 11 to January 18, sent after Theo confirms the site is live.</div><div style=\"margin-top:26px\">3 records ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div></div>"
@@ -40,10 +40,10 @@
       "a": "Consistent again.",
       "b": "Every record it touched.",
       "step": 3,
-      "fs": 44,
+      "fs": 64,
       "strip_fs": 26,
       "strip_gap": 16,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:30px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 3 records.</span></div><div style=\"margin-bottom:24px\"><b>Open — announcement email date</b> — closed.</div><div style=\"margin-bottom:24px\"><b>Risk list — November 25</b> — risk 3 removed: the email pointing to pages that don't exist yet.</div><div style=\"margin-bottom:24px\"><b>Newsletter announcement email — scheduled</b> — moves from January 11 to January 18, sent after Theo confirms the site is live.</div></div>"
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:78px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 3 records.</span></div><div style=\"margin-bottom:72px\"><b>Open — announcement email date</b> — closed.</div><div style=\"margin-bottom:72px\"><b>Risk list — November 25</b> — risk 3 removed: the email pointing to pages that don't exist yet.</div><div style=\"margin-bottom:72px\"><b>Newsletter announcement email — scheduled</b> — moves from January 11 to January 18, sent after Theo confirms the site is live.</div></div>"
     },
     {
       "a": "Find your example.",

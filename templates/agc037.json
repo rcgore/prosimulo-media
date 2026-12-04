@@ -13,16 +13,16 @@
       "a": "One thing changed.",
       "b": "Photos arrive December 12.",
       "step": 1,
-      "fs": 52,
+      "fs": 64,
       "strip_fs": 26,
       "strip_gap": 16,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Photographer delivers December 12.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Noted: photographer delivers December 12.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:48px 60px\">Photographer delivers December 12.</div>"
     },
     {
       "a": "What else does it touch?",
       "b": "What's affected?",
       "step": 2,
-      "fs": 42,
+      "fs": 59,
       "strip_fs": 26,
       "strip_gap": 16,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">If photos arrive December 12, what's affected?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Photos are due December 6, already inside the December 5–14 freeze, so shop pages can't go live before December 15 either way.<br><br>If they arrive December 12, 2 pieces on staging still have no photo, the photographer's $400 balance comes due on delivery, and December 12 is the winter walk, the studio's busiest day, with no site work that weekend.</div>"
@@ -31,7 +31,7 @@
       "a": "Update them together.",
       "b": "Nothing is saved until you say so.",
       "step": 3,
-      "fs": 44,
+      "fs": 59,
       "strip_fs": 26,
       "strip_gap": 16,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:24px\"><b>Open — product photos</b> — due December 6, now December 12.</div><div style=\"margin-bottom:24px\"><b>Claude check — shop pages on staging</b> — 2 pieces still have no photo; photos now December 12.</div><div style=\"margin-bottom:24px\"><b>Deposit — product photographer</b> — $400 balance comes due on delivery, December 12.</div><div style=\"margin-top:26px\">3 records ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div></div>"
@@ -40,10 +40,10 @@
       "a": "Consistent again.",
       "b": "Every record it touched.",
       "step": 3,
-      "fs": 44,
+      "fs": 64,
       "strip_fs": 26,
       "strip_gap": 16,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:30px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 3 records.</span></div><div style=\"margin-bottom:24px\"><b>Open — product photos</b> — due December 6, now December 12.</div><div style=\"margin-bottom:24px\"><b>Claude check — shop pages on staging</b> — 2 pieces still have no photo; photos now December 12.</div><div style=\"margin-bottom:24px\"><b>Deposit — product photographer</b> — $400 balance comes due on delivery, December 12.</div></div>"
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:78px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 3 records.</span></div><div style=\"margin-bottom:72px\"><b>Open — product photos</b> — due December 6, now December 12.</div><div style=\"margin-bottom:72px\"><b>Claude check — shop pages on staging</b> — 2 pieces still have no photo; photos now December 12.</div><div style=\"margin-bottom:72px\"><b>Deposit — product photographer</b> — $400 balance comes due on delivery, December 12.</div></div>"
     },
     {
       "a": "Find your example.",

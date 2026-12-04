@@ -13,16 +13,16 @@
       "a": "One thing changed.",
       "b": "Pickup orders get the 8%.",
       "step": 1,
-      "fs": 52,
+      "fs": 64,
       "strip_fs": 26,
       "strip_gap": 16,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Accountant: pickup orders get the 8%.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Noted: pickup orders get the 8%.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:48px 60px\">Accountant: pickup orders get the 8%.</div>"
     },
     {
       "a": "What else does it touch?",
       "b": "Which records and scripts change?",
       "step": 2,
-      "fs": 42,
+      "fs": 58,
       "strip_fs": 26,
       "strip_gap": 16,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">If pickup orders are taxed, which records and scripts change?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Records that change: Theo's pickup-tax question (answered); Grok's sales tax check (now verified by the accountant); Script 6, unblocked to set tax on pickup orders and add a test order for each case; and the sprint roadmap.<br><br>Note that Claude's November 27 checkout handoff already says 8% for orders shipped to or picked up in Columbia County.</div>"
@@ -31,7 +31,7 @@
       "a": "Update them together.",
       "b": "Nothing is saved until you say so.",
       "step": 3,
-      "fs": 42,
+      "fs": 52,
       "strip_fs": 26,
       "strip_gap": 16,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:24px\"><b>Theo question — tax on pickup orders</b> — answered.</div><div style=\"margin-bottom:24px\"><b>Grok check — sales tax on shop orders</b> — now verified by the accountant.</div><div style=\"margin-bottom:24px\"><b>Script 6 — pickup tax (blocked on the accountant)</b> — unblocked to set tax on pickup orders and add a test order for each case.</div><div style=\"margin-bottom:24px\"><b>Sprint roadmap — pre-launch fixes</b> — Script 6 unblocked.</div><div style=\"margin-top:26px\">4 records ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div></div>"
@@ -40,10 +40,10 @@
       "a": "Consistent again.",
       "b": "Every record it touched.",
       "step": 3,
-      "fs": 42,
+      "fs": 61,
       "strip_fs": 26,
       "strip_gap": 16,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:30px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 4 records.</span></div><div style=\"margin-bottom:24px\"><b>Theo question — tax on pickup orders</b> — answered.</div><div style=\"margin-bottom:24px\"><b>Grok check — sales tax on shop orders</b> — now verified by the accountant.</div><div style=\"margin-bottom:24px\"><b>Script 6 — pickup tax (blocked on the accountant)</b> — unblocked to set tax on pickup orders and add a test order for each case.</div><div style=\"margin-bottom:24px\"><b>Sprint roadmap — pre-launch fixes</b> — Script 6 unblocked.</div></div>"
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:54px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 4 records.</span></div><div style=\"margin-bottom:48px\"><b>Theo question — tax on pickup orders</b> — answered.</div><div style=\"margin-bottom:48px\"><b>Grok check — sales tax on shop orders</b> — now verified by the accountant.</div><div style=\"margin-bottom:48px\"><b>Script 6 — pickup tax (blocked on the accountant)</b> — unblocked to set tax on pickup orders and add a test order for each case.</div><div style=\"margin-bottom:48px\"><b>Sprint roadmap — pre-launch fixes</b> — Script 6 unblocked.</div></div>"
     },
     {
       "a": "Find your example.",

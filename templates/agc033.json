@@ -13,16 +13,16 @@
       "a": "One thing changed.",
       "b": "Launch moves to January 25.",
       "step": 1,
-      "fs": 52,
+      "fs": 64,
       "strip_fs": 26,
       "strip_gap": 16,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Launch moves to January 25.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Noted: launch moves to January 25.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:48px 60px\">Launch moves to January 25.</div>"
     },
     {
       "a": "What else does it touch?",
       "b": "What else moves?",
       "step": 2,
-      "fs": 42,
+      "fs": 63,
       "strip_fs": 26,
       "strip_gap": 16,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">If launch moves to January 25, what else moves?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Everything tied to January 18: brief v2 and the project overview (launch date); the announcement email, scheduled January 11 and possibly moving to launch day; the Instagram teaser and launch-day post; the Etsy review, set three months after launch (April 18); and the Makers Guild listing link if it points to the old home page until launch.</div>"
@@ -31,7 +31,7 @@
       "a": "Update them together.",
       "b": "Nothing is saved until you say so.",
       "step": 3,
-      "fs": 38,
+      "fs": 41,
       "strip_fs": 26,
       "strip_gap": 16,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:24px\"><b>Site brief v2</b> — launch January 25 (was January 18).</div><div style=\"margin-bottom:24px\"><b>Project overview</b> — target launch January 25 (was January 18).</div><div style=\"margin-bottom:24px\"><b>Newsletter announcement email — scheduled</b> — January 11, possibly moving to launch day.</div><div style=\"margin-bottom:24px\"><b>Instagram launch posts — plan</b> — teaser and launch-day post move with launch.</div><div style=\"margin-bottom:24px\"><b>Decision — keep Etsy open for three months</b> — review, three months after launch (April 18), moves too.</div><div style=\"margin-bottom:24px\"><b>Makers Guild listing — options for December 1</b> — the link, if it points to the old home page until launch.</div><div style=\"margin-top:26px\">6 records ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div></div>"
@@ -40,7 +40,7 @@
       "a": "Consistent again.",
       "b": "Every record it touched.",
       "step": 3,
-      "fs": 40,
+      "fs": 49,
       "strip_fs": 26,
       "strip_gap": 16,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:30px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 6 records.</span></div><div style=\"margin-bottom:24px\"><b>Site brief v2</b> — launch January 25 (was January 18).</div><div style=\"margin-bottom:24px\"><b>Project overview</b> — target launch January 25 (was January 18).</div><div style=\"margin-bottom:24px\"><b>Newsletter announcement email — scheduled</b> — January 11, possibly moving to launch day.</div><div style=\"margin-bottom:24px\"><b>Instagram launch posts — plan</b> — teaser and launch-day post move with launch.</div><div style=\"margin-bottom:24px\"><b>Decision — keep Etsy open for three months</b> — review, three months after launch (April 18), moves too.</div><div style=\"margin-bottom:24px\"><b>Makers Guild listing — options for December 1</b> — the link, if it points to the old home page until launch.</div></div>"

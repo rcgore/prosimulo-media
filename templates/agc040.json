@@ -13,16 +13,16 @@
       "a": "It's March.",
       "b": "Gift cards, reconsidered.",
       "step": 1,
-      "fs": 52,
+      "fs": 64,
       "strip_fs": 26,
       "strip_gap": 16,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">It's March. Reconsidering gift cards.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Noted: reconsidering gift cards.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:48px 60px\">It's March. Reconsidering gift cards.</div>"
     },
     {
       "a": "Before planning:",
       "b": "What do we already know?",
       "step": 2,
-      "fs": 42,
+      "fs": 52,
       "strip_fs": 26,
       "strip_gap": 16,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do we know about gift cards before planning them?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">They were deferred on November 9 because they add a second checkout flow and weren't in Theo's estimate.<br><br>Since then they crept back twice: \"Gift cards available\" on the homepage draft (caught November 22) and a gift card field in the first checkout (caught by Grok November 28, removed November 29).<br><br>Planning them means a second checkout flow and developer hours outside the original estimate.</div>"
@@ -31,7 +31,7 @@
       "a": "Update them together.",
       "b": "Nothing is saved until you say so.",
       "step": 3,
-      "fs": 42,
+      "fs": 50,
       "strip_fs": 26,
       "strip_gap": 16,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:24px\"><b>Decision — gift cards wait until after launch</b> — deferred November 9: a second checkout flow, not in Theo's estimate.</div><div style=\"margin-bottom:24px\"><b>Check — homepage copy v1 against the records</b> — \"Gift cards available\" on the homepage draft, caught November 22.</div><div style=\"margin-bottom:24px\"><b>Grok review — checkout build against the decisions</b> — gift card field in the first checkout, caught November 28, removed November 29.</div><div style=\"margin-top:26px\">3 records ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div></div>"
@@ -40,7 +40,7 @@
       "a": "Before you plan.",
       "b": "Every record it touched.",
       "step": 3,
-      "fs": 42,
+      "fs": 61,
       "strip_fs": 26,
       "strip_gap": 16,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:30px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 3 records.</span></div><div style=\"margin-bottom:24px\"><b>Decision — gift cards wait until after launch</b> — deferred November 9: a second checkout flow, not in Theo's estimate.</div><div style=\"margin-bottom:24px\"><b>Check — homepage copy v1 against the records</b> — \"Gift cards available\" on the homepage draft, caught November 22.</div><div style=\"margin-bottom:24px\"><b>Grok review — checkout build against the decisions</b> — gift card field in the first checkout, caught November 28, removed November 29.</div></div>"

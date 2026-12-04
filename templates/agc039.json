@@ -13,16 +13,16 @@
       "a": "One thing changed.",
       "b": "Seat hold goes to 15 minutes.",
       "step": 1,
-      "fs": 52,
+      "fs": 64,
       "strip_fs": 26,
       "strip_gap": 16,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Maya agrees to 15 minutes.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Noted: Maya agrees to 15 minutes.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:48px 60px\">Maya agrees to 15 minutes.</div>"
     },
     {
       "a": "What else does it touch?",
       "b": "What needs updating?",
       "step": 2,
-      "fs": 44,
+      "fs": 64,
       "strip_fs": 26,
       "strip_gap": 16,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">If the seat hold changes, what needs updating?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The November 14 seat-check decision; the production settings list (seat hold: 10 minutes); the November 30 sign-off, which left the question for Maya; and Cursor's November 29 response, which kept 10 until she decided.<br><br>The hold and check 8 would need re-testing on staging.</div>"
@@ -31,7 +31,7 @@
       "a": "Update them together.",
       "b": "Nothing is saved until you say so.",
       "step": 3,
-      "fs": 42,
+      "fs": 56,
       "strip_fs": 26,
       "strip_gap": 16,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:24px\"><b>Decision — seat check at checkout</b> — seat hold 15 minutes (was 10).</div><div style=\"margin-bottom:24px\"><b>Production settings list (no secrets)</b> — seat hold: 15 minutes (was 10).</div><div style=\"margin-bottom:24px\"><b>Sign-off — checkout changes</b> — the question left for Maya: 15 minutes.</div><div style=\"margin-bottom:24px\"><b>Cursor's response to Grok's review</b> — kept 10 until Maya decided; now 15.</div><div style=\"margin-top:26px\">4 records ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div></div>"
@@ -40,7 +40,7 @@
       "a": "Consistent again.",
       "b": "Every record it touched.",
       "step": 3,
-      "fs": 42,
+      "fs": 64,
       "strip_fs": 26,
       "strip_gap": 16,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:30px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 4 records.</span></div><div style=\"margin-bottom:24px\"><b>Decision — seat check at checkout</b> — seat hold 15 minutes (was 10).</div><div style=\"margin-bottom:24px\"><b>Production settings list (no secrets)</b> — seat hold: 15 minutes (was 10).</div><div style=\"margin-bottom:24px\"><b>Sign-off — checkout changes</b> — the question left for Maya: 15 minutes.</div><div style=\"margin-bottom:24px\"><b>Cursor's response to Grok's review</b> — kept 10 until Maya decided; now 15.</div></div>"
