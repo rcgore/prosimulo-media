@@ -14,13 +14,13 @@
       "b": "Save only the final.",
       "step": 1,
       "fs": 44,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Is every script outlined?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Sprint roadmap.</b> Scripts 1–4 each have a prompt and acceptance checks and are ready to hand off: Script 1 first, then Scripts 2–4, independent of each other. Scripts 5 and 6 are blocked, on Maya's Etsy decision and the accountant's answer on pickup tax.<br><br>Here are the 7 records I'd save to Fernwood Studio:<br><b>Sprint roadmap — pre-launch fixes</b><br><b>Script 1 — one price source</b><br><b>Script 2 — privacy and footer</b><br><b>Script 3 — sold-out label and image text</b><br><b>Script 4 — Pay button on small phones</b><br><b>Script 5 — Etsy overlap (blocked on Maya)</b><br><b>Script 6 — pickup tax (blocked on the accountant)</b></div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Is every script outlined?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Sprint roadmap.</b><br><br>Scripts 1–4 each have a prompt and acceptance checks and are ready to hand off: Script 1 first, then Scripts 2–4, independent of each other.<br><br>Here are the 7 records I'd save to Fernwood Studio:<br><b>Sprint roadmap — pre-launch fixes</b><br><b>Script 1 — one price source</b><br><b>Script 2 — privacy and footer</b><br><b>Script 3 — sold-out label and image text</b><br><b>Script 4 — Pay button on small phones</b><br><b>Script 5 — Etsy overlap (blocked on Maya)</b><br><b>Script 6 — pickup tax (blocked on the accountant)</b></div>"
     },
     {
       "a": "Nothing is saved",
       "b": "until you say so.",
       "step": 2,
-      "fs": 50,
+      "fs": 68,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">7 records ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 7 records to Fernwood Studio.</span></div>"
     },
     {
@@ -28,8 +28,8 @@
       "b": "Ready to hand to Cursor?",
       "step": 3,
       "title": "New chat",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is every script in the sprint ready to hand to Cursor, or is anything blocked?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Four of six are ready. Scripts 1–4 each have a goal and acceptance checks and don't depend on anything else; Script 1 goes first.<br><br>Two are blocked: Script 5 (Etsy overlap) waits on Maya's choice between splitting the pieces and removing Etsy listings by hand, and Script 6 (pickup tax) waits on the accountant.<br><br>Build on staging only until December 15.</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is every script in the sprint ready to hand to Cursor, or is anything blocked?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Four of six are ready.<br><br>Scripts 1–4 each have a goal and acceptance checks and don't depend on anything else; Script 1 goes first.<br><br>Two are blocked: Script 5 (Etsy overlap) waits on Maya's choice between splitting the pieces and removing Etsy listings by hand, and Script 6 (pickup tax) waits on the accountant.<br><br>Build on staging only until December 15.</div>"
     },
     {
       "a": "Find your example.",

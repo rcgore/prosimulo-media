@@ -13,14 +13,14 @@
       "a": "Rounds of back-and-forth?",
       "b": "Save only the final.",
       "step": 1,
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Two exercises, from an empty folder.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">For any coding agent. Before writing code, it reads every record and lists any conflicts and which record wins. Exercise 1 updates the old class pages to follow the records; Exercise 2 builds a launch checklist tool for Maya. The agent reports in chat and saves nothing.<br><br>Here's the 1 record I'd save to Fernwood Studio:<br><b>Demo build kit</b></div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Two exercises, from an empty folder.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">For any coding agent.<br><br>Before writing code, it reads every record and lists any conflicts and which record wins.<br><br>Exercise 1 updates the old class pages to follow the records; Exercise 2 builds a launch checklist tool for Maya.<br><br>The agent reports in chat and saves nothing.<br><br>Here's the 1 record I'd save to Fernwood Studio:<br><b>Demo build kit</b></div>"
     },
     {
       "a": "Nothing is saved",
       "b": "until you say so.",
       "step": 2,
-      "fs": 50,
+      "fs": 68,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Fernwood Studio.</span></div>"
     },
     {
@@ -28,8 +28,8 @@
       "b": "Which records conflict?",
       "step": 3,
       "title": "New session",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Read every record in Fernwood. List any records that conflict and which one wins.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Conflicts, and which record wins: brief v1 vs. v2, v2 wins (v1 is superseded); the class-type pages vs. one page per session, the November 12 decision wins; the old $65 wheel and $35 kids prices in the September code and early drafts vs. the November 1 price list, the price list wins; gift cards in the homepage draft and first checkout vs. the November 9 decision, the decision wins; Grok's 15-minute hold suggestion vs. the 10-minute decision, the decision stands until Maya changes it.<br><br>One is unresolved: the blue-rim mug at $40 on staging vs. $42 in the spreadsheet.</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Read every record in Fernwood. List any records that conflict and which one wins.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Conflicts, and which record wins: brief v1 vs. v2, v2 wins (v1 is superseded); the class-type pages vs. one page per session, the November 12 decision wins; the old $65 wheel and $35 kids prices in the September code and early drafts vs. the November 1 price list, the price list wins; gift cards in the homepage draft and first checkout vs. the November 9 decision, the decision wins; Grok's 15-minute hold suggestion vs. the 10-minute decision, the decision stands until Maya changes it.</div>"
     },
     {
       "a": "Find your example.",

@@ -13,14 +13,14 @@
       "a": "Rounds of back-and-forth?",
       "b": "Save only the final.",
       "step": 1,
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Final deploy steps.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Seven steps before anything goes to the live site, from no deploys during the <span style=\"white-space:nowrap\">December 5–14</span> sale to a backup first and Maya's approval. Deploy on a weekday morning, not a Friday.<br><br>Here's the 1 record I'd save to Fernwood Studio:<br><b>Deploy checklist</b></div>"
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Final deploy steps.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Seven steps before anything goes to the live site, from no deploys during the <span style=\"white-space:nowrap\">December 5–14</span> sale to a backup first and Maya's approval.<br><br>Deploy on a weekday morning, not a Friday.<br><br>Here's the 1 record I'd save to Fernwood Studio:<br><b>Deploy checklist</b></div>"
     },
     {
       "a": "Nothing is saved",
       "b": "until you say so.",
       "step": 2,
-      "fs": 50,
+      "fs": 68,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Fernwood Studio.</span></div>"
     },
     {
@@ -28,7 +28,7 @@
       "b": "What has to pass first?",
       "step": 3,
       "title": "New chat",
-      "fs": 40,
+      "fs": 56,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What has to pass before anything goes live?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The deploy checklist (November 30, approved by Maya): not during the December 5–14 sale; all automated checks pass; every price matches the November 1 price list; a test checkout works on a phone; back up the current site first; Maya approves at the Friday check-in or by message; and deploy on a weekday morning, not a Friday.</div>"
     },
     {

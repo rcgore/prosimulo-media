@@ -13,14 +13,14 @@
       "a": "Rounds of back-and-forth?",
       "b": "Save only the final.",
       "step": 1,
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Final Script 1: prices from one data file, plus a check that fails the build.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">One data file becomes the only source of prices for session pages, the calendar, the cart and the shop. The check fails the build if any page or template contains a price not in that file.<br><br>Here's the 1 record I'd save to Fernwood Studio:<br><b>Script 1 — one price source</b></div>"
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Final Script 1: prices from one data file, plus a check that fails the build.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">One data file becomes the only source of prices for session pages, the calendar, the cart and the shop.<br><br>The check fails the build if any page or template contains a price not in that file.<br><br>Here's the 1 record I'd save to Fernwood Studio:<br><b>Script 1 — one price source</b></div>"
     },
     {
       "a": "Nothing is saved",
       "b": "until you say so.",
       "step": 2,
-      "fs": 50,
+      "fs": 68,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Fernwood Studio.</span></div>"
     },
     {
@@ -28,7 +28,7 @@
       "b": "What does Script 1 change?",
       "step": 3,
       "title": "Cursor — new session",
-      "fs": 40,
+      "fs": 48,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What does Script 1 change, and how do I know it worked?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">It makes one data file the only source of prices for session pages, the calendar, the cart and the shop, and adds a check that fails the build if any page or template contains a price not in that file.<br><br>You'll know it worked when no page shows $65, the blue-rim mug matches the spreadsheet once Theo confirms which price is right, and the check fails when a test price is hard-coded.<br><br>It follows the brief v2 rule: prices come from the price list, never typed into pages.</div>"
     },
     {

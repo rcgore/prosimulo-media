@@ -13,14 +13,14 @@
       "a": "Rounds of back-and-forth?",
       "b": "Save only the final.",
       "step": 1,
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Brief v2, after the session decision.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Site brief v2</b> (November 13) replaces v1 (October 23): a page for each class session plus a calendar at /classes instead of three class-type pages, a shop for 24 pieces with Stripe checkout, newsletter signup and visit counting without cookies. Prices come from the class price list, never typed into pages. Launch January 18, 2027.<br><br>Here are the 2 records I'd save to Fernwood Studio:<br><b>Site brief v2</b><br><b>Site brief v1 (superseded)</b></div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Brief v2, after the session decision.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Site brief v2</b> (November 13) replaces v1 (October 23): a page for each class session plus a calendar at /classes instead of three class-type pages, a shop for 24 pieces with Stripe checkout, newsletter signup and visit counting without cookies.<br><br>Prices come from the class price list, never typed into pages.<br><br>Launch January 18, 2027.<br><br>Here are the 2 records I'd save to Fernwood Studio:<br><b>Site brief v2</b><br><b>Site brief v1 (superseded)</b></div>"
     },
     {
       "a": "Nothing is saved",
       "b": "until you say so.",
       "step": 2,
-      "fs": 50,
+      "fs": 68,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Fernwood Studio.</span></div>"
     },
     {
@@ -28,7 +28,7 @@
       "b": "Why did the brief change?",
       "step": 3,
       "title": "New chat",
-      "fs": 40,
+      "fs": 48,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What changed between brief v1 and v2, and why?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Brief v1 (October 23) had a Classes menu with three class-type pages, a shop for 24 pieces and newsletter signup.<br><br>Brief v2 (November 13) replaced the class-type pages with a page for each session plus a /classes calendar, added Stripe checkout and visit counting without cookies, and set the rules: prices from the price list, launch January 18, nothing live December 5–14.<br><br>The reason: 71% of booking questions asked about a date, not a class type.</div>"
     },
     {
