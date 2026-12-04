@@ -1,0 +1,59 @@
+{
+  "id": "BOA-025",
+  "link": "prosimulo.ai/sabre-45",
+  "chat_title": "Spring commissioning",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Spring commissioning is saved.",
+      "b": "Teak is already in it.",
+      "step": 1,
+      "title": "Cool Change",
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved May 22, 2026</span><br><br><b>Spring commissioning and exterior detail — 2026</b><br><br>May 22, 2026 · $3,050<br><br>Commissioned vessel for 2026 boating season.<br><br>Work performed: Launch inspection; Hull/topside polish and wax; Teak service; Deck hardware and rub rail inspection.<br><br>Earlier springs included teak too: May 23, 2025 (teak care) and May 24, 2024 (exterior teak cleaned and treated).</div>",
+      "hfs": 44
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Oil the teak, or not.",
+      "step": 2,
+      "title": "Teak",
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Oil the teak, or let it go gray?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Golden looks great. Gray is less work.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">No idea. I've been reading about it for an hour.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "Redo the teak?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is redoing the teak in our plans?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Teak care is already part of spring commissioning.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">It was done each spring (2024, 2025 and 2026), and it's on the 2027 spring plan as \"exterior detail and teak.\"</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "What's in commissioning?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 70,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's included in spring commissioning?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Launch inspection, systems recommissioned, hull and topsides polished and waxed, teak service, and deck hardware and rub-rail inspection: $3,050 in 2026.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The watermaker is recommissioned separately.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

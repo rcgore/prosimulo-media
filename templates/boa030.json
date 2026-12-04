@@ -1,0 +1,58 @@
+{
+  "id": "BOA-030",
+  "link": "prosimulo.ai/sabre-45",
+  "chat_title": "Spring plan",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The spring plan is saved.",
+      "b": "Nothing marked done.",
+      "step": 1,
+      "title": "Cool Change",
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved December 3, 2026</span><br><br><b>Plan — spring 2027 commissioning</b><br><br>Final plan for the 2027 season, in order:<br>1. Book the Volvo two-year coolant service for May 2027.<br>2. Spring launch and commissioning with exterior detail and teak.<br>3. Flush and recommission the watermaker.<br>4. Annual safety inspection, extinguishers and life-raft check.<br>5. Replenish spares (filters, impellers, anodes, prefilters).<br>6. June 1 renewals: insurance, slip, registration, Starlink.<br><br>Watch hours: the propulsion service is due by October 1, 2027 or 811 hours, whichever comes first.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "A sprawling chat.",
+      "step": 2,
+      "title": "Off-season",
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Found an old paper chart in a drawer.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Never mind. Got a good chowder recipe?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Clam. Also, here's a dock photo I love.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "Still the six items?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 96,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Are we still on the spring plan?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The plan is saved: six items in order, starting with the coolant service in May 2027.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">None is marked done yet.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "What to book for spring?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 70,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">It's February 15. What has to be booked for spring?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Book the Volvo two-year coolant service for May 2027 and spring launch and commissioning (late May in past years: May 24, 2024; May 23, 2025; May 22, 2026).</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Then the watermaker, the early-June safety inspection, spares, and the June 1 renewals.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
