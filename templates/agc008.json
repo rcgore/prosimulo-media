@@ -1,0 +1,53 @@
+{
+  "id": "AGC-008",
+  "link": "prosimulo.ai/website-relaunch",
+  "chat_title": "Fernwood production",
+  "step1": "Chat it.",
+  "step2": "Confirm it.",
+  "step3": "Forget it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Got the settings list?",
+      "b": "Send it to your AI and save it.",
+      "step": 1,
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Settings the live site needs.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Fernwood Studio:<br><b>Production settings list (no&nbsp;secrets)</b><br>From Cursor's November 30 build report:<div style=\"padding-left:0.7em;text-indent:-0.7em\">• Stripe publishable key and Stripe secret key</div><div style=\"padding-left:0.7em;text-indent:-0.7em\">• Site address: fernwoodstudio.com</div><div style=\"padding-left:0.7em;text-indent:-0.7em\">• Email service list for newsletter signups</div><div style=\"padding-left:0.7em;text-indent:-0.7em\">• Sales tax rate for Columbia County orders:&nbsp;8%</div><div style=\"padding-left:0.7em;text-indent:-0.7em\">• Seat hold: 10 minutes</div><div style=\"padding-left:0.7em;text-indent:-0.7em\">• Flat shipping: $12 (US only)</div></div>"
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Secret values stay in the host's panel.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added to <b>Production settings list (no&nbsp;secrets)</b>:<br>Names and purpose only; secret values are kept in the host's settings panel and are never saved here.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Fernwood Studio.</span></div>"
+    },
+    {
+      "a": "Days later, a new chat.",
+      "b": "What does production need?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 42,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which settings does production need, and where do the secrets live?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">From Cursor's November 30 build report: the Stripe publishable and secret keys, the site address (fernwoodstudio.com), the email service list for newsletter signups, the 8% sales tax rate for Columbia County orders, the 10-minute seat hold and $12 flat shipping (US only).<br><br>The secret values are kept in the host's settings panel only; they're never saved in the records or pasted into a chat.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

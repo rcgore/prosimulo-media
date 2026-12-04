@@ -1,0 +1,53 @@
+{
+  "id": "AGC-007",
+  "link": "prosimulo.ai/website-relaunch",
+  "chat_title": "Fernwood checkout",
+  "step1": "Chat it.",
+  "step2": "Confirm it.",
+  "step3": "Forget it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Mention a bug in a casual AI chat.",
+      "b": "Your AI offers to save it.",
+      "step": 1,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">A checkout change taxed the $12 shipping fee.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Fernwood Studio:<br><b>Bug — tax applied to shipping in the cart&nbsp;total</b><br>After Cursor added the 8% sales tax on November 28, the cart total taxed the flat $12 shipping fee too (a $40 mug shipped showed $56.16 instead of $55.20).</div>"
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Fixed the same day; check added.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added to <b>Bug — tax applied to shipping in the cart&nbsp;total</b>:<br>Fixed the same day: tax applies to items only. Added check 9: tax is 8% of items, never of shipping.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Fernwood Studio.</span></div>"
+    },
+    {
+      "a": "Days later, a new chat.",
+      "b": "What broke last time?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 42,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What broke the last times we changed checkout?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Two things.<br><br>November 26: the seat count was off by one because held seats were counted as sold (fixed November 27; check 8 added).<br><br>November 28: after the 8% sales tax was added, the cart also taxed the $12 shipping, so a $40 mug shipped showed $56.16 instead of $55.20 (fixed the same day; check 9: tax is 8% of items, never of shipping).</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

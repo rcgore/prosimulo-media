@@ -1,0 +1,54 @@
+{
+  "id": "AGC-004",
+  "link": "prosimulo.ai/website-relaunch",
+  "chat_title": "Fernwood calendar",
+  "step1": "Chat it.",
+  "step2": "Confirm it.",
+  "step3": "Forget it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Mention a rollback in a casual AI chat.",
+      "b": "Your AI offers to save it.",
+      "step": 1,
+      "fs": 48,
+      "hfs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Version 5 broke the past-session redirect.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Fernwood Studio:<br><b>Note — calendar library stays on version&nbsp;4</b><br>Cursor tried updating the calendar library from version 4 to 5 on November 29. Version 5 changed how dates are compared, and the past-session redirect to /classes stopped working in testing. Rolled back.</div>"
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Stay on 4 until after launch.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added to <b>Note — calendar library stays on version&nbsp;4</b>:<br>Decision (Theo, approved by Maya): stay on version 4 until after the January 18 launch; revisit in February.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Fernwood Studio.</span></div>"
+    },
+    {
+      "a": "A new session in Cursor.",
+      "b": "Can I upgrade the library?",
+      "step": 3,
+      "title": "Cursor — new session",
+      "fs": 42,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Can I upgrade the calendar library?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Not before launch. Cursor tried version 5 on November 29; it changed how dates are compared and broke the redirect from past session pages to /classes, so it was rolled back.<br><br>Theo decided, with Maya's approval, to stay on version 4 until after the January 18 launch and revisit in February.<br><br>The sprint also lists it as out of scope.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
