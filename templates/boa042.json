@@ -1,0 +1,57 @@
+{
+  "id": "BOA-042",
+  "link": "prosimulo.ai/sabre-45",
+  "chat_title": "Cool Change",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Two seasons of costs,",
+      "b": "plus the engine hours.",
+      "step": 1,
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Records this draws on.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>2026 cruising-season usage summary</b><br><b>Propulsion hours — 2026 season end</b><br><b>Marine insurance premium — 2026/27</b><br><b>Seasonal home slip — 2026</b><br><b>Winter storage contract — 2026/27</b><br><b>Ground-tackle upgrade</b><br><b>2025 cruising-season usage summary</b><br><b>House battery bank upgraded to LiFePO4</b><br><b>Aft docking camera added to Garmin network</b><br><b>Propulsion hours — 2025 season end</b></div>"
+    },
+    {
+      "a": "What does an hour",
+      "b": "really cost, all in?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What did each engine hour cost us in 2026, counting everything?</div>"
+    },
+    {
+      "a": "About $586 an hour.",
+      "b": "Fuel alone: about $164.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What did each engine hour cost us in 2026, counting everything?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">$84,977.19 in dated 2026 costs over 145 hours: about $586 an hour.<br><br>Without the $3,400 ground-tackle upgrade, $81,577.19, about $563 an hour.<br><br>Fuel alone was about $164 an hour. Insurance, storage and the slip ($30,150) were about $208 an hour, whether the boat moved or not.</div>"
+    },
+    {
+      "a": "And in 2025?",
+      "b": "About $543 an hour.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">How does that compare with 2025?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2025: $89,668.32 over 165 hours, about $543 an hour, including $15,900 of upgrades (the lithium house batteries and the docking camera).<br><br>Without them, about $447 an hour.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

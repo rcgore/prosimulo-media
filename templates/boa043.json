@@ -1,0 +1,57 @@
+{
+  "id": "BOA-043",
+  "link": "prosimulo.ai/sabre-45",
+  "chat_title": "Cool Change",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Issues and repairs,",
+      "b": "each saved on its own.",
+      "step": 1,
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Records this draws on.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Port cabin AC not cooling normally</b><br><b>Port cabin AC seawater strainer cleaned</b><br><b>Plan — before the warranty ends</b><br><b>Ice maker stopped filling with water</b><br><b>Ice-maker inlet solenoid replaced</b><br><b>Starboard IPS steering-position fault</b><br><b>Starboard IPS steering sensor replaced under Volvo warranty</b><br><b>SureShade stopped short of full extension</b><br><b>SureShade limit switch adjusted under warranty</b><br><b>Intermittent Seakeeper cooling-flow alarm</b></div>"
+    },
+    {
+      "a": "Anything still open",
+      "b": "with a repair on record?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is anything marked open that has a repair on record?</div>"
+    },
+    {
+      "a": "Yes, one.",
+      "b": "The port cabin AC.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is anything marked open that has a repair on record?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Yes, one. The port cabin AC \"not cooling normally\" issue is still open, but a repair on record says the yard cleaned a clogged seawater strainer and confirmed normal cooling, $285.<br><br>Neither record has a date, so they can't be put in order.<br><br>Every other issue is resolved with a linked repair.</div>"
+    },
+    {
+      "a": "Confirm it's cooling.",
+      "b": "Then close the issue.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What should we do about it?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Confirm it's cooling, then close the issue and link it to the strainer repair.<br><br>The warranty plan already lists \"close or confirm the port cabin AC issue\" before June 2028.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

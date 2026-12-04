@@ -1,0 +1,57 @@
+{
+  "id": "BOA-048",
+  "link": "prosimulo.ai/sabre-45",
+  "chat_title": "Cool Change",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Four seasons of hours.",
+      "b": "Seakeeper and engines.",
+      "step": 1,
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Records this draws on.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Seakeeper hours — 2023 season end</b><br><b>Seakeeper hours — 2024 season end</b><br><b>Seakeeper hours — 2025 season end</b><br><b>Seakeeper hours — 2026 season end</b><br><b>Propulsion hours — 2023 season end</b><br><b>Propulsion hours — 2024 season end</b><br><b>Propulsion hours — 2025 season end</b><br><b>Propulsion hours — 2026 season end</b><br><b>Stabilization system — Seakeeper 6</b><br><b>Seakeeper midseason zinc service</b></div>"
+    },
+    {
+      "a": "How hard does",
+      "b": "the Seakeeper work?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">How do Seakeeper hours compare with engine hours each season?</div>"
+    },
+    {
+      "a": "About 90%",
+      "b": "of the engine hours.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">How do Seakeeper hours compare with engine hours each season?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Almost as much as the engines every year: 126 of 142 hours in 2023, 144 of 159 in 2024, 150 of 165 in 2025 and 132 of 145 in 2026.<br><br>552 hours against 611, about 90%.</div>"
+    },
+    {
+      "a": "What it means",
+      "b": "for its service.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What does that mean for its service?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Zinc is every 200 hours or 3 months; at about 140 hours a season, the 3-month clock comes first, hence the midseason zinc each July.<br><br>Full inspection every 1,000 hours or annually; glycol at 2,000 hours or 5 years, June 2028.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

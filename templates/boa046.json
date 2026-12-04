@@ -1,0 +1,57 @@
+{
+  "id": "BOA-046",
+  "link": "prosimulo.ai/sabre-45",
+  "chat_title": "Cool Change",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Four seasons of records.",
+      "b": "Hours, miles and nights.",
+      "step": 1,
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Records this draws on.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>2023 cruising-season usage summary</b><br><b>2024 cruising-season usage summary</b><br><b>2025 cruising-season usage summary</b><br><b>2026 cruising-season usage summary</b><br><b>Propulsion hours — 2023 season end</b><br><b>Propulsion hours — 2024 season end</b><br><b>Propulsion hours — 2025 season end</b><br><b>Propulsion hours — 2026 season end</b></div>"
+    },
+    {
+      "a": "2025 was the big year.",
+      "b": "How does 2026 compare?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Compare the four seasons: hours, miles and nights.</div>"
+    },
+    {
+      "a": "2025 was the busiest.",
+      "b": "2026: 20 fewer hours.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Compare the four seasons: hours, miles and nights.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2023: 142 hours, about 1,650 nautical miles, 23 nights aboard.<br><br>2024: 159 hours, 2,050 miles, 29 nights.<br><br>2025: 165 hours, 2,220 miles, 31 nights, the busiest.<br><br>2026: 145 hours, 1,930 miles, 26 nights: 20 fewer hours, 290 fewer miles and 5 fewer nights than 2025.</div>"
+    },
+    {
+      "a": "The costliest season?",
+      "b": "2025, with upgrades.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which season cost the most?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2025, at $89,668.32, including $15,900 of upgrades.<br><br>2026 was $84,977.19 and 2024 $78,620.90. 2023 was $63,365.06, leaving out the purchase.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
