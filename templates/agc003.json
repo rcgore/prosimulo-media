@@ -11,21 +11,21 @@
       "a": "Got the cancellation policy?",
       "b": "Send it to your AI and save it.",
       "step": 1,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Full refund up to 48 hours; after that, credit.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Fernwood Studio:<br><b>Decision — class cancellation&nbsp;policy</b><br>Decided by Maya, November 8: a student can cancel for a full refund up to 48 hours before the session. Inside 48 hours, they get studio credit for a future class, no refund.</div>"
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Full refund up to 48 hours; after that, credit.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Fernwood Studio:<br><b>Decision — class cancellation&nbsp;policy</b><br>Decided by Maya, November 8: a student can cancel for a full refund up to 48 hours before the session.<br><br>Inside 48 hours, they get studio credit for a future class, no refund.</div>"
     },
     {
       "a": "Add what matters,",
       "b": "in your own words.",
       "step": 1,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">On every session page and at checkout.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added to <b>Decision — class cancellation&nbsp;policy</b>:<br>The policy must appear on every session page and on the checkout screen.</div>"
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">On every session page and at checkout.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added to <b>Decision&nbsp;—&nbsp;class cancellation&nbsp;policy</b>:<br>The policy must appear on every session page and on the checkout screen.</div>"
     },
     {
       "a": "Nothing is saved",
       "b": "until you say so.",
       "step": 2,
-      "fs": 52,
+      "fs": 80,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Fernwood Studio.</span></div>"
     },
     {
@@ -33,7 +33,7 @@
       "b": "Where must the policy appear?",
       "step": 3,
       "title": "New chat",
-      "fs": 42,
+      "fs": 56,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Where must the cancellation policy appear?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">On every session page and on the checkout screen (decision, November 8).<br><br>The approved wording: \"Need to cancel? Cancel up to 48 hours before class for a full refund. After that, we'll give you studio credit for another class.\"<br><br>Claude's November 30 check found it on all session pages and at checkout.</div>"
     },
     {

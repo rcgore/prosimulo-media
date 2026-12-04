@@ -11,21 +11,21 @@
       "a": "Got the holiday sale dates?",
       "b": "Send it to your AI and save it.",
       "step": 1,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">No site changes during the sale, December 5–14.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Fernwood Studio:<br><b>Holiday sale on the current site</b><br>Holiday sale on the current site, <span style=\"white-space:nowrap\">December 5–14, 2026</span>. No new site changes go live during the sale.</div>"
+      "fs": 76,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">No site changes during the sale, December 5–14.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Fernwood Studio:<br><b>Holiday sale on the current site</b><br>Holiday sale on the current site, <span style=\"white-space:nowrap\">December 5–14, 2026</span>.<br><br>No new site changes go live during the sale.</div>"
     },
     {
       "a": "Add what matters,",
       "b": "in your own words.",
       "step": 1,
-      "fs": 46,
+      "fs": 52,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Deploy checklist: no deploys <span style=\"white-space:nowrap\">December 5–14</span>.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Deploy checklist</b><br>Before anything goes to the live site:<div style=\"padding-left:1.1em;text-indent:-1.1em\">1. Not during the holiday sale, <span style=\"white-space:nowrap\">December 5–14</span>.</div><div style=\"padding-left:1.1em;text-indent:-1.1em\">2. All automated checks pass.</div><div style=\"padding-left:1.1em;text-indent:-1.1em\">3. Every price on the site matches \"Class price list — updated November 1.\"</div><div style=\"padding-left:1.1em;text-indent:-1.1em\">4. A test checkout on a phone works.</div><div style=\"padding-left:1.1em;text-indent:-1.1em\">5. Back up the current site first.</div><div style=\"padding-left:1.1em;text-indent:-1.1em\">6. Maya approves.</div><div style=\"padding-left:1.1em;text-indent:-1.1em\">7. Deploy on a weekday morning, not a Friday.</div></div>"
     },
     {
       "a": "Nothing is saved",
       "b": "until you say so.",
       "step": 2,
-      "fs": 52,
+      "fs": 80,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Fernwood Studio.</span></div>"
     },
     {
@@ -33,7 +33,7 @@
       "b": "Deploy on December 10?",
       "step": 3,
       "title": "New chat",
-      "fs": 42,
+      "fs": 56,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Can we deploy on December 10?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No. The holiday sale runs on the current site December 5–14, and no site changes go live during it; it's rule 1 of the deploy checklist.<br><br>December 12 is also the downtown winter walk, the studio's busiest day.<br><br>The earliest is Tuesday, December 15, on a weekday morning, once checks pass, a phone checkout works, the current site is backed up and Maya approves.</div>"
     },
     {

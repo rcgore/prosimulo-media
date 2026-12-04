@@ -11,21 +11,21 @@
       "a": "Got the checkout decision?",
       "b": "Send it to your AI and save it.",
       "step": 1,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">One page, not three steps.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Fernwood Studio:<br><b>Decision — one-page checkout, not three&nbsp;steps</b><br>Decision by Maya, November 26. Cursor's first checkout design had three steps (cart, details, payment). Rejected. Checkout is one page: items, contact details, pickup or shipping, the cancellation policy line for classes, and payment.</div>"
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">One page, not three steps.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Fernwood Studio:<br><b>Decision — <span style=\"white-space:nowrap\">one-page</span> checkout, not three&nbsp;steps</b><br>Decision by Maya, November 26.<br><br>Cursor's first checkout design had three steps (cart, details, payment). Rejected.<br><br>Checkout is one page: items, contact details, pickup or shipping, the cancellation policy line for classes, and payment.</div>"
     },
     {
       "a": "Add what matters,",
       "b": "in your own words.",
       "step": 1,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">62% of visits are on phones.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added to <b>Decision — one-page checkout, not three&nbsp;steps</b>:<br>Why: 62% of visits are on phones, and Theo's audit found class pages already take about 4.8 seconds to load on a phone, so every extra step adds more waiting.</div>"
+      "fs": 74,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">62% of visits are on phones.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added to <b>Decision — <span style=\"white-space:nowrap\">one-page</span> checkout, not three&nbsp;steps</b>:<br>Why: 62% of visits are on phones, and Theo's audit found class pages already take about 4.8 seconds to load on a phone, so every extra step adds more waiting.</div>"
     },
     {
       "a": "Nothing is saved",
       "b": "until you say so.",
       "step": 2,
-      "fs": 52,
+      "fs": 80,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Fernwood Studio.</span></div>"
     },
     {
@@ -33,7 +33,7 @@
       "b": "Why not three steps?",
       "step": 3,
       "title": "New chat",
-      "fs": 42,
+      "fs": 52,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Why did we reject the three-step checkout?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Maya rejected Cursor's three-step design (cart, details, payment) on November 26.<br><br>Checkout is one page: items, contact details, pickup or shipping, the cancellation line for classes, and payment.<br><br>Why: 62% of visits are on phones, and Theo's audit found class pages already take about 4.8 seconds to load on a phone, so every extra step adds more waiting.</div>"
     },
     {
