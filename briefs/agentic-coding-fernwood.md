@@ -148,9 +148,9 @@
 
 ### 11. The sprint, mapped before a single prompt
 - **Hook:** "Twenty-five rounds of planning in chat. One clean sprint saved."
-- **Slide 1:** the end of a long planning chat: "Final: six scripts, in this order, with these checks." → **Sprint — pre-launch fixes (master)**
-- **Slide 2:** AI drafts the master, the roadmap and one record per script. → **Sprint roadmap**; **Script 1–6**
-- **Slide 3:** "8 records ready. Nothing has been saved. Confirm to save, Edit to revise, or Cancel to discard."
+- **Slide 1:** the end of a long planning chat: "Final: six scripts, in this order, with these checks." → **Sprint — pre-launch fixes (master)**, then the AI lists all 8 records it would save: the master, **Sprint roadmap** and **Script 1–6**
+- **Slides:** 4 (no separate list slide; Roger, December 3)
+- **Slide 2:** "8 records ready. Nothing has been saved. Confirm to save, Edit to revise, or Cancel to discard."
 - **Question (in Cursor, a new session):** "Read the sprint. What's script 1, and what must it not do?"
 - **Real answer from:** sprint master; roadmap; Script 1
 - **Real answer** (captured December 3, 2026): Script 1 is "one price source": make a single data file the only source of prices for session pages, the calendar, the cart and the shop, and add a check that fails the build if any page or template shows a price that isn't in that file. It goes first because it stops the repeated price mismatches. It must not change frameworks, upgrade the calendar library (stay on version 4) or add gift cards, live chat or new features, and nothing deploys December 5–14; build on staging until December 15 and report gaps before coding. Done when no page shows $65, the blue-rim mug matches the spreadsheet once Theo confirms the right price, and the check fails on a hard-coded test price.
