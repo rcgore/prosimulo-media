@@ -16,7 +16,7 @@
       "title": "Fernwood Studio",
       "fs": 42,
       "hfs": 46,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Save the decision.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved to Fernwood Studio:<br><b>Decision — gift cards wait until after launch</b><br>Decided by Maya, November 9: gift cards are not part of the January launch. They add a second checkout flow and Theo's estimate doesn't include them. Revisit in March 2027.</div>"
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 9, 2026</span><br><b>Decision — gift cards wait until after launch</b><br>Decided by Maya, November 9: gift cards are not part of the January launch. They add a second checkout flow and Theo's estimate doesn't include them. Revisit in March 2027.</div>"
     },
     {
       "a": "Now the chat",
@@ -24,7 +24,7 @@
       "step": 2,
       "title": "Cursor",
       "fs": 42,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Let's design gift cards for the January launch.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Gift cards would add a second checkout flow.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is that in Theo's estimate?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Theo's estimate doesn't include gift cards.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Let's design gift cards for the January launch.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is that in Theo's estimate?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Gift cards at the January launch. Let's design the flow.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
     },
     {
       "a": "Are we still on plan?",

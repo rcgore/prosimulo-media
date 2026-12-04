@@ -16,7 +16,7 @@
       "title": "Fernwood Studio",
       "fs": 42,
       "hfs": 46,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Save the plan.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved to Fernwood Studio:<br><b>Sprint — pre-launch fixes (master)</b><br>Goal: close every mismatch found by the November 30 sweep and the open launch issues, so the January 18 launch matches the records.<br><br>In scope: Scripts 1–6.<br><br>Out of scope: framework changes, the calendar library upgrade (stay on version 4), gift cards (March 2027), live chat, new features.</div>"
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved December 3, 2026</span><br><b>Sprint — pre-launch fixes (master)</b><br>Goal: close every mismatch found by the November 30 sweep and the open launch issues, so the January 18 launch matches the records.<br><br>In scope: Scripts 1–6.<br><br>Out of scope: framework changes, the calendar library upgrade (stay on version 4), gift cards (March 2027), live chat, new features.</div>"
     },
     {
       "a": "An hour on animations.",
@@ -25,7 +25,7 @@
       "title": "Cursor",
       "fs": 42,
       "hfs": 46,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Let's spend this hour on calendar animations.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Which part of the calendar?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">All of it. Animations first. Anything else can wait.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Say which change you want to try first.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Let's spend this hour on calendar animations.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">All of it. Animations first. Anything else can wait.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The calendar, for a full hour.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Animations first. We can come back to the rest.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
     },
     {
       "a": "Are we still on plan?",

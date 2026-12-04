@@ -15,7 +15,7 @@
       "step": 1,
       "title": "Fernwood Studio",
       "fs": 42,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Save the decision.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved to Fernwood Studio:<br><b>Decision — no live chat at launch</b><br>Decided by Maya, November 18: no live-chat widget. Nobody can staff it during classes. The site gets a contact form; Maya answers within one business day.</div>"
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 18, 2026</span><br><b>Decision — no live chat at launch</b><br>Decided by Maya, November 18: no live-chat widget. Nobody can staff it during classes. The site gets a contact form; Maya answers within one business day.</div>"
     },
     {
       "a": "Live chat",
@@ -23,7 +23,7 @@
       "step": 2,
       "title": "Cursor",
       "fs": 42,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Let's add a live chat widget to the site.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Someone would have to staff it, including during classes.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Or does a contact form cover it?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">A contact form is the other option.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Let's add a live chat widget to the site.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Or does a contact form cover it?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">A chat widget on the site. Let's add it.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Live chat would be nicer than a form.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
     },
     {
       "a": "Are we still on plan?",

@@ -15,7 +15,7 @@
       "step": 1,
       "title": "Fernwood Studio",
       "fs": 42,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Save the plan.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved to Fernwood Studio:<br><b>Sprint — pre-launch fixes (master)</b><br>Goal: close every mismatch found by the November 30 sweep and the open launch issues, so the January 18 launch matches the records.<br><br>In scope: Scripts 1–6.<br><br>Out of scope: framework changes, the calendar library upgrade (stay on version 4), gift cards (March 2027), live chat, new features.</div>"
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved December 3, 2026</span><br><b>Sprint — pre-launch fixes (master)</b><br>Goal: close every mismatch found by the November 30 sweep and the open launch issues, so the January 18 launch matches the records.<br><br>In scope: Scripts 1–6.<br><br>Out of scope: framework changes, the calendar library upgrade (stay on version 4), gift cards (March 2027), live chat, new features.</div>"
     },
     {
       "a": "Two hours in,",
@@ -24,7 +24,7 @@
       "title": "Cursor",
       "fs": 42,
       "hfs": 46,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Should we rewrite the site on Shopify instead?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Shopify would cost about $39 a month, plus about $25 a month for a booking app.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What about Squarespace? A rewrite still sounds cleaner.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The class booking code already works, and Theo can extend the current site.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Should we rewrite the site on Shopify instead?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What about Squarespace? A rewrite still sounds cleaner.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Let's keep comparing. A rewrite this sprint.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Shopify or Squarespace. Either beats patching the current site.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
     },
     {
       "a": "Are we still on plan?",

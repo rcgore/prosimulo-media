@@ -16,7 +16,7 @@
       "title": "Fernwood Studio",
       "fs": 42,
       "hfs": 46,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Save the decision.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved to Fernwood Studio:<br><b>Decision — rebuild on the existing site, not Shopify</b><br>Decided by Maya, October 14: rebuild on the existing site rather than moving to Shopify.<br><br>Why: the class booking code already works, and Shopify would cost about $39 a month plus about $25 a month for a booking app. Theo can extend the current site.<br><br>Ruled out: Shopify, Squarespace.</div>"
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved October 14, 2026</span><br><b>Decision — rebuild on the existing site, not Shopify</b><br>Decided by Maya, October 14: rebuild on the existing site rather than moving to Shopify.<br><br>Why: the class booking code already works, and Shopify would cost about $39 a month plus about $25 a month for a booking app. Theo can extend the current site.<br><br>Ruled out: Shopify, Squarespace.</div>"
     },
     {
       "a": "Someone suggests",
@@ -24,7 +24,7 @@
       "step": 2,
       "title": "Cursor",
       "fs": 42,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What if we moved the site to Shopify?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Shopify would cost about $39 a month, plus about $25 a month for a booking app.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Squarespace, then? A platform would be simpler.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Theo can extend the current site. The class booking code already works.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What if we moved the site to Shopify?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Squarespace, then? A platform would be simpler.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">About $39 a month. That's nothing for a cleaner shop.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Squarespace or Shopify. Let's pick one and move.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
     },
     {
       "a": "Are we still on plan?",

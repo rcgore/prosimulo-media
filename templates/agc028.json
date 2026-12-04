@@ -15,7 +15,7 @@
       "step": 1,
       "title": "Fernwood Studio",
       "fs": 42,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The sprint is saved.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved to Fernwood Studio:<br><b>Sprint — pre-launch fixes (master)</b><br>Goal: close every mismatch found by the November 30 sweep and the open launch issues, so the January 18 launch matches the records.<br>In scope: Scripts 1–6.<br>Out of scope: framework changes, the calendar library upgrade (stay on version 4), gift cards (March 2027), live chat, new features.</div>"
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved December 3, 2026</span><br><b>Sprint — pre-launch fixes (master)</b><br>Goal: close every mismatch found by the November 30 sweep and the open launch issues, so the January 18 launch matches the records.<br>In scope: Scripts 1–6.<br>Out of scope: framework changes, the calendar library upgrade (stay on version 4), gift cards (March 2027), live chat, new features.</div>"
     },
     {
       "a": "A new feature idea,",
@@ -23,7 +23,7 @@
       "step": 2,
       "title": "Cursor",
       "fs": 42,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">New idea: a wishlist for the shop.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The shop is for 24 finished pieces, with Stripe checkout.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Right, a wishlist for those 24 pieces. Let's add new features while we're in there.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">So, a wishlist for the shop's 24 finished pieces.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">New idea: a wishlist for the shop.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Right, a wishlist for those 24 pieces. Let's add new features while we're in there.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">A wishlist for the shop, before we go back to the scripts.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
     },
     {
       "a": "Are we still on plan?",
@@ -31,7 +31,7 @@
       "step": 2,
       "title": "Cursor",
       "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's in scope for launch, and where do new ideas go?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">For launch (brief v2): a page per class session plus the /classes calendar, a shop for 24 pieces with Stripe checkout, newsletter signup and visit counting without cookies.<br><br>The sprint adds only Scripts 1–6 and lists new features as out of scope.<br><br>New ideas get saved as a record for Maya to decide after launch, the way gift cards were parked for March 2027.</div>",
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's in scope for launch, and where do new ideas go?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">For launch (brief v2): a page per class session plus the /classes calendar, a shop for 24 pieces with Stripe checkout, newsletter signup and visit counting without cookies.<br><br>The sprint adds only Scripts 1–6 and lists new features as out of scope.<br><br>Ideas outside that wait for Maya; gift cards, for example, were parked until March 2027.</div>",
       "hfs": 46
     },
     {

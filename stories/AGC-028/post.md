@@ -12,9 +12,9 @@ In our Fernwood Studio example, a made-up pottery studio's website relaunch, the
 
 • For launch (brief v2): a page per class session plus the /classes calendar, a shop for 24 pieces with Stripe checkout, newsletter signup and visit counting without cookies.
 • The sprint adds only Scripts 1–6 and lists new features as out of scope.
-• New ideas get saved as a record for Maya to decide after launch, the way gift cards were parked for March 2027.
+• Ideas outside that wait for Maya; gift cards, for example, were parked until March 2027.
 
-The idea waits in a record, not in the sprint.
+The idea waits for Maya, not in the sprint.
 
 Send this to your team.
 
@@ -25,7 +25,7 @@ prosimulo.ai/website-relaunch
 
 A new feature idea mid-sprint.
 🧭 Save the plan. Ask if you're still on it. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not the last ten messages.
-In our Fernwood Studio example, a chat about a wishlist asked what's in scope for launch: Scripts 1–6, and new ideas get saved for Maya to decide after launch.
+In our Fernwood Studio example, a chat about a wishlist asked what's in scope for launch: Scripts 1–6, and ideas outside that wait for Maya.
 Send this to your team.
 ProSimulo gives your AI a memory you control.
 prosimulo.ai/website-relaunch
@@ -34,7 +34,7 @@ prosimulo.ai/website-relaunch
 
 A new feature idea mid-sprint.
 🧭 Save the plan. Ask if you're still on it.
-In our Fernwood Studio example, a wishlist idea got saved for after launch, not added to the sprint.
+In our Fernwood Studio example, ideas outside the sprint wait for Maya.
 Send this to your team.
 ProSimulo gives your AI a memory you control.
 prosimulo.ai/website-relaunch

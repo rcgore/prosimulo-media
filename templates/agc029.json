@@ -15,7 +15,7 @@
       "step": 1,
       "title": "Fernwood Studio",
       "fs": 42,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The seat decision is saved.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved to Fernwood Studio:<br><b>Decision — seat check at checkout</b><br>Decided by Maya after Theo's question, November 14: the booking form checks seats again at the moment of payment, and holds the seat for 10 minutes while the student checks out. If time runs out, the seat is released.</div>"
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 14, 2026</span><br><b>Decision — seat check at checkout</b><br>Decided by Maya after Theo's question, November 14: the booking form checks seats again at the moment of payment, and holds the seat for 10 minutes while the student checks out. If time runs out, the seat is released.</div>"
     },
     {
       "a": "Ten minutes or fifteen?",
@@ -23,7 +23,7 @@
       "step": 2,
       "title": "Cursor",
       "fs": 42,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Grok suggested 15 minutes for slower phone users. I want 15.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Grok's suggestion was on November 28. The hold in the build is 10 minutes.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Slower phone users need the extra time. Let's go with 15.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">So it's 10 minutes in the build, and 15 in Grok's suggestion.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Grok suggested 15 minutes for slower phone users. I want 15.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Slower phone users need the extra time. Let's go with 15.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Ten minutes is too short. Make it 15.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
     },
     {
       "a": "Are we still on plan?",

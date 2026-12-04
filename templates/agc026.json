@@ -16,7 +16,7 @@
       "title": "Fernwood Studio",
       "fs": 42,
       "hfs": 46,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The library note is saved.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved to Fernwood Studio:<br><b>Note — calendar library stays on version 4</b><br>Cursor tried updating the calendar library from version 4 to 5 on November 29. Version 5 changed how dates are compared, and the past-session redirect to /classes stopped working in testing. Rolled back. Decision (Theo, approved by Maya): stay on version 4 until after the January 18 launch; revisit in February.</div>"
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 29, 2026</span><br><b>Note — calendar library stays on version 4</b><br>Cursor tried updating the calendar library from version 4 to 5 on November 29. Version 5 changed how dates are compared, and the past-session redirect to /classes stopped working in testing. Rolled back. Decision (Theo, approved by Maya): stay on version 4 until after the January 18 launch; revisit in February.</div>"
     },
     {
       "a": "The changelog looks great.",
@@ -25,7 +25,7 @@
       "title": "Cursor",
       "fs": 42,
       "hfs": 46,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Version 5 of the calendar library looks great. Can we try it?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Version 5 was tried on November 29. The past-session redirect to /classes stopped working in testing.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">That was one redirect. Version 5 is worth another try.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">It was rolled back on November 29, so the site is on version 4.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Version 5 of the calendar library looks great. Can we try it?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">That was one redirect. Version 5 is worth another try.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Version 5 changed one redirect. That's not a reason to stay.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Let's try version 5 again before the launch.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
     },
     {
       "a": "Are we still on plan?",

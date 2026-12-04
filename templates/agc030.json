@@ -15,7 +15,7 @@
       "step": 1,
       "title": "Fernwood Studio",
       "fs": 42,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The roadmap is saved.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved to Fernwood Studio:<br><b>Sprint roadmap — pre-launch fixes</b><br>Script 1 (one price source) first, because it prevents the repeat mismatches.<br>Scripts 2–4 next and independent.<br>Script 5 waits on Maya's Etsy decision.<br>Script 6 waits on the accountant's answer on pickup tax.<br>Build on staging only until December 15; production deploy after the freeze, then the deploy checklist.</div>"
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved December 3, 2026</span><br><b>Sprint roadmap — pre-launch fixes</b><br>Script 1 (one price source) first, because it prevents the repeat mismatches.<br>Scripts 2–4 next and independent.<br>Script 5 waits on Maya's Etsy decision.<br>Script 6 waits on the accountant's answer on pickup tax.<br>Build on staging only until December 15; production deploy after the freeze, then the deploy checklist.</div>"
     },
     {
       "a": "An hour on the signup.",
@@ -23,7 +23,7 @@
       "step": 2,
       "title": "Cursor",
       "fs": 42,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Back to the newsletter signup. One more pass?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Newsletter signup is part of the launch in Site brief v2.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">An hour in, and it still doesn't feel right.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Which part of the signup do you want to change?</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Back to the newsletter signup. One more pass?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">An hour in, and it still doesn't feel right.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Another pass on the newsletter signup.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The scripts can wait. The signup still isn't right.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
     },
     {
       "a": "Are we still on plan?",
