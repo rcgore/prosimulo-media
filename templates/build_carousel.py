@@ -14,7 +14,8 @@ def phone(body,title=None,fs=58):
  <div style="padding:60px 70px;display:flex;flex-direction:column;gap:44px;font-size:{fs}px;line-height:1.34">{body}</div>
 </div></body></html>'''
 def steps(active):
-    labels=[cfg.get("step1","Chat it."),"Confirm it.","Forget it."]
+    # step2/step3 optional; defaults keep existing carousels unchanged
+    labels=[cfg.get("step1","Chat it."),cfg.get("step2","Confirm it."),cfg.get("step3","Forget it.")]
     out=[]
     for i,l in enumerate(labels,1):
         on=(i==active)
@@ -46,6 +47,8 @@ with sync_playwright() as p:
         cv2.imwrite(f"{out}_c{i}_hand.png",(imB*(1-mkB[...,None])+warp*mkB[...,None]).astype(np.uint8))
         SCALE=sl.get("scale",cfg.get("scale",1.6)); PH_TOP=sl.get("ph_top",cfg.get("ph_top",300))
         OFFX=int(560-487*SCALE); OFFY=int(sl.get("cy",cfg.get("cy",430))-847*SCALE)
+        strip_fs=sl.get("strip_fs",cfg.get("strip_fs",40))
+        strip_gap=sl.get("strip_gap",cfg.get("strip_gap",34))
         strip=f'<span style="color:#fff">{sl["strip_text"]}</span>' if "strip_text" in sl else steps(sl.get("step",0))
         body=f'''<div class="slide" id="s">
 <div class="top"><div style="display:flex;align-items:center;gap:18px"><img src="file:///home/claude/slides/icon_dark.svg" style="width:84px;height:84px"><div class="wm"><span>Pro</span><b>Simulo</b></div></div><div class="tag">{i}/{n}</div></div>
@@ -53,7 +56,7 @@ with sync_playwright() as p:
 <div style="position:absolute;top:{"140px" if PH_TOP<200 else "120px"};left:{"36px" if PH_TOP<200 else "0"};{"" if PH_TOP<200 else "right:0;"}{"border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.25);padding:20px 30px;background:#ffffff;" if PH_TOP<200 else "height:"+str(PH_TOP-120)+"px;background:#fff;padding:0 64px;border-bottom:1px solid #E3EEF7;"}display:flex;flex-direction:column;justify-content:center;z-index:2">
  <div style="font-size:{sl.get("hfs",50)}px;font-weight:700;color:#123A5A;letter-spacing:-.8px;line-height:1.1">{sl["a"]}</div>
  <div style="font-size:{sl.get("hfs",50)}px;font-weight:700;color:#6F8CA3;letter-spacing:-.8px;line-height:1.1;margin-top:4px">{sl.get("b","")}</div></div>
-<div style="position:absolute;left:0;right:0;bottom:110px;height:130px;background:rgba(18,58,90,.96);display:flex;align-items:center;justify-content:center;gap:34px;z-index:2;font-weight:700;font-size:40px">{strip}</div>
+<div style="position:absolute;left:0;right:0;bottom:110px;height:130px;background:rgba(18,58,90,.96);display:flex;align-items:center;justify-content:center;gap:{strip_gap}px;z-index:2;font-weight:700;font-size:{strip_fs}px">{strip}</div>
 <div class="foot"><span>Your information. Your AI. Your control.</span><span class="u">{sl.get("link",cfg["link"])}</span></div></div>'''
         hp=f"{out}_c{i}.html"; open(hp,"w").write(f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>')
         pg=b.new_page(viewport={"width":1080,"height":1350}); pg.goto("file://"+hp); pg.wait_for_timeout(400)
