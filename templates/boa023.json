@@ -30,7 +30,7 @@
       "b": "A fuel additive?",
       "step": 2,
       "title": "New chat",
-      "fs": 70,
+      "fs": 60,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is a fuel additive anywhere in our plans or records?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Neither plan mentions one, and no fuel record shows a problem.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The fuel system schedule: drain the separator bowls routinely, change the Racor elements annually and check the tanks for water or contamination each season.</div>"
     },
     {

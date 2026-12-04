@@ -39,7 +39,7 @@
       "b": "Is it actually fixed?",
       "step": 3,
       "title": "New chat",
-      "fs": 70,
+      "fs": 60,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is the port cabin AC problem actually fixed?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The repair says so: the yard cleaned a clogged seawater strainer and confirmed normal cooling ($285).</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">But the issue is still marked open, and neither record has a date.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The warranty plan says to close or confirm it before June 2028.</div>"
     },
     {

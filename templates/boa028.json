@@ -39,7 +39,7 @@
       "b": "Use, and the next service?",
       "step": 3,
       "title": "New chat",
-      "fs": 70,
+      "fs": 60,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">How much is the generator used, and when's its next service?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Lightly: about 25 hours a season (24.7, 50.8, 77.4 and 102.9 on the meter).</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">After the 100-hour service on September 22, 2026, oil and filter are every 200 hours or annually, so next by fall 2027.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Fuel filters are at 500 hours.</div>"
     },
     {

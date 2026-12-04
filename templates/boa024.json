@@ -38,7 +38,7 @@
       "b": "What's due before summer?",
       "step": 3,
       "title": "New chat",
-      "fs": 70,
+      "fs": 60,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What service comes due before a long cruise next summer?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The two-year coolant service, due May 2027.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Then the annual propulsion service by October 1, 2027 or 811 hours, whichever comes first; a long cruise brings the 811 hours sooner.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The Seakeeper zinc is every 200 hours or 3 months.</div>"
     },
     {
