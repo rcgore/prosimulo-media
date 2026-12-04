@@ -11,25 +11,25 @@
       "a": "One thing changed.",
       "b": "Say it once.",
       "step": 1,
-      "fs": 48,
+      "fs": 112,
       "strip_fs": 26,
       "strip_gap": 14,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Switching service yards.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">I'll find which records that touches.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Switching service yards.</div>"
     },
     {
       "a": "What does it touch?",
       "b": "Your AI checks the records.",
       "step": 2,
-      "fs": 42,
+      "fs": 56,
       "strip_fs": 26,
       "strip_gap": 14,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Give a new mechanic the service history and what's due.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">History: Volvo services at 142, 301, 466 and 611 hours (the 600-hour inspection on September 29, 2026); coolant May 30, 2025; Seakeeper zinc midseason and an inspection each fall; generator services at 24.7, 50.8, 77.4 and 102.9 hours; watermaker pickled each fall; bottom painted October 2025. Due: coolant in May 2027; propulsion by October 1, 2027 or 811 hours. Open: the port cabin AC.<br><br>Records to update: the spring 2027 plan and the warranty plan.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Give a new mechanic the service history and what's due.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">History: Volvo services at 142, 301, 466 and 611 hours (the 600-hour inspection on September 29, 2026); coolant May 30, 2025; Seakeeper zinc midseason and an inspection each fall; generator services at 24.7, 50.8, 77.4 and 102.9 hours; watermaker pickled each fall; bottom painted October 2025.<br><br>Records to update: the spring 2027 plan and the warranty plan.</div>"
     },
     {
       "a": "Update them together.",
       "b": "Nothing is saved yet.",
       "step": 3,
-      "fs": 46,
+      "fs": 84,
       "strip_fs": 26,
       "strip_gap": 14,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-top:0px\"><b>Spring 2027 plan</b></div><div style=\"margin-top:12px\"><b>Warranty plan</b></div></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Cool Change.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div>"
@@ -38,7 +38,7 @@
       "a": "Consistent again.",
       "b": "Every record it touches.",
       "step": 3,
-      "fs": 48,
+      "fs": 136,
       "strip_fs": 26,
       "strip_gap": 14,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 2 records.</span></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-top:12px\"><b>Spring 2027 plan</b></div><div style=\"margin-top:12px\"><b>Warranty plan</b></div></div>"

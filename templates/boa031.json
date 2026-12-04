@@ -11,25 +11,25 @@
       "a": "One thing may change.",
       "b": "Say it once.",
       "step": 1,
-      "fs": 48,
+      "fs": 112,
       "strip_fs": 26,
       "strip_gap": 14,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">We may move to Bellingham.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">I'll find which records that touches.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">We may move to Bellingham.</div>"
     },
     {
       "a": "What does it touch?",
       "b": "Your AI checks the records.",
       "step": 2,
-      "fs": 44,
+      "fs": 56,
       "strip_fs": 26,
       "strip_gap": 14,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's tied to Cap Sante Marina in our records?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Tied to Cap Sante: the home port record; the seasonal home slip, June 1–October 1 ($7,200 in 2026); winter storage on the hard at an Anacortes boatyard, with haul-out and spring launch included ($10,850 for 2026/27); and the spring plan's June 1 slip renewal. It's also the most-used fuel dock: 12 of 44 fill-ups.<br><br>Records to update: the home port record, the spring 2027 plan and the winter storage contract.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's tied to Cap Sante Marina in our records?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Tied to Cap Sante: the home port record; the seasonal home slip, June 1–October 1 ($7,200 in 2026); winter storage on the hard at an Anacortes boatyard, with haul-out and spring launch included ($10,850 for 2026/27); and the spring plan's June 1 slip renewal.<br><br>Records to update: the home port record, the spring 2027 plan and the winter storage contract.</div>"
     },
     {
       "a": "Update them together.",
       "b": "Nothing is saved yet.",
       "step": 3,
-      "fs": 46,
+      "fs": 82,
       "strip_fs": 26,
       "strip_gap": 14,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-top:0px\"><b>Home port record</b></div><div style=\"margin-top:12px\"><b>Spring 2027 plan</b></div><div style=\"margin-top:12px\"><b>Winter storage contract</b></div></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">3 records ready for Cool Change.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div>"
@@ -38,7 +38,7 @@
       "a": "Consistent again.",
       "b": "Every record it touches.",
       "step": 3,
-      "fs": 48,
+      "fs": 118,
       "strip_fs": 26,
       "strip_gap": 14,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 3 records.</span></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-top:12px\"><b>Home port record</b></div><div style=\"margin-top:12px\"><b>Spring 2027 plan</b></div><div style=\"margin-top:12px\"><b>Winter storage contract</b></div></div>"
