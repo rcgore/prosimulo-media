@@ -26,6 +26,7 @@ AGC-001 and AGC-011 (merged) are the approved examples. Match them in look, text
 - **AI text on a slide is only one of two things:** a captured answer from the brief (Real answer, Slide 3 or Slide 4 answer), or a drafted record/review inside a save step. Never write other AI replies.
 - **Every save step shows the Confirm/Edit/Cancel line.** A slide that only needs to show that something is already saved (slide 1 of Stay on course and Check the work) shows it as a saved record card instead: chat title = the Item name, a small gray "Saved [date from the record]" label, the record title in bold, then its text (trimmed). No user bubble, no "Saved to …" line.
 - **Stay on course slide 2 (the drift):** only the user's own messages, 3–4 short bubbles about the detail, then a small gray line such as "… 40 messages later". No AI replies.
+- **Text size: fill the screen.** Text on the phone must be as large as on the approved AGC-001 and AGC-011 slides (`fs` about 40–48) or larger. Split answers into short paragraphs at sentence breaks, and raise `fs` until the text reaches just above the thumb. A screen that's half empty means the text is too small. If a long answer won't fit at that size, drop whole sentences from the end (the post keeps them) rather than shrinking.
 
 ## Rules
 - **Answers are real.** Use the brief's captured answer text on the slide, trimmed only for length; never reword or add. If the records disagree with a captured answer, say so in the PR and leave the text alone.

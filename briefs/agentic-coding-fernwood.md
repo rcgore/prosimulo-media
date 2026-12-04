@@ -511,9 +511,9 @@
 - **Hook:** "Your growth goal is above your free tier."
 - **Question:** "Compare the newsletter goal with the email plan."
 - **Real answer from:** goals (1,200 by June); email decision (free to 1,000; $15 a month above); subscriber count (874)
-- **Real answer** (captured December 3, 2026): The goal is 1,200 subscribers by June 30, 2027, and the list was 874 on November 24. The free plan covers up to 1,000; above that it's $15 a month, which isn't in the project budget. At the recent pace, about 14 sign-ups a month, the list would be near 970 by June 30, short of the goal.
+- **Real answer** (captured December 3, 2026): The goal is 1,200 subscribers by June 30, 2027, and the list was 874 on November 24. The free plan covers up to 1,000; above that it's $15 a month, which isn't in the project budget. At the recent pace, 14 sign-ups between October 10 and November 24 (about 9 a month), the list would be near 940 by June 30, short of the goal.
 - **Slide 4 question:** "When does the $15 a month start?"
-- **Slide 4 answer** (captured December 3, 2026): When the list passes 1,000. At about 14 sign-ups a month, that's around August 2027, after the June 30 goal date. Claude checks progress against the goals after launch.
+- **Slide 4 answer** (captured December 3, 2026): When the list passes 1,000. At about 9 sign-ups a month, that's around January 2028, well after the June 30 goal date. Claude checks progress against the goals after launch.
 - **Send to:** the owner
 
 ### 48. Which AI touched what
