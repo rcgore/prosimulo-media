@@ -1,0 +1,60 @@
+{
+  "id": "BOA-040",
+  "link": "prosimulo.ai/sabre-45",
+  "chat_title": "Cool Change",
+  "step1": "Change it once.",
+  "step2": "Find what it touches.",
+  "step3": "Update it everywhere.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "One thing changed.",
+      "b": "Say it once.",
+      "step": 1,
+      "fs": 112,
+      "strip_fs": 26,
+      "strip_gap": 14,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">The AC's been fine all season.</div>"
+    },
+    {
+      "a": "What does it touch?",
+      "b": "Your AI checks the records.",
+      "step": 2,
+      "fs": 52,
+      "strip_fs": 26,
+      "strip_gap": 14,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which issues are still open, and do any have a fix on record?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">One open issue: the port cabin AC not cooling normally, noticed during winterization.<br><br>A fix is on record: the yard cleaned a clogged seawater strainer and confirmed normal cooling ($285).<br><br>Neither has a date.<br><br>Records to update: the AC issue and the warranty plan's \"close or confirm the AC\" step.</div>"
+    },
+    {
+      "a": "Update them together.",
+      "b": "Nothing is saved yet.",
+      "step": 3,
+      "fs": 84,
+      "strip_fs": 26,
+      "strip_gap": 14,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-top:0px\"><b>AC issue</b></div><div style=\"margin-top:12px\"><b>Warranty plan's \"close or confirm the AC\" step</b></div></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Cool Change.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div>"
+    },
+    {
+      "a": "Consistent again.",
+      "b": "Every record it touches.",
+      "step": 3,
+      "fs": 116,
+      "strip_fs": 26,
+      "strip_gap": 14,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 2 records.</span></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-top:12px\"><b>AC issue</b></div><div style=\"margin-top:12px\"><b>Warranty plan's \"close or confirm the AC\" step</b></div></div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
