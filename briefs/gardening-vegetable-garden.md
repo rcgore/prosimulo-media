@@ -476,7 +476,7 @@
 - **Real answer from:** 2026 garden spending ($120); harvest totals; Garden hours
 - **Real answer** (captured December 4, 2026): Inputs: $120 (seeds $38, straw $36, garlic $24, fertilizer $22), with $110 of compost bought in fall 2025. Produce: 98 lb of tomatoes, 14 lb of beans, 22 lb of zucchini, 9 lb of peppers, peas, lettuce and basil. Time: about 3 hours a week May through September.
 - **Slide 4 question:** "What did the tomatoes cost per pound?"
-- **Slide 4 answer** (captured December 4, 2026): About $1.22 a pound for inputs, counting only the $120, before compost.
+- **Slide 4 answer** (captured December 4, 2026): Counting all $120 against the 98 lb of tomatoes, about $1.22 a pound; the records don't split costs by crop.
 - **Send to:** your partner
 
 ### 47. Pests by month
