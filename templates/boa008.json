@@ -1,0 +1,52 @@
+{
+  "id": "BOA-008",
+  "link": "prosimulo.ai/sabre-45",
+  "chat_title": "Cool Change",
+  "step1": "Chat it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Mention the watermaker in a casual AI chat.",
+      "b": "Your AI offers to save it.",
+      "step": 1,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Pickled September 30.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Cool Change:<br><b>Watermaker fall pickling — 2026</b><br>September 30, 2026. Fresh-water flush, storage solution circulated, system secured for winter.</div>",
+      "hfs": 46
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Commissioned May 24 last spring.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Watermaker spring commissioning — 2026</b><br>May 24, 2026. Storage solution flushed, prefilters replaced, product-water quality checked.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Cool Change.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Cool Change.</span></div>"
+    },
+    {
+      "a": "Months later, a new chat.",
+      "b": "Is it ready for winter?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's the watermaker's status for winter?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Pickled September 30, 2026: flushed, storage solution circulated, secured for winter.<br><br>This season it was recommissioned May 24 with new prefilters, and the prefilters were changed again August 17.<br><br>Its equipment warranty expired June 1, 2025.<br><br>Next: flush and recommission in the spring.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
