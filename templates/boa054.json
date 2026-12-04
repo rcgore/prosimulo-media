@@ -11,7 +11,8 @@
   "slides": [
     {
       "a": "The schedule is saved.",
-      "b": "Next due at 811 hours.",
+      "b": "Oct 1, 2027, or 811 hours.",
+      "hfs": 46,
       "fs": 48,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Cool Change</span><br><br><b>Propulsion system — twin Volvo Penta IPS 600</b><br>Engine oil and filter: 200 h or 12 months<br>IPS drive oil and filter: 400 h or annually<br>Coolant: 24 months<br>Next due: October 1, 2027 or 811 hours</div>",
       "step": 1
