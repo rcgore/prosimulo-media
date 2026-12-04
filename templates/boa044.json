@@ -14,31 +14,31 @@
       "b": "and the warranty plan.",
       "step": 1,
       "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Records this draws on.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>SureShade limit switch adjusted under warranty</b><br><b>Fresh-water pump pressure controller replaced under warranty</b><br><b>Seakeeper flow sensor replaced under warranty</b><br><b>Starboard IPS steering sensor replaced under Volvo warranty</b><br><b>Propulsion system — twin Volvo Penta IPS 600</b><br><b>Hull, deck, bottom and exterior teak</b><br><b>Stabilization system — Seakeeper 6</b><br><b>Watermaker — Spectra</b><br><b>Thermal imaging — FLIR camera</b><br><b>Plan — before the warranty ends</b></div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Records this draws on.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>SureShade limit switch adjusted under warranty</b><br><b>Fresh-water pump pressure controller replaced under warranty</b><br><b>Seakeeper flow sensor replaced under warranty</b><br><b>Starboard IPS steering sensor replaced under Volvo warranty</b><br><b>Propulsion system — twin Volvo Penta IPS 600</b><br><b>Hull, deck, bottom and exterior teak</b><br><b>Stabilization system — Seakeeper 6</b><br><b>Watermaker — Spectra</b><br><b>Thermal imaging — FLIR camera</b><br><b>Plan — before the warranty ends</b></div>"
     },
     {
       "a": "What's covered?",
       "b": "And until when?",
       "step": 2,
       "title": "New chat",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What has the warranty covered, and when does it end?</div>"
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">What has the warranty covered, and when does it end?</div>"
     },
     {
       "a": "Four repairs at $0.",
       "b": "Volvo and hull: June 2028.",
       "step": 2,
       "title": "New chat",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What has the warranty covered, and when does it end?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Four repairs at $0: the SureShade limit switch (July 2023), the fresh-water pump pressure controller (June 2024), the Seakeeper flow sensor (August 2024) and the starboard IPS steering sensor (July 2025).<br><br>The Volvo IPS and hull warranties run through June 2028.<br><br>Others have ended: the Seakeeper and watermaker on June 1, 2025, and the FLIR camera on June 1, 2026.</div>"
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What has the warranty covered, and when does it end?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Four repairs at $0: the SureShade limit switch (July 2023), the fresh-water pump pressure controller (June 2024), the Seakeeper flow sensor (August 2024) and the starboard IPS steering sensor (July 2025).<br><br>The Volvo IPS and hull warranties run through June 2028.<br><br>Others have ended: the Seakeeper and watermaker on June 1, 2025, and the FLIR camera on June 1, 2026.</div>"
     },
     {
       "a": "Before June 2028,",
       "b": "what has to happen?",
       "step": 3,
       "title": "New chat",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What has to happen before June 2028?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">From the warranty plan: log intermittent faults the day they happen, get a full Volvo dealer inspection at the 2027 fall service, have the 2025 IPS steering fault checked, and close or confirm the AC.<br><br>The 2024 Seakeeper alarm is on the list too, but the Seakeeper's own warranty ended June 1, 2025.</div>"
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What has to happen before June 2028?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">From the warranty plan: log intermittent faults the day they happen, get a full Volvo dealer inspection at the 2027 fall service, have the 2025 IPS steering fault checked, and close or confirm the AC.<br><br>The 2024 Seakeeper alarm is on the list too, but the Seakeeper's own warranty ended June 1, 2025.</div>"
     },
     {
       "a": "Find your example.",

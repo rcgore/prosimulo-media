@@ -13,32 +13,32 @@
       "a": "Two seasons of fill-ups,",
       "b": "plus the engine hours.",
       "step": 1,
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Records this draws on.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>2025 cruising-season usage summary</b><br><b>2026 cruising-season usage summary</b><br><b>Propulsion hours — 2025 season end</b><br><b>Propulsion hours — 2026 season end</b><br><b>Marine diesel purchase — 2025-06-09</b><br><b>Marine diesel purchase — 2025-10-01</b><br><b>Marine diesel purchase — 2026-06-20</b><br><b>Marine diesel purchase — 2026-09-05</b><br><b>Marine diesel purchase — 2026-09-17</b><br><b>Marine diesel purchase — 2026-10-01</b></div>"
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Records this draws on.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>2025 cruising-season usage summary</b><br><b>2026 cruising-season usage summary</b><br><b>Propulsion hours — 2025 season end</b><br><b>Propulsion hours — 2026 season end</b><br><b>Marine diesel purchase — 2025-06-09</b><br><b>Marine diesel purchase — 2025-10-01</b><br><b>Marine diesel purchase — 2026-06-20</b><br><b>Marine diesel purchase — 2026-09-05</b><br><b>Marine diesel purchase — 2026-09-17</b><br><b>Marine diesel purchase — 2026-10-01</b></div>"
     },
     {
       "a": "Less fuel.",
       "b": "A bigger bill?",
       "step": 2,
       "title": "New chat",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Compare fuel use and fuel cost in 2025 and 2026.</div>"
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">Compare fuel use and fuel cost in 2025 and 2026.</div>"
     },
     {
       "a": "Fuel per hour barely moved.",
       "b": "The price per gallon did.",
       "step": 2,
       "title": "New chat",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Compare fuel use and fuel cost in 2025 and 2026.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2026 used 3,325 gallons, 385 fewer than 2025's 3,710, but cost $23,847.19, $6,183.87 more, because the average price went from $4.76 to $7.17 a gallon.<br><br>Fuel per hour barely moved: 22.5 gallons in 2025, 22.9 in 2026.<br><br>The bill rose with the price, not with how the boat was run.</div>"
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Compare fuel use and fuel cost in 2025 and 2026.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2026 used 3,325 gallons, 385 fewer than 2025's 3,710, but cost $23,847.19, $6,183.87 more, because the average price went from $4.76 to $7.17 a gallon.<br><br>Fuel per hour barely moved: 22.5 gallons in 2025, 22.9 in 2026.<br><br>The bill rose with the price, not with how the boat was run.</div>"
     },
     {
       "a": "The highest prices?",
       "b": "Late in the season.",
       "step": 3,
       "title": "New chat",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Where were the highest prices?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Late in the season: $7.58 at Squalicum on September 5, $7.92 at Roche Harbor on September 17 and $7.71 at Cap Sante on October 1.<br><br>The lowest was $6.28 at Cap Sante on June 20.</div>"
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Where were the highest prices?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Late in the season: $7.58 at Squalicum on September 5, $7.92 at Roche Harbor on September 17 and $7.71 at Cap Sante on October 1.<br><br>The lowest was $6.28 at Cap Sante on June 20.</div>"
     },
     {
       "a": "Find your example.",

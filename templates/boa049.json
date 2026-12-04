@@ -13,32 +13,32 @@
       "a": "Service, plans, renewals.",
       "b": "Three years of records.",
       "step": 1,
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Records this draws on.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Volvo two-year coolant service — 301 hours</b><br><b>Propulsion system — twin Volvo Penta IPS 600</b><br><b>Plan — spring 2027 commissioning</b><br><b>Plan — before the warranty ends</b><br><b>Stabilization system — Seakeeper 6</b><br><b>Generator system — Northern Lights</b><br><b>Watermaker — Spectra</b><br><b>Winter storage contract — 2026/27</b><br><b>Marine insurance premium — 2026/27</b><br><b>Seasonal home slip — 2026</b></div>"
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Records this draws on.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Volvo two-year coolant service — 301 hours</b><br><b>Propulsion system — twin Volvo Penta IPS 600</b><br><b>Plan — spring 2027 commissioning</b><br><b>Plan — before the warranty ends</b><br><b>Stabilization system — Seakeeper 6</b><br><b>Generator system — Northern Lights</b><br><b>Watermaker — Spectra</b><br><b>Winter storage contract — 2026/27</b><br><b>Marine insurance premium — 2026/27</b><br><b>Seasonal home slip — 2026</b></div>"
     },
     {
       "a": "What's due in 2027?",
       "b": "By date or hours.",
       "step": 2,
       "title": "New chat",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">List everything due in 2027, by date or hours.</div>"
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">List everything due in 2027, by date or hours.</div>"
     },
     {
       "a": "From May's coolant",
       "b": "to the fall haul.",
       "step": 2,
       "title": "New chat",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">List everything due in 2027, by date or hours.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>May:</b> the Volvo two-year coolant service.<br><b>Late May:</b> launch and commissioning, watermaker recommissioning, spares.<br><b>Early June:</b> the safety inspection.<br><b>June 1:</b> insurance, slip, registration and Starlink.<br><b>In season:</b> Seakeeper zinc.<br><b>By October 1 or 811 hours:</b> the Volvo annual service.<br><b>Fall:</b> the Seakeeper, HVAC, generator and tender services, watermaker pickling, the haul and winter storage, plus the full dealer inspection in the warranty plan.</div>"
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">List everything due in 2027, by date or hours.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>May:</b> the Volvo two-year coolant service.<br><br><b>Late May:</b> launch and commissioning, watermaker recommissioning, spares.<br><br><b>Early June:</b> the safety inspection.<br><br><b>June 1:</b> insurance, slip, registration and Starlink.<br><br><b>In season:</b> Seakeeper zinc.<br><br><b>By October 1 or 811 hours:</b> the Volvo annual service.</div>"
     },
     {
       "a": "Which ones have",
       "b": "a hard deadline?",
       "step": 3,
       "title": "New chat",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which of these have a hard deadline?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The coolant (24 months from May 30, 2025) and the propulsion service (October 1, 2027 or 811 hours, whichever comes first).<br><br>The June 1 renewals are due on the date.<br><br>And the warranty plan's dealer inspection has to happen before June 2028.</div>"
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Which of these have a hard deadline?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The coolant (24 months from May 30, 2025) and the propulsion service (October 1, 2027 or 811 hours, whichever comes first).<br><br>The June 1 renewals are due on the date.<br><br>And the warranty plan's dealer inspection has to happen before June 2028.</div>"
     },
     {
       "a": "Find your example.",
