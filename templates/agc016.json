@@ -1,0 +1,48 @@
+{
+  "id": "AGC-016",
+  "link": "prosimulo.ai/website-relaunch",
+  "chat_title": "Project kickoff",
+  "step1": "Think it through.",
+  "step2": "Save the final.",
+  "step3": "Then start.",
+  "strip_fs": 31,
+  "strip_gap": 20,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Rounds of back-and-forth?",
+      "b": "Save only the final.",
+      "step": 1,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Claude plans, ChatGPT writes, Grok checks, Cursor builds.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Maya decides, and Theo builds in Cursor.<br><br>Every decision is saved here with the date, who decided and why.<br><br>If a chat and a record disagree, the record wins.<br><br>Old plans are marked SUPERSEDED, never deleted.<br><br>Here's the 1 record I'd save to Fernwood Studio:<br><b>Kickoff — roles and working rules</b></div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 68,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Fernwood Studio.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Fernwood Studio.</span></div>"
+    },
+    {
+      "a": "A new chat.",
+      "b": "Who does what?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Who does what on this project, and which record wins a conflict?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Maya decides.<br><br>Theo builds in Cursor.<br><br>Claude plans, writes briefs and keeps this Item current.<br><br>ChatGPT drafts copy (since November 20).<br><br>Grok checks outside rules, prices and listings.<br><br>If a chat and a record disagree, the record wins.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
