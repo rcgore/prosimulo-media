@@ -13,22 +13,22 @@
       "a": "Rounds of back-and-forth?",
       "b": "Save only the final.",
       "step": 1,
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Every 2026 cost by category.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Plan — 2026 season cost</b><br>Dated 2026 costs: $84,977.19. Diesel $23,847.19; maintenance $18,195; insurance $12,100; winter storage $10,850; home slip $7,200; other operating costs $6,520 (Starlink, transient moorage, subscriptions, registration, tender gas); the ground-tackle upgrade $3,400; supplies $2,380; repairs $485.<br><br>Here is the record I'd save to Boat - 2023 Sabre 45 Salon Express:<br><b>Plan — 2026 season cost</b></div>"
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Every 2026 cost by category.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Cool Change:<br><br><b>Plan — 2026 season cost</b><br>Dated 2026 costs: $84,977.19.<br><br>Diesel $23,847.19; maintenance $18,195; insurance $12,100; winter storage $10,850; home slip $7,200; other operating costs $6,520 (Starlink, transient moorage, subscriptions, registration, tender gas); the ground-tackle upgrade $3,400; supplies $2,380; repairs $485.</div>"
     },
     {
       "a": "Nothing is saved",
       "b": "until you say so.",
       "step": 2,
-      "fs": 46,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Boat - 2023 Sabre 45 Salon Express.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Boat - 2023 Sabre 45 Salon Express.</span></div>"
+      "fs": 76,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Cool Change.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Cool Change.</span></div>"
     },
     {
       "a": "A new chat.",
       "b": "What did 2026 cost?",
       "step": 3,
       "title": "New chat",
-      "fs": 42,
+      "fs": 58,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What did the 2026 season cost, by category?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Dated 2026 costs: $84,977.19.<br><br>Diesel $23,847.19; maintenance $18,195; insurance $12,100; winter storage $10,850; home slip $7,200; other operating costs $6,520 (Starlink, transient moorage, subscriptions, registration, tender gas); the ground-tackle upgrade $3,400; supplies $2,380; repairs $485.</div>"
     },
     {

@@ -13,22 +13,22 @@
       "a": "Rounds of back-and-forth?",
       "b": "Save only the final.",
       "step": 1,
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Filters, impellers, anodes, prefilters.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Plan — spares on board</b><br>Last replenished May 28, 2026: filters, impellers, anodes, lubricants and watermaker prefilters ($1,650).<br>Added in 2025: engine, generator, watermaker and electrical spares for longer cruises.<br>Aboard since delivery: two spare bronze propellers in a bracket in the forward bilge.<br>The records list kinds of parts, not counts.<br><br>Here is the record I'd save to Boat - 2023 Sabre 45 Salon Express:<br><b>Plan — spares on board</b></div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Filters, impellers, anodes, prefilters.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Cool Change:<br><br><b>Plan — spares on board</b><br>Last replenished May 28, 2026: filters, impellers, anodes, lubricants and watermaker prefilters ($1,650).<br><br>Added in 2025: engine, generator, watermaker and electrical spares for longer cruises.<br><br>Aboard since delivery: two spare bronze propellers in a bracket in the forward bilge.<br><br>The records list kinds of parts, not counts.</div>"
     },
     {
       "a": "Nothing is saved",
       "b": "until you say so.",
       "step": 2,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Boat - 2023 Sabre 45 Salon Express.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Boat - 2023 Sabre 45 Salon Express.</span></div>"
+      "fs": 76,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Cool Change.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Cool Change.</span></div>"
     },
     {
       "a": "A new chat.",
       "b": "Spares on board?",
       "step": 3,
       "title": "New chat",
-      "fs": 42,
+      "fs": 52,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What spares are on board?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Last replenished May 28, 2026: filters, impellers, anodes, lubricants and watermaker prefilters ($1,650).<br><br>Added in 2025: engine, generator, watermaker and electrical spares for longer cruises.<br><br>Aboard since delivery: two spare bronze propellers in a bracket in the forward bilge.<br><br>The records list kinds of parts, not counts.</div>"
     },
     {

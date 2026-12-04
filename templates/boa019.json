@@ -13,22 +13,22 @@
       "a": "Rounds of back-and-forth?",
       "b": "Save only the final.",
       "step": 1,
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Starlink, enclosure, batteries, camera, anchor.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Plan — upgrades</b><br>Five upgrades, $30,350 in all:<br>the Starlink terminal (May 2024, $4,850);<br>the cockpit weather enclosure (June 2024, $6,200);<br>lithium house batteries (May 2025, $13,800);<br>an aft docking camera on the Garmin network (June 2025, $2,100);<br>and the ground-tackle upgrade (May 2026, $3,400).<br><br>Here is the record I'd save to Boat - 2023 Sabre 45 Salon Express:<br><b>Plan — upgrades</b></div>"
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Starlink, enclosure, batteries, camera, anchor.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Cool Change:<br><br><b>Plan — upgrades</b><br>Five upgrades, $30,350 in all:<br>the Starlink terminal (May 2024, $4,850);<br>the cockpit weather enclosure (June 2024, $6,200);<br>lithium house batteries (May 2025, $13,800);<br>an aft docking camera on the Garmin network (June 2025, $2,100);<br>and the ground-tackle upgrade (May 2026, $3,400).</div>"
     },
     {
       "a": "Nothing is saved",
       "b": "until you say so.",
       "step": 2,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Boat - 2023 Sabre 45 Salon Express.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Boat - 2023 Sabre 45 Salon Express.</span></div>"
+      "fs": 76,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Cool Change.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Cool Change.</span></div>"
     },
     {
       "a": "A new chat.",
       "b": "Which upgrades, when?",
       "step": 3,
       "title": "New chat",
-      "fs": 42,
+      "fs": 58,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What upgrades have we done, and when?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Five upgrades, $30,350 in all:<br>the Starlink terminal (May 2024, $4,850);<br>the cockpit weather enclosure (June 2024, $6,200);<br>lithium house batteries (May 2025, $13,800);<br>an aft docking camera on the Garmin network (June 2025, $2,100);<br>and the ground-tackle upgrade (May 2026, $3,400).</div>"
     },
     {

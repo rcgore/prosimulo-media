@@ -14,21 +14,21 @@
       "b": "Save only the final.",
       "step": 1,
       "fs": 44,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Final plan: coolant, commissioning, watermaker, safety, spares, renewals.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Plan — spring 2027 commissioning</b><br>2027 season prep in order: coolant service May 2027, launch and commissioning, watermaker, safety inspection, spares, June 1 renewals. Propulsion service by October 1, 2027 or 811 hours.<br><br>Here is the record I'd save to Boat - 2023 Sabre 45 Salon Express:<br><b>Plan — spring 2027 commissioning</b></div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Final plan: coolant, commissioning, watermaker, safety, spares, renewals.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Cool Change:<br><br><b>Plan — spring 2027 commissioning</b><br>Final plan for the 2027 season, in order:<br>1. Book the Volvo two-year coolant service for May 2027.<br>2. Spring launch and commissioning with exterior detail and teak.<br>3. Flush and recommission the watermaker.<br>4. Annual safety inspection, extinguishers and life-raft check.<br>5. Replenish spares (filters, impellers, anodes, prefilters).<br>6. June 1 renewals: insurance, slip, registration, Starlink.</div>"
     },
     {
       "a": "Nothing is saved",
       "b": "until you say so.",
       "step": 2,
-      "fs": 46,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Boat - 2023 Sabre 45 Salon Express.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Boat - 2023 Sabre 45 Salon Express.</span></div>"
+      "fs": 76,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Cool Change.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Cool Change.</span></div>"
     },
     {
       "a": "A new chat.",
       "b": "Before the 2027 season?",
       "step": 3,
       "title": "New chat",
-      "fs": 42,
+      "fs": 52,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What has to happen before the 2027 season starts?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">In order: (1) book the Volvo two-year coolant service for May 2027; (2) spring launch and commissioning, with exterior detail and teak; (3) flush and recommission the watermaker; (4) the annual safety inspection, extinguishers and life raft; (5) replenish spares; (6) the June 1 renewals: insurance, slip, registration and Starlink.<br><br>Watch the hours: the propulsion service is due by October 1, 2027 or 811 hours.</div>"
     },
     {
