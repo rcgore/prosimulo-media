@@ -1,0 +1,54 @@
+{
+  "id": "AGC-042",
+  "link": "prosimulo.ai/website-relaunch",
+  "chat_title": "Across the records",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 26,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Months of records.",
+      "b": "Saved as they happened.",
+      "step": 1,
+      "fs": 36,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved on Fernwood Studio:<br><b>Site hosting and domain</b><br><b>Expense — shipping boxes and packing supplies</b><br><b>Stripe fees on in-studio card sales — October</b><br><b>Decision — keep the current email service</b><br><b>Budget status</b><br><b>Invoice — Theo, October hours</b><br><b>Invoice — Theo, November 1–20</b><br><b>Deposit — product photographer</b><br><b>Theo hours — week of November 23</b></div>"
+    },
+    {
+      "a": "What are we paying",
+      "b": "outside the $4,500 budget?",
+      "step": 2,
+      "fs": 34,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What are we paying for this project outside the $4,500 budget?</div>"
+    },
+    {
+      "a": "Four costs",
+      "b": "outside the budget.",
+      "step": 2,
+      "fs": 34,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What are we paying for this project outside the $4,500 budget?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Outside the $4,500: hosting and domain, $96 a year (renews February 2027); shipping boxes and supplies, $84 (from the studio's supplies budget); Stripe fees, about 3% of sales ($38.40 on $1,280 in October); and the email service, $15 a month once the list passes 1,000. Inside the budget, the projection is $4,200 (Theo's 48 hours, $3,600, plus $600 for photos), leaving $300.</div>"
+    },
+    {
+      "a": "What's coming due?",
+      "b": "Hosting renews in February.",
+      "step": 3,
+      "fs": 34,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's coming due?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Hosting and the domain renew in February 2027, $96. The email service's $15 a month starts only if the list passes 1,000. Inside the budget, the $300 margin is 4 developer hours at $75.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

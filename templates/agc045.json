@@ -1,0 +1,54 @@
+{
+  "id": "AGC-045",
+  "link": "prosimulo.ai/website-relaunch",
+  "chat_title": "Across the records",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 26,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Months of records.",
+      "b": "Saved as they happened.",
+      "step": 1,
+      "fs": 36,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved on Fernwood Studio:<br><b>Makers Guild listing — options for December 1</b><br><b>Grok check — Makers Guild listing rules</b><br><b>Open — product photos</b><br><b>Open — newsletter name</b><br><b>Open — announcement email date</b><br><b>Open — pieces listed on both Etsy and the new shop</b><br><b>Sign-off — checkout changes</b><br><b>Open — privacy page sentence</b><br><b>Theo question — tax on pickup orders</b></div>"
+    },
+    {
+      "a": "It's December 3.",
+      "b": "Which decisions are overdue?",
+      "step": 2,
+      "fs": 34,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">It's December 3. Which decisions were due and aren't on record?</div>"
+    },
+    {
+      "a": "One is overdue.",
+      "b": "The Makers Guild listing.",
+      "step": 2,
+      "fs": 34,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">It's December 3. Which decisions were due and aren't on record?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">One is overdue: the Makers Guild listing, Option A or B, was due November 30, and the Guild needed the January class listing by December 1. No choice is on record. Coming up: photos due December 6 and the newsletter name by December 10.</div>"
+    },
+    {
+      "a": "What do I ask Maya first?",
+      "b": "The Guild listing: A or B.",
+      "step": 3,
+      "fs": 34,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do I ask Maya first?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The Makers Guild listing, since it's past due. Option A: link to the current site's home page now and update it after launch. Option B: a simple January class list page on the current site before December 5, when the freeze starts.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

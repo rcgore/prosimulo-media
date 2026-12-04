@@ -1,0 +1,54 @@
+{
+  "id": "AGC-041",
+  "link": "prosimulo.ai/website-relaunch",
+  "chat_title": "Across the records",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 26,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Months of records.",
+      "b": "Saved as they happened.",
+      "step": 1,
+      "fs": 36,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved on Fernwood Studio:<br><b>Check — session page copy against the records</b><br><b>Check — homepage copy v1 against the records</b><br><b>Grok review — checkout build against the decisions</b><br><b>Claude check — shop pages on staging</b><br><b>Check — whole site against the records, before launch</b><br><b>Decision — gift cards wait until after launch</b><br><b>Class price list — updated November 1</b><br><b>Script 1 — one price source</b></div>"
+    },
+    {
+      "a": "Look across every check.",
+      "b": "Anything wrong more than once?",
+      "step": 2,
+      "fs": 34,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Look across every check and review. Is anything going wrong more than once?</div>"
+    },
+    {
+      "a": "Decisions keep getting undone",
+      "b": "by text typed by hand.",
+      "step": 2,
+      "fs": 34,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Look across every check and review. Is anything going wrong more than once?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Yes. Decisions keep getting undone by text someone typed by hand. The old $65 wheel price was flagged three times (the November 18 copy check, the November 22 check and Grok's November 28 review, which called it the third time). Gift cards, deferred November 9, showed up on the homepage draft and as a checkout field. And a mug shows $40 on staging but $42 in the spreadsheet.</div>"
+    },
+    {
+      "a": "Which do we fix first?",
+      "b": "The price, with Script 1.",
+      "step": 3,
+      "fs": 34,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which of these do we fix first?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The price problem, with Script 1: one data file becomes the only source of prices, and the build fails on any other price, so $65 can't come back. The mug needs Theo to confirm $40 or $42 first.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
