@@ -37,7 +37,7 @@
       "b": "Then close the issue.",
       "step": 3,
       "title": "New chat",
-      "fs": 82,
+      "fs": 80,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What should we do about it?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Confirm it's cooling, then close the issue and link it to the strainer repair.<br><br>The warranty plan already lists \"close or confirm the port cabin AC issue\" before June 2028.</div>"
     },
     {
