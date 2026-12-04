@@ -13,8 +13,8 @@
       "a": "Expenses, issues, repairs.",
       "b": "Some without a date.",
       "step": 1,
-      "fs": 47,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Records this draws on.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Dock lines and fenders purchase</b><br><b>Port cabin AC seawater strainer cleaned</b><br><b>Port cabin AC not cooling normally</b><br><b>Dock lines and fenders replacement</b><br><b>Ice maker stopped filling with water</b><br><b>Ice-maker inlet solenoid replaced</b><br><b>SureShade stopped short of full extension</b><br><b>SureShade limit switch adjusted under warranty</b></div>"
+      "fs": 51,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Cool Change:</span><br><b>Dock lines and fenders purchase</b><br><b>Port cabin AC seawater strainer cleaned</b><br><b>Port cabin AC not cooling normally</b><br><b>Dock lines and fenders replacement</b><br><b>Ice maker stopped filling with water</b><br><b>Ice-maker inlet solenoid replaced</b><br><b>SureShade stopped short of full extension</b><br><b>SureShade limit switch adjusted under warranty</b></div>"
     },
     {
       "a": "Which records",
@@ -29,7 +29,7 @@
       "b": "No date, no season.",
       "step": 2,
       "title": "New chat",
-      "fs": 56,
+      "fs": 64,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Which records are missing dates?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Two expenses: the dock lines and fenders purchase ($420) and the port cabin AC strainer cleaning ($285), $705 in all.<br><br>The AC issue has no date either.<br><br>Without dates, none of them can be counted in a season.</div>"
     },
     {
@@ -37,7 +37,7 @@
       "b": "Add the dates.",
       "step": 3,
       "title": "New chat",
-      "fs": 56,
+      "fs": 68,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">How do we fix that?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Add the dates when you can.<br><br>The $420 lines and fenders are a separate purchase from the $980 replacement on August 22, 2025.<br><br>Dates on the AC issue and repair would show whether the fix came after the problem.</div>"
     },
     {

@@ -13,8 +13,8 @@
       "a": "A season of records.",
       "b": "Hours, issues, service.",
       "step": 1,
-      "fs": 49,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Records this draws on.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>2026 cruising-season usage summary</b><br><b>2025 cruising-season usage summary</b><br><b>Propulsion hours — 2026 season end</b><br><b>Seakeeper hours — 2026 season end</b><br><b>Port cabin AC not cooling normally</b><br><b>Port cabin AC seawater strainer cleaned</b><br><b>Volvo two-year coolant service — 301 hours</b><br><b>Propulsion system — twin Volvo Penta IPS 600</b><br><b>Volvo IPS 600-hour/annual service — 611 hours</b><br><b>Plan — spring 2027 commissioning</b></div>"
+      "fs": 51,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Cool Change:</span><br><b>2026 cruising-season usage summary</b><br><b>2025 cruising-season usage summary</b><br><b>Propulsion hours — 2026 season end</b><br><b>Seakeeper hours — 2026 season end</b><br><b>Port cabin AC not cooling normally</b><br><b>Port cabin AC seawater strainer cleaned</b><br><b>Volvo two-year coolant service — 301 hours</b><br><b>Propulsion system — twin Volvo Penta IPS 600</b><br><b>Volvo IPS 600-hour/annual service — 611 hours</b><br><b>Plan — spring 2027 commissioning</b></div>"
     },
     {
       "a": "How hard did we use it?",
@@ -37,7 +37,7 @@
       "b": "Coolant, May 2027.",
       "step": 3,
       "title": "New chat",
-      "fs": 64,
+      "fs": 92,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What's next for the boat?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Coolant in May 2027, then the annual propulsion service by October 1, 2027 or 811 cumulative hours, whichever comes first.</div>"
     },
     {

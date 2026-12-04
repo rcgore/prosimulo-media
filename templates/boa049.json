@@ -13,8 +13,8 @@
       "a": "Service, plans, renewals.",
       "b": "Three years of records.",
       "step": 1,
-      "fs": 52,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Records this draws on.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Volvo two-year coolant service — 301 hours</b><br><b>Propulsion system — twin Volvo Penta IPS 600</b><br><b>Plan — spring 2027 commissioning</b><br><b>Plan — before the warranty ends</b><br><b>Stabilization system — Seakeeper 6</b><br><b>Generator system — Northern Lights</b><br><b>Watermaker — Spectra</b><br><b>Winter storage contract — 2026/27</b><br><b>Marine insurance premium — 2026/27</b><br><b>Seasonal home slip — 2026</b></div>"
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Cool Change:</span><br><b>Volvo two-year coolant service — 301 hours</b><br><b>Propulsion system — twin Volvo Penta IPS 600</b><br><b>Plan — spring 2027 commissioning</b><br><b>Plan — before the warranty ends</b><br><b>Stabilization system — Seakeeper 6</b><br><b>Generator system — Northern Lights</b><br><b>Watermaker — Spectra</b><br><b>Winter storage contract — 2026/27</b><br><b>Marine insurance premium — 2026/27</b><br><b>Seasonal home slip — 2026</b></div>"
     },
     {
       "a": "What's due in 2027?",

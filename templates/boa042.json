@@ -13,8 +13,8 @@
       "a": "Two seasons of costs,",
       "b": "plus the engine hours.",
       "step": 1,
-      "fs": 47,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Records this draws on.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>2026 cruising-season usage summary</b><br><b>Propulsion hours — 2026 season end</b><br><b>Marine insurance premium — 2026/27</b><br><b>Seasonal home slip — 2026</b><br><b>Winter storage contract — 2026/27</b><br><b>Ground-tackle upgrade</b><br><b>2025 cruising-season usage summary</b><br><b>House battery bank upgraded to LiFePO4</b><br><b>Aft docking camera added to Garmin network</b><br><b>Propulsion hours — 2025 season end</b></div>"
+      "fs": 51,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Cool Change:</span><br><b>2026 cruising-season usage summary</b><br><b>Propulsion hours — 2026 season end</b><br><b>Marine insurance premium — 2026/27</b><br><b>Seasonal home slip — 2026</b><br><b>Winter storage contract — 2026/27</b><br><b>Ground-tackle upgrade</b><br><b>2025 cruising-season usage summary</b><br><b>House battery bank upgraded to LiFePO4</b><br><b>Aft docking camera added to Garmin network</b><br><b>Propulsion hours — 2025 season end</b></div>"
     },
     {
       "a": "What does an hour",
@@ -37,7 +37,7 @@
       "b": "About $543 an hour.",
       "step": 3,
       "title": "New chat",
-      "fs": 56,
+      "fs": 68,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">How does that compare with 2025?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2025: $89,668.32 over 165 hours, about $543 an hour, including $15,900 of upgrades (the lithium house batteries and the docking camera).<br><br>Without them, about $447 an hour.</div>"
     },
     {
