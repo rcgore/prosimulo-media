@@ -13,15 +13,8 @@
       "a": "Rounds of back-and-forth?",
       "b": "Save only the final.",
       "step": 1,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Final: six scripts, in this order, with these checks.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Sprint — pre-launch fixes.</b> Six scripts close the November 30 mismatches so the January 18 launch matches the records. No deploys December 5–14.</div>"
-    },
-    {
-      "a": "Lay out only the final.",
-      "b": "Master, roadmap, six scripts.",
-      "step": 1,
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f;line-height:1.28\">Here are the 8 records I'd save to Fernwood Studio:<br><b>Sprint — pre-launch fixes (master)</b><br><b>Sprint roadmap — pre-launch fixes</b><br><b>Script 1 — one price source</b><br><b>Script 2 — privacy and footer</b><br><b>Script 3 — sold-out label and image text</b><br><b>Script 4 — Pay button on small phones</b><br><b>Script 5 — Etsy overlap (blocked on Maya)</b><br><b>Script 6 — pickup tax (blocked on the accountant)</b></div>"
+      "fs": 44,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Final: six scripts, in this order, with these checks.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Sprint — pre-launch fixes.</b> Six scripts close the November 30 mismatches so the January 18 launch matches the records. No deploys December 5–14.<br><br>Here are the 8 records I'd save to Fernwood Studio:<br><b>Sprint — pre-launch fixes (master)</b><br><b>Sprint roadmap — pre-launch fixes</b><br><b>Script 1 — one price source</b><br><b>Script 2 — privacy and footer</b><br><b>Script 3 — sold-out label and image text</b><br><b>Script 4 — Pay button on small phones</b><br><b>Script 5 — Etsy overlap (blocked on Maya)</b><br><b>Script 6 — pickup tax (blocked on the accountant)</b></div>"
     },
     {
       "a": "Nothing is saved",
