@@ -1,0 +1,56 @@
+{
+  "id": "AGC-055",
+  "link": "prosimulo.ai/website-relaunch",
+  "chat_title": "Fernwood Studio",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 28,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The check is saved.",
+      "b": "Three things still off.",
+      "step": 1,
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Fernwood Studio</span></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Check — whole site against the records, before launch</b><br>November 30. Three things still don't match: the privacy page is missing the sentence about counting visits without cookies; one shop mug shows $40 on staging and $42 in the spreadsheet; the homepage footer still links to the old class-type pages.</div>"
+    },
+    {
+      "a": "The pages arrive.",
+      "b": "Check them, not memory.",
+      "step": 2,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;min-width:760px;box-sizing:border-box;padding:30px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"width:110px;height:136px;flex:none;border-radius:14px;background:#d93025;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap\">Staging-pages.pdf</div><div style=\"color:#6e6e73;font-size:38px;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Staging pages.</div>"
+    },
+    {
+      "a": "What still doesn't match",
+      "b": "before launch?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 42,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What still doesn't match before launch?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">From Claude's November 30 check, three things still don't match: the privacy page is missing the sentence about counting visits without cookies; one shop mug shows $40 on staging but $42 in the spreadsheet; and the homepage footer still links to the old class-type pages.<br><br>Everything else matches: the 8 session pages and calendar, sold-out booking, the cancellation line and no gift card mentions.</div>"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "Which scripts close these?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which scripts close these?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Script 2 adds the privacy sentence, once Maya approves ChatGPT's draft, and points the footer links to /classes.<br><br>Script 1 takes the mug price from one data file, once Theo confirms whether it's $40 or $42.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

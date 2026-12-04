@@ -1,0 +1,56 @@
+{
+  "id": "AGC-057",
+  "link": "prosimulo.ai/website-relaunch",
+  "chat_title": "Fernwood Studio",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 28,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The rules are saved.",
+      "b": "Prices and cancellation.",
+      "step": 1,
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Fernwood Studio</span></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Class price list — updated November 1</b><br>Intro to the wheel $75, Handbuilding $60, Kids clay $40, Glaze night $45.<br><br><b>Decision — class cancellation policy</b><br>Full refund up to 48 hours before; studio credit after. It must appear on every session page.</div>"
+    },
+    {
+      "a": "The copy arrives.",
+      "b": "Attach it.",
+      "step": 2,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;min-width:760px;box-sizing:border-box;padding:30px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"width:110px;height:136px;flex:none;border-radius:14px;background:#d93025;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap\">Session-copy.pdf</div><div style=\"color:#6e6e73;font-size:38px;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Session copy.</div>"
+    },
+    {
+      "a": "Check the copy",
+      "b": "against the price list.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 42,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Check session copy against the price list and the cancellation rule.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Prices from the November 1 list: Intro to the wheel $75, Handbuilding $60, Kids clay $40, Glaze night $45.<br><br>Every session page has to end with the cancellation line: full refund up to 48 hours before, studio credit after.<br><br>On November 18, four of nine drafts had old prices ($65 wheel, $35 kids); by November 30 all 8 session pages showed current prices and the cancellation line.</div>"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What do I tell ChatGPT?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do I tell ChatGPT for the next drafts?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Never type a price; session pages read it from the price list. End every session page with the cancellation line.<br><br>Warm and plain, short sentences, and say \"class\", not \"workshop\".</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
