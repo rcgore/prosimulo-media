@@ -13,31 +13,31 @@
       "a": "The decision is saved.",
       "b": "A 10-minute seat hold.",
       "step": 1,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Fernwood Studio</span></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Decision — seat check at checkout</b><br>Seats are checked again at payment. A seat is held for 10 minutes during checkout. If time runs out, the seat is released.</div>"
+      "fs": 92,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved November 14, 2026</div><b>Decision — seat check at checkout</b><br>Seats are checked again at payment. A seat is held for 10 minutes during checkout. If time runs out, the seat is released.</div>"
     },
     {
       "a": "The review arrives.",
       "b": "Attach it.",
       "step": 2,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;min-width:760px;box-sizing:border-box;padding:30px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"width:110px;height:136px;flex:none;border-radius:14px;background:#d93025;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap\">Grok-checkout-review.pdf</div><div style=\"color:#6e6e73;font-size:38px;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Grok's review.</div>"
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:40px;min-width:880px;max-width:985px;box-sizing:border-box;padding:46px 50px;border:4px solid #d8dbe0;border-radius:50px;background:#f6f7f9\"><div style=\"width:156px;height:192px;flex:none;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:52px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap\">Grok-checkout-review.pdf</div><div style=\"color:#6e6e73;font-size:50px;margin-top:10px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Grok's review.</div>"
     },
     {
       "a": "Which comments match,",
       "b": "and which were declined?",
       "step": 2,
       "title": "New chat",
-      "fs": 40,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which review comments match our decisions, and which were declined?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Grok's review (November 28) confirmed the one-page layout, the seat check with a 10-minute hold, $12 flat shipping and free pickup.<br><br>Its issues: the cancellation line was missing at checkout, a gift card field was still there, and the cart showed the wheel class at $65. Cursor accepted all three on November 29.<br><br>Grok's fourth comment, a 15-minute seat hold, was declined because the saved decision says 10; it's waiting on Maya.</div>"
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which review comments match our decisions, and which were declined?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Grok's review (November 28) confirmed the one-page layout, the seat check with a 10-minute hold, $12 flat shipping and free pickup.<br><br>Its issues: the cancellation line was missing at checkout, a gift card field was still there, and the cart showed the wheel class at $65.<br><br>Cursor accepted all three on November 29.<br><br>Grok's fourth comment, a 15-minute seat hold, was declined because the saved decision says 10; it's waiting on Maya.</div>"
     },
     {
       "a": "Catch it now.",
       "b": "What's still open?",
       "step": 3,
       "title": "New chat",
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's still open after the review?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Only the seat hold: 10 minutes stands until Maya decides on Grok's 15. Cursor flagged it for Friday's check-in.<br><br>The other three issues were fixed on November 29.</div>"
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's still open after the review?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Only the seat hold: 10 minutes stands until Maya decides on Grok's 15.<br><br>Cursor flagged it for Friday's check-in.<br><br>The other three issues were fixed on November 29.</div>"
     },
     {
       "a": "Find your example.",

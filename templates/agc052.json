@@ -13,30 +13,30 @@
       "a": "The price rule is saved.",
       "b": "Never typed into pages.",
       "step": 1,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Fernwood Studio</span></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Site brief v2</b><br>Prices come from the class price list record, never typed into pages.<br><br><b>Class price list — updated November 1</b><br>Intro to the wheel $75 (was $65).</div>"
+      "fs": 89,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved November 13, 2026</div><b>Site brief v2</b><br>Prices come from the class price list record, never typed into pages.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved November 1, 2026</div><b>Class price list — updated November 1</b><br>Intro to the wheel $75 (was $65).</div>"
     },
     {
       "a": "A diff arrives.",
       "b": "One hard-coded line.",
       "step": 2,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;width:760px;box-sizing:border-box;padding:56px 52px;border-radius:40px;background:#1e1f24;color:#e8e8ea;font-family:'DejaVu Sans Mono','Liberation Mono',Menlo,monospace;font-size:50px;line-height:1.2\">price: 65</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">A diff.</div>"
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-end;width:900px;box-sizing:border-box;padding:80px 72px;border-radius:50px;background:#1e1f24;color:#e8e8ea;font-family:'DejaVu Sans Mono','Liberation Mono',Menlo,monospace;font-size:84px;line-height:1.2\">price: 65</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">A diff.</div>"
     },
     {
       "a": "Check this change",
       "b": "against the price rule.",
       "step": 2,
       "title": "New chat",
-      "fs": 46,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Check this change against our price rule.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">That line breaks two rules. Brief v2 says prices come from the price list and are never typed into pages, and $65 is the old price: Intro to the wheel has been $75 since November 1.<br><br>Script 1's check should fail the build on it.</div>"
+      "fs": 65,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Check this change against our price rule.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">That line breaks two rules.<br><br>Brief v2 says prices come from the price list and are never typed into pages, and $65 is the old price: Intro to the wheel has been $75 since November 1.<br><br>Script 1's check should fail the build on it.</div>"
     },
     {
       "a": "Catch it now.",
       "b": "What do I tell Cursor?",
       "step": 3,
       "title": "New chat",
-      "fs": 46,
+      "fs": 72,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do I tell Cursor?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Remove the hard-coded 65 and read the wheel price from the price data file ($75).<br><br>Prices come only from the class price list, and Script 1's check should fail the build on any price that isn't in that file.</div>"
     },
     {

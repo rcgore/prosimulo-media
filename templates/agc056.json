@@ -13,22 +13,22 @@
       "a": "The list is saved.",
       "b": "Names only. No secrets.",
       "step": 1,
-      "fs": 46,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Fernwood Studio</span></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Production settings list (no secrets)</b><br>Production needs the Stripe publishable and secret keys, the site address fernwoodstudio.com, the email service list for signups, the 8% Columbia County tax rate, the 10-minute seat hold and $12 flat US shipping.<br><br>Secret values stay in the host panel.</div>"
+      "fs": 63,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved November 30, 2026</div><b>Production settings list (no secrets)</b><br>Production needs the Stripe publishable and secret keys, the site address fernwoodstudio.com, the email service list for signups, the 8% Columbia County tax rate, the 10-minute seat hold and $12 flat US shipping.<br><br>Secret values stay in the host panel.</div>"
     },
     {
       "a": "The panel arrives.",
       "b": "Values stay hidden.",
       "step": 2,
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-end;width:900px;box-sizing:border-box;padding:34px 40px 18px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;font-size:42px\"><div style=\"font-weight:700;color:#1d1d1f;padding-bottom:18px\">Host settings</div><div style=\"display:flex;justify-content:space-between;gap:24px;border-top:2px solid #e1e3e7;padding:16px 0\"><span style=\"color:#1d1d1f\">Stripe publishable key</span><span style=\"color:#6e6e73\">Hidden</span></div><div style=\"display:flex;justify-content:space-between;gap:24px;border-top:2px solid #e1e3e7;padding:16px 0\"><span style=\"color:#1d1d1f\">Stripe secret key</span><span style=\"color:#6e6e73\">Hidden</span></div><div style=\"display:flex;justify-content:space-between;gap:24px;border-top:2px solid #e1e3e7;padding:16px 0\"><span style=\"color:#1d1d1f\">Site address</span><span style=\"color:#6e6e73\">Hidden</span></div><div style=\"display:flex;justify-content:space-between;gap:24px;border-top:2px solid #e1e3e7;padding:16px 0\"><span style=\"color:#1d1d1f\">Email service list</span><span style=\"color:#6e6e73\">Hidden</span></div><div style=\"display:flex;justify-content:space-between;gap:24px;border-top:2px solid #e1e3e7;padding:16px 0\"><span style=\"color:#1d1d1f\">Sales tax rate</span><span style=\"color:#6e6e73\">Hidden</span></div><div style=\"display:flex;justify-content:space-between;gap:24px;border-top:2px solid #e1e3e7;padding:16px 0\"><span style=\"color:#1d1d1f\">Seat hold</span><span style=\"color:#6e6e73\">Hidden</span></div><div style=\"display:flex;justify-content:space-between;gap:24px;border-top:2px solid #e1e3e7;padding:16px 0\"><span style=\"color:#1d1d1f\">Flat shipping</span><span style=\"color:#6e6e73\">Hidden</span></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">The host's settings panel.</div>"
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;padding:44px 50px 22px;border:4px solid #d8dbe0;border-radius:50px;background:#f6f7f9;font-size:50px\"><div style=\"font-weight:700;color:#1d1d1f;padding-bottom:22px\">Host settings</div><div style=\"display:flex;justify-content:space-between;gap:24px;border-top:3px solid #e1e3e7;padding:20px 0\"><span style=\"color:#1d1d1f\">Stripe publishable key</span><span style=\"color:#6e6e73\">Hidden</span></div><div style=\"display:flex;justify-content:space-between;gap:24px;border-top:3px solid #e1e3e7;padding:20px 0\"><span style=\"color:#1d1d1f\">Stripe secret key</span><span style=\"color:#6e6e73\">Hidden</span></div><div style=\"display:flex;justify-content:space-between;gap:24px;border-top:3px solid #e1e3e7;padding:20px 0\"><span style=\"color:#1d1d1f\">Site address</span><span style=\"color:#6e6e73\">Hidden</span></div><div style=\"display:flex;justify-content:space-between;gap:24px;border-top:3px solid #e1e3e7;padding:20px 0\"><span style=\"color:#1d1d1f\">Email service list</span><span style=\"color:#6e6e73\">Hidden</span></div><div style=\"display:flex;justify-content:space-between;gap:24px;border-top:3px solid #e1e3e7;padding:20px 0\"><span style=\"color:#1d1d1f\">Sales tax rate</span><span style=\"color:#6e6e73\">Hidden</span></div><div style=\"display:flex;justify-content:space-between;gap:24px;border-top:3px solid #e1e3e7;padding:20px 0\"><span style=\"color:#1d1d1f\">Seat hold</span><span style=\"color:#6e6e73\">Hidden</span></div><div style=\"display:flex;justify-content:space-between;gap:24px;border-top:3px solid #e1e3e7;padding:20px 0\"><span style=\"color:#1d1d1f\">Flat shipping</span><span style=\"color:#6e6e73\">Hidden</span></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">The host's settings panel.</div>"
     },
     {
       "a": "Are the settings",
       "b": "production needs here?",
       "step": 2,
       "title": "New chat",
-      "fs": 44,
+      "fs": 59,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Are all the settings production needs present?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Production needs: the Stripe publishable and secret keys, the site address (fernwoodstudio.com), the email service list for signups, the 8% Columbia County tax rate, the 10-minute seat hold and $12 flat US shipping.<br><br>Check that each is set in the host's panel; the secret values themselves are never saved in the records.</div>"
     },
     {
@@ -36,7 +36,7 @@
       "b": "What else has to pass?",
       "step": 3,
       "title": "New chat",
-      "fs": 44,
+      "fs": 70,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What else has to pass before it goes live?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The deploy checklist: not December 5–14; all automated checks pass; every price matches the November 1 price list; a test checkout on a phone works; back up the current site; Maya approves; deploy on a weekday morning, not a Friday.</div>"
     },
     {

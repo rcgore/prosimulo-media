@@ -13,22 +13,22 @@
       "a": "The dates are saved.",
       "b": "Launch is January 18.",
       "step": 1,
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Fernwood Studio</span></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Site brief v2</b><br>Launch is January 18, 2027.<br><br><b>Newsletter announcement email — scheduled</b><br>The announcement is scheduled for January 11, 2027, and links to the new shop and the class calendar.<br><br><b>Open — newsletter name</b><br>Choose the newsletter name: Kiln Notes or Fernwood Letters. Decide by December 10.</div>"
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved November 13, 2026</div><b>Site brief v2</b><br>Launch is January 18, 2027.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved November 19, 2026</div><b>Newsletter announcement email — scheduled</b><br>The announcement is scheduled for January 11, 2027, and links to the new shop and the class calendar.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved November 19, 2026</div><b>Open — newsletter name</b><br>Choose the newsletter name: Kiln Notes or Fernwood Letters. Decide by December 10.</div>"
     },
     {
       "a": "The email arrives.",
       "b": "Attach the draft.",
       "step": 2,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;min-width:760px;box-sizing:border-box;padding:30px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"width:110px;height:136px;flex:none;border-radius:14px;background:#d93025;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap\">Announcement-email.pdf</div><div style=\"color:#6e6e73;font-size:38px;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Email draft.</div>"
+      "fs": 57,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:40px;min-width:880px;max-width:985px;box-sizing:border-box;padding:46px 50px;border:4px solid #d8dbe0;border-radius:50px;background:#f6f7f9\"><div style=\"width:156px;height:192px;flex:none;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:52px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap\">Announcement-email.pdf</div><div style=\"color:#6e6e73;font-size:50px;margin-top:10px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Email draft.</div>"
     },
     {
       "a": "Check the email",
       "b": "against the launch.",
       "step": 2,
       "title": "New chat",
-      "fs": 44,
+      "fs": 52,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Check the announcement against launch date, links and name.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The launch is January 18, but the email is scheduled for January 11 and links to the shop and calendar a week before they exist; ChatGPT suggested moving it to January 18, and it's waiting on Maya.<br><br>The newsletter name isn't chosen yet (Kiln Notes or Fernwood Letters, by December 10).<br><br>The list was 874 subscribers on November 24.</div>"
     },
     {
@@ -36,7 +36,7 @@
       "b": "What do I need from Maya?",
       "step": 3,
       "title": "New chat",
-      "fs": 48,
+      "fs": 72,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do I need from Maya?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Two decisions: send the email January 18, after Theo confirms the site is live, or keep January 11; and the newsletter name, Kiln Notes or Fernwood Letters, by December 10 so ChatGPT can finish the welcome email.</div>"
     },
     {

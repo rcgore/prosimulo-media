@@ -13,22 +13,22 @@
       "a": "The rules are saved.",
       "b": "Prices and cancellation.",
       "step": 1,
-      "fs": 46,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Fernwood Studio</span></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Class price list — updated November 1</b><br>Intro to the wheel $75, Handbuilding $60, Kids clay $40, Glaze night $45.<br><br><b>Decision — class cancellation policy</b><br>Full refund up to 48 hours before; studio credit after. It must appear on every session page.</div>"
+      "fs": 68,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved November 1, 2026</div><b>Class price list — updated November 1</b><br>Intro to the wheel $75, Handbuilding $60, Kids clay $40, Glaze night $45.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved November 8, 2026</div><b>Decision — class cancellation policy</b><br>Full refund up to 48 hours before; studio credit after. It must appear on every session page.</div>"
     },
     {
       "a": "The copy arrives.",
       "b": "Attach it.",
       "step": 2,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;min-width:760px;box-sizing:border-box;padding:30px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"width:110px;height:136px;flex:none;border-radius:14px;background:#d93025;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap\">Session-copy.pdf</div><div style=\"color:#6e6e73;font-size:38px;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Session copy.</div>"
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:40px;min-width:880px;max-width:985px;box-sizing:border-box;padding:46px 50px;border:4px solid #d8dbe0;border-radius:50px;background:#f6f7f9\"><div style=\"width:156px;height:192px;flex:none;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:52px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap\">Session-copy.pdf</div><div style=\"color:#6e6e73;font-size:50px;margin-top:10px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Session copy.</div>"
     },
     {
       "a": "Check the copy",
       "b": "against the price list.",
       "step": 2,
       "title": "New chat",
-      "fs": 42,
+      "fs": 52,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Check session copy against the price list and the cancellation rule.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Prices from the November 1 list: Intro to the wheel $75, Handbuilding $60, Kids clay $40, Glaze night $45.<br><br>Every session page has to end with the cancellation line: full refund up to 48 hours before, studio credit after.<br><br>On November 18, four of nine drafts had old prices ($65 wheel, $35 kids); by November 30 all 8 session pages showed current prices and the cancellation line.</div>"
     },
     {
@@ -36,8 +36,8 @@
       "b": "What do I tell ChatGPT?",
       "step": 3,
       "title": "New chat",
-      "fs": 46,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do I tell ChatGPT for the next drafts?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Never type a price; session pages read it from the price list. End every session page with the cancellation line.<br><br>Warm and plain, short sentences, and say \"class\", not \"workshop\".</div>"
+      "fs": 66,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do I tell ChatGPT for the next drafts?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Never type a price; session pages read it from the price list.<br><br>End every session page with the cancellation line.<br><br>Warm and plain, short sentences, and say \"class\", not \"workshop\".</div>"
     },
     {
       "a": "Find your example.",

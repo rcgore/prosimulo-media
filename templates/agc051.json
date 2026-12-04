@@ -13,22 +13,22 @@
       "a": "The decision is saved.",
       "b": "Script 1's checks.",
       "step": 1,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Fernwood Studio</span></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Script 1 — one price source</b><br>One data file is the only source of prices for session pages, the calendar, the cart and the shop.<br><br>Acceptance: no page shows $65; the blue-rim mug matches the spreadsheet once Theo confirms which price is right; the check fails when a test price is hard-coded.</div>"
+      "fs": 68,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved December 3, 2026</div><b>Script 1 — one price source</b><br>One data file is the only source of prices for session pages, the calendar, the cart and the shop.<br><br>Acceptance: no page shows $65; the blue-rim mug matches the spreadsheet once Theo confirms which price is right; the check fails when a test price is hard-coded.</div>"
     },
     {
       "a": "The report arrives.",
       "b": "Attach it.",
       "step": 2,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;min-width:760px;box-sizing:border-box;padding:30px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"width:110px;height:136px;flex:none;border-radius:14px;background:#d93025;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap\">Script-1-report.pdf</div><div style=\"color:#6e6e73;font-size:38px;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Cursor's report for Script 1.</div>"
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:40px;min-width:880px;max-width:985px;box-sizing:border-box;padding:46px 50px;border:4px solid #d8dbe0;border-radius:50px;background:#f6f7f9\"><div style=\"width:156px;height:192px;flex:none;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:52px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap\">Script-1-report.pdf</div><div style=\"color:#6e6e73;font-size:50px;margin-top:10px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Cursor's report for Script 1.</div>"
     },
     {
       "a": "Check it against",
       "b": "what we decided.",
       "step": 2,
       "title": "New chat",
-      "fs": 42,
+      "fs": 49,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Check this build report against Script 1's acceptance checks.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Script 1's acceptance checks: no page shows $65; the blue-rim mug matches the spreadsheet once Theo confirms which price is right; the check fails when a test price is hard-coded.<br><br>The report should say the price data file is now the only source for session pages, the calendar, the cart and the shop, and show the check failing on a hard-coded test price.<br><br>If it doesn't mention the mug, that check is still open.</div>"
     },
     {
@@ -36,7 +36,7 @@
       "b": "What do I tell Cursor?",
       "step": 3,
       "title": "New chat",
-      "fs": 46,
+      "fs": 72,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do I tell Cursor?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Report each acceptance check separately: no page shows $65; the blue-rim mug price, once Theo confirms $40 or $42; and the check failing on a hard-coded test price.<br><br>Report back in chat so Claude can save the results.</div>"
     },
     {

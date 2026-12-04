@@ -13,31 +13,31 @@
       "a": "The hours are saved.",
       "b": "30 through November 25.",
       "step": 1,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved to Fernwood Studio</span></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>Theo hours — week of November 23</b><br>November 25 log: 30 hours total. Projected developer total stays at 48 hours ($3,600).<br><br><b>Invoice — Theo, November 1–20</b><br>Total paid to Theo: $1,950 for 26 hours.</div>"
+      "fs": 75,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved November 25, 2026</div><b>Theo hours — week of November 23</b><br>November 25 log: 30 hours total. Projected developer total stays at 48 hours ($3,600).</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved November 20, 2026</div><b>Invoice — Theo, November 1–20</b><br>Total paid to Theo: $1,950 for 26 hours.</div>"
     },
     {
       "a": "The invoice arrives.",
       "b": "34 hours.",
       "step": 2,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;min-width:760px;box-sizing:border-box;padding:30px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"width:110px;height:136px;flex:none;border-radius:14px;background:#d93025;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap\">Theo-invoice.pdf</div><div style=\"color:#1d1d1f;margin-top:6px\">34 hours</div><div style=\"color:#6e6e73;font-size:38px;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Theo's invoice.</div>"
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:40px;min-width:880px;max-width:985px;box-sizing:border-box;padding:46px 50px;border:4px solid #d8dbe0;border-radius:50px;background:#f6f7f9\"><div style=\"width:156px;height:192px;flex:none;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:52px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap\">Theo-invoice.pdf</div><div style=\"color:#1d1d1f;margin-top:6px\">34 hours</div><div style=\"color:#6e6e73;font-size:50px;margin-top:10px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Theo's invoice.</div>"
     },
     {
       "a": "Check the invoice",
       "b": "against the log.",
       "step": 2,
       "title": "New chat",
-      "fs": 44,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Check this invoice against Theo's logged hours.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Theo's log shows 30 hours through November 25. Of those, 26 hours were invoiced and paid ($1,950), so 4 hours ($300) were logged but not yet invoiced.<br><br>An invoice bringing the total to 34 hours would cover 4 hours after November 25 that aren't on record yet.<br><br>His projected total is 48 hours ($3,600).</div>"
+      "fs": 53,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Check this invoice against Theo's logged hours.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Theo's log shows 30 hours through November 25.<br><br>Of those, 26 hours were invoiced and paid ($1,950), so 4 hours ($300) were logged but not yet invoiced.<br><br>An invoice bringing the total to 34 hours would cover 4 hours after November 25 that aren't on record yet.<br><br>His projected total is 48 hours ($3,600).</div>"
     },
     {
       "a": "Catch it now.",
       "b": "What do I ask Theo?",
       "step": 3,
       "title": "New chat",
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do I ask Theo?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">What the 4 hours after November 25 were for, so they can be logged.<br><br>30 hours are on record through November 25, and 26 were paid. His estimate keeps the projected total at 48 hours ($3,600).</div>"
+      "fs": 66,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do I ask Theo?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">What the 4 hours after November 25 were for, so they can be logged.<br><br>30 hours are on record through November 25, and 26 were paid.<br><br>His estimate keeps the projected total at 48 hours ($3,600).</div>"
     },
     {
       "a": "Find your example.",
