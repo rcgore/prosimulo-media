@@ -9,21 +9,21 @@
       "a": "Got the coolant invoice?",
       "b": "Send it to your AI and save it.",
       "step": 1,
-      "fs": 44,
+      "fs": 56,
       "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;width:760px;box-sizing:border-box;padding:30px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"width:110px;height:136px;border-radius:14px;background:#d93025;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f\">Coolant-service.pdf</div><div style=\"color:#6e6e73;font-size:38px;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:28px 40px\">Coolant renewed May 2025 at 301 hours. Save it.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Cool Change:<br><b>Volvo two-year coolant service — 301 hours</b><br>May 30, 2025. Coolant drained and renewed on both Volvo Penta D6-440 engines; expansion tanks, caps, hoses and clamps inspected; cooling systems pressure-checked.</div>"
     },
     {
       "a": "Add what matters,",
       "b": "in your own words.",
       "step": 1,
-      "fs": 50,
+      "fs": 88,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Next May 2027.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added to the same record:<br><b>Volvo two-year coolant service — 301 hours</b><br>Two-year interval. Next coolant service: May 2027.</div>"
     },
     {
       "a": "Nothing is saved",
       "b": "until you say so.",
       "step": 2,
-      "fs": 52,
+      "fs": 77,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Cool Change.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Cool Change.</span></div>"
     },
     {
@@ -31,7 +31,7 @@
       "b": "Which year is this?",
       "step": 3,
       "title": "New chat",
-      "fs": 48,
+      "fs": 80,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">When is the coolant due?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Last done May 30, 2025, at 301 hours, on both Volvo D6-440 engines.<br><br>Coolant is every 24 months, so it's due in May 2027, before the season.</div>"
     },
     {

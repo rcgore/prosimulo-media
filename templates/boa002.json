@@ -9,21 +9,21 @@
       "a": "Snap the receipt in a casual AI chat.",
       "b": "Your AI offers to save it.",
       "step": 1,
-      "fs": 44,
-      "screen": "<img src=\"file:///home/claude/slides/boa002_receipt.png\" style=\"align-self:flex-end;width:760px;border-radius:30px\"><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:28px 40px\">298 gallons at $6.28, Cap Sante, June 20.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Cool Change:<br><b>Marine diesel purchase — 2026-06-20</b><br>298 gallons of marine diesel at $6.28 per gallon, Cap Sante Marina Fuel Dock.</div>"
+      "fs": 55,
+      "screen": "<img src=\"file:///home/claude/slides/boa002_receipt.png\" style=\"align-self:flex-end;width:760px;border-radius:30px\"><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:28px 40px\">298 gallons at $6.28, Cap Sante, June 20.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Cool Change:<br><b>Marine diesel purchase — <span style=\"white-space:nowrap\">2026-06-20</span></b><br>298 gallons of marine diesel at $6.28 per gallon, Cap Sante Marina Fuel Dock.</div>"
     },
     {
       "a": "Add what matters,",
       "b": "in your own words.",
       "step": 1,
-      "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">318 at $7.92, Roche Harbor, September&nbsp;17.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Marine diesel purchase — 2026-09-17</b><br>318 gallons of marine diesel at $7.92 per gallon, Roche Harbor Fuel Dock.</div>"
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">318 at $7.92, Roche Harbor, September&nbsp;17.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Marine diesel purchase — <span style=\"white-space:nowrap\">2026-09-17</span></b><br>318 gallons of marine diesel at $7.92 per gallon, Roche Harbor Fuel Dock.</div>"
     },
     {
       "a": "Nothing is saved",
       "b": "until you say so.",
       "step": 2,
-      "fs": 52,
+      "fs": 77,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Cool Change.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Cool Change.</span></div>"
     },
     {
@@ -31,7 +31,7 @@
       "b": "What did fuel add up to?",
       "step": 3,
       "title": "New chat",
-      "fs": 44,
+      "fs": 65,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What did we spend on fuel in 2026?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">$23,847.19 for 3,325 gallons over 11 fill-ups, about $7.17 a gallon.<br><br>Prices ran from $6.28 at Cap Sante on June 20 to $7.92 at Roche Harbor on September 17.<br><br>That's 385 fewer gallons than 2025, but $6,183.87 more.</div>"
     },
     {

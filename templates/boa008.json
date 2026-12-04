@@ -9,7 +9,7 @@
       "a": "Mention the watermaker in a casual AI chat.",
       "b": "Your AI offers to save it.",
       "step": 1,
-      "fs": 48,
+      "fs": 80,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Pickled September 30.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Cool Change:<br><b>Watermaker fall pickling — 2026</b><br>September 30, 2026. Fresh-water flush, storage solution circulated, system secured for winter.</div>",
       "hfs": 46
     },
@@ -17,14 +17,14 @@
       "a": "Add what matters,",
       "b": "in your own words.",
       "step": 1,
-      "fs": 50,
+      "fs": 79,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Commissioned May 24 last spring.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Watermaker spring commissioning — 2026</b><br>May 24, 2026. Storage solution flushed, prefilters replaced, product-water quality checked.</div>"
     },
     {
       "a": "Nothing is saved",
       "b": "until you say so.",
       "step": 2,
-      "fs": 52,
+      "fs": 77,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Cool Change.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Cool Change.</span></div>"
     },
     {
@@ -32,7 +32,7 @@
       "b": "Is it ready for winter?",
       "step": 3,
       "title": "New chat",
-      "fs": 46,
+      "fs": 52,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's the watermaker's status for winter?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Pickled September 30, 2026: flushed, storage solution circulated, secured for winter.<br><br>This season it was recommissioned May 24 with new prefilters, and the prefilters were changed again August 17.<br><br>Its equipment warranty expired June 1, 2025.<br><br>Next: flush and recommission in the spring.</div>"
     },
     {

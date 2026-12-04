@@ -9,21 +9,21 @@
       "a": "Mention the zinc in a casual AI chat.",
       "b": "Your AI offers to save it.",
       "step": 1,
-      "fs": 48,
+      "fs": 79,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Midseason zinc July 16; cooling flow confirmed.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Cool Change:<br><b>Seakeeper midseason zinc service</b><br>July 16, 2026. Seakeeper 6 zinc replaced, strainer cleaned, cooling flow confirmed.</div>"
     },
     {
       "a": "Add what matters,",
       "b": "in your own words.",
       "step": 1,
-      "fs": 50,
+      "fs": 88,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Every 200 hours or 3 months.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Stabilization system — Seakeeper 6</b><br>Scheduled service: replace zinc every 200&nbsp;h or 3&nbsp;months.</div>"
     },
     {
       "a": "Nothing is saved",
       "b": "until you say so.",
       "step": 2,
-      "fs": 52,
+      "fs": 77,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Cool Change.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Cool Change.</span></div>"
     },
     {
@@ -31,7 +31,7 @@
       "b": "When was the zinc done?",
       "step": 3,
       "title": "New chat",
-      "fs": 46,
+      "fs": 67,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">When was the Seakeeper zinc last done?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">July 16, 2026, midseason: zinc replaced, strainer cleaned, cooling flow confirmed.<br><br>The schedule is every 200 hours or 3 months.<br><br>Before that: July 15, 2025, July 18, 2024 and September 5, 2023.</div>"
     },
     {
