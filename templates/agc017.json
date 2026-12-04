@@ -13,7 +13,7 @@
       "a": "Rounds of back-and-forth?",
       "b": "Save only the final.",
       "step": 1,
-      "fs": 52,
+      "fs": 58,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Final deploy steps.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Seven steps before anything goes to the live site, from no deploys during the <span style=\"white-space:nowrap\">December 5–14</span> sale to a backup first and Maya's approval.<br><br>Deploy on a weekday morning, not a Friday.<br><br>Here's the 1 record I'd save to Fernwood Studio:<br><b>Deploy checklist</b></div>"
     },
     {

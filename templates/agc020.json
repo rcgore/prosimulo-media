@@ -28,8 +28,8 @@
       "b": "What's built? What's left?",
       "step": 3,
       "title": "New chat",
-      "fs": 52,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What did Cursor build on staging, and what's left?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">From Cursor's November 24 report: the /classes calendar and 8 session pages generated from the January schedule; all prices read from one data file; the sold-out Kids clay session on January 16 shows \"Sold out\" with no Book button; the seat check and 10-minute hold work in test mode; 7 checks passing.<br><br>Since then the Stripe test checkout passed (November 30) and checkout was signed off.</div>"
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What did Cursor build on staging, and what's left?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">From Cursor's November 24 report: the /classes calendar and 8 session pages generated from the January schedule; all prices read from one data file; the sold-out Kids clay session on January 16 shows \"Sold out\" with no Book button; the seat check and 10-minute hold work in test mode; 7 checks passing.<br><br>Since then the Stripe test checkout passed (November 30) and checkout was signed off.<br><br>Still left from the November 30 check: the privacy sentence, the $40 vs. $42 mug and the footer links to the old class pages.</div>"
     },
     {
       "a": "Find your example.",
