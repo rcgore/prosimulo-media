@@ -1,0 +1,62 @@
+{
+  "id": "HOM-028",
+  "link": "prosimulo.ai/farmhouse",
+  "chat_title": "72 Bellwether Farm Road",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "One system at a time.",
+      "step": 1,
+      "title": "72 Bellwether Farm Road",
+      "fs": 50,
+      "hfs": 46,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved December 3, 2026</span><br><b>Plan — reconcile the imported history</b><br>Final plan for the roughly 100 records imported in September 2026: go one system at a time, starting with the open issues (HVAC, water heater, plumbing, roof, safety, pest control, drainage, appliances). For each, find the original invoice or work order, match the vendor against \"Vendors the owner actually uses,\" and either confirm it, correct it or mark it unverified. The owner's own records win any conflict. Nothing imported counts as verified until it's checked.</div>"
+    },
+    {
+      "a": "An hour in,",
+      "b": "decoding old records one by one.",
+      "step": 2,
+      "title": "Old records",
+      "fs": 52,
+      "hfs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What does \"HW-SVC-2017-B\" even mean?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is \"RF FU 24\" a roof follow-up, or something else?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Next one: \"PLMB misc 3.\" Any guesses?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Let's keep going down the list, one file at a time.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "Which system are we on?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 52,
+      "hfs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What did we decide about the imported records, and which system are we on?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Go one system at a time, starting with the open issues, and check each record against the original invoice and the owner's vendor list.<br><br>The owner's records win; nothing imported counts as verified until it's checked.<br><br>No system is marked done yet.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "Where do we start?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 80,
+      "hfs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Where do we start?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The open issues, beginning with HVAC, then the water heater, plumbing, roof, safety, pest control, drainage and appliances.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

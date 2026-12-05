@@ -1,0 +1,61 @@
+{
+  "id": "HOM-022",
+  "link": "prosimulo.ai/farmhouse",
+  "chat_title": "72 Bellwether Farm Road",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The list is saved.",
+      "b": "Septic, well, propane, softener.",
+      "step": 1,
+      "title": "72 Bellwether Farm Road",
+      "fs": 76,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 15, 2026</span><br><b>Owner's upcoming maintenance list</b><br>Owner's working list as of November 2026: schedule septic pumping; send the 2026 well water sample; ask the propane supplier for the tank's safety check; have ClearFlow service the softener in spring.</div>"
+    },
+    {
+      "a": "An hour in,",
+      "b": "the chat is pricing solar.",
+      "step": 2,
+      "title": "Solar quotes",
+      "fs": 56,
+      "hfs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">How many panels would we need?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What should a solar quote include?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is a home battery worth adding?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Let's keep comparing panels.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "What's overdue?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 80,
+      "hfs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's actually overdue on the house right now?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Two things: the septic pumping, due by August 2026 with none on file, and the annual well test, which wasn't done in August 2026.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "Which one first?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 84,
+      "hfs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which one first?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Both are on the owner's list.<br><br>The septic was due by August 2026; the well test is normally done every August.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
