@@ -18,7 +18,7 @@
       "a": "Add what matters,",
       "b": "in your own words.",
       "step": 1,
-      "fs": 78,
+      "fs": 64,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Was 31% last time.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Custom Track Service — 1,500 Hours</b><br>Overall undercarriage wear measured 31%. Rails, rollers, idlers and sprocket segments remained serviceable with even wear; track tension corrected.</div>"
     },
     {
@@ -33,7 +33,7 @@
       "b": "How worn is it?",
       "step": 3,
       "title": "New chat",
-      "fs": 71,
+      "fs": 58,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">How worn is the undercarriage?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">42% at the 1,900-hour Custom Track Service in August 2026, balanced side to side, with no cracked links, leaking rollers or loose shoes.<br><br>Before that: 9% at 500 hours, 20% at 1,000 and 31% at 1,500.</div>"
     },
     {

@@ -11,14 +11,14 @@
       "a": "Got the rental agreement?",
       "b": "Send it to your AI and save it.",
       "step": 1,
-      "fs": 60,
+      "fs": 50,
       "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;min-width:760px;max-width:985px;box-sizing:border-box;padding:30px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"flex:none;width:110px;height:136px;border-radius:14px;background:#d93025;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap;font-size:52px\">Rental-agreement.pdf</div><div style=\"color:#6e6e73;font-size:38px;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:28px 40px\">85 days at $1,425 through September. Save it.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to <span style=\"white-space:nowrap\">Heavy Machinery - D5 Dozer</span>:<br><b>Rental Income — 2026 Through September</b><br>Through September 2026, the D5 was rented for 85 days at a bare-machine rate of $1,425 per day. Gross rental income through September was $121,125.</div>"
     },
     {
       "a": "Add what matters,",
       "b": "in your own words.",
       "step": 1,
-      "fs": 86,
+      "fs": 68,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">90 days in 2025.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Rental Income — 2025</b><br>During 2025, the D5 was rented for 90 days at a bare-machine rate of $1,400 per day. Gross rental income for the year was $126,000.</div>"
     },
     {
