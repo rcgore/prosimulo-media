@@ -1,0 +1,58 @@
+{
+  "id": "EQP-026",
+  "link": "prosimulo.ai/d5-dozer",
+  "chat_title": "Heavy Machinery - D5 Dozer",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The lights are saved.",
+      "b": "12 LEDs, already in.",
+      "step": 1,
+      "title": "Heavy Machinery - D5 Dozer",
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved March 15, 2024</span><br><b>Premium 12-LED Work Light Upgrade</b><br><br>Factory-style premium LED lighting package installed for improved night grading visibility; cost $2,480.<br><br>Upgraded from the standard six-light arrangement to a 12-LED work-light package with front, side and rear coverage.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Pricing more light bars.",
+      "step": 2,
+      "title": "Light bars",
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">A roof light bar would help at night.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Or lights on the blade corners.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Aftermarket bars, before spring.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Let's price a few.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "What did we already do?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What lighting upgrade did we already do?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">A Cat premium 12-LED work-light package in March 2024, $2,480, replacing the standard six lights with front, side and rear coverage.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "What did it replace?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 88,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What did it replace?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The standard six-light setup.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
