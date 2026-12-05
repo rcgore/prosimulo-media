@@ -1,0 +1,58 @@
+{
+  "id": "HOA-030",
+  "link": "prosimulo.ai/oak-hollow",
+  "chat_title": "Oak Hollow HOA Board",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "The 2027 calendar.",
+      "step": 1,
+      "title": "Oak Hollow HOA Board",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved November 12, 2026</span><br><br><b>2027 calendar of deadlines</b><br><br>2027 deadlines: January 10 handoff summary; January 12 parking rule discussion; February 1 insurance renewal quote; February 15 pool contract decision; March 1 insurance renews; April road resurfacing; April 15 annual financial review; pool gate latch fixed before May opening.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "A little of everything.",
+      "step": 2,
+      "title": "Ideas",
+      "fs": 74,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Back to the entrance decorations.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Also, the website still needs a refresh.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">And pickleball keeps coming up.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">So many ideas for spring.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "It's January 15.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">It's January 15. What's done and what's next on the calendar?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Due by now: the handoff summary (January 10), the bank signature cards (January) and the parking rule discussion (January 12).</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Next: the insurance renewal quote by February 1, the pool contract decision by February 15, insurance renewal March 1, and the owner paving notice by early March.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "Anything in April?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 118,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Anything in April?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Road resurfacing, and the annual financial review is due April 15.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
