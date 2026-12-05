@@ -1,0 +1,56 @@
+{
+  "id": "COL-060",
+  "link": "prosimulo.ai/wine-cellar",
+  "chat_title": "Wine Collection",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The 2027 plan is saved.",
+      "b": "Five things still open.",
+      "step": 1,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:36px;font-weight:600\">Saved December 3, 2026</div><b>Plan — cellar housekeeping for 2027</b><br>1. Move the 13 past-window Chardonnays out of the main racks and decide what to do with them.<br>2. Move the 7 bottles closing by 2028 to the upper cabinet so they're opened in time.<br>3. Review both off-site lockers and bring home anything in its window.<br>4. Ask the insurer what records they would want for the wine, since it isn't scheduled.<br>5. Add a tasting note whenever a bottle is opened.</div>"
+    },
+    {
+      "a": "The year summary arrives.",
+      "b": "What changed, what's open.",
+      "step": 2,
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:40px;max-width:985px;box-sizing:border-box;padding:40px 46px;border:4px solid #d8dbe0;border-radius:50px;background:#f6f7f9\"><div style=\"width:150px;height:186px;flex:none;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:48px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f\">Year summary</div><div style=\"color:#6e6e73;font-size:44px;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">End of year. Here's the summary.</div>"
+    },
+    {
+      "a": "Check it against the plan.",
+      "b": "Changed, and still open.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What changed this year, and what's left to update?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Changed: five bottles consumed in October, with one tasting note, and the 2020 Il Poggione value updated.<br><br>Still to do from the 2027 plan: move the 13 past-window Chardonnays, move the 7 closing ones to the cabinet, review the lockers, ask the insurer and keep adding tasting notes.</div>"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "Anything done yet?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Anything done yet?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Not on record.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

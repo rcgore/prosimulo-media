@@ -1,0 +1,56 @@
+{
+  "id": "COL-058",
+  "link": "prosimulo.ai/wine-cellar",
+  "chat_title": "Wine Collection",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Rack A1 is on record.",
+      "b": "What's supposed to be there.",
+      "step": 1,
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><b>2019 Marchesi Antinori Guado al Tasso</b><br>Six bottles. Home Cellar — Rack A1.<br><br><b>2019 Alain Graillot Crozes-Hermitage</b><br>Four bottles. Home Cellar — Rack A1.<br><br><b>2019 Louis Jadot Gevrey-Chambertin</b><br>Four bottles. Home Cellar — Rack A1.<br><br><b>2011 Graham's Vintage Port</b><br>Three bottles. Home Cellar — Rack A1.</div>"
+    },
+    {
+      "a": "The photo arrives.",
+      "b": "Rack A1.",
+      "step": 2,
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:40px;max-width:985px;box-sizing:border-box;padding:40px 46px;border:4px solid #d8dbe0;border-radius:50px;background:#f6f7f9\"><div style=\"width:150px;height:186px;flex:none;border-radius:20px;background:#5b6b7f;color:#fff;font-weight:700;font-size:48px;display:flex;align-items:center;justify-content:center\">IMG</div><div><div style=\"font-weight:600;color:#1d1d1f\">Rack A1</div><div style=\"color:#6e6e73;font-size:44px;margin-top:8px\">Image</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">A photo of rack A1.</div>"
+    },
+    {
+      "a": "Check the labels.",
+      "b": "What should be on A1.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What should be on rack A1?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">59 bottles, about $11,590, including six 2019 Antinori Guado al Tasso, four 2019 Graillot Crozes-Hermitage, four 2019 Jadot Gevrey-Chambertin and three 2011 Graham's Vintage Port.</div>"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "Any port?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Any port?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Three 2011 Graham's Vintage Port.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
