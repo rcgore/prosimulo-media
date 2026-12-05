@@ -1,0 +1,54 @@
+{
+  "id": "HOA-053",
+  "link": "prosimulo.ai/oak-hollow",
+  "chat_title": "Oak Hollow HOA Board",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The contract is saved.",
+      "b": "Pay on completion.",
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:38px;font-weight:600;margin-bottom:8px\">Saved October 20, 2026</div><b>Road resurfacing — contract terms</b><br>Valley Paving contract: 10% deposit ($17,650) at signing in October 2026; remaining $158,850 on completion and final walk-through. Five-year warranty on the surface and curb repairs.<br><br><div style=\"color:#8e8e93;font-size:38px;font-weight:600;margin-bottom:8px\">Saved October 22, 2026</div><b>Expense — road deposit</b><br>Paid Valley Paving the 10% deposit of $17,650 from the reserve fund on October 22, 2026.</div>",
+      "step": 1
+    },
+    {
+      "a": "The invoice arrives.",
+      "b": "Attach it.",
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:560px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Paving-invoice.pdf</div><div style=\"color:#6e6e73;font-size:0.9em;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The paving invoice came in.</div>",
+      "step": 2
+    },
+    {
+      "a": "Check it against the contract.",
+      "b": "Not until the walk-through.",
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is the final paving payment due, and what do we need first?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Only after completion and the final walk-through. The contract sets $158,850 due then, after the $17,650 deposit paid October 22.<br><br>Before paying: the walk-through with Valley Paving and two signatures, since checks over $5,000 need two.<br><br>Then file the 5-year warranty on the surface and curbs.</div>",
+      "step": 2
+    },
+    {
+      "a": "Catch it now.",
+      "b": "Where does the warranty go?",
+      "fs": 100,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Where does the warranty go?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">In the shared drive, per the paving plan.</div>",
+      "step": 3
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
