@@ -1,0 +1,59 @@
+{
+  "id": "FRE-028",
+  "link": "prosimulo.ai/cedar-pine",
+  "chat_title": "Cedar & Pine",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Menu board is saved.",
+      "b": "Delivered November 2.",
+      "step": 1,
+      "fs": 70,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 2, 2026</span><br><b>Menu board delivered</b><br>In-store menu board artwork (36 x 24 inches) delivered November 2.<br><br>This was the approved change request at $650, billed with the final balance.</div>",
+      "title": "Client — Cedar & Pine Bakery Rebrand"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Still adjusting it.",
+      "step": 2,
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The spacing between the items still bugs me.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What if the loaf names were larger?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The pine cone could sit higher.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">One more pass, even though it's delivered.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>",
+      "title": "Menu tweaks"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "Has it been invoiced?",
+      "step": 2,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">When was the menu board delivered, and has it been invoiced?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Delivered November 2.<br><br>It's billed with the final balance, so it goes on the December 11 invoice.</div>",
+      "title": "New chat",
+      "hfs": 46
+    },
+    {
+      "a": "Back on track.",
+      "b": "What did it cost?",
+      "step": 3,
+      "fs": 125,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What did it cost them?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">$650, approved October 27.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
