@@ -1,0 +1,58 @@
+{
+  "id": "STA-027",
+  "link": "prosimulo.ai/harbor-lane",
+  "chat_title": "Harbor Lane Studio LLC",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "$60,000 in year one.",
+      "step": 1,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved August 15, 2026</span><br><br><b>Business plan summary</b><br><br>Plan: product photography (half-day and full-day sessions), logo and brand kits, and monthly social media graphics for local small businesses.<br><br>Year-one revenue goal $60,000; break-even target month 4.</div>",
+      "title": "Harbor Lane Studio LLC"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Adding video.",
+      "step": 2,
+      "fs": 76,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What if we added video?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Short product clips. Maybe reels.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">I could offer it next month.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>",
+      "title": "Video"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "The plan, and the pace.",
+      "step": 2,
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's the plan, and how are we doing against it?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Plan: product photography, brand kits and monthly social graphics; $60,000 in year one; break-even by month 4.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">So far: $3,550 received plus $2,425 booked, about a $26,000 pace.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Goal reviewed in March.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Back on track.",
+      "b": "When the goal is reviewed.",
+      "step": 3,
+      "fs": 96,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">When's the goal reviewed?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">In March.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
