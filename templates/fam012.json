@@ -1,0 +1,48 @@
+{
+  "id": "FAM-012",
+  "link": "prosimulo.ai/family-records",
+  "chat_title": "The walkthrough",
+  "step1": "Think it through.",
+  "step2": "Save the final.",
+  "step3": "Then start.",
+  "strip_fs": 31,
+  "strip_gap": 20,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Rounds of back-and-forth?",
+      "b": "Save only the final.",
+      "step": 1,
+      "fs": 42,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Final: all three, December 27, box first, then the cabinet, then the bank box.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Family Records:<br><br><b>Plan — walking the kids through this Item</b><br>Final plan, after several rounds of planning in chat: walk all three adult children through this Item on Sunday, December 27, 2026, when they're home for the holidays.<br>Order: 1. The fireproof box, office closet, top shelf: what's inside. The combination stays with the older son, as now.<br>2. The file cabinet, drawer by drawer.<br>3. The green binder (insurance).<br>4. The safe deposit box at First Valley Bank: what's in it and where the two keys are.<br>5. Who to call first.<br>6. How to ask questions about this Item from their own phones.<span style=\"display:block;max-width:740px\">Not shared or written down: account numbers, ID numbers, passwords, the alarm code, the box combination.</span></div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 80,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Family Records.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Family Records.</span></div>"
+    },
+    {
+      "a": "A new chat.",
+      "b": "The December 27 walk?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 53,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">We're walking the kids through on December 27. What's the order, and what do we not hand over?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Order: (1) the fireproof box, office closet, top shelf; (2) the file cabinet, drawer by drawer; (3) the green binder; (4) the safe deposit box and where its two keys are; (5) who to call first; (6) how to ask about this Item from their phones.<br><br>Not handed over or written down: account numbers, ID numbers, passwords, the alarm code and the box combination, which stays with the older son.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

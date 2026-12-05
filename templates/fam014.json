@@ -1,0 +1,48 @@
+{
+  "id": "FAM-014",
+  "link": "prosimulo.ai/family-records",
+  "chat_title": "Photo albums",
+  "step1": "Think it through.",
+  "step2": "Save the final.",
+  "step3": "Then start.",
+  "strip_fs": 31,
+  "strip_gap": 20,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Rounds of back-and-forth?",
+      "b": "Save only the final.",
+      "step": 1,
+      "fs": 42,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Nine left. Oldest first, one a week, names written while we can still ask.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here are the 2 records I'd save to Family Records:<br><br><b>Plan — photo album scanning</b><br>Final plan for scanning the grandparents' photo albums: 15 albums, 6 done, 9 left.<br>Order: oldest first, by decade, starting with the 1940s.<br>Pace: one album a week, Sunday afternoons, so the last one is done in early February 2027.<br>Method (unchanged): flatbed scanner at 600 dpi; scans go into the family cloud folder by decade.<br>Write names on the back of each scanned page while relatives can still identify people.<br>After the albums: the genealogy binder.<br><br><b>Photo scanning progress</b><br><span style=\"display:block;max-width:740px\">Photo album scanning: 6 of 15 albums done (about 40%) as of September 2026, using a flatbed scanner at 600 dpi.</span></div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 80,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Family Records.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Family Records.</span></div>"
+    },
+    {
+      "a": "A new chat.",
+      "b": "Which album is next?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 61,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which album is next, and when do we finish at this pace?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The oldest album left: the plan goes oldest first, by decade, starting with the 1940s.<br><br>At one album a week on Sunday afternoons, the last of the 9 is done in early February 2027.<br><br>Scans go into the family cloud folder by decade, with names written on the back of each page.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
