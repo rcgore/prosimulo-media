@@ -1,0 +1,60 @@
+{
+  "id": "STU-040",
+  "link": "prosimulo.ai/history-paper",
+  "chat_title": "History 210 paper",
+  "step1": "Change it once.",
+  "step2": "Find what it touches.",
+  "step3": "Update it everywhere.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "One thing changed.",
+      "b": "Updating the AI-use note.",
+      "step": 1,
+      "fs": 180,
+      "strip_fs": 26,
+      "strip_gap": 14,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 54px\">Updating my AI note.</div>"
+    },
+    {
+      "a": "What does it touch?",
+      "b": "Your AI checks the records.",
+      "step": 2,
+      "fs": 56,
+      "strip_fs": 26,
+      "strip_gap": 14,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What did I say I used AI for, and is that accurate?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Your draft says AI organized research notes, kept a source log and suggested where to look; all paper text and analysis are yours; and all quotes were checked against originals.<br><br>The policy allows those uses.<br><br>But the Hale quote and Ochoa page aren't checked yet, so that last line isn't true on record until they are.</div>"
+    },
+    {
+      "a": "Update them together.",
+      "b": "Nothing is saved yet.",
+      "step": 3,
+      "fs": 60,
+      "strip_fs": 26,
+      "strip_gap": 14,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:24px\"><b>Open: AI use note</b>&nbsp;— the draft says AI organized research notes, kept a source log and suggested where to look, and that the paper text and analysis are the student's. The line that all quotes were checked isn't true until the Hale quote and Ochoa page are checked.</div><div style=\"margin-top:26px\">1 record ready for History&nbsp;210 Research Paper.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div></div>"
+    },
+    {
+      "a": "Consistent again.",
+      "b": "Every record it touches.",
+      "step": 3,
+      "fs": 77,
+      "strip_fs": 26,
+      "strip_gap": 14,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:30px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 1 record.</span></div><div style=\"margin-bottom:24px\"><b>Open: AI use note</b>&nbsp;— the draft says AI organized research notes, kept a source log and suggested where to look, and that the paper text and analysis are the student's. The line that all quotes were checked isn't true until the Hale quote and Ochoa page are checked.</div></div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
