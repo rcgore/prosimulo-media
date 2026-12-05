@@ -1,0 +1,58 @@
+{
+  "id": "VEH-022",
+  "link": "prosimulo.ai/airstream",
+  "chat_title": "Travel Trailer — 2021 Airstream Flying Cloud 25",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "The 2027 roadmap.",
+      "step": 1,
+      "title": "Travel Trailer — 2021 Airstream Flying Cloud 25",
+      "fs": 42,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:34px\">Saved December 3, 2026</span><br><br><b>Plan — 2027 season roadmap</b><br><br>Final plan for 2027:<br>- Resolve the conflict between the April 6 dealer service and the mid-April storage pickup.<br>- At the service, have the dealer check the front window leak (gasket or frame sealant) and replace the water heater anode.<br>- Order the $24 drawer latch part.<br>- Reinstall the lithium batteries and de-winterize.<br>- Shakedown trip in mid-May.<br>- Acadia June 14–21 (booked; plan the drive by the 300-mile-a-day rule).<br>- Finger Lakes in August.<br>- Smokies in October.<br>- Back to storage in November.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Researching more solar.",
+      "step": 2,
+      "title": "More solar",
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Been reading about more solar all night.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">More panels on the roof, maybe.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Or a portable panel too.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Just researching. Nothing bought.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "What's on the spring list?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 70,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's actually on our spring list?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Pick up from storage mid-April, de-winterize, the April 6 dealer service with the window inspection, registration by April 30, install the drawer latch, then a three-night shakedown in May.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "When's the service?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">When's the service?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">April 6, before the mid-April storage pickup.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
