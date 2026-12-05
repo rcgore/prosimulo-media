@@ -1,0 +1,56 @@
+{
+  "id": "SAL-055",
+  "link": "prosimulo.ai/coffee-prospects",
+  "chat_title": "Mid-Atlantic Coffee Roasters — Prospect List",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The prep is saved.",
+      "b": "Tidewater, December 3.",
+      "step": 1,
+      "fs": 59,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved November 18, 2026</div><b>Meeting prep — Tidewater Bean</b><br>Prep for the December 3 Tidewater meeting: bring all three bag sizes, a printed quote for 5,000 12 oz bags ($2,750 plus plates), and permission to mention Capitol Hill as a reference.<br><br><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved November 12, 2026</div><b>Prospect — Tidewater Bean, Norfolk VA</b><br>About 900 lb/week, three cafes. Status: meeting set for Dec 3 with the head roaster.</div>"
+    },
+    {
+      "a": "After the meeting,",
+      "b": "snap your notes.",
+      "step": 2,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:713px;background:radial-gradient(circle at 30% 20%,#a07c5c,#6b4c35);display:flex;align-items:center;justify-content:center\"><div style=\"position:relative;width:640px;height:600px;background:repeating-linear-gradient(#fffdf4 0 60px,#c3d5e8 60px 63px);transform:rotate(-4deg);box-shadow:0 18px 40px rgba(0,0,0,.4);border-radius:6px\"><div style=\"position:absolute;left:92px;top:0;bottom:0;width:3px;background:#e6a1a1\"></div><div style=\"position:absolute;left:120px;top:92px;width:400px;height:14px;border-radius:7px;background:rgba(40,55,90,.42);filter:blur(3px)\"></div><div style=\"position:absolute;left:120px;top:158px;width:330px;height:14px;border-radius:7px;background:rgba(40,55,90,.42);filter:blur(3px)\"></div><div style=\"position:absolute;left:120px;top:224px;width:420px;height:14px;border-radius:7px;background:rgba(40,55,90,.42);filter:blur(3px)\"></div><div style=\"position:absolute;left:120px;top:290px;width:280px;height:14px;border-radius:7px;background:rgba(40,55,90,.42);filter:blur(3px)\"></div><div style=\"position:absolute;left:120px;top:356px;width:380px;height:14px;border-radius:7px;background:rgba(40,55,90,.42);filter:blur(3px)\"></div><div style=\"position:absolute;left:120px;top:422px;width:240px;height:14px;border-radius:7px;background:rgba(40,55,90,.42);filter:blur(3px)\"></div><div style=\"position:absolute;left:120px;top:488px;width:350px;height:14px;border-radius:7px;background:rgba(40,55,90,.42);filter:blur(3px)\"></div></div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap\">Meeting-notes.jpg</div><div style=\"color:#6e6e73;font-size:0.85em;margin-top:8px\">Photo</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">My notes from the meeting.</div>"
+    },
+    {
+      "a": "Check them against the plan.",
+      "b": "Sizes, quote, reference.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 87,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What did I plan to cover at Tidewater?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Bring all three bag sizes and a printed quote for 5,000 12 oz bags, $2,750 plus plates, and mention Capitol Hill as a reference.</div>"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "How big is Tidewater?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 104,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">How big is Tidewater?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">About 900 lb a week, three cafes.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
