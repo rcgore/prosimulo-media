@@ -1,0 +1,54 @@
+{
+  "id": "MOV-054",
+  "link": "prosimulo.ai/family-move",
+  "chat_title": "Family Move — Spring 2027",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The house plan is saved.",
+      "b": "Utilities on until closing.",
+      "step": 1,
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved November 22, 2026</div><b>Columbus house thermostat plan</b><br>While the Columbus house sits empty, set the thermostat to 55°F for heat and 82°F for cooling, and keep utilities on until closing for showings.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved November 8, 2026</div><b>Open — utilities transfer list</b><br>Stop in Columbus May 15: electric, gas, water, internet, trash. Start in Raleigh May 13: electric, water, internet.</div>"
+    },
+    {
+      "a": "The shutoff is confirmed.",
+      "b": "Check it against the plan.",
+      "step": 2,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;min-height:820px;padding:90px 80px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;color:#1d1d1f;font-size:84px;font-weight:600;line-height:1.2;display:flex;align-items:center\">Gas and electric off May 15.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The gas company confirmed shutoff.</div>"
+    },
+    {
+      "a": "Check it against the plan.",
+      "b": "May 15 conflicts.",
+      "step": 2,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The gas company confirmed shutoff May 15. Does that fit our plan for the house?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No.<br><br>The plan keeps the Columbus utilities on until closing for showings, with the thermostat at 55°F for heat and 82°F for cooling.<br><br>The May 15 shutoff is from the utilities transfer list, which conflicts with that.</div>"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What should the gas company do?",
+      "step": 3,
+      "fs": 96,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What should the gas company do?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Keep service on at the Columbus house until the sale closes, as the thermostat plan says.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

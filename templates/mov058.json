@@ -1,0 +1,55 @@
+{
+  "id": "MOV-058",
+  "link": "prosimulo.ai/family-move",
+  "chat_title": "Family Move — Spring 2027",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The market analysis is saved.",
+      "b": "So are three nearby sales.",
+      "step": 1,
+      "fs": 42,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved November 5, 2026</div><b>Market analysis from realtor</b><br>Realtor's comparative market analysis suggests listing between $395,000 and $410,000, based on three recent nearby sales.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved November 5, 2026</div><b>Nearby sale — same street</b><br>A similar 4-bedroom house on the same street sold in August 2026 for $402,000 after 9 days on market. Updated kitchen.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved November 5, 2026</div><b>Nearby sale — next street over</b><br>A 4-bedroom on the next street over sold in June 2026 for $389,000 after 21 days.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved November 5, 2026</div><b>Nearby sale — cul-de-sac</b><br>A 4-bedroom on a nearby cul-de-sac sold in April 2026 for $410,000 after 6 days, with multiple offers. Spring listing.</div>"
+    },
+    {
+      "a": "The listing draft arrives.",
+      "b": "Check the price.",
+      "step": 2,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:662px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Listing-draft.pdf</div><div style=\"color:#6e6e73;font-size:0.85em;margin-top:8px\">List at $425,000.</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The listing draft.</div>"
+    },
+    {
+      "a": "Check it against the comps.",
+      "b": "Above the realtor's range.",
+      "step": 2,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Check this list price against what we saved.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">It's above the realtor's range.<br><br>The market analysis suggests $395,000–$410,000.<br><br>Nearby: $402,000 on the same street in August (9 days), $389,000 next street over in June (21 days), and $410,000 on the cul-de-sac in April (6 days, multiple offers).</div>"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What did the cul-de-sac house have?",
+      "step": 3,
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What did the cul-de-sac house have?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">A spring listing and multiple offers: $410,000 after 6 days in April 2026.<br><br>The same-street sale had an updated kitchen.</div>",
+      "hfs": 44
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
