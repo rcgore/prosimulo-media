@@ -1,0 +1,58 @@
+{
+  "id": "REN-024",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "chat_title": "Upstairs Bathroom Remodel",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "The vanity is still open.",
+      "step": 1,
+      "title": "Upstairs Bathroom Remodel",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 16, 2026</span><br><b>Open: vanity decision</b><br>Open item: choose between <span style=\"white-space:nowrap\">VN-24W</span> (white, doors, $640) and <span style=\"white-space:nowrap\">VN-24G</span> (sage, drawers, $890).<br><br>Decide by <span style=\"white-space:nowrap\">December 1</span> so <span style=\"white-space:nowrap\">VN-24G</span> can arrive in time for <span style=\"white-space:nowrap\">January 4</span> finish work.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Mirrors, not the vanity.",
+      "step": 2,
+      "title": "Mirror styles",
+      "fs": 68,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Round mirror or a rectangle?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What about an arched one?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Framed or frameless?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Show me a few more mirror styles.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "What's holding this up?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">It's <span style=\"white-space:nowrap\">December 3</span>. Which decision is holding things up?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The vanity.<br><br>It was due <span style=\"white-space:nowrap\">December 1</span>: <span style=\"white-space:nowrap\">VN-24W</span> (white, doors, $640, about 2&nbsp;weeks) or <span style=\"white-space:nowrap\">VN-24G</span> (sage, three drawers, $890, about 5&nbsp;weeks).<br><br>The sage one needed ordering by <span style=\"white-space:nowrap\">December 1</span> to arrive for the <span style=\"white-space:nowrap\">January 4</span> finish work.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "What's the fallback?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 100,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's the fallback?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"white-space:nowrap\">VN-24W</span>: white, two doors, $640, about 2&nbsp;weeks.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

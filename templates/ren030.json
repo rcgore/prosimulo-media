@@ -1,0 +1,58 @@
+{
+  "id": "REN-030",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "chat_title": "Upstairs Bathroom Remodel",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "The schedule is set.",
+      "step": 1,
+      "title": "Upstairs Bathroom Remodel",
+      "fs": 42,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 10, 2026</span><br><b>Schedule — demolition</b><br>Brookside schedule: demolition and disposal on <span style=\"white-space:nowrap\">December 7</span>, 2026.<div style=\"height:8px\"></div><b>Schedule — rough plumbing and electrical</b><br>Rough plumbing (shower drain, valve, supply lines) and rough electrical (GFCI circuit, fan, vanity light) <span style=\"white-space:nowrap\">December 8–11</span>, 2026.<div style=\"height:8px\"></div><b>Schedule — rough-in inspections</b><br>Rough plumbing and rough electrical inspections requested from the township building department for <span style=\"white-space:nowrap\">December 14</span>, 2026.<div style=\"height:8px\"></div><b>Schedule — waterproofing and tile</b><br>Shower waterproofing membrane <span style=\"white-space:nowrap\">December 15–16</span> with a 24-hour flood test; wall and floor tile <span style=\"white-space:nowrap\">December 17–23</span>, 2026.<div style=\"height:8px\"></div><b>Schedule — finish and final inspection</b><br>Finish work after the holiday break: fixtures, vanity, toilet, lighting and paint <span style=\"white-space:nowrap\">January 4–8</span>, 2027.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Tile, mirrors, paint.",
+      "step": 2,
+      "title": "Bathroom ideas",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Grout for the white tile: white or gray?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Back to mirrors. Round or rectangle?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">And the paint. Which white?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Let's keep going.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "Done, due, or late?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">It's <span style=\"white-space:nowrap\">December 10</span>. What's done, what's due this week, and what's late?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Scheduled so far: tile and toilet delivered <span style=\"white-space:nowrap\">December 2</span>, demolition <span style=\"white-space:nowrap\">December 7</span>, rough-in <span style=\"white-space:nowrap\">December 8–11</span>.<br><br>Due this week: the remaining finishes, ordered by <span style=\"white-space:nowrap\">December 10</span>, and the inspections on <span style=\"white-space:nowrap\">December 14</span>.<br><br>Late: the vanity decision (due <span style=\"white-space:nowrap\">December 1</span>) and the budget overrun decision.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "What's most urgent?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 90,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's the most urgent?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The vanity decision.<br><br>Then the remaining finishes by <span style=\"white-space:nowrap\">December 10</span>.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

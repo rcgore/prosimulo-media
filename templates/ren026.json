@@ -1,0 +1,60 @@
+{
+  "id": "REN-026",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "chat_title": "Upstairs Bathroom Remodel",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "Brookside is hired.",
+      "step": 1,
+      "title": "Upstairs Bathroom Remodel",
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved October 16, 2026</span><br><b>Decision — hire Brookside Renovation&nbsp;Co.</b><br>Decision: hire Brookside Renovation&nbsp;Co. at $24,600.<br><br>Why: complete scope including permit, waterproofing and electrical; can start in December.<br><br>Ruled out: Ace Bath Pros (lower price but excludes permit, membrane and electrical, which would add an estimated $3,500+); Hartwell (highest price and earliest start February).</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Re-reading the bids.",
+      "step": 2,
+      "title": "The three bids",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Can we look at the three bids again?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Line them up side by side one more time.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What was each one missing?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">And the start dates. Let's go through them again.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "What did the references say?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 66,
+      "hfs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What did the reference checks say about Brookside?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Two past clients both said work finished on schedule and the site was kept clean.<br><br>One needed a minor grout touch-up after three months, handled under the warranty within a week.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "Where are we on the schedule?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 92,
+      "hfs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Where is Brookside on our schedule?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Demolition <span style=\"white-space:nowrap\">December 7</span>, then rough plumbing and electrical <span style=\"white-space:nowrap\">December 8–11</span>.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
