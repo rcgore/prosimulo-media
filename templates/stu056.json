@@ -1,0 +1,56 @@
+{
+  "id": "STU-056",
+  "link": "prosimulo.ai/history-paper",
+  "chat_title": "History 210 Research Paper",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 28,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The fix is saved.",
+      "b": "Interview date added.",
+      "step": 1,
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;font-weight:600;margin-top:0\">Saved November 14, 2026</div><b>Feedback — classmate on introduction</b><br>Informal feedback from a classmate on the introduction: the opening quote works well; add when the interview was recorded (1978) so readers know it is memory, not a 1936 record.<div style=\"color:#8e8e93;font-size:34px;font-weight:600;margin-top:36px\">Saved November 15, 2026</div><b>Fix — added interview date</b><br>Updated the introduction to say the interview was recorded in 1978, per classmate feedback.</div>"
+    },
+    {
+      "a": "The comments arrive.",
+      "b": "Attach it.",
+      "step": 2,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:40px;min-width:880px;max-width:985px;box-sizing:border-box;padding:46px 50px;border:4px solid #d8dbe0;border-radius:50px;background:#f6f7f9\"><div style=\"width:156px;height:192px;flex:none;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:52px;display:flex;align-items:center;justify-content:center\">PDF</div><div style=\"min-width:0;flex:1\"><div style=\"font-weight:600;color:#1d1d1f\">Reviewer comments</div><div style=\"color:#6e6e73;font-size:50px;margin-top:10px\">Document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Add when the interview happened.</div>"
+    },
+    {
+      "a": "Check it against",
+      "b": "what you handled.",
+      "step": 2,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which of these comments have I already handled?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">One: adding when the interview happened.<br><br>The introduction says Interview 14 was recorded in 1978, fixed November 15.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What year?",
+      "step": 3,
+      "fs": 80,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What year?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1978.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
