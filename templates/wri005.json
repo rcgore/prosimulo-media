@@ -1,0 +1,53 @@
+{
+  "id": "WRI-005",
+  "link": "prosimulo.ai/series-bible",
+  "chat_title": "Series bible",
+  "step1": "Chat it.",
+  "step2": "Confirm it.",
+  "step3": "Forget it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Got the agency rule?",
+      "b": "Send it to your AI and save it.",
+      "step": 1,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Saving the agency rule.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to<br>The Lighthouse Keeper's Daughter —<br>Series Bible:<br><b>Continuity rule —<br>agency name changes in 1910</b><br>Continuity rule: the federal agency is the Lighthouse Board through mid-1910 and the Bureau of Lighthouses after. Chapter 14 (1909) uses Board; chapter 20 (1912) must use Bureau.</div>"
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Check 'Bureau' in chapter 20.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Open — check 'Bureau' in chapter 20</b><br>Open continuity issue: the chapter 20 draft refers to the \"Lighthouse Board\" inquiry. By 1912 it should be the Bureau of Lighthouses.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for<br>The Lighthouse Keeper's Daughter —<br>Series Bible.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to<br>The Lighthouse Keeper's Daughter —<br>Series Bible.</span></div>"
+    },
+    {
+      "a": "Months later, a new chat.",
+      "b": "Board or Bureau?",
+      "step": 3,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Lighthouse Board or Bureau, and which chapters need checking?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The Lighthouse Board through <span style=\"white-space:nowrap\">mid-1910</span>, then the Bureau of Lighthouses.<br><br>Chapter 14 (1909) uses Board; chapter 20 (1912) must use Bureau.<br><br>Chapter 20's draft still says \"Lighthouse Board\" inquiry, an open item.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
