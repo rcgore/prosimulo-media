@@ -1,0 +1,64 @@
+{
+  "id": "FAM-029",
+  "link": "prosimulo.ai/family-records",
+  "chat_title": "Family Records — Where Things Are",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "Travel plans aren't in it.",
+      "step": 1,
+      "title": "Family Records — Where Things Are",
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved December 3, 2026</span><br><br><b>Plan — December 2026 review</b><br><br>Final plan for the year-end review of this Item, done by December 20, 2026.<br><br>Not part of this review: insurance shopping (homeowners and umbrella renew in March), photo scanning, genealogy, travel plans.</div>",
+      "strip_fs": 28,
+      "strip_gap": 12
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Planning a 2027 trip.",
+      "step": 2,
+      "title": "Trip ideas",
+      "fs": 66,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Thinking about a big trip in 2027.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Europe, or somewhere warm?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Two weeks, maybe three?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Let's look at flights tonight.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>",
+      "strip_fs": 28,
+      "strip_gap": 12
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "The passport renewal?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 100,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is the passport renewal part of this review?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Travel plans are out of scope for this review.</div>",
+      "strip_fs": 28,
+      "strip_gap": 12
+    },
+    {
+      "a": "Back on track.",
+      "b": "What's left on the review?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 80,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Then what's left on the review?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Check the papers, update the summary, confirm the January 1 tax installment, list what to bring to the January meetings, update the scanned backup and make the December gifts.</div>",
+      "strip_fs": 28,
+      "strip_gap": 12
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
