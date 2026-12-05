@@ -1,0 +1,57 @@
+{
+  "id": "HOM-049",
+  "link": "prosimulo.ai/farmhouse",
+  "chat_title": "72 Bellwether Farm Road",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The owner's own bills.",
+      "b": "Imported ones stay out.",
+      "step": 1,
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on 72 Bellwether Farm Road:</span><br><b>HVAC — spring AC service, April 2026</b><br><b>HVAC — fall furnace tune-up, October 2026</b><br><b>Propane delivery — October 2026</b><br><b>Generator service — November 2026</b><br><b>About the imported history</b><br><b>Septic pumping history</b><br><b>Well water test — 2026 not done</b><br><b>Open: furnace flame sensor</b><br><b>Plan — spring 2027 HVAC visit</b></div>"
+    },
+    {
+      "a": "What the house cost",
+      "b": "in our own records.",
+      "step": 2,
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 48px\">What have we spent on the house since we started keeping our own records?</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Four bills, $1,758.20.",
+      "b": "Imported costs left out.",
+      "step": 2,
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:28px 40px\">What have we spent on the house since we started keeping our own records?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">From the owner's own 2026 records: the spring AC service $169, the fall tune-up $189, propane $1,060.20 and the generator service $340, $1,758.20 in all.<br><br>Imported costs aren't counted; they're unverified.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Still ahead of that.",
+      "b": "Septic, well, sensor, AC.",
+      "step": 3,
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:32px 44px\">What's ahead that isn't in that?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The septic pumping, the well test, the $95 flame sensor and the spring AC service.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
