@@ -1,0 +1,57 @@
+{
+  "id": "HOM-047",
+  "link": "prosimulo.ai/farmhouse",
+  "chat_title": "72 Bellwether Farm Road",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The well needs power.",
+      "b": "The generator has it.",
+      "step": 1,
+      "fs": 74,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on 72 Bellwether Farm Road:</span><br><b>Well details</b><br><b>Standby generator</b><br><b>Water softener</b><br><b>Power outage — August 2026</b><br><b>Propane tank</b><br><b>Propane delivery — October 2026</b></div>"
+    },
+    {
+      "a": "What the water supply",
+      "b": "depends on.",
+      "step": 2,
+      "fs": 96,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 48px\">What does our water supply depend on?</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Power, then propane.",
+      "b": "Fourteen hours in August.",
+      "step": 2,
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:28px 40px\">What does our water supply depend on?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Electricity.<br><br>The 1 hp submersible pump and the pressure tank need power, and so does the softener.<br><br>In an outage, the 22 kW generator carries the whole house, as it did for 14 hours in August, so the water keeps running as long as there's propane.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "The tank, October 21.",
+      "b": "Filled to 80%.",
+      "step": 3,
+      "fs": 80,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:32px 44px\">How much propane do we have?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The tank was filled to 80% on October 21, about 400 gallons.<br><br>The August outage used about 30 gallons in 14 hours.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
