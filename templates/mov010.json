@@ -1,0 +1,51 @@
+{
+  "id": "MOV-010",
+  "link": "prosimulo.ai/family-move",
+  "chat_title": "Family move",
+  "step1": "Chat it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Mention the renters quote.",
+      "b": "Your AI offers to save it.",
+      "step": 1,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Renters insurance for the rental: $18 a month.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Family Move — Spring 2027:<br><b>Renters insurance quote</b><br>Renters insurance quote for the temporary Raleigh rental: $18 per month.</div>"
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Keep the homeowners policy until closing.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Homeowners insurance</b><br>Keep the Columbus homeowners policy in force until the sale closes; cancel effective the closing date and ask for the prorated refund.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Family Move — Spring 2027.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Family Move — Spring 2027.</span></div>"
+    },
+    {
+      "a": "Months later, a new chat.",
+      "b": "What was the quote?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What did the renters insurance quote come in at, and when does the homeowners policy end?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Renters insurance for the Raleigh rental: $18 a month.<br><br>Keep the Columbus homeowners policy in force until the sale closes, cancel it effective the closing date and ask for the prorated refund.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
