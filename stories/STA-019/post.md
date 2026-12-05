@@ -6,7 +6,7 @@ Two policies for a one-person business.
 
 🗺️ Think it through. Save the final. Then start.
 
-You don't hand a friend starting a business the first draft. You think it through, then save only the final version. Nothing is saved until you confirm.
+You don't hand a friend the first draft. You think it through, then save only the final version. Nothing is saved until you confirm.
 
 In our Harbor Lane Studio example, a made-up one-person studio, both policies were mapped in one record. In a new chat: "What insurance do we have and when does it renew?"
 

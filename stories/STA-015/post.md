@@ -6,7 +6,7 @@ Inquiry to invoice, every time the same way.
 
 🗺️ Think it through. Save the final. Then start.
 
-You don't hand a friend starting a business the first draft. You think it through, then save only the final version. Nothing is saved until you confirm.
+You don't hand a friend the first draft. You think it through, then save only the final version. Nothing is saved until you confirm.
 
 In our Harbor Lane Studio example, a made-up one-person studio, the client process was saved as one record. In a new chat: "What's our process from inquiry to final payment?"
 

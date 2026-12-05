@@ -6,7 +6,7 @@ LLC, EIN, bank, licenses. In what order?
 
 🗺️ Think it through. Save the final. Then start.
 
-You don't hand a friend starting a business the first draft. You think it through, then save only the final version. Nothing is saved until you confirm.
+You don't hand a friend the first draft. You think it through, then save only the final version. Nothing is saved until you confirm.
 
 In our Harbor Lane Studio example, a made-up one-person studio, the setup steps were saved as one record, in order. In a new chat: "Walk me through how we set up the business, in order."
 
