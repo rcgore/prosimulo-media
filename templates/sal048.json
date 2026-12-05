@@ -1,0 +1,57 @@
+{
+  "id": "SAL-048",
+  "link": "prosimulo.ai/coffee-prospects",
+  "chat_title": "Prospect list",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "One order,",
+      "b": "feedback and the prices.",
+      "step": 1,
+      "fs": 68,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on the prospect list:</span><br><b>Open — Capitol Hill reorder and 2 lb quote</b><br><b>Order — Capitol Hill Roasting</b><br><b>Customer feedback — Capitol Hill</b><br><b>Price list — 12 oz printed bags</b><br><b>Price list — 2 lb and 5 lb bags</b><br><b>Prospect — Capitol Hill Roasting, Washington DC</b></div>"
+    },
+    {
+      "a": "Your best new customer",
+      "b": "is the one you have.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 88,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">What could Capitol Hill's reorder include?</div>"
+    },
+    {
+      "a": "A reorder,",
+      "b": "plus 2 lb bags.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What could Capitol Hill's reorder include?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The 12 oz reorder they expect in January, after 5,000 bags at $0.55 last time, with plates already on file.<br><br>And 2 lb bags for their wholesale accounts, which they asked about: 2,000 at $0.84.<br><br>The quote is due by December 15.</div>"
+    },
+    {
+      "a": "A plate fee?",
+      "b": "None. Plates are on file.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 120,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Plate fee?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">None. Plates are on file.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
