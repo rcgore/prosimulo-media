@@ -1,0 +1,56 @@
+{
+  "id": "WRI-055",
+  "link": "prosimulo.ai/series-bible",
+  "chat_title": "Series Bible",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 28,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Chapter 16 is saved.",
+      "b": "One open style item.",
+      "step": 1,
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:40px;font-weight:600;line-height:1.15;margin-bottom:8px;\">Saved November 10, 2026</div><b>Open — 'the Rock' in chapter 16 narration</b><br>Open style issue: chapter 16 uses \"the Rock\" three times in narration. Style sheet says Gull Rock only (characters may say it in dialogue).<div style=\"color:#8e8e93;font-size:40px;font-weight:600;line-height:1.15;margin-bottom:8px;margin-top:32px;\">Saved July 30, 2026</div><b>Timeline — Chapter 16: the logbook proves it, 1910</b><br>March 1910: Walter falls asleep on watch and the light is dark for about 40 minutes. His official entry says nothing. Nora's private logbook records the time exactly.</div>"
+    },
+    {
+      "a": "The revision arrives.",
+      "b": "Attach chapter 16.",
+      "step": 2,
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:660px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Chapter-16.pdf</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Revised chapter 16.</div>"
+    },
+    {
+      "a": "What's open in chapter 16?",
+      "b": "\"the Rock,\" three times.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What open items are in chapter 16?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">One: \"the Rock\" appears three times in narration; the style sheet says Gull Rock only, though characters may say it in dialogue.<br><br>The chapter is March 1910, when Walter falls asleep and the light is dark for about 40 minutes.</div>"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What else happens?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 68,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What else happens there?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Nora's private logbook records the exact time.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
