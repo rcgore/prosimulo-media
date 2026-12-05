@@ -1,0 +1,48 @@
+{
+  "id": "MOV-014",
+  "link": "prosimulo.ai/family-move",
+  "chat_title": "Move planning",
+  "step1": "Think it through.",
+  "step2": "Save the final.",
+  "step3": "Then start.",
+  "strip_fs": 31,
+  "strip_gap": 20,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Rounds of back-and-forth?",
+      "b": "Save only the final.",
+      "step": 1,
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Four bedrooms, fenced yard, garage, office, 30-minute commute.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Family rule for the house search: commute to the new office 30 minutes or less at rush hour.<br>Target price for the Raleigh house: $450,000–$500,000<br>Wake Forest: about 30 minutes to the office; 4-bed homes $420,000–$470,000; larger lots.<br>North Raleigh: about 15 minutes to the new office; 4-bed homes seen online at $460,000–$520,000.<br>Cary: about 35 minutes to the office in traffic; 4-bed homes $480,000–$550,000.<br><br>Here are the 6 records I'd save to Family Move — Spring 2027:<br><b>Raleigh house must-haves</b><br><b>Commute rule</b><br><b>Raleigh home budget</b><br><b>Neighborhood notes — Wake Forest</b><br><b>Neighborhood notes — North Raleigh</b><br><b>Neighborhood notes — Cary</b></div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">6 records ready for Family Move — Spring 2027.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 6 records to Family Move — Spring 2027.</span></div>"
+    },
+    {
+      "a": "A new chat.",
+      "b": "Which areas fit?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which areas fit our rules and budget?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Wake Forest fits both: about 30 minutes to the office and 4-bedroom homes at $420,000–$470,000.<br><br>North Raleigh is the favorite at 15 minutes, but homes run $460,000–$520,000, partly above the $480,000 pre-approval and the $450,000–$500,000 target.<br><br>Cary is out: about 35 minutes in traffic and $480,000–$550,000.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
