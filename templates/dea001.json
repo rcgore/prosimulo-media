@@ -1,1 +1,51 @@
-{"id": "DEA-001", "tag": "DEAL ANALYSIS", "link": "prosimulo.ai/elm-street", "h1a": "Why 6.75%?", "h1b": "Save the why, too.", "screen_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#fff;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif;position:relative;overflow:hidden\">\n <div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#000\"><span>4:12</span></div>\n <div style=\"height:130px;border-bottom:2px solid #eee;display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:600;color:#111\">Elm Street, 12 units</div>\n <div style=\"padding:60px 60px;display:flex;flex-direction:column;gap:40px\">\n  <div style=\"align-self:flex-end;width:760px;background:#f2f4f7;border:2px solid #dde2ea;border-radius:36px;padding:30px;display:flex;gap:30px;align-items:center\">\n   <div style=\"width:130px;height:160px;background:#e5483d;border-radius:14px;color:#fff;font-weight:800;font-size:40px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:20px;box-sizing:border-box\">PDF</div>\n   <div><div style=\"font-size:42px;font-weight:600;color:#111\">Broker_Comps_Sept.pdf</div><div style=\"font-size:34px;color:#777;margin-top:10px\">4 pages \u00b7 1.1 MB</div></div></div>\n  <div style=\"align-self:flex-end;max-width:840px;background:#2f6fde;color:#fff;border-radius:46px;padding:34px 42px;font-size:44px;line-height:1.3\">Save these comps to Elm Street. We're using 6.75%, weighted toward Birch Hollow.</div>\n  <div style=\"align-self:flex-start;max-width:960px;color:#1d1d1f;font-size:38px;line-height:1.42\">Here's what I read from the broker's comps:<br><br>\n<b>Birch Hollow:</b> 16 units, built 1970, similar mix. Sold March 2026, $170,000/unit, <b>6.8% cap</b>.<br><br>\n<b>Maple Court:</b> 10 units, renovated. Sold May 2026, $184,000/unit, <b>6.5% cap</b>.<br><br>\n<b>Cedar Run:</b> 8 units, dated interiors. Sold Dec 2025, $168,000/unit, <b>7.1% cap</b>.<br><br>\n<b>Your assumption:</b> 6.75%, midpoint of the range, weighted toward Birch Hollow as the closest match.<br><br>\nSave the comps and the assumption to Elm Street?</div>\n </div>\n <div style=\"position:absolute;bottom:90px;left:50px;right:50px;height:130px;border:2px solid #ddd;border-radius:65px;display:flex;align-items:center;padding:0 50px;font-size:40px;color:#999\">Message</div>\n</div></body></html>", "step1": "Attach it.", "card": {"k": "SAVE TO ELM STREET?", "t": "Cap rate assumption: 6.75%", "d": "Midpoint of comps 6.5\u20137.1%, weighted toward Birch Hollow (6.8%)."}, "s2_head": "Weeks later, just ask.", "question": "The lender wants to know: which cap rate did we use, and why?", "checking": "Checking your Elm Street records\u2026", "answer": [["6.75%", "midpoint of three comps (6.5%, 6.8%, 7.1%), weighted toward Birch Hollow: 16 units, built 1970, similar mix"], ["Why not 6.5%", "Maple Court's units were renovated; Elm Street's aren't"], ["Expenses", "42%, not the seller's 38% T-12. The seller self-manages, and taxes may be reassessed"], ["Still open", "the assessor hasn't answered the November 6 call. A full reassessment drops value to about $1,467,000"]], "note": "Example data from the Elm Street Showcase. Instructional only, not investment advice."}
+{
+  "id": "DEA-001",
+  "link": "prosimulo.ai/elm-street",
+  "chat_title": "Elm Street",
+  "step1": "Chat it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Mention a cap rate in a casual AI chat.",
+      "b": "Your AI offers to save it.",
+      "step": 1,
+      "fs": 70,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Using 6.75%.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Elm&nbsp;Street:<br><b>Assumption — <span style=\"white-space:nowrap\">cap rate 6.75%</span></b><br>Valuation cap rate 6.75%. Why: midpoint of comparable sales <span style=\"white-space:nowrap\">(6.5–7.1%)</span>, weighted toward the 6.8% sale with similar age and unit mix.</div>"
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 78,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Comps at 6.5%, 6.8%, 7.1%.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Comparable&nbsp;sales</b><br>Three recent sales of <span style=\"white-space:nowrap\">8–16</span> unit garden properties within 10 miles: cap rates 6.5%, 6.8%, 7.1%; $168,000 to $184,000 per unit.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 75,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Elm&nbsp;Street.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Elm&nbsp;Street.</span></div>"
+    },
+    {
+      "a": "Weeks later, a new chat.",
+      "b": "Which cap rate, and why?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 74,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which cap rate did we assume, and why?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">6.75%.<br><br>It's the midpoint of the comparable sales, 6.5% to 7.1%, weighted toward the 6.8% Birch Hollow sale, which has similar age and unit mix.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
