@@ -1,0 +1,48 @@
+{
+  "id": "REN-017",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "chat_title": "Remodel planning",
+  "step1": "Think it through.",
+  "step2": "Save the final.",
+  "step3": "Then start.",
+  "strip_fs": 31,
+  "strip_gap": 20,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Rounds of back-and-forth?",
+      "b": "Save only the final.",
+      "step": 1,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Membrane over cement board, lapped onto the base, flood test.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Upstairs Bathroom Remodel:<br><br><b>Plan — shower waterproofing</b><br>A sheet membrane over cement board on all the shower walls, lapped onto the base flange, with preformed corners and the niche and window return wrapped, then a <span style=\"white-space:nowrap\">24-hour</span> flood test before tile.<br><br>It's scheduled for <span style=\"white-space:nowrap\">December 15–16</span>, with tile <span style=\"white-space:nowrap\">December 17–23</span>.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Upstairs Bathroom Remodel.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Upstairs Bathroom Remodel.</span></div>"
+    },
+    {
+      "a": "A new chat.",
+      "b": "How is it waterproofed?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">How is the shower being waterproofed, and when?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">A sheet membrane over cement board on all the shower walls, lapped onto the base flange, with preformed corners and the niche and window return wrapped, then a <span style=\"white-space:nowrap\">24-hour</span> flood test before tile.<br><br>It's scheduled for <span style=\"white-space:nowrap\">December 15–16</span>, with tile <span style=\"white-space:nowrap\">December 17–23</span>.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
