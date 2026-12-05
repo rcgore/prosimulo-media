@@ -1,0 +1,58 @@
+{
+  "id": "DEA-059",
+  "link": "prosimulo.ai/elm-street",
+  "chat_title": "<span style=\"font-size:36px;line-height:1.15;display:block;text-align:center\">Deal — Elm Street<br>12-Unit Garden Apartments</span>",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The tax figure is saved.",
+      "b": "$22,400 underwritten.",
+      "step": 1,
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:0.72em;font-weight:600\">Saved September 20, 2026</div><b>Property tax history</b><br>Real estate taxes from the seller: 2024 $17,900; 2025 $18,400; 2026 $18,900 (about 2.8% per year).<br><br><div style=\"color:#8e8e93;font-size:0.72em;font-weight:600\">Saved October 1, 2026</div><b>Underwriting expense — real estate taxes</b><br>Real estate taxes underwritten at $22,400, versus the current $18,900 bill, to allow for some reassessment after a sale. The actual figure depends on the open county reassessment question.<br><br><div style=\"color:#8e8e93;font-size:0.72em;font-weight:600\">Saved October 24, 2026</div><b>Scenario — full reassessment at purchase price</b><br>If the county reassesses to a $1,985,000 purchase price at a 1.35% effective rate, taxes would be about $26,800, $4,400 above the $22,400 assumption.<br><br><div style=\"color:#8e8e93;font-size:0.72em;font-weight:600\">Saved November 6, 2026</div><b>Call to county assessor</b><br>Left a message November 6 asking how sales trigger reassessment; no answer yet.</div>",
+      "hfs": 46
+    },
+    {
+      "a": "The tax bill arrives.",
+      "b": "Check it against ours.",
+      "step": 2,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:620px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Tax-bill.pdf</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The seller's tax bill came in.</div>",
+      "hfs": 46
+    },
+    {
+      "a": "History, and our number.",
+      "b": "$17,900 up to $18,900.",
+      "step": 2,
+      "fs": 44,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What did we underwrite for taxes, and what's the history?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">History: $17,900 in 2024, $18,400 in 2025, $18,900 in 2026, about 2.8% a year.<br><br>We underwrote $22,400 for some reassessment after a sale.<br><br>A full reassessment at the purchase price would be about $26,800; the assessor hasn't answered.</div>",
+      "hfs": 44
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What rate is the scenario?",
+      "step": 3,
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What rate is the scenario?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">A 1.35% effective rate.</div>",
+      "hfs": 44
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
