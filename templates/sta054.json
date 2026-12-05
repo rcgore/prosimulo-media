@@ -1,0 +1,56 @@
+{
+  "id": "STA-054",
+  "link": "prosimulo.ai/harbor-lane",
+  "chat_title": "Harbor Lane Studio LLC",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 28,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The card rule is saved.",
+      "b": "And the $38 lunch.",
+      "step": 1,
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved September 22, 2026</div><b>Business credit card</b><br>Opened a business credit card for supplies and subscriptions, $5,000 limit, paid in full monthly from business checking.<br><br><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved November 9, 2026</div><b>Lesson — one personal charge on business card</b><br>Mistake: a $38 personal lunch was charged to the business card on November 7.</div>"
+    },
+    {
+      "a": "A statement arrives.",
+      "b": "Check it against the rule.",
+      "step": 2,
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:40px;min-width:880px;max-width:985px;box-sizing:border-box;padding:46px 50px;border:4px solid #d8dbe0;border-radius:50px;background:#f6f7f9\"><div style=\"width:156px;height:192px;flex:none;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:52px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap\">Statement.pdf</div><div style=\"color:#6e6e73;font-size:50px;margin-top:10px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">This month's card statement.</div>"
+    },
+    {
+      "a": "What's the rule?",
+      "b": "Supplies and subscriptions.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 65,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's our rule for the business card?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Supplies and subscriptions only, paid in full monthly from business checking, $5,000 limit.<br><br>The accountant said to keep all personal spending off it.</div>"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "The limit.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's the limit?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">$5,000.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

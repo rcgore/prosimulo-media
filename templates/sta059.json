@@ -1,0 +1,56 @@
+{
+  "id": "STA-059",
+  "link": "prosimulo.ai/harbor-lane",
+  "chat_title": "Harbor Lane Studio LLC",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 28,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The decision is saved.",
+      "b": "So is the pipeline.",
+      "step": 1,
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved November 19, 2026</div><b>Decision — raise brand kit price</b><br>Decision: raise the logo and brand kit price from $1,800 to $2,400 for new clients from January 1, 2027. Existing proposals honored at the old price.<br><br><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved November 20, 2026</div><b>Lead pipeline</b><br>Lead pipeline as of November 20: Seaside Grill (menu photos, proposal sent $1,150), Harbor Wine Cellars (bottle shots, proposal sent $650), two others in conversation (a boutique and a coffee shop).</div>"
+    },
+    {
+      "a": "A pricing suggestion.",
+      "b": "Check it against both.",
+      "step": 2,
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:40px;min-width:880px;max-width:985px;box-sizing:border-box;padding:46px 50px;border:4px solid #d8dbe0;border-radius:50px;background:#f6f7f9\"><div style=\"width:156px;height:192px;flex:none;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:52px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap\">Pricing-suggestion.pdf</div><div style=\"color:#6e6e73;font-size:50px;margin-top:10px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Another assistant suggested a brand kit price.</div>"
+    },
+    {
+      "a": "Brand kits, and Seaside.",
+      "b": "Seaside isn't a brand kit.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 65,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What did we decide for brand kits, and what's the Seaside proposal?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Brand kits go from $1,800 to $2,400 for new clients on January 1, with existing proposals honored.<br><br>The Seaside Grill proposal isn't a brand kit: it's menu photos, $1,150, sent before November 20.</div>"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "Harbor Wine Cellars.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">And Harbor Wine Cellars?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Bottle shots, $650.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
