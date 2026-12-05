@@ -1,0 +1,51 @@
+{
+  "id": "FRE-001",
+  "link": "prosimulo.ai/cedar-pine",
+  "chat_title": "Cedar & Pine",
+  "step1": "Attach it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Got the signed agreement?",
+      "b": "Send it to your AI and save it.",
+      "step": 1,
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;max-width:920px;box-sizing:border-box;padding:28px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"width:110px;height:136px;flex:none;border-radius:14px;background:#d93025;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap\">CedarPine-Agreement.pdf</div><div style=\"color:#6e6e73;font-size:38px;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Logo, palette, 6 labels, sign artwork.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Client — Cedar & Pine Bakery Rebrand:<br><b>Agreed scope</b><br>New logo, color palette, labels for 6 packaged products, storefront sign artwork.</div>"
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Excluded: website, social, photography, printing.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Out of scope (agreed)</b><br>Website, social media templates, photography and printing are not included.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Client — Cedar & Pine Bakery Rebrand.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Client — Cedar & Pine Bakery Rebrand.</span></div>"
+    },
+    {
+      "a": "Months later, a new chat.",
+      "b": "Was the website in scope?",
+      "step": 3,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">They want a website refresh. Was that in scope?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No. The agreement lists the website as out of scope, along with social templates, photography and printing.<br><br>When Dev asked on <span style=\"white-space:nowrap\">October 5</span>, you referred him to a web developer and offered to send them the brand files.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
