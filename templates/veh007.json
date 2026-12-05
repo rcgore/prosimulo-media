@@ -1,0 +1,51 @@
+{
+  "id": "VEH-007",
+  "link": "prosimulo.ai/airstream",
+  "chat_title": "Flying Cloud",
+  "step1": "Attach it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Got the reservation?",
+      "b": "Send it to your AI and save it.",
+      "step": 1,
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;width:760px;box-sizing:border-box;padding:30px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"width:110px;height:136px;border-radius:14px;background:#d93025;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f\">Acadia-reservation.pdf</div><div style=\"color:#6e6e73;font-size:38px;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Acadia June 14–21, $120 deposit.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Flying Cloud:<br><b>2027 reservation — Acadia</b><br>Reserved a site near Acadia for June 14–21, 2027 (7 nights). Deposit $120 paid; balance due on arrival.</div>"
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Ideas: Finger Lakes in August, Smokies in October.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>2027 trip ideas</b><br>2027 plan: Acadia in June (booked); Finger Lakes in August; Great Smoky Mountains in October. Target about 22 nights.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 82,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Flying Cloud.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Flying Cloud.</span></div>"
+    },
+    {
+      "a": "Months later, a new chat.",
+      "b": "Which trips are booked?",
+      "step": 3,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Which trips are booked for next year?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Acadia, June 14–21, 2027, 7 nights, with a $120 deposit paid and the balance due on arrival.<br><br>Also planned: the Finger Lakes in August and the Great Smoky Mountains in October, about 22 nights in all.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
