@@ -1,0 +1,57 @@
+{
+  "id": "INV-046",
+  "link": "prosimulo.ai/home-inventory",
+  "chat_title": "Home Furnishings",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Saved as groups.",
+      "b": "Counts never checked.",
+      "step": 1,
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Home Furnishings:</span><br><b>Master Closet — shoe collection</b><br><b>Master Closet — handbag and purse collection</b><br><b>Office — book collection</b><br><b>Game Room — colorful stemware group</b><br><b>Patio — outdoor accent pillows</b><br><b>Patio — outdoor string lights</b><br><b>Patio — decorative lantern and candleholder group</b><br><b>Bedroom 5 — bedding and decorative pillows</b><br><b>Office — framed photographs and shelf decor</b><br><b>Plan — strengthen the inventory</b></div>"
+    },
+    {
+      "a": "Which counts were",
+      "b": "never verified?",
+      "step": 2,
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:48px 56px\">Which items have counts we never verified?</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Shoes, bags, books, glass.",
+      "b": "Plus the grouped lots.",
+      "step": 2,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:28px 40px\">Which items have counts we never verified?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The collections: shoes, handbags, books and glassware, the ones step 3 of the plan says to count.<br><br>Also grouped lots like the patio pillows, string lights and lanterns, bedding sets and shelf decor, where the records say the count wasn't established.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Step 3 of the plan.",
+      "b": "Count those four.",
+      "step": 3,
+      "fs": 66,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 48px\">What's the plan?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Step 3: count the shoes, handbags, books and glassware.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

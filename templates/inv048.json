@@ -1,0 +1,57 @@
+{
+  "id": "INV-048",
+  "link": "prosimulo.ai/home-inventory",
+  "chat_title": "Home Furnishings",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The room that leaked.",
+      "b": "What's still in it.",
+      "step": 1,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Home Furnishings:</span><br><b>Claim — Game Room water leak (filed)</b><br><b>Game Room — photo inventory overview</b><br><b>Game Room — pool table</b><br><b>Game Room — dark upholstered sofa</b><br><b>Game Room — wall-mounted flat-screen television</b><br><b>Game Room — bar-height table</b><br><b>Game Room — wire-frame bar stools</b><br><b>Game Room — colorful stemware group</b></div>"
+    },
+    {
+      "a": "What's on the lower level?",
+      "b": "And what's in it?",
+      "step": 2,
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">Which rooms are on the lower level, and what's in them?</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Only the Game Room.",
+      "b": "13 items, $18,850.",
+      "step": 2,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which rooms are on the lower level, and what's in them?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The records name only one: the Game Room, where the March 2025 leak was.<br><br>Its 13 items total $18,850, led by the pool table ($5,350).<br><br>The 2025 rug wasn't replaced.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Not replaced.",
+      "b": "The Game Room rug.",
+      "step": 3,
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">What wasn't replaced?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The Game Room rug damaged in the leak.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
