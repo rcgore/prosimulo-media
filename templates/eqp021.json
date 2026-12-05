@@ -1,0 +1,59 @@
+{
+  "id": "EQP-021",
+  "link": "prosimulo.ai/d5-dozer",
+  "chat_title": "Heavy Machinery - D5 Dozer",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The seep is saved.",
+      "b": "Still open on the dozer.",
+      "step": 1,
+      "title": "Heavy Machinery - D5 Dozer",
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved October 4, 2026</span><br><b>Left Blade Angle Hose Connection — Hydraulic Oil Seep</b><br><br>On October 4, 2026, after operating the D5, a light hydraulic oil seep was observed at the left blade angle hose connection.<br><br>Blade and machine functions remain normal.<br><br>This is on the same left blade-angle circuit where the hose was replaced at 1,710 hours, but the cause of the current seep has not yet been determined.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Shopping for an excavator.",
+      "step": 2,
+      "title": "Excavators",
+      "fs": 44,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Been looking at a mid-size excavator.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">A second machine would cover the other jobs.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Used ones, with a thumb and a coupler.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The dozer can wait. Let's keep comparing.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "What's open on the dozer?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's open on the dozer?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The light hydraulic seep at the left blade-angle hose connection, found October 4 at 2,012.4 hours.<br><br>It was still there October 8, and no repair is on record.</div>",
+      "hfs": 46
+    },
+    {
+      "a": "Back on track.",
+      "b": "Is anything else open?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 86,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is anything else open?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No.<br><br>The October 8 inspection found no new problems.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
