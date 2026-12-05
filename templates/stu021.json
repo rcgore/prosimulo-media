@@ -1,0 +1,58 @@
+{
+  "id": "STU-021",
+  "link": "prosimulo.ai/history-paper",
+  "chat_title": "History 210 Research Paper",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "The topic is set.",
+      "step": 1,
+      "title": "History 210 Research Paper",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:34px\">Saved October 1, 2026</span><br><b>Topic approved</b><br><br>Topic approved. Professor Alvarez suggested narrowing from the whole Southern Plains to one county so the primary sources can carry the argument.<br><br>Chose fictional Lakeview County.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "The murals look better.",
+      "step": 2,
+      "title": "New topic",
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The WPA murals look more interesting than soil.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Post office art. Three weeks left.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Maybe there's still time to switch topics.</div><div style=\"align-self:center;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "Why the Dust Bowl?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 71,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Why did I pick the Dust Bowl?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Of three ideas, the Dust Bowl won because the college library has the Lakeview County Extension archive.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The professor then suggested narrowing from the whole Southern Plains to one county.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "What were the others?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 112,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What were the others?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">WPA post office murals and the 1937 Ohio River flood.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
