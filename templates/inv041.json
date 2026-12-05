@@ -1,0 +1,57 @@
+{
+  "id": "INV-041",
+  "link": "prosimulo.ai/home-inventory",
+  "chat_title": "Home Furnishings",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Months of records.",
+      "b": "Proof, and the guesses.",
+      "step": 1,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Home Furnishings:</span><br><b>Great Room — framed abstract artwork appraisal</b><br><b>Great Room — area rug purchase receipt</b><br><b>Great Room — light upholstered sofa</b><br><b>Great Room — patterned upholstered armchairs</b><br><b>Bedroom 3 — upholstered reading chair (new purchase)</b><br><b>Great Room — framed abstract wall artwork</b><br><b>Great Room — large neutral area rug</b><br><b>Plan — strengthen the inventory</b></div>"
+    },
+    {
+      "a": "How much could you prove?",
+      "b": "And how much is estimated?",
+      "step": 2,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">How much of our inventory is backed by proof, and how much is estimated?</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Five values have proof.",
+      "b": "About $155,000 is low.",
+      "step": 2,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:28px 40px\">How much of our inventory is backed by proof, and how much is estimated?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Five values have real proof: the appraised artwork, the rug receipt, the sofa and armchair prices and the new chair.<br><br>About 100 are medium confidence and 76 are low, worth about $155,000.<br><br>Everything except the proven items is estimated from photos.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Which one matters most?",
+      "b": "The four biggest guesses.",
+      "step": 3,
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 48px\">Which one matters most?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The four largest low-confidence items, $85,000 together: step 1 of the plan.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
