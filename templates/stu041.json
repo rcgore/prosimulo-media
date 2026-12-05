@@ -1,0 +1,57 @@
+{
+  "id": "STU-041",
+  "link": "prosimulo.ai/history-paper",
+  "chat_title": "History 210 paper",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Two extension reports,",
+      "b": "plus the math and a caveat.",
+      "step": 1,
+      "fs": 53,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on History 210 Research Paper:</span><br><b>Adoption rate calculation</b><br><b>Note — caveat on 1936 vs 1939 data</b><br><b>Quote — Extension report 1936, p. 14</b><br><b>Quote — Extension report 1939, p. 11</b><br><b>Source 4 — Lakeview County Extension annual report, 1936</b><br><b>Source 5 — Lakeview County Extension annual report, 1939</b></div>"
+    },
+    {
+      "a": "A great statistic.",
+      "b": "What's the catch?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">What are the adoption numbers, and what's the catch?</div>"
+    },
+    {
+      "a": "14.8% to 72.1%.",
+      "b": "Useful, but not exact.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What are the adoption numbers, and what's the catch?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1936: 61 of 412 farms, 14.8%, used contour methods.<br><br>1939: 287 of 398, 72.1%, used contour or strip methods, roughly a fivefold rise in share.<br><br>The catch: 1939 counts strip cropping too, and the farms surveyed fell from 412 to 398, so the comparison is useful but not exact.</div>"
+    },
+    {
+      "a": "Strip cropping?",
+      "b": "Counted in 1939.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Which year counts strip cropping?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1939.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
