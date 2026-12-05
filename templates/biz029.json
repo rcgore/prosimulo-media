@@ -1,0 +1,58 @@
+{
+  "id": "BIZ-029",
+  "link": "prosimulo.ai/northline",
+  "chat_title": "Northline Travel",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The ChatGPT Ads record is saved.",
+      "b": "No interface imitation.",
+      "step": 1,
+      "title": "Northline Travel",
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved September 10, 2026</span><br><br><b>NLT-064 — ChatGPT Ads — No Interface Imitation</b><br><br>Creative must remain distinguishable from ChatGPT and OpenAI's own product interface and voice.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "A look-alike ad.",
+      "step": 2,
+      "title": "Native ads",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Our ad could look like a ChatGPT answer.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Same bubbles, same font.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">People would read it like a real ChatGPT reply.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">It'd feel totally native.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "Look like ChatGPT?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Can our ChatGPT ad look like ChatGPT?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Creative must stay distinguishable from ChatGPT's own interface and voice.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The approved image shows the Waypoint 38 in a business-travel setting as a square image, not a simulated interface.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">WTR-02 says the same.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "What image is approved?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What image is approved?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">A square Waypoint 38 image in a business-travel setting.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

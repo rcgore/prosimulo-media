@@ -1,0 +1,58 @@
+{
+  "id": "BIZ-021",
+  "link": "prosimulo.ai/northline",
+  "chat_title": "Northline Travel",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "$60,000, three channels.",
+      "step": 1,
+      "title": "Northline Travel",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved October 4, 2026</span><br><br><b>Work Trip Ready — Campaign Investment Decision</b><br><br>Decision: Approve the full $60,000 Work Trip Ready media investment.<br><br>Approved starting channel allocation:<br>• Meta Reels: $36,000 (60%)<br>• ChatGPT Ads: $15,000 (25%)<br>• Google AI: $9,000 (15%)</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "A TikTok trend.",
+      "step": 2,
+      "title": "TikTok trend",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">This TikTok trend is everywhere this week.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Every brand is jumping on it.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">We could do one with the Waypoint 38.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Let's shoot a few versions.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "A TikTok trend?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Do we jump on this TikTok trend?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Only if Northline can take part naturally and say something meaningful about travel or the product.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">That's still a candidate practice, not approved.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Strong platform-native work has kept Northline's voice when it stayed useful, factual and restrained in its claims.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "Is it an approved rule?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is that an approved rule?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">It's a candidate practice.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
