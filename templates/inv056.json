@@ -1,0 +1,54 @@
+{
+  "id": "INV-056",
+  "link": "prosimulo.ai/home-inventory",
+  "chat_title": "Home Furnishings",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Bedroom 3 is saved.",
+      "b": "Including the new chair.",
+      "step": 1,
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:0.72em;font-weight:600\">Saved November 14, 2026</div><b>Bedroom 3 — upholstered reading chair (new purchase)</b><br>One light gray upholstered reading chair delivered and placed in the corner of Bedroom 3 on November 14, 2026. Purchase price $1,100. Added after the October 3, 2026 photo inventory; delivery photo saved as Bed3-Chair.jpg.<br><br><div style=\"color:#8e8e93;font-size:0.72em;font-weight:600\">Saved October 3, 2026</div><b>Bedroom 3 — photo inventory overview</b><br>Photographic inventory overview for Bedroom 3. The source photograph shows the light upholstered bed with red trim, white bedding and patterned accent pillows, a white bedside table with table lamp, a tall white open bookcase with decorative contents, two pale window shades, a partially visible white writing desk or vanity, and a partially visible white textured area rug.</div>"
+    },
+    {
+      "a": "A blank claim form arrives.",
+      "b": "Bedroom 3.",
+      "step": 2,
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:620px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Claim-form.pdf</div><div style=\"color:#6e6e73;font-size:0.85em;margin-top:8px\">A blank claim form for Bedroom 3.</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">A blank claim form for Bedroom 3.</div>"
+    },
+    {
+      "a": "Fill in Bedroom 3.",
+      "b": "11 items, $7,760.",
+      "step": 2,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Fill in what we have for Bedroom 3, with values and proof.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Bedroom 3, 11 items, $7,760: the upholstered bed $1,800; the reading chair $1,100 (purchase price, November 14, 2026); desk or vanity $900; bookcase $800; bedding $700; shades $700 (likely part of the house); rug $600; nightstand $500; lamp $250; bookcase contents $250; pillows $160.<br><br>Proof: the chair's price and delivery photo; the rest are photo estimates.</div>"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What's missing?",
+      "step": 3,
+      "fs": 124,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's missing?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Receipts for everything but the chair.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
