@@ -1,0 +1,58 @@
+{
+  "id": "STU-027",
+  "link": "prosimulo.ai/history-paper",
+  "chat_title": "History 210 Research Paper",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "The question is set.",
+      "step": 1,
+      "title": "History 210 Research Paper",
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:34px\">Saved October 5, 2026</span><br><b>Note — research question</b><br><br>Working research question: In Lakeview County between 1935 and 1940, did federal soil conservation programs or market forces change farming practice faster?</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "The 1937 flood.",
+      "step": 2,
+      "title": "The flood",
+      "fs": 68,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The 1937 Ohio River flood is still calling.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Maybe that paper would be easier.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">I keep opening those notes.</div><div style=\"align-self:center;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "What's the question?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's my research question?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">In Lakeview County between 1935 and 1940, did federal soil conservation programs or market forces change farming practice faster?</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "What does it compare?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 112,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What does it compare?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Federal soil conservation programs against market forces.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

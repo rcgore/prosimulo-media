@@ -1,0 +1,59 @@
+{
+  "id": "STU-029",
+  "link": "prosimulo.ai/history-paper",
+  "chat_title": "History 210 Research Paper",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "Eleven bibliography entries.",
+      "step": 1,
+      "title": "History 210 Research Paper",
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:34px\">Saved November 22, 2026</span><br><b>Open: bibliography</b><br><br>Open item: build the Chicago-style bibliography. 11 entries after dropping Reyes: Morrow, Hale, Brandt, Ochoa, two extension reports, two interviews, two Gazette issues, and the photo file.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Shopping for a citation app.",
+      "step": 2,
+      "title": "Citation apps",
+      "fs": 62,
+      "hfs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Comparing citation apps again.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Eleven sources. An app should sort them.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which one actually does Chicago notes.</div><div style=\"align-self:center;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "Which entries go in?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which entries go in the bibliography?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Eleven, alphabetical by author: Morrow, Hale, Brandt and Ochoa; the 1936 and 1939 extension reports; interviews 14 and 22; the two Gazette issues; and the photo file.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Newspapers are optional in the bibliography, per your instructor.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "Is Reyes in it?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 140,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is Reyes in it?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No. Dropped.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
