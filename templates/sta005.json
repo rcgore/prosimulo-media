@@ -1,0 +1,51 @@
+{
+  "id": "STA-005",
+  "link": "prosimulo.ai/harbor-lane",
+  "chat_title": "Harbor Lane Studio",
+  "step1": "Attach it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Attach the contract template.",
+      "b": "Send it to your AI and save it.",
+      "step": 1,
+      "fs": 76,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;width:760px;box-sizing:border-box;padding:30px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"width:110px;height:136px;border-radius:14px;background:#d93025;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:600;color:#1d1d1f;font-size:46px;white-space:nowrap\">Contract-template.pdf</div><div style=\"color:#6e6e73;font-size:36px;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:28px 40px\">Deposit to hold a date.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Harbor Lane Studio LLC:<br><b>Decision — deposits on all projects</b><br>A 50% deposit books any shoot or brand kit. Balance due on delivery, net&nbsp;15.</div>"
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Cancel within 48 hours, deposit forfeited.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Client contract template</b><br>50% non-refundable deposit. Cancellation within 48 hours forfeits the deposit.<br>Also covers scope, delivery dates, two rounds of revisions and image use for the client's own marketing.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 78,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Harbor Lane Studio LLC.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Harbor Lane Studio LLC.</span></div>"
+    },
+    {
+      "a": "Months later, a new chat.",
+      "b": "What's the deposit rule?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's our deposit and cancellation rule?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">A 50% deposit books any shoot or brand kit; the balance is due on delivery, net 15.<br><br>The contract makes the deposit non-refundable, and cancelling within 48 hours forfeits it.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
