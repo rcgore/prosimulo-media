@@ -1,0 +1,48 @@
+{
+  "id": "STU-012",
+  "link": "prosimulo.ai/history-paper",
+  "chat_title": "Paper planning",
+  "step1": "Think it through.",
+  "step2": "Save the final.",
+  "step3": "Then start.",
+  "strip_fs": 31,
+  "strip_gap": 20,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Rounds of back-and-forth?",
+      "b": "Save only the final.",
+      "step": 1,
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Final plan for December 3–12.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to History 210 Research Paper:<br><br><b>Plan — last ten days before submission</b><br>The student's plan for December 3–12, worked out over a few rounds:<br>- December 3: peer review with two printed copies.<br>- December 4: write section 4 (about 450 words).<br>- December 5: writing center at 11:00 with section 4 and the conclusion.<br>- December 6: write the conclusion (about 200 words) and trim to the 3,000-word guide.<br>- December 7: library: committee minutes, Box 5, folder 4.<br>- December 8: check the Hale quote and the Ochoa page.<br>- December 9: bibliography.<br>- December 10: photo credit line and the AI-use note.<br>- December 11: final checklist.<br>- December 12: submit.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for History 210 Research Paper.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to History 210 Research Paper.</span></div>"
+    },
+    {
+      "a": "A new chat.",
+      "b": "It's December 4.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 42,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">It's December 4. What's on today's plan, and what's left after it?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Today, December 4: write section 4, about 450 words. Then: December 5, writing center at 11:00. December 6, the conclusion, then trim to 3,000 words.<br><br>December 7, the library: committee minutes, Box 5, folder 4. December 8, check the Hale quote and Ochoa page. December 9, bibliography.<br><br>December 10, photo credit and AI note. December 11, final checklist. December 12, submit.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
