@@ -1,0 +1,57 @@
+{
+  "id": "REN-042",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "chat_title": "Bathroom remodel",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The $3,000 allowance,",
+      "b": "and what it already bought.",
+      "step": 1,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.58em\">Saved on Upstairs Bathroom Remodel:</span><br><b>Budget</b><br><b>Running cost total</b><br><b>Expense: shower valve and trim SV&#8209;220&#8209;BN</b><br><b>Expense: wall tile</b><br><b>Expense: floor tile</b><br><b>Expense: niche mosaic</b><br><b>Expense: toilet</b><br><b>Expense: exhaust fan</b><br><b>Vanity comparison</b><br><b>Selection: glass shower door GD&#8209;60&#8209;BN</b></div>"
+    },
+    {
+      "a": "How much of $3,000 is left?",
+      "b": "And what still comes out?",
+      "step": 2,
+      "fs": 114,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">How much of the $3,000 owner allowance is left, and what still has to come out of it?</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "$633.30 is left.",
+      "b": "About $3,500 still to buy.",
+      "step": 2,
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">How much of the $3,000 owner allowance is left, and what still has to come out of it?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">$633.30 is left.<br><br>You've spent $2,366.70 of the $3,000 on the valve, tile, mosaic, toilet and fan.<br><br>Still to buy: the vanity ($640 or $890), faucet, shower set, light, mirror, accessories and the $1,850 glass door, about $3,500–$3,800.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "The biggest piece left.",
+      "b": "The glass door, $1,850.",
+      "step": 3,
+      "fs": 118,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What's the biggest piece left?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The glass door, $1,850 installed.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

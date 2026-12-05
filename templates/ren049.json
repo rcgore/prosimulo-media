@@ -1,0 +1,58 @@
+{
+  "id": "REN-049",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "chat_title": "Bathroom remodel",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Brushed nickel, one by one.",
+      "b": "Saved as each was chosen.",
+      "step": 1,
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.58em\">Saved on Upstairs Bathroom Remodel:</span><br><b>Decision — brushed nickel finish throughout</b><br><b>Selection: shower valve and trim SV&#8209;220&#8209;BN</b><br><b>Expense: shower valve and trim SV&#8209;220&#8209;BN</b><br><b>Selection: shower head and hand shower SH&#8209;2W&#8209;BN</b><br><b>Selection: vanity faucet VF&#8209;4C&#8209;BN</b><br><b>Selection: vanity light VL&#8209;3L&#8209;BN</b><br><b>Selection: towel bar and accessories AC&#8209;SET&#8209;BN</b><br><b>Selection: glass shower door GD&#8209;60&#8209;BN</b><br><b>Selection: mirror MR&#8209;2030&#8209;BN</b><br><b>Open: order remaining finishes</b></div>"
+    },
+    {
+      "a": "Every brushed nickel item.",
+      "b": "Ordered, or not yet?",
+      "step": 2,
+      "fs": 116,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">List every brushed nickel item and whether it's ordered.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "The valve is delivered.",
+      "b": "Five more are not ordered.",
+      "step": 2,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">List every brushed nickel item and whether it's ordered.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Ordered: the SV&#8209;220&#8209;BN valve (delivered November 4).<br><br>Chosen, not ordered: the SH&#8209;2W&#8209;BN shower set, VF&#8209;4C&#8209;BN faucet, VL&#8209;3L&#8209;BN light and AC&#8209;SET&#8209;BN accessories, due by December 10, and the GD&#8209;60&#8209;BN glass door (quote accepted).<br><br>Still an option: the MR&#8209;2030&#8209;BN mirror.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "What's due first.",
+      "b": "Four finishes, by December 10.",
+      "step": 3,
+      "fs": 124,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What's due first?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The four finishes, by December 10.</div>",
+      "title": "New chat",
+      "hfs": 46
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
