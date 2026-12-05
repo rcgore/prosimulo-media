@@ -1,0 +1,56 @@
+{
+  "id": "HOM-060",
+  "link": "prosimulo.ai/farmhouse",
+  "chat_title": "72 Bellwether Farm Road",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The house is on record.",
+      "b": "Generator and septic.",
+      "step": 1,
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:39px;font-weight:600\">Saved October 5, 2026</div><b>Standby generator</b><br>22 kW whole-house standby generator, propane-fired, installed 2019 with an automatic transfer switch. Runs a 12-minute self-test every Wednesday at noon.<br><br><div style=\"color:#8e8e93;font-size:39px;font-weight:600\">Saved October 5, 2026</div><b>Septic system</b><br>Septic: 1,000-gallon concrete tank with the access lid about 22 ft from the northeast corner of the house; leach field in the open area behind the barn. Do not park vehicles on the field.</div>"
+    },
+    {
+      "a": "The sitter wrote it down.",
+      "b": "Is it right?",
+      "step": 2,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;width:985px;height:980px;border-radius:40px;background:linear-gradient(160deg,#d3d6db,#a9aeb5);display:flex;align-items:center;justify-content:center;overflow:hidden\"><div style=\"width:900px;background:#fffdf3;box-shadow:0 12px 30px rgba(0,0,0,.25);transform:rotate(-3deg);padding:50px 56px 70px;font-family:'Liberation Serif','DejaVu Serif',serif;font-style:italic;font-size:1.3em;color:#1f3b8a;line-height:1.25\"><div style=\"border-bottom:3px solid #b9cde0;padding:18px 0 10px\">Generator tests Mondays.</div><div style=\"border-bottom:3px solid #b9cde0;padding:18px 0 10px\">Septic lid by the barn.</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Here are the sitter's notes.</div>"
+    },
+    {
+      "a": "Check them against the records.",
+      "b": "Two mismatches.",
+      "step": 2,
+      "fs": 61,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Check our house-sitter's notes against the records.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Two mismatches.<br><br>The generator self-tests on Wednesdays at noon, not Mondays.<br><br>And the septic lid is about 22 feet off the northeast corner of the house; behind the barn is the leach field, where nobody should park.</div>",
+      "hfs": 46
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What else should the sitter know?",
+      "step": 3,
+      "fs": 95,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What else should the sitter know?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The sump pump is in the basement's northwest corner, and the propane tank is leased; call NorthStar for the generator.</div>",
+      "hfs": 46
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
