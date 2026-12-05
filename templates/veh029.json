@@ -1,0 +1,58 @@
+{
+  "id": "VEH-029",
+  "link": "prosimulo.ai/airstream",
+  "chat_title": "Travel Trailer — 2021 Airstream Flying Cloud 25",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The issue is saved.",
+      "b": "A small window leak.",
+      "step": 1,
+      "title": "Travel Trailer — 2021 Airstream Flying Cloud 25",
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:34px\">Saved August 17, 2026</span><br><br><b>Issue — front window gasket leak</b><br><br>Small water stain under the front window after heavy rain. Likely gasket. Not yet repaired.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Reading about sealants.",
+      "step": 2,
+      "title": "Sealants",
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Reading about sealants tonight.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">So many kinds to compare.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">All before the dealer visit.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Still reading.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "Who's checking the leak?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 74,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Who's checking the window leak, and when?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The dealer, at the April 6 service.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">They said the stain could come from the window frame sealant rather than the gasket, and will check both.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "What else at the visit?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What else at that visit?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Replace the water heater anode, about $25.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
