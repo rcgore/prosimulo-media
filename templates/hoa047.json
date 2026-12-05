@@ -25,12 +25,12 @@
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">List everything due between January and March 2027.</div>"
     },
     {
-      "a": "Eight deadlines",
-      "b": "in three months.",
+      "a": "January through March.",
+      "b": "The dates on file.",
       "step": 2,
       "title": "New chat",
       "fs": 56,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">List everything due between January and March 2027.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">January 10: handoff summary.<br>January: bank signature cards.<br>January 12: parking rule discussion.<br>February 1: insurance renewal quote.<br>February 15: pool contract decision.<br>March 1: insurance renews.<br>By early March: owner paving notice.<br>March meeting: pool rules vote.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">List everything due between January and March 2027.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">January 10: handoff summary.<br>January: bank signature cards.<br>January 12: parking rule discussion.<br>February 1: insurance renewal quote.<br>February 15: pool contract decision.<br>March 1: insurance renews.<br>By early March: owner paving notice.</div>"
     },
     {
       "a": "And right after?",
