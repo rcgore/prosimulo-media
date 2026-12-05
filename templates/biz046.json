@@ -1,0 +1,57 @@
+{
+  "id": "BIZ-046",
+  "link": "prosimulo.ai/northline",
+  "chat_title": "Northline Travel",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Claim support, on record.",
+      "b": "One shell, not every bag.",
+      "step": 1,
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Northline Travel:</span><br><b>NLT-192 — Impact-Resistance Claim Support</b><br><b>NLT-005 — Waypoint 38 Construction</b><br><b>NLT-006 — Waypoint 65 Checked</b><br><b>NLT-004 — Waypoint 38 Carry-On</b></div>"
+    },
+    {
+      "a": "The claim is supported.",
+      "b": "For which product?",
+      "step": 2,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">Which products does our claim support cover?</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Waypoint 38 shell only.",
+      "b": "Not the Waypoint 65.",
+      "step": 2,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 40px\">Which products does our claim support cover?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Only the Waypoint 38 shell, as impact-resistant polycarbonate.<br><br>The Waypoint 65 record says it shares the core construction philosophy and has replaceable wear parts, but no claim-support record covers its shell.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Which words are approved?",
+      "b": "Three, from the record.",
+      "step": 3,
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:32px 42px\">Which words are approved?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Impact-resistant shell, durable construction, designed for repeated travel.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

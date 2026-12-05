@@ -1,0 +1,57 @@
+{
+  "id": "BIZ-041",
+  "link": "prosimulo.ai/northline",
+  "chat_title": "Northline Travel",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Campaign results.",
+      "b": "Saved as they happened.",
+      "step": 1,
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Northline Travel:</span><br><b>NLT-126 — 30-Second Pack — Campaign Result</b><br><b>NLT-111 — Five Days. One Carry-On. — Campaign Result</b><br><b>NLT-120 — Repair, Don't Replace — Campaign Result</b><br><b>NLT-123 — Airport to Meeting — Campaign Result</b><br><b>NLT-117 — Give Better Travel — Campaign Result</b><br><b>NLT-130 — Why 21.7 × 14 × 9? — Campaign Result</b></div>"
+    },
+    {
+      "a": "Which ones worked?",
+      "b": "Rank them by results.",
+      "step": 2,
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">Rank all our campaigns by results.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "30-Second Pack leads.",
+      "b": "Engineered Details is last.",
+      "step": 2,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 40px\">Rank all our campaigns by results.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">By ROAS:<br>30-Second Pack 8.88;<br>Five Days 8.30;<br>Repair, Don't Replace 6.14;<br>Airport to Meeting 6.09;<br>Give Better Travel 6.06;<br>Why 21.7 × 14 × 9? 5.81;<br>ChatGPT Ads 5.10;<br>Built for the Long Haul 4.94;<br>Google AI 4.49;<br>Microsoft 4.44;<br>Engineered Details 3.03.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "The lowest CAC.",
+      "b": "30-Second Pack.",
+      "step": 3,
+      "fs": 88,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:32px 42px\">Lowest CAC?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">30-Second Pack, $46.15.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

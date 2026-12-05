@@ -1,0 +1,57 @@
+{
+  "id": "BIZ-047",
+  "link": "prosimulo.ai/northline",
+  "chat_title": "Northline Travel",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Rules, hunches, rejections.",
+      "b": "Saved as separate records.",
+      "step": 1,
+      "fs": 42,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Northline Travel:</span><br><b>NLT-164 — Match Destination to Customer Intent</b><br><b>NLT-152 — Retire Mandatory Logo-First Opening</b><br><b>NLT-156 — Core Meaning Must Survive Without Sound</b><br><b>NLT-153 — Holiday Tone Exception</b><br><b>NLT-154 — Genuine Scarcity Exception</b><br><b>NLT-155 — Creator Voice Exception</b><br><b>NLT-128 — Demonstration-First Short-Form Opening</b></div>"
+    },
+    {
+      "a": "What's a rule,",
+      "b": "and what's a hunch?",
+      "step": 2,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 42px\">List approved practices, candidates and rejected ones.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Some govern the work.",
+      "b": "Some are still candidates.",
+      "step": 2,
+      "fs": 44,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 40px\">List approved practices, candidates and rejected ones.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Approved: match destination to intent; problem-first openings instead of logo-first; core meaning without sound; plus holiday tone, genuine scarcity and creator voice exceptions.<br><br>Candidates: demonstration-first, demonstrate before explaining, specs for real decisions, selective trends.<br><br>Rejected: sensational durability language, always-on discounting and \"The Last Carry-On You'll Need.\"</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Which are candidates?",
+      "b": "Four, still unapproved.",
+      "step": 3,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:32px 42px\">Which are candidates?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Demonstration-first, demonstrate before explaining, specs for decisions, trends.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

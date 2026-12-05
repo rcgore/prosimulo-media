@@ -1,0 +1,57 @@
+{
+  "id": "BIZ-050",
+  "link": "prosimulo.ai/northline",
+  "chat_title": "Northline Travel",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Two decisions.",
+      "b": "Not a launch.",
+      "step": 1,
+      "fs": 66,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Northline Travel:</span><br><b>Work Trip Ready — Creative Review and Approval Decision</b><br><b>Work Trip Ready — Campaign Investment Decision</b><br><b>NLT-146 — AI Channels Require Product-Data Strategy</b></div>"
+    },
+    {
+      "a": "Is Work Trip Ready ready?",
+      "b": "Approved, blocked, open.",
+      "step": 2,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 42px\">Give an honest read on Work Trip Ready: approved, blocked and open.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Direction is approved.",
+      "b": "The assets are not.",
+      "step": 2,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 40px\">Give an honest read on Work Trip Ready: approved, blocked and open.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Approved: direction, revised specifications and the $60,000 budget, all October 4.<br><br>Blocked: final production approval, waiting on corrected assets for all six requirements.<br><br>Open: no launch date, 61 days on, and the AI product-data strategy review.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "What's first?",
+      "b": "Review the corrected assets.",
+      "step": 3,
+      "fs": 68,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:32px 42px\">What's first?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Review the corrected assets for final approval.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

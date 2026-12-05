@@ -1,0 +1,57 @@
+{
+  "id": "BIZ-044",
+  "link": "prosimulo.ai/northline",
+  "chat_title": "Northline Travel",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "A louder version.",
+      "b": "Tested, then turned down.",
+      "step": 1,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Northline Travel:</span><br><b>NLT-160 — Sensational Creator Durability Variant</b><br><b>NLT-161 — Sensational Claim Wins Attention but Creates Trust Questions</b><br><b>NLT-162 — Do Not Scale Sensational Durability Language</b><br><b>NLT-025 — Durable, Not Indestructible</b><br><b>NLT-029 — Evidence Before Amplification</b></div>"
+    },
+    {
+      "a": "More views.",
+      "b": "What about trust?",
+      "step": 2,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">What did we learn about engagement versus trust?</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "More questions.",
+      "b": "Weaker trust.",
+      "step": 2,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 40px\">What did we learn about engagement versus trust?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The sensational creator version won much more initial engagement but more questioning and weaker trust.<br><br>You rejected scaling it: performance doesn't override Durable, Not Indestructible or Evidence Before Amplification.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Which records won?",
+      "b": "The claim boundaries.",
+      "step": 3,
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:32px 42px\">Which records won?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Durable, Not Indestructible, and Evidence Before Amplification.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
