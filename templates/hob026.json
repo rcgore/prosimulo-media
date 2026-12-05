@@ -1,0 +1,58 @@
+{
+  "id": "HOB-026",
+  "link": "prosimulo.ai/vegetable-garden",
+  "chat_title": "Vegetable Garden Log",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "Brandywine's track record.",
+      "step": 1,
+      "title": "Vegetable Garden Log",
+      "fs": 74,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved November 15, 2026</span><br><br><b>Brandywine track record</b><br><br>Brandywine: lowest yield per plant both years (5.5&nbsp;lb in 2025, 6&nbsp;lb in 2026). Problems: cracking after heavy rain (2025), early blight and heat blossom drop (2026). Still the best-flavored slicer when it produces.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Heirloom history.",
+      "step": 2,
+      "title": "Heirloom history",
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Reading the history of every heirloom.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Seeds passed down for generations.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Every one has a story.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Just reading.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:40px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "What about Brandywine?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 74,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do my own records say about Brandywine?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Lowest yield per plant both years: 5.5&nbsp;lb in 2025, 6&nbsp;lb in 2026.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Cracking after heavy rain in 2025; early blight and heat blossom drop in 2026; the latest to ripen, July&nbsp;29.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Still the best-flavored slicer when it produces.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "What did I say I'd do?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 108,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What did I say I'd do about it?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Decide by February&nbsp;1, with the seed order.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
