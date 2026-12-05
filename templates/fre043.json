@@ -1,0 +1,57 @@
+{
+  "id": "FRE-043",
+  "link": "prosimulo.ai/cedar-pine",
+  "chat_title": "Cedar & Pine",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 26,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "One free tweak.",
+      "b": "Then the later requests.",
+      "step": 1,
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Cedar & Pine:</span><br><b>Request — extra logo round (absorbed)</b><br><b>Change request log</b><br><b>Change request — add a 7th label (cinnamon bread)</b><br><b>Change request — menu board design</b><br><b>Request — website refresh (declined as out of scope)</b><br><b>Request — photography (declined as out of scope)</b><br><b>Request — Instagram templates</b><br><b>Instagram templates — quote sent</b></div>"
+    },
+    {
+      "a": "What did we give away?",
+      "b": "And what came after?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">What did we give away, and what happened after?</div>"
+    },
+    {
+      "a": "Thirty minutes, no charge.",
+      "b": "Then quoted or referred.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What did we give away, and what happened after?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">A slight rotation of the pine cone after the logo's round 2, about 30 minutes, at no charge.<br><br>It was noted so it wouldn't set a precedent.<br><br>Every later request got a quote or a referral: two paid changes, two referred out, one pending.</div>"
+    },
+    {
+      "a": "How long did it take?",
+      "b": "About 30 minutes.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">How long did it take?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">About 30 minutes.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

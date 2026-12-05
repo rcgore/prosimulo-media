@@ -1,0 +1,57 @@
+{
+  "id": "FRE-042",
+  "link": "prosimulo.ai/cedar-pine",
+  "chat_title": "Cedar & Pine",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 26,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Hours, fee, and costs.",
+      "b": "Saved as they happened.",
+      "step": 1,
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Cedar & Pine:</span><br><b>Hours and effective rate</b><br><b>Project profitability snapshot</b><br><b>Expense — mockup printing</b><br><b>Request — extra logo round (absorbed)</b><br><b>Agreed scope</b><br><b>Change request log</b><br><b>Time log — logo</b><br><b>Time log — labels</b></div>"
+    },
+    {
+      "a": "What was the real rate?",
+      "b": "Counting what was absorbed.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">What was my effective rate, counting changes and costs I absorbed?</div>"
+    },
+    {
+      "a": "About $89 an hour.",
+      "b": "Above the $85 target.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What was my effective rate, counting changes and costs I absorbed?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">About $89 an hour: $7,800 of billable value ($6,800 fee plus $1,000 of changes) over 88 hours, with sign work still to finish.<br><br>Absorbed: $64 of mockup printing and about 30 minutes on the logo tweak.<br><br>About $7,736 before overhead and taxes.</div>"
+    },
+    {
+      "a": "What's the target?",
+      "b": "$85 an hour.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What's the target?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">$85 an hour.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
