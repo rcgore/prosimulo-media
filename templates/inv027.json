@@ -1,0 +1,58 @@
+{
+  "id": "INV-027",
+  "link": "prosimulo.ai/home-inventory",
+  "chat_title": "Home Furnishings",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The patio is saved.",
+      "b": "Six values are low confidence.",
+      "step": 1,
+      "title": "Home Furnishings",
+      "fs": 57,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:36px\">Saved October 3, 2026</span><br><b>Patio — large dark planters with evergreen shrubs</b><br>$1,200, low confidence<div style=\"height:18px\"></div><b>Patio — flowering planter</b><br>$150, low confidence<div style=\"height:18px\"></div><b>Patio — round metal fire-pit-style table or centerpiece</b><br>$1,000, low confidence<div style=\"height:18px\"></div><b>Patio — outdoor accent pillows</b><br>$600, low confidence<div style=\"height:18px\"></div><b>Patio — outdoor string lights</b><br>$300, low confidence<div style=\"height:18px\"></div><b>Patio — decorative lantern and candleholder group</b><br>$300, low confidence</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Cushion swatches.",
+      "step": 2,
+      "title": "Cushion fabric",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Ordered outdoor fabric swatches for the patio cushions.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Gray again, or something brighter?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">This one fades less, apparently. Or that one.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Laid them all out on the sofa to compare.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "What's weak on the patio?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 63,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's weak in the patio documentation?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Six low-confidence entries totaling $3,550: both planter entries ($1,350), the round metal centerpiece ($1,000), accent pillows ($600), string lights ($300) and the lantern group ($300).</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Counts are missing for the pillows, lights and lanterns, and the centerpiece isn't confirmed as a table or fire pit.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "What would fix it?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 113,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What would fix that?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Counts for the pillows, lights and lanterns, and confirming what the centerpiece is.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
