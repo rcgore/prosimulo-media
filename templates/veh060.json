@@ -1,0 +1,54 @@
+{
+  "id": "VEH-060",
+  "link": "prosimulo.ai/airstream",
+  "chat_title": "<span style=\"font-size:40px\">Travel Trailer — 2021 Airstream Flying Cloud 25</span>",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The 2027 plan is saved.",
+      "b": "Repairs, trips, storage.",
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;font-weight:600\">Saved December 3, 2026</div><b>Plan — 2027 season roadmap</b><br>Final plan for 2027:<br>- Resolve the conflict between the <span style=\"white-space:nowrap\">April 6</span> dealer service and the mid-April storage pickup.<br>- At the service, have the dealer check the front window leak (gasket or frame sealant) and replace the water heater anode.<br>- Order the $24 drawer latch part.<br>- Reinstall the lithium batteries and de-winterize.<br>- Shakedown trip in mid-May.<br>- Acadia <span style=\"white-space:nowrap\">June 14–21</span> (booked; plan the drive by the 300-mile-a-day rule).<br>- Finger Lakes in August.<br>- Smokies in October.</div>",
+      "step": 1
+    },
+    {
+      "a": "The season summary arrives.",
+      "b": "Check it against the plan.",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:662px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Season-summary.pdf</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">End of season. Here's the summary.</div>",
+      "step": 2
+    },
+    {
+      "a": "Check it against the plan.",
+      "b": "No 2027 trips logged yet.",
+      "fs": 66,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Compare the 2027 plan with what happened.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No 2027 trips are logged yet.<br><br>The plan: a mid-May shakedown, Acadia <span style=\"white-space:nowrap\">June 14–21</span>, the Finger Lakes in August and the Smokies in October, about 22 nights.<br><br>2026 was 20 nights across three trips.</div>",
+      "step": 2
+    },
+    {
+      "a": "Catch it now.",
+      "b": "How many nights are planned?",
+      "fs": 150,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">How many nights are planned?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">About 22.</div>",
+      "step": 3
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
