@@ -1,0 +1,58 @@
+{
+  "id": "FAM-021",
+  "link": "prosimulo.ai/family-records",
+  "chat_title": "Family Records — Where Things Are",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "Oldest albums first.",
+      "step": 1,
+      "title": "Family Records — Where Things Are",
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:34px\">Saved December 3, 2026</span><br><b>Plan — photo album scanning</b><br>Final plan for scanning the grandparents' photo albums: 15 albums, 6 done, 9 left.<br><br>Order: oldest first, by decade, starting with the 1940s.<br>Pace: one album a week, Sunday afternoons, so the last one is done in early February 2027.<br>Method (unchanged): flatbed scanner at 600 dpi; scans go into the family cloud folder by decade.<br>Write names on the back of each scanned page while relatives can still identify people.<br>After the albums: the genealogy binder.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Comparing scanners.",
+      "step": 2,
+      "title": "Scanners",
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What dpi should the albums be?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">1200 looks sharper. Is a flatbed enough?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Comparing three scanners. Specs all evening.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Maybe a dedicated photo scanner instead.</div><div style=\"align-self:center;color:#8E8E93;font-size:34px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "Does it already say how?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">I've spent an hour on scanner settings. Does our plan already say how we scan?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Yes.<br><br>The plan keeps the same method: a flatbed scanner at 600 dpi, with scans going into the family cloud folder by decade.<br><br>The settings are already decided.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "What's the next album?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 70,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's the next album?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The oldest one left: the plan goes oldest first, by decade, starting with the 1940s, one album a week on Sunday afternoons.<br><br>9 of 15 are left.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
