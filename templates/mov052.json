@@ -1,0 +1,54 @@
+{
+  "id": "MOV-052",
+  "link": "prosimulo.ai/family-move",
+  "chat_title": "Family Move — Spring 2027",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "Two months, $2,000, one dog.",
+      "step": 1,
+      "fs": 51,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved November 5, 2026</div><b>Open — find a rental in Raleigh</b><br>Two-month rental while house hunting; 3 bedrooms, near the new office. Budget up to $2,000 for temporary housing.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved November 10, 2026</div><b>Dog — travel plan</b><br>The dog will ride in the first car in a crate. Got a copy of the dog's vet records on November 10 for the new vet and any rental requirement.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved October 5, 2026</div><b>Budget</b><br>Moving budget $14,000: movers up to $9,500, travel $1,200, temporary housing $2,000, deposits and fees $1,300.</div>"
+    },
+    {
+      "a": "The lease arrives.",
+      "b": "Check it before you sign.",
+      "step": 2,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:662px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Rental-lease.pdf</div><div style=\"color:#6e6e73;font-size:0.85em;margin-top:8px\">$2,650 a month, 3-month minimum, no pets.</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The rental lease.</div>"
+    },
+    {
+      "a": "Check it against the plan.",
+      "b": "Three mismatches.",
+      "step": 2,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Check this lease against our plan.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Three mismatches.<br><br>$2,650 is above the $2,000 temporary housing budget for even one month.<br><br>The plan is two months, and the lease requires three.<br><br>And the family's dog is moving with you, so no pets doesn't fit.</div>"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What do I ask the landlord?",
+      "step": 3,
+      "fs": 86,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do I ask the landlord?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Whether a two-month term and a dog are possible, and the pet deposit.<br><br>Most listings you saw charged $300–$500.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

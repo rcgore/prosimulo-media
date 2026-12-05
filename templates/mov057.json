@@ -1,0 +1,54 @@
+{
+  "id": "MOV-057",
+  "link": "prosimulo.ai/family-move",
+  "chat_title": "Family Move — Spring 2027",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The school list is saved.",
+      "b": "So is where the papers are.",
+      "step": 1,
+      "fs": 57,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved November 5, 2026</div><b>School registration documents</b><br>Wake County registration documents needed: proof of residence (lease or contract), each child's birth certificate, most recent report cards and a records transfer from the Columbus school.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved November 12, 2026</div><b>Important documents location</b><br>Passports, birth certificates, house closing papers and car titles are kept in the fireproof box in the home office. The box travels in the car, not the truck.</div>"
+    },
+    {
+      "a": "The district's checklist arrives.",
+      "b": "Check what you have.",
+      "step": 2,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:720px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">District-checklist.pdf</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The district's checklist.</div>"
+    },
+    {
+      "a": "Check it against the records.",
+      "b": "What you have, and where.",
+      "step": 2,
+      "fs": 55,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Here's the district checklist. What do we have, and where is it?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Proof of residence: the lease (from the rental).<br><br>Birth certificates: the fireproof box, which travels in the car.<br><br>Recent report cards: not listed in the records.<br><br>Records transfer: the Columbus school sends them once Wake County asks.</div>"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What's missing?",
+      "step": 3,
+      "fs": 96,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's missing?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The lease, which comes with the rental, due by April 1.<br><br>Report cards aren't in the records.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
