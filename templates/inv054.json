@@ -1,0 +1,54 @@
+{
+  "id": "INV-054",
+  "link": "prosimulo.ai/home-inventory",
+  "chat_title": "Home Furnishings",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The appraisal is saved.",
+      "b": "$35,000, September 2026.",
+      "step": 1,
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:0.72em;font-weight:600\">Saved September 2026</div><b>Great Room — framed abstract artwork appraisal</b><br>Insurance replacement-value appraisal for the framed abstract artwork (predominantly green and neutral tones) on the right-side wall of the Great Room beside the bar/seating area. Appraised replacement value: $35,000. Prepared by an independent fine-art appraiser in September 2026. The appraisal report was saved as Art-Appraisal.pdf.</div>"
+    },
+    {
+      "a": "A new appraisal arrives.",
+      "b": "Which piece is it?",
+      "step": 2,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:620px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Appraisal.pdf</div><div style=\"color:#6e6e73;font-size:0.85em;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">A new appraisal came in.</div>"
+    },
+    {
+      "a": "Which item is it?",
+      "b": "The Great Room artwork.",
+      "step": 2,
+      "fs": 68,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which item does this appraisal belong to, and does the value match?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The Great Room's framed abstract artwork, mostly green and neutral, on the right-side wall by the bar.<br><br>The appraisal on file is $35,000, September 2026. Compare the new value with that.</div>"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "Which records change?",
+      "step": 3,
+      "fs": 108,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which records change?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The artwork's value and the Great Room total, if the new appraisal differs.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

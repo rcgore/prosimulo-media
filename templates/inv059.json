@@ -1,0 +1,54 @@
+{
+  "id": "INV-059",
+  "link": "prosimulo.ai/home-inventory",
+  "chat_title": "Home Furnishings",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The rug is saved.",
+      "b": "Receipt included.",
+      "step": 1,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:0.72em;font-weight:600\">Saved October 3, 2026</div><b>Great Room — large neutral area rug</b><br>One large light beige or cream area rug covers most of the Great Room seating area beneath the sofa, chairs, and coffee table.<br><br><div style=\"color:#8e8e93;font-size:0.72em;font-weight:600\">Saved August 2026</div><b>Great Room — area rug purchase receipt</b><br>Purchase receipt for the large light beige/cream area rug in the Great Room seating area. Price $7,500 from Cliffside Rug Co., August 2026. Receipt photo saved as Rug-Receipt.jpg.</div>"
+    },
+    {
+      "a": "A note from your partner.",
+      "b": "$5,000, no receipt.",
+      "step": 2,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#fff;overflow:hidden\"><div style=\"height:560px;background:#f6f7f9;display:flex;align-items:center;justify-content:center;padding:56px 48px\"><div style=\"font-weight:600;color:#1d1d1f;text-align:center\">\"Rug was $5,000, no receipt.\"</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Note</div><div style=\"color:#6e6e73;font-size:0.85em;margin-top:8px\">A photographed note.</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">My partner sent a note.</div>"
+    },
+    {
+      "a": "Is the rug on the list?",
+      "b": "Yes. $7,500, with a receipt.",
+      "step": 2,
+      "fs": 86,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is the Great Room rug on the inventory, and do we have the receipt?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Yes. It's on the inventory at $7,500, and we have the receipt: Cliffside Rug Co., August 2026, $7,500.</div>"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "Where's the receipt?",
+      "step": 3,
+      "fs": 124,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Where's the receipt?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Saved as Rug-Receipt.jpg, with the rug's record.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

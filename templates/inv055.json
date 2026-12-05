@@ -1,0 +1,54 @@
+{
+  "id": "INV-055",
+  "link": "prosimulo.ai/home-inventory",
+  "chat_title": "Home Furnishings",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The store plan is saved.",
+      "b": "Washer and dryer, to 2029.",
+      "step": 1,
+      "fs": 78,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:0.72em;font-weight:600\">Saved March 2024</div><b>Laundry Room — washer and dryer warranty</b><br>Washer and dryer bought March 2024. The 1-year manufacturer warranty ended March 2025. A 5-year store protection plan bought with the pair covers both machines through March 2029.</div>"
+    },
+    {
+      "a": "The repair quote arrives.",
+      "b": "Check the plan.",
+      "step": 2,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:620px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Repair-quote.pdf</div><div style=\"color:#6e6e73;font-size:0.85em;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The dryer repair quote came in.</div>"
+    },
+    {
+      "a": "Still on the store plan?",
+      "b": "Yes, through March 2029.",
+      "step": 2,
+      "fs": 76,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is the dryer still under the store plan?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Yes. The 5-year store protection plan covers both the washer and dryer through March 2029.<br><br>The manufacturer's warranty ended March 2025.</div>"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What do I need?",
+      "step": 3,
+      "fs": 108,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do I need for the claim?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The purchase record: LG pair, March 2024, $2,300, and the store plan.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
