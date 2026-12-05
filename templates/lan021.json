@@ -1,0 +1,58 @@
+{
+  "id": "LAN-021",
+  "link": "prosimulo.ai/maple-street",
+  "chat_title": "Maple Street House",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "Renewal still open.",
+      "step": 1,
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved November 15, 2026</span><br><br><b>Open — renewal decision for the current lease</b><br><br>Decide whether to offer a renewal and at what rent. The current lease ends February 28, 2027, and the lease requires 60 days' notice, so the renewal offer or notice must go out by December 30, 2026.</div>",
+      "title": "Maple Street House"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Throw pillows.",
+      "step": 2,
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Choosing throw pillows for the living room.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Rust and cream against the gray sofa.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Maybe a new lamp. Just looking.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>",
+      "title": "Pillows"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "What's due this month?",
+      "step": 2,
+      "fs": 68,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's actually due on the rental this month?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The renewal decision: the offer or notice has to go out by December 30, 2026, 60 days before the lease ends February 28.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Back on track.",
+      "b": "What the decision needs.",
+      "step": 3,
+      "fs": 66,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do we need to decide that?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The rent history, the November market check ($2,200–$2,350) and last February's turnover and vacancy costs.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
