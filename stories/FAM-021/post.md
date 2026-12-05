@@ -8,7 +8,7 @@ You set out to scan the family albums and spent the evening comparing scanners.
 
 Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 
-In our Family Records example, a made-up retired couple's papers, the plan for scanning the grandparents' photo albums was saved: 15 albums, 6 done, oldest first, one a week, same method. An hour into scanner settings, in a brand-new chat: "I've spent an hour on scanner settings. Does our plan already say how we scan?"
+In our Family Records example, a made-up retired couple's papers, the plan for scanning the grandparents' photo albums was saved: 15 albums, 6 done, oldest first, one a week, same method. After the albums: the genealogy binder. An hour into scanner settings, in a brand-new chat: "I've spent an hour on scanner settings. Does our plan already say how we scan?"
 
 • Yes. The plan keeps the same method: a flatbed scanner at 600 dpi, with scans going into the family cloud folder by decade.
 • The settings are already decided.

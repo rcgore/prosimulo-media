@@ -8,7 +8,7 @@ Typing up Grandma's recipes feels important. So does the thing you keep putting 
 
 Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 
-In our Family Records example, a made-up retired couple's papers, the December review was saved as a six-step plan, done by December 20. Forty messages into formatting recipe cards, in a brand-new chat: "Recipes are on my mind. What's actually on our December review?"
+In our Family Records example, a made-up retired couple's papers, the December review was saved as a six-step plan, done by December 20, ending with step 6: make the December charitable gifts and put the receipts in the tax folder. Forty messages into formatting recipe cards, in a brand-new chat: "Recipes are on my mind. What's actually on our December review?"
 
 • Recipes aren't on it.
 • The review is six steps: check every paper, update the status summary, confirm the January 1 tax installment, list what to bring to the January meetings, update the scanned backup and make the December gifts.

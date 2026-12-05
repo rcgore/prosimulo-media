@@ -8,7 +8,7 @@ A year after you started organizing, are you finished or just busy?
 
 Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 
-In our Family Records example, a made-up retired couple's papers, the purpose was saved when the records were started: where the family's important papers are and who to call. Forty messages into recipes, photo scans, scanners and quotes, in a brand-new chat: "Remind me what this was for, and what's still open on that."
+In our Family Records example, a made-up retired couple's papers, the purpose was saved when the records were started: where the family's important papers are and who to call. The record adds: "No account numbers, ID numbers or passwords are kept here." Forty messages into recipes, photo scans, scanners and quotes, in a brand-new chat: "Remind me what this was for, and what's still open on that."
 
 • Where the family's important papers are and who to call, so anyone in the family can find them.
 • All key papers are located.

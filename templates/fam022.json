@@ -12,7 +12,7 @@
       "b": "Three things are still open.",
       "step": 1,
       "title": "Family Records — Where Things Are",
-      "fs": 70,
+      "fs": 67,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved November 20, 2026</span><br><br><b>Status summary</b><br><br>All key papers are located and recorded. Still open: beneficiary review (by January 31, 2027, at the advisor meeting), walking the adult children through this Item, and finishing the photo album scans (6 of 15 done).</div>",
       "strip_fs": 28,
       "strip_gap": 12
@@ -22,7 +22,7 @@
       "b": "Deep in the family tree.",
       "step": 2,
       "title": "Family tree",
-      "fs": 66,
+      "fs": 60,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Found them in the 1880 census!</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which county were they in before that?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Two spellings of the surname. Same family?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Pulling up the 1900 census next.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>",
       "strip_fs": 28,
       "strip_gap": 12
@@ -32,8 +32,8 @@
       "b": "The family tree?",
       "step": 2,
       "title": "New chat",
-      "fs": 70,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">I'm deep in the family tree again. Is that on our list before the January meetings?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The open items are the beneficiary review, walking the kids through this Item and the photo albums.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The genealogy binder comes after the albums.</div>",
+      "fs": 77,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">I'm deep in the family tree again. Is that on our list before the January meetings?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The open items are the beneficiary review, walking the kids through this Item and the photo albums.</div>",
       "strip_fs": 28,
       "strip_gap": 12
     },
@@ -42,8 +42,8 @@
       "b": "What's before January 14?",
       "step": 3,
       "title": "New chat",
-      "fs": 67,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What has to happen before January 14?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The December review, done by December 20: check every paper, update the summary, confirm the January 1 tax installment, and list what to bring to the attorney (January 14) and the advisor (January 21).</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Then the kids' walkthrough on December 27.</div>",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What has to happen before January 14?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The December review, done by December 20: check every paper, update the summary, confirm the January 1 tax installment, and list what to bring to the attorney (January 14) and the advisor (January 21).</div>",
       "strip_fs": 28,
       "strip_gap": 12
     },

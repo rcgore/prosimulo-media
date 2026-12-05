@@ -12,7 +12,7 @@
       "b": "Travel plans aren't in it.",
       "step": 1,
       "title": "Family Records — Where Things Are",
-      "fs": 64,
+      "fs": 62,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved December 3, 2026</span><br><br><b>Plan — December 2026 review</b><br><br>Final plan for the year-end review of this Item, done by December 20, 2026.<br><br>Not part of this review: insurance shopping (homeowners and umbrella renew in March), photo scanning, genealogy, travel plans.</div>",
       "strip_fs": 28,
       "strip_gap": 12
@@ -32,8 +32,8 @@
       "b": "The passport renewal?",
       "step": 2,
       "title": "New chat",
-      "fs": 78,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is the passport renewal part of this review?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Travel plans are out of scope for this review.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The passports expire in 2028, and the records plan the renewals in 2027, before any trip abroad.</div>",
+      "fs": 100,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is the passport renewal part of this review?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Travel plans are out of scope for this review.</div>",
       "strip_fs": 28,
       "strip_gap": 12
     },
@@ -42,8 +42,8 @@
       "b": "What's left on the review?",
       "step": 3,
       "title": "New chat",
-      "fs": 78,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Then what's left on the review?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Check the papers, update the summary, confirm the January 1 tax installment, list what to bring to the January meetings, update the scanned backup and make the December gifts.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Due December 20.</div>",
+      "fs": 80,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Then what's left on the review?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Check the papers, update the summary, confirm the January 1 tax installment, list what to bring to the January meetings, update the scanned backup and make the December gifts.</div>",
       "strip_fs": 28,
       "strip_gap": 12
     },

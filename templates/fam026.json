@@ -12,8 +12,8 @@
       "b": "Done by December 20.",
       "step": 1,
       "title": "Family Records — Where Things Are",
-      "fs": 46,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:34px\">Saved December 3, 2026</span><br><b>Plan — December 2026 review</b><br>Final plan for the year-end review of this Item, done by December 20, 2026.<br><br>Steps:<br>1. Check every paper against the document checklist.<br>2. Update the status summary.<br>3. Confirm the January 1 property tax installment (about $6,570; no bill is mailed for it).<br>4. List what to bring to the attorney meeting (January 14) and the advisor meeting (January 21).<br>5. Update the scanned backup if any paper changed.<br>6. Make the December charitable gifts and put the receipts in the tax folder.</div>",
+      "fs": 47,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:34px\">Saved December 3, 2026</span><br><b>Plan — December 2026 review</b><br>Final plan for the year-end review of this Item, done by December 20, 2026.<br><br>Steps:<br>1. Check every paper against the document checklist.<br>2. Update the status summary.<br>3. Confirm the January 1 property tax installment (about $6,570; no bill is mailed for it).<br>4. List what to bring to the attorney meeting (January 14) and the advisor meeting (January 21).<br>5. Update the scanned backup if any paper changed.</div>",
       "strip_fs": 28,
       "strip_gap": 12
     },
@@ -22,7 +22,7 @@
       "b": "Color-coding drawers.",
       "step": 2,
       "title": "File cabinet",
-      "fs": 66,
+      "fs": 64,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Color-coding the file cabinet tonight.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">One color per drawer?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">New labels on every folder, too.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Starting over with the top drawer.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>",
       "strip_fs": 28,
       "strip_gap": 12
@@ -32,7 +32,7 @@
       "b": "Relabeling the folders?",
       "step": 2,
       "title": "New chat",
-      "fs": 61,
+      "fs": 57,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What was this review supposed to accomplish?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">To check every paper against the document checklist, update the status summary, confirm the January 1 tax installment, prepare for the January meetings, update the scanned backup and make the December gifts.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Relabeling isn't one of the steps; every paper on the checklist is already located.</div>",
       "strip_fs": 28,
       "strip_gap": 12
@@ -42,8 +42,8 @@
       "b": "What's left after step 1?",
       "step": 3,
       "title": "New chat",
-      "fs": 72,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's left after step 1?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Update the status summary, confirm the January 1 property tax installment, list what to bring to the January 14 and 21 meetings, update the scanned backup if a paper changed, and make the December gifts.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Done by December 20.</div>",
+      "fs": 74,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's left after step 1?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Update the status summary, confirm the January 1 property tax installment, list what to bring to the January 14 and 21 meetings, update the scanned backup if a paper changed, and make the December gifts.</div>",
       "strip_fs": 28,
       "strip_gap": 12
     },

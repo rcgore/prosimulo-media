@@ -8,7 +8,7 @@ You meant to show the kids where things are, and you're rebuilding the whole sys
 
 Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 
-In our Family Records example, a made-up retired couple's papers, the plan to walk all three adult children through the records on Sunday, December 27 was saved, in six steps. Forty messages into redesigning every folder, in a brand-new chat: "Do we need to reorganize before December 27, or does the plan work as is?"
+In our Family Records example, a made-up retired couple's papers, the plan to walk all three adult children through the records on Sunday, December 27 was saved in six steps, the last one how to ask questions about this Item from their own phones. Forty messages into redesigning every folder, in a brand-new chat: "Do we need to reorganize before December 27, or does the plan work as is?"
 
 • The plan works as is.
 • Every paper on the checklist is already located and recorded.

@@ -12,7 +12,7 @@
       "b": "Insurance shopping isn't in it.",
       "step": 1,
       "title": "Family Records — Where Things Are",
-      "fs": 64,
+      "fs": 62,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved December 3, 2026</span><br><br><b>Plan — December 2026 review</b><br><br>Final plan for the year-end review of this Item, done by December 20, 2026.<br><br>Not part of this review: insurance shopping (homeowners and umbrella renew in March), photo scanning, genealogy, travel plans.</div>",
       "strip_fs": 28,
       "strip_gap": 12
@@ -22,7 +22,7 @@
       "b": "Comparing insurance quotes.",
       "step": 2,
       "title": "Insurance quotes",
-      "fs": 66,
+      "fs": 64,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Got three homeowners quotes today.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is a higher deductible worth it?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Comparing coverage line by line.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">One more quote tomorrow.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>",
       "strip_fs": 28,
       "strip_gap": 12
@@ -32,7 +32,7 @@
       "b": "Insurance quotes?",
       "step": 2,
       "title": "New chat",
-      "fs": 80,
+      "fs": 77,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is insurance part of this month's review, or is that another month?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Another month.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Insurance shopping is out of scope for this review; the homeowners and umbrella policies renew in March.</div>",
       "strip_fs": 28,
       "strip_gap": 12
@@ -42,7 +42,7 @@
       "b": "What's due by year-end?",
       "step": 3,
       "title": "New chat",
-      "fs": 80,
+      "fs": 78,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's due before the end of the year?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The review by December 20; the December charitable gifts, with the receipts in the tax folder; and the January 1 property tax installment, about $6,570, paid by hand.</div>",
       "strip_fs": 28,
       "strip_gap": 12

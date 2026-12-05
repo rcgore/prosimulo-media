@@ -12,8 +12,8 @@
       "b": "Papers, and who to call.",
       "step": 1,
       "title": "Family Records — Where Things Are",
-      "fs": 78,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved June 1, 2026</span><br><br><b>Purpose of this Item</b><br><br>Where the family's important papers are and who to call, so anyone in the family can find them. No account numbers, ID numbers or passwords are kept here.</div>",
+      "fs": 90,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved June 1, 2026</span><br><br><b>Purpose of this Item</b><br><br>Where the family's important papers are and who to call, so anyone in the family can find them.</div>",
       "strip_fs": 28,
       "strip_gap": 12
     },
@@ -32,7 +32,7 @@
       "b": "What was this for?",
       "step": 2,
       "title": "New chat",
-      "fs": 62,
+      "fs": 59,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Remind me what this was for, and what's still open on that.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Where the family's important papers are and who to call, so anyone in the family can find them.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">All key papers are located.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Still open: the beneficiary review (at the advisor meeting, January 21), walking the adult children through this Item, and the photo scans (6 of 15).</div>",
       "strip_fs": 28,
       "strip_gap": 12
@@ -42,7 +42,7 @@
       "b": "What's next?",
       "step": 3,
       "title": "New chat",
-      "fs": 96,
+      "fs": 91,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's next?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Walking all three kids through on December 27: the box, the cabinet, the green binder, the bank box, who to call, and how to ask questions.</div>",
       "strip_fs": 28,
       "strip_gap": 12

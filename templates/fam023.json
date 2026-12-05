@@ -9,11 +9,11 @@
   "slides": [
     {
       "a": "The plan is saved.",
-      "b": "Six steps by December 20.",
+      "b": "Due December 20.",
       "step": 1,
       "title": "Family Records — Where Things Are",
-      "fs": 46,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:34px\">Saved December 3, 2026</span><br><b>Plan — December 2026 review</b><br>Final plan for the year-end review of this Item, done by December 20, 2026.<br><br>Steps:<br>1. Check every paper against the document checklist.<br>2. Update the status summary.<br>3. Confirm the January 1 property tax installment (about $6,570; no bill is mailed for it).<br>4. List what to bring to the attorney meeting (January 14) and the advisor meeting (January 21).<br>5. Update the scanned backup if any paper changed.<br>6. Make the December charitable gifts and put the receipts in the tax folder.</div>",
+      "fs": 47,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:34px\">Saved December 3, 2026</span><br><b>Plan — December 2026 review</b><br>Final plan for the year-end review of this Item, done by December 20, 2026.<br><br>Steps:<br>1. Check every paper against the document checklist.<br>2. Update the status summary.<br>3. Confirm the January 1 property tax installment (about $6,570; no bill is mailed for it).<br>4. List what to bring to the attorney meeting (January 14) and the advisor meeting (January 21).<br>5. Update the scanned backup if any paper changed.</div>",
       "strip_fs": 28,
       "strip_gap": 12
     },
@@ -22,7 +22,7 @@
       "b": "Formatting recipe cards.",
       "step": 2,
       "title": "Recipe cards",
-      "fs": 66,
+      "fs": 64,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Typing up Grandma's recipe cards tonight.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Same layout for every card?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Add a photo of each handwritten card?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Maybe sort them by holiday instead.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>",
       "strip_fs": 28,
       "strip_gap": 12
@@ -32,8 +32,8 @@
       "b": "The recipe cards?",
       "step": 2,
       "title": "New chat",
-      "fs": 58,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Recipes are on my mind. What's actually on our December review?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Recipes aren't on it.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The review is six steps: check every paper, update the status summary, confirm the January 1 tax installment, list what to bring to the January meetings, update the scanned backup and make the December gifts.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Thirty recipes are already typed.</div>",
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Recipes are on my mind. What's actually on our December review?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Recipes aren't on it.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The review is six steps: check every paper, update the status summary, confirm the January 1 tax installment, list what to bring to the January meetings, update the scanned backup and make the December gifts.</div>",
       "strip_fs": 28,
       "strip_gap": 12
     },

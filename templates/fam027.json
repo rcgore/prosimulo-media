@@ -12,7 +12,7 @@
       "b": "All key papers are located.",
       "step": 1,
       "title": "Family Records — Where Things Are",
-      "fs": 70,
+      "fs": 67,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved November 20, 2026</span><br><br><b>Status summary</b><br><br>All key papers are located and recorded. Still open: beneficiary review (by January 31, 2027, at the advisor meeting), walking the adult children through this Item, and finishing the photo album scans (6 of 15 done).</div>",
       "strip_fs": 28,
       "strip_gap": 12
@@ -22,7 +22,7 @@
       "b": "Comparing password managers.",
       "step": 2,
       "title": "Password managers",
-      "fs": 66,
+      "fs": 60,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is there a better password manager now?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">This one has a nicer family plan.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">That one does passkeys. Does ours?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Maybe we switch before the holidays.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>",
       "strip_fs": 28,
       "strip_gap": 12
@@ -42,7 +42,7 @@
       "b": "Then what's open?",
       "step": 3,
       "title": "New chat",
-      "fs": 96,
+      "fs": 90,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Then what's open?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Three things: the beneficiary review with the advisor on January 21, walking the kids through this Item on December 27, and 9 of 15 photo albums.</div>",
       "strip_fs": 28,
       "strip_gap": 12

@@ -12,7 +12,7 @@
       "b": "Ask at the next meeting.",
       "step": 1,
       "title": "Family Records — Where Things Are",
-      "fs": 80,
+      "fs": 73,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved July 4, 2026</span><br><br><b>Note — heirloom wishes are informal</b><br><br>The heirloom wishes are not written into the 2024 wills. Plan to ask Henley &amp; Ross at the next meeting whether to add a signed memorandum.</div>",
       "strip_fs": 28,
       "strip_gap": 12
@@ -22,7 +22,7 @@
       "b": "The heirlooms, again.",
       "step": 2,
       "title": "Heirlooms",
-      "fs": 66,
+      "fs": 64,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Who should really get the mantel clock?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Maybe swap the watch and the clock?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Let's go through the whole list again.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Still not sure about any of it.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>",
       "strip_fs": 28,
       "strip_gap": 12
@@ -32,7 +32,7 @@
       "b": "The heirlooms, again?",
       "step": 2,
       "title": "New chat",
-      "fs": 65,
+      "fs": 61,
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">We keep going around on the heirlooms. What did we already decide the next step is?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The next step is set: ask Henley &amp; Ross on January 14 whether to add a signed memorandum.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The wishes are already written down: the quilt and the ring to the daughter, the watch to the older son, the clock to the younger son.</div>",
       "strip_fs": 28,
       "strip_gap": 12
@@ -42,8 +42,8 @@
       "b": "What to bring January 14.",
       "step": 3,
       "title": "New chat",
-      "fs": 92,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do we bring on January 14?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The heirlooms list and the question of a signed memorandum.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The meeting also confirms the documents are current.</div>",
+      "fs": 107,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do we bring on January 14?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The heirlooms list and the question of a signed memorandum.</div>",
       "strip_fs": 28,
       "strip_gap": 12
     },

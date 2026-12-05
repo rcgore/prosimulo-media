@@ -8,7 +8,7 @@ Relabeling the folders feels productive. Is it the point?
 
 Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 
-In our Family Records example, a made-up retired couple's papers, the December review was saved as a six-step plan, done by December 20. Forty messages into color-coding drawers, in a brand-new chat: "What was this review supposed to accomplish?"
+In our Family Records example, a made-up retired couple's papers, the December review was saved as a six-step plan, done by December 20, ending with step 6: make the December charitable gifts and put the receipts in the tax folder. Forty messages into color-coding drawers, in a brand-new chat: "What was this review supposed to accomplish?"
 
 • To check every paper against the document checklist, update the status summary, confirm the January 1 tax installment, prepare for the January meetings, update the scanned backup and make the December gifts.
 • Relabeling isn't one of the steps; every paper on the checklist is already located.
