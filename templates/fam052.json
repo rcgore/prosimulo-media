@@ -1,0 +1,55 @@
+{
+  "id": "FAM-052",
+  "link": "prosimulo.ai/family-records",
+  "chat_title": "Family Records — Where Things Are",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The wills record is saved.",
+      "b": "So is who to call first.",
+      "fs": 68,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:0.7em;font-weight:600\">Saved June 1, 2026</div><b>Wills</b><br>Signed originals held by the family attorney, Henley &amp; Ross (fictional). Unsigned copies in the fireproof box.<br><br><div style=\"color:#8e8e93;font-size:0.7em;font-weight:600\">Saved June 1, 2026</div><b>Where to start in an emergency</b><br>If something happens: call the older son first, then Henley &amp; Ross.</div>",
+      "step": 1,
+      "hfs": 46
+    },
+    {
+      "a": "The son's phone note arrives.",
+      "b": "Check it against the records.",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:640px;background:linear-gradient(160deg,#d3d6db,#a9aeb5);display:flex;align-items:center;justify-content:center\"><div style=\"width:900px;box-sizing:border-box;padding:56px 60px;background:#fffdf4;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.18);color:#2b2b2b;font-style:italic;font-size:0.85em\">Wills are in the fireproof box.<br>Call the bank.</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Emergency-note.png</div><div style=\"color:#6e6e73;font-size:0.85em;margin-top:8px\">Screenshot</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">My son's emergency note, from his phone.</div>",
+      "step": 2
+    },
+    {
+      "a": "Check it against the records.",
+      "b": "Two things need fixing.",
+      "fs": 69,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Here's what my son has on his phone. What's wrong or missing?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The fireproof box holds only unsigned copies of the wills; the signed originals are at Henley &amp; Ross.<br><br>And the emergency note says to call the older son first, then Henley &amp; Ross, not the bank.</div>",
+      "step": 2
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What's missing?",
+      "fs": 96,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's missing?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Where the deed is (the fireproof box), that the safe deposit box takes a key and photo ID, and that the neighbors have a house key.</div>",
+      "step": 3
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
