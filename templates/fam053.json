@@ -1,0 +1,54 @@
+{
+  "id": "FAM-053",
+  "link": "prosimulo.ai/family-records",
+  "chat_title": "Family Records — Where Things Are",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The heirloom list is saved.",
+      "b": "Four pieces, four wishes.",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:0.7em;font-weight:600\">Saved July 4, 2026</div><b>Heirlooms list</b><br>Family heirlooms and current wishes (informal, not part of the wills): grandmother's quilt to the daughter; grandfather's pocket watch to the older son; mantel clock to the younger son; grandmother's ring (safe deposit box) to the daughter.</div>",
+      "step": 1
+    },
+    {
+      "a": "The attorney's draft arrives.",
+      "b": "Check it against the list.",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:480px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Heirloom-memo-draft.pdf</div><div style=\"color:#6e6e73;font-size:0.85em;margin-top:8px\">Quilt to daughter; watch to younger son; clock to older son; ring to daughter.</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The attorney's draft memo came in.</div>",
+      "step": 2
+    },
+    {
+      "a": "Check it against the list.",
+      "b": "Two are swapped.",
+      "fs": 69,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Check the attorney's draft against our heirloom list.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Two are swapped.<br><br>Our list has the pocket watch going to the older son and the mantel clock to the younger son; the draft has the reverse.<br><br>The quilt and the ring to the daughter match.</div>",
+      "step": 2
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What do I tell the attorney?",
+      "fs": 85,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do I tell the attorney?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">That the watch goes to the older son and the clock to the younger son, as on the list.<br><br>The ring is in the safe deposit box.</div>",
+      "step": 3
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

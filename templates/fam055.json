@@ -1,0 +1,54 @@
+{
+  "id": "FAM-055",
+  "link": "prosimulo.ai/family-records",
+  "chat_title": "Family Records — Where Things Are",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The tax schedule is saved.",
+      "b": "Two installments a year.",
+      "fs": 78,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:0.7em;font-weight:600\">Saved November 1, 2026</div><b>Property taxes</b><br>Paid in two installments of about $6,570, due July 1 and January 1 (delinquent after the first business days of August and February). Bills are in the file cabinet, top drawer; no separate bill is mailed for the January installment.</div>",
+      "step": 1
+    },
+    {
+      "a": "The payment screen is up.",
+      "b": "Check it before you pay.",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;padding:44px 56px;height:868px;display:flex;flex-direction:column;justify-content:center;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;color:#1d1d1f\"><div style=\"color:#6e6e73;font-size:0.8em;font-weight:600\">Payment screen</div><div style=\"margin-top:20px;font-size:1.75em;font-weight:600;line-height:1.3\">$6,570, due January 1.</div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Here's the town's payment screen.</div>",
+      "step": 2
+    },
+    {
+      "a": "Check it against the records.",
+      "b": "The amount matches.",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">I'm about to pay $6,570 to the town for the January installment. Does that match, and when is it late?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Yes. About $6,570 is the January 1 installment of the Glastonbury real estate tax, about $13,140 a year.<br><br>It's delinquent after the first business day of February. No separate bill is mailed for it.</div>",
+      "step": 2
+    },
+    {
+      "a": "Catch it now.",
+      "b": "When's the next one?",
+      "fs": 96,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">When's the next one?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">July 1, about $6,570, along with the car tax.<br><br>The bills go in the file cabinet's top drawer.</div>",
+      "step": 3
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
