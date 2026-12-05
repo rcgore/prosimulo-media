@@ -1,0 +1,53 @@
+{
+  "id": "REN-003",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "chat_title": "Bathroom remodel",
+  "step1": "Snap it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Snap where the shutoff is.",
+      "b": "Your AI offers to save it.",
+      "step": 1,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Upstairs bath shutoff: basement ceiling above the laundry sink.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Upstairs Bathroom Remodel:<br><b>Note: water shutoff</b><br>Water shutoff for the upstairs bathroom branch is in the basement ceiling above the laundry sink (two quarter-turn valves, hot and cold).</div>",
+      "hfs": 46
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Main is next to the meter.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added to the record:<br><b>Note: water shutoff</b><br>Water shutoff for the upstairs bathroom branch is in the basement ceiling above the laundry sink (two quarter-turn valves, hot and cold). Main shutoff is next to the water meter.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Upstairs Bathroom Remodel.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Upstairs Bathroom Remodel.</span></div>"
+    },
+    {
+      "a": "Demo day, a new chat.",
+      "b": "Where's the shutoff?",
+      "step": 3,
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Where's the water shutoff for the upstairs bath?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">In the basement ceiling above the laundry sink: two quarter-turn valves, hot and cold, for the upstairs bathroom branch.<br><br>The main shutoff is next to the water meter.</div>",
+      "title": "New chat",
+      "hfs": 48
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

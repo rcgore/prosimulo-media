@@ -1,0 +1,53 @@
+{
+  "id": "REN-008",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "chat_title": "Bathroom remodel",
+  "step1": "Chat it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Mention the tile check.",
+      "b": "Your AI offers to save it.",
+      "step": 1,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">When tile comes, count boxes and open one per lot.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Upstairs Bathroom Remodel:<br><b>Open: tile delivery check</b><br>When tile arrives December 2, count boxes against the order, open one box per lot and check for color variation and damage before Brookside sets tile.</div>",
+      "hfs": 48
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">110 sq ft wall, 48 sq ft floor.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added 2 records:<br><b>Expense: wall tile</b><br>Purchase: 110 sq ft wall tile <span style=\"white-space:nowrap\">WT-312-GL</span>. Delivery scheduled December 2.<br><br><b>Expense: floor tile</b><br>Purchase: 48 sq ft floor tile <span style=\"white-space:nowrap\">FT-1224-MG</span>. Delivery scheduled December 2.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">3 records ready for Upstairs Bathroom Remodel.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 3 records to Upstairs Bathroom Remodel.</span></div>"
+    },
+    {
+      "a": "It's December 2.",
+      "b": "The tile just arrived.",
+      "step": 3,
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">It's December 2 and the tile just arrived. What did I say to check?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Count the boxes against the order, open one box per lot, and check for color variation and damage before Brookside sets tile.<br><br>The order: 110 sq ft of 3 x 12 glossy white wall tile, 48 sq ft of 12 x 24 matte gray floor tile and 3 sheets of hexagon marble mosaic.</div>",
+      "title": "New chat",
+      "hfs": 48
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
