@@ -1,0 +1,53 @@
+{
+  "id": "EQP-008",
+  "link": "prosimulo.ai/d5-dozer",
+  "chat_title": "Heavy Machinery - D5 Dozer",
+  "step1": "Snap it.",
+  "step2": "Confirm it.",
+  "step3": "Forget it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Snap the ripper in a casual AI chat.",
+      "b": "Your AI offers to save it.",
+      "step": 1,
+      "fs": 55,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;min-width:760px;max-width:985px;box-sizing:border-box;padding:30px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"flex:none;width:110px;height:136px;border-radius:14px;background:#5b6b7f;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center\">IMG</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap;font-size:52px\">Ripper photo</div><div style=\"color:#6e6e73;font-size:38px;margin-top:8px\">Image</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:28px 40px\">Ripper tips replaced at 1,900 hours.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to <span style=\"white-space:nowrap\">Heavy Machinery - D5 Dozer</span>:<br><b>Ripper Tip and Retainer Replacement</b><br>Right ripper tooth tip had reached the replacement limit. Owner-supplied tip and retainer were installed and the remaining shank tips measured. Shanks, pins and ripper frame remained serviceable.</div>"
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 78,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Wear items not under the plan.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Cat Equipment Protection Plan — Powertrain + Hydraulics + Technology</b><br>Routine maintenance, cutting edges, ripper tips and other normal wear items are excluded.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 69,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for <span style=\"white-space:nowrap\">Heavy Machinery - D5 Dozer</span>.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to <span style=\"white-space:nowrap\">Heavy Machinery - D5 Dozer</span>.</span></div>"
+    },
+    {
+      "a": "Months later, a new chat.",
+      "b": "When were the tips done?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 71,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">When were the ripper tips last replaced?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">August 2026, at 1,900 hours: the right ripper tooth tip had reached its limit.<br><br>A new tip and retainer were installed ($690 in parts, $420 for dealer labor and inspection), and the shanks, pins and frame were still serviceable.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

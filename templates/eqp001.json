@@ -1,0 +1,53 @@
+{
+  "id": "EQP-001",
+  "link": "prosimulo.ai/d5-dozer",
+  "chat_title": "Heavy Machinery - D5 Dozer",
+  "step1": "Snap it.",
+  "step2": "Confirm it.",
+  "step3": "Forget it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Snap the seep in a casual AI chat.",
+      "b": "Your AI offers to save it.",
+      "step": 1,
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;min-width:760px;max-width:985px;box-sizing:border-box;padding:30px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"flex:none;width:110px;height:136px;border-radius:14px;background:#5b6b7f;color:#fff;font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center\">IMG</div><div><div style=\"font-weight:600;color:#1d1d1f;white-space:nowrap;font-size:52px\">Walkaround photo</div><div style=\"color:#6e6e73;font-size:38px;margin-top:8px\">Image</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:28px 40px\">Light seep at the left blade-angle hose connection. Meter 2,012.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to <span style=\"white-space:nowrap\">Heavy Machinery - D5 Dozer</span>:<br><b>Left Blade Angle Hose Connection — Hydraulic Oil Seep</b><br>On October 4, 2026, after operating the D5, a light hydraulic oil seep was observed at the left blade angle hose connection.</div>"
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 90,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Machine's working fine.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added to the same record:<br><b>Left Blade Angle Hose Connection — Hydraulic Oil Seep</b><br>Blade and machine functions remain normal.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 69,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for <span style=\"white-space:nowrap\">Heavy Machinery - D5 Dozer</span>.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to <span style=\"white-space:nowrap\">Heavy Machinery - D5 Dozer</span>.</span></div>"
+    },
+    {
+      "a": "Two months later, a new chat.",
+      "b": "Is it the same leak?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 45,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is this the same leak we fixed?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">A light seep showed up at the left blade-angle hose connection on October 4, at 2,012.4 hours, with the machine working normally.<br><br>The October 8 inspection found it still there, and nothing since shows a diagnosis or repair.<br><br>It's a repeat on that circuit: the left blade-angle hose was replaced at 1,710 hours for abrasion.<br><br>The Cat Equipment Protection Plan covers hydraulics but excludes wear and abrasion, which is why you paid $980 for the June hose.<br><br>Whether this one is covered depends on what the dealer finds.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
