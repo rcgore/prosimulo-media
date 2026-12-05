@@ -1,0 +1,48 @@
+{
+  "id": "MOV-013",
+  "link": "prosimulo.ai/family-move",
+  "chat_title": "Move planning",
+  "step1": "Think it through.",
+  "step2": "Save the final.",
+  "step3": "Then start.",
+  "strip_fs": 31,
+  "strip_gap": 20,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Rounds of back-and-forth?",
+      "b": "Save only the final.",
+      "step": 1,
+      "fs": 44,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Declutter, paint, carpet, clean, then photos.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Before listing: finish garage and basement declutter, paint touch-ups, new hall carpet, deep clean, then listing photos by February 22, 2027.<br>Painter's quote for touch-ups in the hallway, stairwell and two kids' bedrooms: $900. Available in February.<br>Flooring store quote to replace the worn upstairs hall carpet: $1,500 installed, about a two-week lead time.<br><br>Here are the 3 records I'd save to Family Move — Spring 2027:<br><b>Showing prep checklist</b><br><b>Prep quote — hall carpet</b><br><b>Prep quote — paint touch-ups</b></div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">3 records ready for Family Move — Spring 2027.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 3 records to Family Move — Spring 2027.</span></div>"
+    },
+    {
+      "a": "A new chat.",
+      "b": "When do we book the carpet?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's the order of the listing prep, and when do we have to book the carpet?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Finish the garage and basement declutter, then paint touch-ups ($900; the painter is available in February) and the new hall carpet ($1,500, about a two-week lead time), then a deep clean, with listing photos by February 22.<br><br>To install before the photos, book the carpet by about February 8.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
