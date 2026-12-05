@@ -1,0 +1,56 @@
+{
+  "id": "BIZ-057",
+  "link": "prosimulo.ai/northline",
+  "chat_title": "Northline Travel",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 28,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The practice rules are saved.",
+      "b": "Approved, rejected, candidate.",
+      "step": 1,
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved February 20, 2026</div><b>NLT-162 — Do Not Scale Sensational Durability Language</b><br>Airport-proof, baggage-handler-proof and indestructible will not be adopted. Decision: Rejected.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved April 25, 2026</div><b>NLT-164 — Match Destination to Customer Intent</b><br>Do not default all advertising to the homepage. Decision: Approved.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved July 30, 2026</div><b>NLT-128 — Demonstration-First Short-Form Opening</b><br>For short-form product video, test demonstration and problem-solving openings before brand-led openings. Status: Candidate.</div>"
+    },
+    {
+      "a": "The plan arrives.",
+      "b": "A file to check.",
+      "step": 2,
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:36px;min-width:900px;max-width:985px;box-sizing:border-box;padding:72px 48px;border:4px solid #d8dbe0;border-radius:50px;background:#f6f7f9\"><div style=\"width:220px;height:460px;flex:none;border-radius:24px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:700;color:#1d1d1f\">Agency-plan.pdf</div><div style=\"color:#6e6e73;font-size:44px;margin-top:12px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The agency's plan.</div>"
+    },
+    {
+      "a": "Check it against",
+      "b": "approved and rejected.",
+      "step": 2,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Check this plan against our approved and rejected practices.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Check for anything rejected: sensational durability language or always-on discounting.<br><br>Destinations must match intent, not default to the homepage.<br><br>Candidate practices like demonstration-first can be tested but aren't approved rules.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "Is demo-first approved?",
+      "step": 3,
+      "fs": 96,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is demo-first approved?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">No. It's a candidate.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

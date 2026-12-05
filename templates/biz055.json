@@ -1,0 +1,56 @@
+{
+  "id": "BIZ-055",
+  "link": "prosimulo.ai/northline",
+  "chat_title": "Northline Travel",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 28,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The rules are saved.",
+      "b": "CAC and ROAS guideposts.",
+      "step": 1,
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:34px;margin-bottom:8px\">Saved October 4, 2026</div><b>Work Trip Ready — Performance Management Plan</b><br>Primary operating guideposts: CAC ≤ $85. ROAS ≥ 3.5.<br><br>CAC ≤ $85 and ROAS ≥ 3.5: Continue.<br><br>CAC &gt; $85 but ROAS ≥ 3.5: Investigate before increasing spend.<br><br>CAC ≤ $85 but ROAS &lt; 3.5: Investigate order value, product mix, discounts, returns and attribution before increasing spend.<br><br>CAC &gt; $85 and ROAS &lt; 3.5: Reduce or stop the affected execution or channel.</div>"
+    },
+    {
+      "a": "The weekly report arrives.",
+      "b": "Two numbers to check.",
+      "step": 2,
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#f6f7f9;color:#1d1d1f;border:4px solid #d8dbe0;border-radius:50px;padding:40px 48px\">CAC $91. ROAS 3.8.</div><div style=\"align-self:flex-end;display:flex;align-items:center;gap:36px;min-width:900px;max-width:985px;box-sizing:border-box;padding:52px 48px;border:4px solid #d8dbe0;border-radius:50px;background:#f6f7f9\"><div style=\"width:220px;height:250px;flex:none;border-radius:24px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div><div><div style=\"font-weight:700;color:#1d1d1f\">Weekly-report.pdf</div><div style=\"color:#6e6e73;font-size:44px;margin-top:12px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The weekly report.</div>"
+    },
+    {
+      "a": "Check it against",
+      "b": "the saved rules.",
+      "step": 2,
+      "fs": 42,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do our rules say to do at these numbers?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Both met: continue.<br><br>CAC over $85 with ROAS at 3.5 or more: investigate before adding spend.<br><br>CAC at or under $85 with ROAS under 3.5: investigate order value, mix, discounts, returns and attribution.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What's the CAC guidepost?",
+      "step": 3,
+      "fs": 110,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's the CAC guidepost?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">$85.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
