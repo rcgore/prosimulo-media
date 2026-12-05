@@ -32,7 +32,7 @@
       "b": "Nothing is saved until you say so.",
       "step": 3,
       "fs": 67,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:24px\"><b>Office — photo inventory overview</b>&nbsp;— room total gains the lounge chair, $2,200.</div><div style=\"margin-bottom:24px\"><b>Great Room — photo inventory overview</b>&nbsp;— room total loses the lounge chair, $2,200.</div><div style=\"margin-top:24px\">2 records ready for Home Furnishings.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div></div>",
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:24px\"><b>Office — photo inventory overview</b>&nbsp;— lounge chair moved here; $2,200 value unchanged.</div><div style=\"margin-bottom:24px\"><b>Great Room — photo inventory overview</b>&nbsp;— lounge chair moved to the Office.</div><div style=\"margin-top:24px\">2 records ready for Home Furnishings.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div></div>",
       "strip_fs": 26,
       "strip_gap": 16
     },
@@ -41,7 +41,7 @@
       "b": "Every record it touched.",
       "step": 3,
       "fs": 90,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:30px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 2 records.</span></div><div style=\"margin-bottom:24px\"><b>Office — photo inventory overview</b>&nbsp;— room total gains the lounge chair, $2,200.</div><div style=\"margin-bottom:24px\"><b>Great Room — photo inventory overview</b>&nbsp;— room total loses the lounge chair, $2,200.</div></div>",
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:30px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 2 records.</span></div><div style=\"margin-bottom:24px\"><b>Office — photo inventory overview</b>&nbsp;— lounge chair moved here; $2,200 value unchanged.</div><div style=\"margin-bottom:24px\"><b>Great Room — photo inventory overview</b>&nbsp;— lounge chair moved to the Office.</div></div>",
       "strip_fs": 26,
       "strip_gap": 16
     },
@@ -56,7 +56,9 @@
       "cy": 600,
       "strip_text": "Works with the AI you already use.",
       "link": "prosimulo.ai/showcase.html",
-      "hfs": 44
+      "hfs": 44,
+      "strip_fs": 31,
+      "strip_gap": 20
     }
   ]
 }

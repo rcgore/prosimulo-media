@@ -56,7 +56,9 @@
       "cy": 600,
       "strip_text": "Works with the AI you already use.",
       "link": "prosimulo.ai/showcase.html",
-      "hfs": 44
+      "hfs": 44,
+      "strip_fs": 31,
+      "strip_gap": 20
     }
   ]
 }
