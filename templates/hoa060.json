@@ -1,0 +1,54 @@
+{
+  "id": "HOA-060",
+  "link": "prosimulo.ai/oak-hollow",
+  "chat_title": "Oak Hollow HOA Board",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The list is saved.",
+      "b": "Open items and dates.",
+      "fs": 42,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:38px;font-weight:600;margin-bottom:8px\">Saved November 18, 2026</div><b>Status summary for new officers</b><br>Status as of mid-November 2026 for the incoming officers: (1) pool contract renewal or rebid by February 15; (2) road resurfacing in April, $158,850 balance from reserves; (3) pool gate latch replacement before May; (4) reserves tight after paving, with pool resurfacing around 2030 and clubhouse HVAC within 3 years; (5) parking rule and pool rules in early 2027.<br><br><div style=\"color:#8e8e93;font-size:38px;font-weight:600;margin-bottom:8px\">Saved November 12, 2026</div><b>2027 calendar of deadlines</b><br>January 10 handoff summary; January 12 parking rule discussion; February 1 insurance renewal quote; February 15 pool contract decision; April road resurfacing; pool gate latch fixed before May opening.</div>",
+      "step": 1
+    },
+    {
+      "a": "The handoff arrives.",
+      "b": "Attach it.",
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:560px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Handoff-draft.pdf</div><div style=\"color:#6e6e73;font-size:0.9em;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The officers' handoff draft.</div>",
+      "step": 2
+    },
+    {
+      "a": "Check it against the list.",
+      "b": "See what's still open.",
+      "fs": 44,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Compare this handoff with our open items and calendar.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Check that it covers: the pool contract decision by February 15; paving in April, with $158,850 from reserves; the gate latch before the May opening; bank signature cards in January.<br><br>The insurance quote by February 1; the owner paving notice by early March; the parking rule on January 12; and the reserve study update for the clubhouse HVAC.</div>",
+      "step": 2
+    },
+    {
+      "a": "Catch it now.",
+      "b": "Anything easy to miss?",
+      "fs": 82,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Anything easy to miss?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The clubhouse HVAC: about $9,000 within 3 years, and not in the reserve study.</div>",
+      "step": 3
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
