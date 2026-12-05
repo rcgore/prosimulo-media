@@ -1,0 +1,57 @@
+{
+  "id": "BIZ-045",
+  "link": "prosimulo.ai/northline",
+  "chat_title": "Northline Travel",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Lessons that moved a plan.",
+      "b": "Saved across campaigns.",
+      "step": 1,
+      "fs": 40,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Northline Travel:</span><br><b>Work Trip Ready — Campaign Investment Decision</b><br><b>NLT-111 — Five Days. One Carry-On. — Campaign Result</b><br><b>NLT-126 — 30-Second Pack — Campaign Result</b><br><b>NLT-133 — ChatGPT Ads — Frequent Work Travel Result</b><br><b>NLT-139 — Google AI — Carry-On Decision Guide Result</b><br><b>NLT-114 — The Last Carry-On You'll Need — Rejection Decision</b></div>"
+    },
+    {
+      "a": "Which lessons",
+      "b": "changed a decision?",
+      "step": 2,
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">Which lessons changed a decision?</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Meta got 60%.",
+      "b": "A slogan was replaced.",
+      "step": 2,
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 40px\">Which lessons changed a decision?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Work Trip Ready's split: Meta got 60% because Five Days and 30-Second Pack favored demonstration creative.<br><br>ChatGPT Ads and Google AI got test budgets because their results justified more testing at higher CAC.<br><br>The rejected \"Last Carry-On\" became \"Designed for years of travel.\"</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "What did Meta get?",
+      "b": "$36,000, 60%.",
+      "step": 3,
+      "fs": 88,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:32px 42px\">What did Meta get?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">$36,000, 60%.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
