@@ -1,0 +1,58 @@
+{
+  "id": "MOV-026",
+  "link": "prosimulo.ai/family-move",
+  "chat_title": "Family Move — Spring 2027",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "Rental secured by April 1.",
+      "step": 1,
+      "title": "Family Move — Spring 2027",
+      "fs": 78,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 20, 2026</span><br><b>Key dates</b><br>Key dates: declutter January <span style=\"white-space:nowrap\">9–February</span> 20; listing photos by February 22; list March 1; school registration in March; rental secured by April 1; utilities set by May 1; packing May <span style=\"white-space:nowrap\">12–13;</span> load May 14; drive May 15; job starts May 24.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Planning where to eat.",
+      "step": 2,
+      "title": "Raleigh restaurants",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Best barbecue in Raleigh? Go.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Any good pizza places downtown?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Making a list of brunch spots.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Ooh, is there a food hall?</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "What's the next deadline?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 77,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">It's December 4, 2026. What's the next deadline on our moving plan?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">As of December 4, 2026, the next date is the start of decluttering: the garage, January <span style=\"white-space:nowrap\">9–10.</span><br><br>Then listing photos by February 22 and the listing on March 1.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "Anything due before that?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 100,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's due before that?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Nothing is overdue.<br><br>The pre-approval expires February 16 and will need a refresh.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
