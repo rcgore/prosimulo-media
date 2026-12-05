@@ -1,0 +1,57 @@
+{
+  "id": "SAL-044",
+  "link": "prosimulo.ai/coffee-prospects",
+  "chat_title": "Prospect list",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "One valve issue.",
+      "b": "One customer affected.",
+      "step": 1,
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on the prospect list:</span><br><b>Issue — Old Line valve misalignment</b><br><b>Customer feedback — Capitol Hill</b><br><b>Note — objections heard so far</b><br><b>Objection response — valve compatibility</b><br><b>Activity — Rivertown call</b><br><b>Metric — declines and reasons</b><br><b>Order — Old Line Coffee Works</b></div>"
+    },
+    {
+      "a": "Feedback and issues.",
+      "b": "Is there a pattern?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">Look at feedback and issues. Is there a pattern?</div>"
+    },
+    {
+      "a": "One issue, fixed.",
+      "b": "Valves keep coming up.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Look at feedback and issues. Is there a pattern?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">One issue: Old Line had about 3% crooked valves, replaced free.<br><br>Capitol Hill's bags run well on their filler.<br><br>Valve fit is also a common objection, and Rivertown declined over valve design.</div>"
+    },
+    {
+      "a": "Was Old Line made whole?",
+      "b": "Yes.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 90,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Was Old Line made whole?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Yes.<br><br>Replaced at no charge November 18.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
