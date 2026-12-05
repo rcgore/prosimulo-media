@@ -1,0 +1,57 @@
+{
+  "id": "FAM-041",
+  "link": "prosimulo.ai/family-records",
+  "chat_title": "Family Records",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Who's named for what,",
+      "b": "saved one record at a time.",
+      "step": 1,
+      "fs": 44,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Family Records:</span><br><b>Executor</b><br><b>Power of attorney</b><br><b>Fireproof box — what's inside</b><br><b>Email legacy settings</b><br><b>Password manager emergency access</b><br><b>Where to start in an emergency</b><br><b>Contact — neighbor with key</b><br><b>Open — tell the kids where this list is</b><br><b>Plan — walking the kids through this Item</b></div>"
+    },
+    {
+      "a": "How much depends",
+      "b": "on one person?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">Look across everything. How much of this depends on our older son alone?</div>"
+    },
+    {
+      "a": "Almost everything.",
+      "b": "The other two aren't named.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Look across everything. How much of this depends on our older son alone?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Almost everything.<br><br>He's the backup executor and second-named power of attorney, knows the fireproof box combination, is the email inactive-account contact and the password manager's emergency contact, and is the first call in an emergency, including for the neighbors.<br><br>The daughter and younger son aren't named in any of those roles, and none of the three has been walked through this Item yet.</div>"
+    },
+    {
+      "a": "Where the papers are.",
+      "b": "Who to call first.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What would the other two need to know?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Where the papers are: the fireproof box, the file cabinet, the green binder and the safe deposit box.<br><br>Who to call first: their older brother, then Henley & Ross.<br><br>The December 27 walkthrough covers all three.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "FAM-042",
+  "link": "prosimulo.ai/family-records",
+  "chat_title": "Family Records",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The box, the keys,",
+      "b": "and what's inside.",
+      "step": 1,
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Family Records:</span><br><b>Contact — bank</b><br><b>Safe deposit box</b><br><b>Safe deposit box — contents list</b><br><b>Spare keys</b><br><b>Heirlooms list</b><br><b>Marriage certificate</b><br><b>Savings bonds</b><br><b>Scanned documents backup</b><br><b>Contact — family attorney</b><br><b>Meeting with attorney</b></div>"
+    },
+    {
+      "a": "Who can open",
+      "b": "the safe deposit box?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">Who can actually open the safe deposit box, and what's in it that the kids would need?</div>"
+    },
+    {
+      "a": "Only the two of you are on it.",
+      "b": "No record says how the kids get in.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Who can actually open the safe deposit box, and what's in it that the kids would need?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Only the two of you are on the box at First Valley, and it takes the key and photo ID.<br><br>One key is in the fireproof box, the other with the attorney.<br><br>Inside: the ring meant for the daughter, the original marriage certificate, appraisals, savings bonds and the USB backup.<br><br>The records don't say how the children would get in.</div>"
+    },
+    {
+      "a": "Who to ask?",
+      "b": "The bank and the attorney.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Who could we ask about that?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The bank, which holds the box, and Henley & Ross, who hold the second key.<br><br>The attorney meeting is January 14.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

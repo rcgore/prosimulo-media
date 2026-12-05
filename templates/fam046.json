@@ -1,0 +1,57 @@
+{
+  "id": "FAM-046",
+  "link": "prosimulo.ai/family-records",
+  "chat_title": "Family Records",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Albums, recipes, a family tree,",
+      "b": "and the scanned papers.",
+      "step": 1,
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Family Records:</span><br><b>Scanned documents backup</b><br><b>Family history — photo albums</b><br><b>Photo scanning progress</b><br><b>Genealogy notes</b><br><b>Family recipe box</b><br><b>Plan — photo album scanning</b></div>"
+    },
+    {
+      "a": "If the house burned tonight,",
+      "b": "what couldn't be replaced?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">Which of our things exist in only one place?</div>"
+    },
+    {
+      "a": "The papers are backed up.",
+      "b": "Nine albums aren't.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Which of our things exist in only one place?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The papers are backed up: scans of the deed, wills, titles and insurance are on a USB drive and in the family cloud.<br><br>What isn't: 9 of 15 photo albums, the genealogy binder (back to the 1880s) and most of grandmother's recipes (30 are typed).<br><br>The albums and the genealogy binder sit together in the hall closet.</div>"
+    },
+    {
+      "a": "One album a week,",
+      "b": "done in early February.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What's the plan for those?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">One album a week, Sunday afternoons, oldest first, done in early February 2027, with names written on the back while relatives can still identify people.<br><br>Then the genealogy binder.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
