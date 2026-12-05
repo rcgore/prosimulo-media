@@ -1,0 +1,48 @@
+{
+  "id": "SAL-018",
+  "link": "prosimulo.ai/coffee-prospects",
+  "chat_title": "Tidewater prep",
+  "step1": "Think it through.",
+  "step2": "Save the final.",
+  "step3": "Then start.",
+  "strip_fs": 31,
+  "strip_gap": 20,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Rounds of back-and-forth?",
+      "b": "Save only the final.",
+      "step": 1,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Tidewater prep.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Mid-Atlantic Coffee Roasters — Prospect List:<br><br><b>Plan — Tidewater meeting</b><br>Tidewater Bean, Norfolk: about 900 lb a week and three cafes, the largest prospect.<br><br>You're meeting the head roaster at their roastery. Bring all three bag sizes and a printed quote for 5,000 12 oz bags, $2,750 plus plates.<br><br>You have permission to mention Capitol Hill as a reference.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 70,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Mid-Atlantic Coffee Roasters — Prospect List.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Mid-Atlantic Coffee Roasters — Prospect List.</span></div>"
+    },
+    {
+      "a": "It's December 2.",
+      "b": "Tidewater tomorrow?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">It's December 2. Brief me for the Tidewater meeting tomorrow.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Tidewater Bean, Norfolk: about 900 lb a week and three cafes, the largest prospect.<br><br>You're meeting the head roaster at their roastery. Bring all three bag sizes and a printed quote for 5,000 12 oz bags, $2,750 plus plates.<br><br>You have permission to mention Capitol Hill as a reference.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
