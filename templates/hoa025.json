@@ -1,0 +1,58 @@
+{
+  "id": "HOA-025",
+  "link": "prosimulo.ai/oak-hollow",
+  "chat_title": "Oak Hollow HOA Board",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "2027 dues stay at $1,560.",
+      "step": 1,
+      "title": "Oak Hollow HOA Board",
+      "fs": 70,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved November 10, 2026</span><br><br><b>Decision — keep 2027 dues flat</b><br><br>Decision: keep 2027 dues at $1,560. Why: reserve contributions are on schedule and 2026 operating spending is near budget. Ruled out: a 2% increase proposed for a larger pool reserve; revisit in 2028.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Raising dues.",
+      "step": 2,
+      "title": "Dues",
+      "fs": 88,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Dues should go up.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Even a little would help the pool reserve.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Better now than later.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Replying to the whole thread again.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "Why dues are flat.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 80,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Why are 2027 dues flat?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Reserve contributions are on schedule and 2026 operating spending is near budget, so dues stay at $1,560.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">A 2% increase for a larger pool reserve was ruled out; revisit it in 2028.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "When dues last went up.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 114,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">When did dues last go up?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">For 2026: up 4% to $1,560, for the road reserve shortfall in the 2024 reserve study.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

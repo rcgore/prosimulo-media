@@ -1,0 +1,58 @@
+{
+  "id": "HOA-023",
+  "link": "prosimulo.ai/oak-hollow",
+  "chat_title": "Oak Hollow HOA Board",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "Status for the new officers.",
+      "step": 1,
+      "title": "Oak Hollow HOA Board",
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved November 18, 2026</span><br><br><b>Status summary for new officers</b><br><br>Status as of mid-November 2026 for the incoming officers: (1) pool contract renewal or rebid by February 15; (2) road resurfacing in April, $158,850 balance from reserves; (3) pool gate latch replacement before May; (4) reserves tight after paving, with pool resurfacing around 2030 and clubhouse HVAC within 3 years; (5) parking rule and pool rules in early 2027.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Pickleball courts.",
+      "step": 2,
+      "title": "Pickleball courts",
+      "fs": 74,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What if we added pickleball courts?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Everyone's playing it now.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Lights for night games.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Buyers would love it.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "Decisions already pending.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What decisions are already in front of the board?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Five: the pool contract renewal or rebid by February 15; road resurfacing in April, with the $158,850 balance from reserves; the pool gate latch replaced before May; reserves tight after paving, with pool resurfacing around 2030 and clubhouse HVAC within 3 years; and the parking and pool rules in early 2027.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "Room for anything new?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 98,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is there room for anything new?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Reserves are tight after paving: about $59,500 plus 2027 contributions, with pool resurfacing ($62,000) around 2030.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
