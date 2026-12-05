@@ -1,0 +1,57 @@
+{
+  "id": "HOM-054",
+  "link": "prosimulo.ai/farmhouse",
+  "chat_title": "72 Bellwether Farm Road",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The quote is saved.",
+      "b": "So is the warranty.",
+      "step": 1,
+      "fs": 44,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:42px;font-weight:600\">Saved October 14, 2026</div><b>Open: furnace flame sensor</b><br>The furnace flame sensor is reading low. North County HVAC quoted $95 to replace it.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:42px;font-weight:600\">Saved July 2021</div><b>HVAC warranty</b><br>Manufacturer limited parts warranty on the furnace and air conditioner: 10 years, registered July 2021, runs through June 2031. North County HVAC's labor warranty was 2 years and ended June 2023, so labor is now billed even when a part is covered.</div>"
+    },
+    {
+      "a": "The invoice arrives.",
+      "b": "Flame sensor, $95 plus labor.",
+      "step": 2,
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:4px solid #d8dbe0;border-radius:44px;background:#f6f7f9;overflow:hidden\"><div style=\"height:620px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:200px;height:250px;border-radius:18px;background:#d93025;color:#fff;font-weight:700;font-size:60px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:36px 48px\"><div style=\"font-weight:700\">HVAC invoice</div><div style=\"margin-top:14px\">Flame sensor $95 plus labor</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The spring HVAC invoice.</div>",
+      "hfs": 44
+    },
+    {
+      "a": "Check the quote and warranty.",
+      "b": "What the records say.",
+      "step": 2,
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Check this HVAC invoice against the quote and our warranty.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The quote was $95 for the flame sensor.<br><br>The parts warranty runs to June 2031, so the part itself may be covered, but labor is billed since the labor warranty ended June 2023.</div>",
+      "hfs": 46
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What should the invoice show?",
+      "step": 3,
+      "fs": 68,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What should the invoice show?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The part, possibly covered by the parts warranty, and labor billed separately.</div>",
+      "hfs": 46
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
