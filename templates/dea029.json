@@ -1,0 +1,58 @@
+{
+  "id": "DEA-029",
+  "link": "prosimulo.ai/elm-street",
+  "chat_title": "Elm Street",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The notes are saved.",
+      "b": "West side of the city.",
+      "step": 1,
+      "title": "Elm Street",
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved September 18, 2026</span><br><b>Neighborhood notes</b><br><br>Elm Street on the west side of Lancaster city, near a grocery-anchored shopping center and a city bus line.<br><br>Nearby housing is mostly older apartment buildings, twins and rowhomes.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Two hours on forums.",
+      "step": 2,
+      "title": "The neighborhood",
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Two hours on the neighborhood forum.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">People keep mentioning the bus line.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is the grocery still the anchor over there?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">One more thread, then I'll stop.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "What do we already know?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do we already know about the neighborhood?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The west side of Lancaster city, near a grocery-anchored shopping center and a city bus line.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Nearby housing is mostly older apartment buildings, twins and rowhomes.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">School District of Lancaster.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "When did we tour?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">When did we tour?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">September 18, with the broker.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
