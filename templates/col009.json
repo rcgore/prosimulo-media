@@ -1,0 +1,52 @@
+{
+  "id": "COL-009",
+  "link": "prosimulo.ai/wine-cellar",
+  "chat_title": "Wine Collection",
+  "step1": "Snap it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Snap the cabinet in a casual AI chat.",
+      "b": "Your AI offers to save it.",
+      "step": 1,
+      "fs": 54,
+      "screen": "<img src=\"file:///home/claude/slides/col009_cabinet.png\" style=\"align-self:flex-end;width:480px;border-radius:30px\"><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:28px 40px\">34 bottles in the upper cabinet.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here are the 34 records I'd save to Wine Collection:<br><b>Wine Cabinet — Upper</b><br>All white: Leflaive Puligny-Montrachet, Fèvre Chablis, Niellon Chassagne, Lafon Meursault, German Rieslings, California Chardonnays.</div>",
+      "hfs": 46
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 74,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">About $7,820.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added to all 34 records:<br><b>Estimated values</b><br>About $7,820 in total. Three 2012 Ramey Hyde Chardonnays: window ended 2024.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 77,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">34 records ready for Wine Collection.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 34 records to Wine Collection.</span></div>"
+    },
+    {
+      "a": "Months later, a new chat.",
+      "b": "What's in the upper cabinet?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 66,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's in the upper cabinet?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">34 bottles, all white, about $7,820: Leflaive Puligny-Montrachet (2014 and 2019), Chablis, Chassagne and Meursault, German Rieslings, and California Chardonnays, including three 2012 Ramey that are past their window.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
