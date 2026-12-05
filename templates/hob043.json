@@ -1,0 +1,57 @@
+{
+  "id": "HOB-043",
+  "link": "prosimulo.ai/vegetable-garden",
+  "chat_title": "Vegetable Garden Log",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Two summers of weather notes,",
+      "b": "and how each tomato did.",
+      "step": 1,
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Vegetable Garden Log:</span><br><b>2025 note — Brandywine cracking</b><br><b>Lessons — 2025</b><br><b>2026 tomatoes — planted</b><br><b>Weather — July 2026 heat</b><br><b>Weather — August 2026 rain</b><br><b>Rain total — 2026 growing season</b><br><b>Lessons — 2026</b><br><b>Brandywine track record</b></div>"
+    },
+    {
+      "a": "A heat wave, then a storm.",
+      "b": "Which tomatoes held up?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">How did each tomato handle the heat wave and the August storm?</div>"
+    },
+    {
+      "a": "Cherry types kept setting fruit.",
+      "b": "Brandywine dropped and cracked.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">How did each tomato handle the heat wave and the August storm?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">July heat (six days over 95°F): Brandywine and Cherokee Purple dropped blossoms; the cherry types kept setting fruit.<br><br>August storm (3.1 inches): some cracking on Cherokee Purple and Brandywine; Celebrity and the cherry types barely cracked.<br><br>Brandywine also cracked badly after heavy August rain in 2025.</div>"
+    },
+    {
+      "a": "Which ones to count on?",
+      "b": "Celebrity and the cherry types.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 100,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Which ones should I count on?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Your 2026 lessons: Celebrity and the cherry types handled the heat and rain best.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
