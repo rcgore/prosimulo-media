@@ -1,0 +1,57 @@
+{
+  "id": "LAN-042",
+  "link": "prosimulo.ai/maple-street",
+  "chat_title": "Maple Street House",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Three years of repairs,",
+      "b": "each saved on its own.",
+      "step": 1,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Maple Street House:</span><br><b>Repair costs by year</b><br><b>Repair — running toilet (2024)</b><br><b>Repair — furnace igniter (2025)</b><br><b>Gutter cleaning (2025)</b><br><b>Repair — dishwasher not draining (2026)</b><br><b>Repair — bathroom faucet drip (2026)</b><br><b>Repair — AC not cooling (2026)</b><br><b>Repair — washer leak (2026)</b><br><b>Repair — garage door spring (2026)</b><br><b>Insurance and resale details</b></div>"
+    },
+    {
+      "a": "$72 the first year.",
+      "b": "What changed?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">How have repairs changed by year, and what's behind the increase?</div>"
+    },
+    {
+      "a": "$72, then $430.",
+      "b": "Then $950 so far.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">How have repairs changed by year, and what's behind the increase?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2024: $72. 2025: $430.<br><br>2026 so far: $950, the dishwasher, the faucet, the AC capacitor, the washer door seal and the garage door spring.<br><br>The furnace and AC date from 2011, and the 2026 total includes a $240 garage door quote with no invoice.</div>"
+    },
+    {
+      "a": "What's missing?",
+      "b": "One invoice.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 92,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What's missing from the records?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">An invoice for the $240 garage door repair.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
