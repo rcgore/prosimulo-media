@@ -1,0 +1,58 @@
+{
+  "id": "HOB-025",
+  "link": "prosimulo.ai/vegetable-garden",
+  "chat_title": "Vegetable Garden Log",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "Six beds, 4 by 8.",
+      "step": 1,
+      "fs": 80,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:38px\">Saved March 1, 2025</span><br><br><b>Garden layout</b><br><br>Six raised beds (4 x 8 ft), full sun, drip irrigation on a timer.<br><br>Zone 7a; average last frost April 20.</div>",
+      "title": "Vegetable Garden Log"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "New bed designs.",
+      "step": 2,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Sketching a whole new set of beds.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Curves. A keyhole. Taller sides.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The six we have can wait.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Still drawing.</div><div style=\"align-self:center;color:#8e8e93;font-size:36px\">… 40 messages later</div>",
+      "title": "New beds"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "The six beds we have?",
+      "step": 2,
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's the plan for the six beds we already have?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Tomatoes move off beds 4–5 in 2027, with the bed map still to finalize.<br><br>Bed 6 holds garlic until the early-July harvest, and beds 1–5 have winter rye until April.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Back on track.",
+      "b": "Which beds are open?",
+      "step": 3,
+      "fs": 100,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which beds are open for tomatoes?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Beds 3 and 6 were clear both years, but bed 6 has garlic until early July.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
