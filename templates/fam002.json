@@ -1,0 +1,51 @@
+{
+  "id": "FAM-002",
+  "link": "prosimulo.ai/family-records",
+  "chat_title": "Family Records",
+  "step1": "Snap it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Got the open box?",
+      "b": "Send it to your AI and save it.",
+      "step": 1,
+      "fs": 47,
+      "screen": "<img src=\"file:///home/claude/slides/fam002_openbox.png\" style=\"align-self:flex-end;width:760px;border-radius:30px\"><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:28px 40px\">Deed, both car titles in the blue folder, birth certificates in the red folder.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Family Records:<br><b>Fireproof box — what's inside</b><br>Home office closet, top shelf: original house deed, both car titles (blue folder), unsigned will copies, birth certificates, a copy of the marriage certificate, Social Security cards.</div>"
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 80,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Yes, and the discharge papers and one safe deposit key.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added to the same record:<br><b>Fireproof box — what's inside</b><br>Military discharge papers and one safe deposit box key.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 80,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Family Records.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Family Records.</span></div>"
+    },
+    {
+      "a": "A year later, a new chat.",
+      "b": "Who knows the combination?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 59,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's in the fireproof box, and who knows the combination?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The original house deed, both car titles (blue folder), unsigned will copies, birth certificates (red folder), a copy of the marriage certificate, Social Security cards, the military discharge papers and one safe deposit box key.<br><br>Both of you and the older son know the combination; it isn't stored here.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
