@@ -1,0 +1,51 @@
+{
+  "id": "HOM-002",
+  "link": "prosimulo.ai/farmhouse",
+  "chat_title": "72 Bellwether Farm Road",
+  "step1": "Snap it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Got a photo of the yard?",
+      "b": "Send it to your AI and save it.",
+      "step": 1,
+      "fs": 54,
+      "screen": "<img src=\"file:///home/claude/slides/hom002_yard.png\" style=\"align-self:flex-end;width:760px;border-radius:30px\"><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">1,000-gallon tank, lid about 22 feet off the northeast corner.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to <span style=\"white-space:nowrap\">72 Bellwether Farm Road:</span><br><b>Septic system</b><br>Septic: 1,000-gallon concrete tank with the access lid about 22 ft from the northeast corner of the house.</div>"
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 86,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Leach field behind the barn. Don't park on it.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added to the same record:<br><b>Septic system</b><br>Leach field in the open area behind the barn. Do not park vehicles on the field.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 74,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for <span style=\"white-space:nowrap\">72 Bellwether Farm Road.</span><br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to <span style=\"white-space:nowrap\">72 Bellwether Farm Road.</span></span></div>"
+    },
+    {
+      "a": "Months later, a new chat.",
+      "b": "Where's the lid?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The pumper's coming. Where's the lid, and where can't the truck park?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The 1,000-gallon concrete tank's access lid is about 22 feet from the northeast corner of the house.<br><br>The leach field is in the open area behind the barn; don't park vehicles on it.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
