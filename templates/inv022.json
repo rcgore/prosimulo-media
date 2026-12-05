@@ -1,0 +1,58 @@
+{
+  "id": "INV-022",
+  "link": "prosimulo.ai/home-inventory",
+  "chat_title": "Home Furnishings",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "Five steps, in order.",
+      "step": 1,
+      "title": "Home Furnishings",
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:36px\">Saved December 3, 2026</span><br><b>Plan — strengthen the inventory</b><br>Final plan, in order:<br>1. Close-up photos and any paperwork for the four biggest low-confidence items: closet cabinetry, wine racking, office cabinetry and the shoe collection.<br>2. Look for receipts for the Great Room sofa, armchairs and any other purchase since 2020.<br>3. Count the collections whose quantities were never verified (shoes, handbags, books, glassware).<br>4. Settle the one \"verify\" item with the insurer.<br>5. Save every new purchase, sale or move the same day.<br>Not part of this plan: wine, the car and jewelry.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "One book spine at a time.",
+      "step": 2,
+      "title": "Book spines",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Photographing every book spine in the office. Shelf by shelf.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Should I log the titles too? Maybe editions.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Halfway through the second shelf.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Might do the bedroom bookcase next.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "Are the books first?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 69,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Is cataloging books on our plan, or is there something bigger first?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Counting the books is step 3, with the shoes, handbags and glassware.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Step 1 comes first: close-ups and paperwork for the four biggest low-confidence items, the closet cabinetry, wine racking, office cabinetry and shoe collection.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "Which item is first?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 130,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which item is first?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The closet cabinetry, $24,000, low confidence.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
