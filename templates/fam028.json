@@ -1,0 +1,64 @@
+{
+  "id": "FAM-028",
+  "link": "prosimulo.ai/family-records",
+  "chat_title": "Family Records — Where Things Are",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "Sunday, December 27.",
+      "step": 1,
+      "title": "Family Records — Where Things Are",
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:34px\">Saved December 3, 2026</span><br><b>Plan — walking the kids through this Item</b><br>Final plan, after several rounds of planning in chat: walk all three adult children through this Item on Sunday, December 27, 2026, when they're home for the holidays.<br><br>Order:<br>1. The fireproof box, office closet, top shelf: what's inside. The combination stays with the older son, as now.<br>2. The file cabinet, drawer by drawer.<br>3. The green binder (insurance).<br>4. The safe deposit box at First Valley Bank: what's in it and where the two keys are.<br>5. Who to call first.<br>6. How to ask questions about this Item from their own phones.</div>",
+      "strip_fs": 28,
+      "strip_gap": 12
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Redesigning every folder.",
+      "step": 2,
+      "title": "Before the visit",
+      "fs": 66,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Before the kids come, let's redo every folder.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">New drawer system, top to bottom?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Rename everything so it's obvious.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">It has to be perfect by December 27.</div><div style=\"align-self:flex-start;max-width:985px;color:#8e8e93;font-size:36px\">… 40 messages later</div>",
+      "strip_fs": 28,
+      "strip_gap": 12
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "Reorganize first?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 66,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Do we need to reorganize before December 27, or does the plan work as is?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The plan works as is.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Every paper on the checklist is already located and recorded.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The walkthrough shows the kids where things are: the box, the cabinet, the green binder, the bank box, who to call and how to ask questions.</div>",
+      "strip_fs": 28,
+      "strip_gap": 12
+    },
+    {
+      "a": "Back on track.",
+      "b": "What comes afterward?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 124,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do we do afterward?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Close the open item \"tell the kids where this list is.\"</div>",
+      "strip_fs": 28,
+      "strip_gap": 12
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
