@@ -1,0 +1,51 @@
+{
+  "id": "INV-005",
+  "link": "prosimulo.ai/home-inventory",
+  "chat_title": "Home Furnishings",
+  "step1": "Snap it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Got the appliance labels?",
+      "b": "Send it to your AI and save it.",
+      "step": 1,
+      "fs": 71,
+      "screen": "<div style=\"align-self:flex-end;display:flex;align-items:center;gap:30px;width:760px;box-sizing:border-box;padding:30px 36px;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9\"><div style=\"width:110px;height:136px;flex:none;border-radius:14px;background:#123A5A;color:#fff;font-weight:700;font-size:27px;letter-spacing:1px;display:flex;align-items:center;justify-content:center\">PHOTO</div><div><div style=\"font-weight:600;color:#1d1d1f;font-size:44px\">Laundry-Labels.jpg</div><div style=\"color:#6e6e73;font-size:38px;margin-top:8px\">JPG image</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">LG pair, March 2024, $2,300.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Home Furnishings:<br><b>Laundry Room — washer and dryer purchase</b><br>LG washer and dryer, bought together in March 2024 for $2,300 for the pair.</div>"
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Store plan through March 2029.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Laundry Room — washer and dryer warranty</b><br>The <span style=\"white-space:nowrap\">1-year</span> manufacturer warranty ended March 2025. A <span style=\"white-space:nowrap\">5-year</span> store protection plan bought with the pair covers both machines through March 2029.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 76,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Home Furnishings.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Home Furnishings.</span></div>"
+    },
+    {
+      "a": "Months later, a new chat.",
+      "b": "Is the dryer still covered?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 61,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The dryer's not heating. Is it still covered?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Yes, by the store plan.<br><br>The LG washer and dryer were bought together in March 2024 for $2,300.<br><br>The <span style=\"white-space:nowrap\">1-year</span> manufacturer warranty ended March 2025, but a <span style=\"white-space:nowrap\">5-year</span> store protection plan bought with the pair covers both machines through March 2029.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
