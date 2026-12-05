@@ -1,0 +1,57 @@
+{
+  "id": "FRE-044",
+  "link": "prosimulo.ai/cedar-pine",
+  "chat_title": "Cedar & Pine",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 26,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Approvals, with dates.",
+      "b": "Saved as they came in.",
+      "step": 1,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Cedar & Pine:</span><br><b>Mood board presented</b><br><b>Decision — logo concept A approved with changes</b><br><b>Logo final approved</b><br><b>Approval — palette by email</b><br><b>Approval — 7th label change by email</b><br><b>Approval — menu board change by email</b><br><b>Approval — labels by email</b><br><b>Client contacts</b></div>"
+    },
+    {
+      "a": "List every approval.",
+      "b": "With its date.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">List every approval with its date.</div>"
+    },
+    {
+      "a": "Seven approvals, dated.",
+      "b": "From mood board to labels.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">List every approval with its date.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Mood board: September 2.<br><br>Logo concept A: September 16. Logo final: September 23.<br><br>Palette: September 30, both owners.<br><br>7th label change: October 20, Dev. Menu board change: October 27, Dev.<br><br>All seven labels: November 4, both owners.</div>"
+    },
+    {
+      "a": "Who approves cost?",
+      "b": "Dev.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Who approves cost?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Dev.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
