@@ -1,0 +1,57 @@
+{
+  "id": "WRI-046",
+  "link": "prosimulo.ai/series-bible",
+  "chat_title": "Series bible",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 26,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Two 1911 chapters,",
+      "b": "plus the rules and the people.",
+      "step": 1,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on the series bible:</span><br><b>Timeline — Chapter 18: electrification, spring 1911</b><br><b>Timeline — Chapter 19: Thomas leaves the island, 1911</b><br><b>Continuity rule — no electric light until 1911</b><br><b>Research — 1910s electrification</b><br><b>Character — Ruth Ellery (aunt)</b><br><b>Character — Thomas Ellery (father, head keeper)</b><br><b>Timeline — Chapter 1: the November 1898 storm</b></div>"
+    },
+    {
+      "a": "What changes",
+      "b": "in 1911?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">What happens in 1911, across chapters?</div>"
+    },
+    {
+      "a": "Spring: the electric light.",
+      "b": "Autumn: Thomas leaves.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:32px 42px\">What happens in 1911, across chapters?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Spring 1911: Gull Rock is electrified, chapter 18, with the kerosene lamp kept as backup; Nora is the only one who knows both systems.<br><br>Autumn 1911: Thomas, nearly blind, moves to Port Wren to live with Ruth, chapter 19, and his farewell to the lamp mirrors chapter 1.</div>"
+    },
+    {
+      "a": "Where does Thomas go?",
+      "b": "Port Wren, to Ruth.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Who takes Thomas in?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">His sister Ruth.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

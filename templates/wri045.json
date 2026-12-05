@@ -1,0 +1,57 @@
+{
+  "id": "WRI-045",
+  "link": "prosimulo.ai/series-bible",
+  "chat_title": "Series bible",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 26,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Four middle chapters,",
+      "b": "plus the beta feedback.",
+      "step": 1,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on the series bible:</span><br><b>Timeline — Chapter 10: the night watches, 1905</b><br><b>Timeline — Chapter 11: Samuel leaves, 1906</b><br><b>Timeline — Chapter 12: the ice storm, 1907</b><br><b>Timeline — Chapter 13: Margaret visits, 1908</b><br><b>Open — tighten the middle</b><br><b>Beta feedback summary</b><br><b>Object — Nora's private logbook</b></div>"
+    },
+    {
+      "a": "Readers said the middle.",
+      "b": "What's in it?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">What's in the middle chapters, and what did readers say?</div>"
+    },
+    {
+      "a": "Chapters 10–13.",
+      "b": "Cut about 4,000 words.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:32px 42px\">What's in the middle chapters, and what did readers say?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Chapters 10–13, 1905–1908: the night watches and private logbook, Samuel's departure, the ice storm, and Margaret's visit.<br><br>Beta readers said the middle drags.<br><br>The goal is to cut about 4,000 words, possibly by combining chapters 12 and 13.</div>"
+    },
+    {
+      "a": "One option:",
+      "b": "combine 12 and 13.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What's the option?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Combine chapters 12 and 13.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
