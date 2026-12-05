@@ -1,0 +1,51 @@
+{
+  "id": "DEA-008",
+  "link": "prosimulo.ai/elm-street",
+  "chat_title": "Elm Street",
+  "step1": "Chat it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Mention lead paint in a casual AI chat.",
+      "b": "Your AI offers to save it.",
+      "step": 1,
+      "fs": 65,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Built 1972, before 1978, so lead disclosure rules apply.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Elm&nbsp;Street:<br><b>Lead paint&nbsp;disclosure</b><br>Because the building was built before 1978, federal <span style=\"white-space:nowrap\">lead-based</span> paint disclosure rules apply to leases and the sale. Ask the seller for any lead inspection reports.</div>"
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 63,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Yes, and the seller questions: laundry, utility bills, leases, violations, 4A.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Questions for the&nbsp;seller</b><br>Questions sent to the broker for the seller: laundry income records; 24 months of utility bills; copies of all leases; any open municipal violations; why 4A has been vacant since September.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 75,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Elm&nbsp;Street.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Elm&nbsp;Street.</span></div>"
+    },
+    {
+      "a": "Weeks later, a new chat.",
+      "b": "What did we ask the seller?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do we know about lead paint, and what did we ask the seller?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Built before 1978, so federal <span style=\"white-space:nowrap\">lead-based</span> paint disclosure rules apply to leases and the sale; ask the seller for any lead inspection reports.<br><br>Sent to the seller through the broker: laundry records, 24 months of utility bills, copies of all leases, any open municipal violations, and why 4A has been vacant since September.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
