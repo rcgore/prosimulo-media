@@ -1,0 +1,57 @@
+{
+  "id": "FRE-053",
+  "link": "prosimulo.ai/cedar-pine",
+  "chat_title": "Client — Cedar & Pine Bakery Rebrand",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 28,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The label requirements are saved.",
+      "b": "So is the grocer's barcode area.",
+      "step": 1,
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:36px;font-weight:600\">Saved October 8, 2026</div><b>Label content requirements</b><br>Each label must include: product name, net weight, ingredient list, allergen statement line, bakery name and address, and a blank best-by area for a date stamp. Owners supply all ingredient and allergen text and confirm it is accurate.<br><br><div style=\"color:#8e8e93;font-size:36px;font-weight:600\">Saved October 28, 2026</div><b>Grocer requirement found</b><br>One of the grocers requires space for a barcode sticker. Added a 1 x 0.75 inch blank barcode area on all labels during round 2, within scope.</div>",
+      "hfs": 46
+    },
+    {
+      "a": "The client sends label text.",
+      "b": "Attach it.",
+      "step": 2,
+      "fs": 77,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:662px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Label-text.pdf</div><div style=\"color:#6e6e73;font-size:0.85em;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The client sent label text.</div>"
+    },
+    {
+      "a": "Check it against",
+      "b": "what every label needs.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 70,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Does this text have everything a label needs?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Every label needs the product name, net weight, ingredient list, allergen statement line, bakery name and address, and a blank best-by area.<br><br>The layout also needs the <span style=\"white-space:nowrap\">1 × 0.75 inch</span> barcode area for the grocer.</div>"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "Who confirms the text?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 172,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Who confirms the text?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The owners.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
