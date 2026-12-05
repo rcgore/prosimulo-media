@@ -1,0 +1,60 @@
+{
+  "id": "WRI-039",
+  "link": "prosimulo.ai/series-bible",
+  "chat_title": "Series Bible",
+  "step1": "Change it once.",
+  "step2": "Find what it touches.",
+  "step3": "Update it everywhere.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "One character may change.",
+      "b": "Say it once.",
+      "step": 1,
+      "fs": 110,
+      "strip_fs": 26,
+      "strip_gap": 14,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">What if the inspector is a&nbsp;woman?</div>"
+    },
+    {
+      "a": "What does it touch?",
+      "b": "Your AI checks the bible.",
+      "step": 2,
+      "fs": 49,
+      "strip_fs": 26,
+      "strip_gap": 14,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Where does Barrow appear, and what does our research say about women in the&nbsp;service?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Lieutenant Barrow praises the logbook in chapter 6 and sits on the 1912 inquiry in chapter&nbsp;20.<br><br>Research: women did serve as keepers and assistants, often after a father or husband died or retired, though it was&nbsp;uncommon.<br><br>No specific source&nbsp;yet.<br><br>Records to update: Character — Lt. Barrow and the Chapter 6 and 20&nbsp;timelines.</div>"
+    },
+    {
+      "a": "Update them together.",
+      "b": "Nothing is saved yet.",
+      "step": 3,
+      "fs": 81,
+      "strip_fs": 26,
+      "strip_gap": 14,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-top:0px\"><b>Character&nbsp;— Lt.&nbsp;Barrow</b></div><div style=\"margin-top:16px\"><b>Timeline&nbsp;—&nbsp;Chapter&nbsp;6</b></div><div style=\"margin-top:16px\"><b>Timeline&nbsp;—&nbsp;Chapter&nbsp;20</b></div></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">3 records ready for Series&nbsp;Bible.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to&nbsp;discard.</div>"
+    },
+    {
+      "a": "Consistent again.",
+      "b": "Every record it touches.",
+      "step": 3,
+      "fs": 98,
+      "strip_fs": 26,
+      "strip_gap": 14,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 3&nbsp;records.</span></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-top:22px\"><b>Character&nbsp;— Lt.&nbsp;Barrow</b></div><div style=\"margin-top:22px\"><b>Timeline&nbsp;— Chapter&nbsp;6</b></div><div style=\"margin-top:22px\"><b>Timeline&nbsp;— Chapter&nbsp;20</b></div></div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
