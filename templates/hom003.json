@@ -1,0 +1,51 @@
+{
+  "id": "HOM-003",
+  "link": "prosimulo.ai/farmhouse",
+  "chat_title": "72 Bellwether Farm Road",
+  "step1": "Snap it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Snap the filter label in a casual AI chat.",
+      "b": "Your AI offers to save it.",
+      "step": 1,
+      "fs": 50,
+      "screen": "<img src=\"file:///home/claude/slides/hom003_filter.png\" style=\"align-self:flex-end;width:760px;border-radius:30px\"><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\"><span style=\"white-space:nowrap\">16 x 25 x 4,</span> MERV 11, every <span style=\"white-space:nowrap\">6 months.</span></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to <span style=\"white-space:nowrap\">72 Bellwether Farm Road:</span><br><b>HVAC filter schedule</b><br>Filter rule: replace the <span style=\"white-space:nowrap\">4-inch</span> <span style=\"white-space:nowrap\">16 x 25 x 4</span> MERV 11 media filter every 6 months. Last changed October 14, 2026 at the <span style=\"white-space:nowrap\">tune-up;</span> next due April 2027.</div>"
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 88,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Spare on the basement shelf.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added to the same record:<br><b>HVAC filter schedule</b><br>One spare is on the basement shelf by the furnace.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 74,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for <span style=\"white-space:nowrap\">72 Bellwether Farm Road.</span><br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to <span style=\"white-space:nowrap\">72 Bellwether Farm Road.</span></span></div>"
+    },
+    {
+      "a": "Months later, a new chat.",
+      "b": "Which filter, and when?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 66,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What filter does the furnace take, and when is it due?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">A <span style=\"white-space:nowrap\">4-inch</span> media filter, <span style=\"white-space:nowrap\">16 x 25 x 4,</span> MERV 11, replaced every 6 months.<br><br>It was last changed October 14, 2026 at the <span style=\"white-space:nowrap\">tune-up,</span> so the next is due April 2027.<br><br>One spare is on the basement shelf by the furnace.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
