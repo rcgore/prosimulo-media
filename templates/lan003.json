@@ -1,0 +1,52 @@
+{
+  "id": "LAN-003",
+  "link": "prosimulo.ai/maple-street",
+  "chat_title": "Maple Street House",
+  "step1": "Chat it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Mention the utilities in a casual AI chat.",
+      "b": "Your AI offers to save it.",
+      "step": 1,
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Tenant: electric and gas.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Maple Street House:<br><b>Utilities split</b><br>Tenant pays electric and gas.</div>",
+      "hfs": 44
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Owner: water, sewer, trash, internet.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added to the same record:<br><b>Utilities split</b><br>Owner pays water, sewer and trash (about $85 per month) and includes internet as part of the furnished rental (about $70 per month).</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Maple Street House.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Maple Street House.</span></div>"
+    },
+    {
+      "a": "Months later, a new chat.",
+      "b": "Which bills do we pay?",
+      "step": 3,
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which utilities do we pay, and about how much?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The tenant pays electric and gas.<br><br>You pay water, sewer and trash, about $85 a month, and include internet, about $70 a month, as part of the furnished rental.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
