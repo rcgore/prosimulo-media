@@ -1,0 +1,53 @@
+{
+  "id": "REN-001",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "chat_title": "Bathroom remodel",
+  "step1": "Snap it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Snap the old tub drain.",
+      "b": "Your AI offers to save it.",
+      "step": 1,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Old tub drain is at the left end, about 14 inches from the back wall.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Upstairs Bathroom Remodel:<br><b>Measurement: existing tub drain location</b><br>Existing tub drain is at the left end of the alcove, about 14 inches from the back wall. A left-drain shower base would reuse this location with a short offset.</div>",
+      "hfs": 48
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Left-drain base, <span style=\"white-space:nowrap\">AX-6030-L</span>.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Selection: shower base <span style=\"white-space:nowrap\">AX-6030-L</span></b><br>60 × 30 inch alcove base, left drain, model <span style=\"white-space:nowrap\">AX-6030-L</span>. Status: chosen.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Upstairs Bathroom Remodel.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Upstairs Bathroom Remodel.</span></div>"
+    },
+    {
+      "a": "Before you order the base.",
+      "b": "Which side is the drain?",
+      "step": 3,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which side is the drain, and does the base we picked match it?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The old tub drain is at the left end of the alcove, about 14 inches from the back wall.<br><br>The base you chose, <span style=\"white-space:nowrap\">AX-6030-L</span>, is a left-drain base, so it reuses that location with a short offset.<br><br>Still open: confirm the drain side with the contractor before ordering the base.</div>",
+      "title": "New chat",
+      "hfs": 46
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
