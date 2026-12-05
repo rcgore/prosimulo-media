@@ -1,0 +1,54 @@
+{
+  "id": "HOA-033",
+  "link": "prosimulo.ai/oak-hollow",
+  "chat_title": "Oak Hollow HOA Board",
+  "step1": "Change it once.",
+  "step2": "Find what it touches.",
+  "step3": "Update it everywhere.",
+  "strip_fs": 26,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "One thing changed.",
+      "b": "The treasurer starts later.",
+      "step": 1,
+      "fs": 120,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">New treasurer starts <span style=\"white-space:nowrap\">mid-February.</span></div>"
+    },
+    {
+      "a": "What depends on January?",
+      "b": "Your AI checks the records.",
+      "step": 2,
+      "fs": 49,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">What depends on the new treasurer being in place in January?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The bank signature cards: in January the new treasurer is added so two current officers can sign the $158,850 paving payment, and checks over $5,000 need two signatures.<br><br>The handoff summary is due January 10, the insurance quote February 1 and the pool contract decision February 15.<br><br>Records to update: Open — bank signers update, Plan — paving project, start to finish, and Open — handoff for incoming treasurer and secretary.</div>"
+    },
+    {
+      "a": "Update them together.",
+      "b": "Nothing is saved yet.",
+      "step": 3,
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:18px\"><b>Open — bank signers update</b></div><div style=\"margin-bottom:18px\"><b>Plan — paving project, start to finish</b></div><div style=\"margin-bottom:18px\"><b>Open — handoff for incoming treasurer and secretary</b></div><div style=\"margin-top:30px\">3 records ready for Oak Hollow HOA Board.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div></div>"
+    },
+    {
+      "a": "Consistent again.",
+      "b": "Every record it touches.",
+      "step": 3,
+      "fs": 82,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:30px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 3 records.</span></div><div style=\"margin-bottom:18px\"><b>Open — bank signers update</b></div><div style=\"margin-bottom:18px\"><b>Plan — paving project, start to finish</b></div><div style=\"margin-bottom:18px\"><b>Open — handoff for incoming treasurer and secretary</b></div></div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
