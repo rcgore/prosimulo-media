@@ -1,0 +1,57 @@
+{
+  "id": "REN-053",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "chat_title": "Upstairs Bathroom Remodel",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 28,
+  "strip_gap": 14,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The decision is saved.",
+      "b": "$24,600 plus changes.",
+      "fs": 42,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:42px;font-weight:600\">Saved October 30, 2026</div><b>Contract signed — Brookside</b><br>Contract signed with Brookside Renovation Co. for $24,600.<br><br><div style=\"color:#8e8e93;font-size:42px;font-weight:600\">Saved November 8, 2026</div><b>Change order 1 — replacement window</b><br>+$460. Contract now $25,060.<br><br><div style=\"color:#8e8e93;font-size:42px;font-weight:600\">Saved November 13, 2026</div><b>Change order 2 — fan duct to gable</b><br>+$325. Contract now $25,385.<br><br><div style=\"color:#8e8e93;font-size:42px;font-weight:600\">Saved November 20, 2026</div><b>Reminder — final payment conditions</b><br>The final 30% payment ($7,380) is due only after the final inspection passes and the punch list is complete.</div>",
+      "step": 1,
+      "hfs": 46
+    },
+    {
+      "a": "The final invoice arrives.",
+      "b": "Attach it.",
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:680px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:32px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Final-invoice.pdf</div><div style=\"color:#1d1d1f;font-size:48px;margin-top:12px;font-weight:600;line-height:1.25\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The final invoice came in.</div>",
+      "step": 2
+    },
+    {
+      "a": "Check the amount",
+      "b": "and the conditions.",
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Check this final invoice. Is it the right amount, and have the conditions been met?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The contract is $24,600 plus two change orders, $785, for $25,385.<br><br>The final 30% is $7,380; the records don't say when the change orders are billed.<br><br>It's due only after the final inspection passes and the punch list is complete, and you get lien waivers with it.</div>",
+      "step": 2,
+      "title": "New chat"
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What comes with it?",
+      "fs": 100,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What do I get with the payment?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Lien waivers from Brookside.</div>",
+      "step": 3,
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
