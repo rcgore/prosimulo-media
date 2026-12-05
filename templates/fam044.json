@@ -1,0 +1,57 @@
+{
+  "id": "FAM-044",
+  "link": "prosimulo.ai/family-records",
+  "chat_title": "Family Records",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Tax returns, receipts,",
+      "b": "and the closing binder.",
+      "step": 1,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Family Records:</span><br><b>Tax return retention</b><br><b>Shredding log 2026</b><br><b>Tax returns</b><br><b>Home improvement records</b><br><b>House purchase and closing papers</b><br><b>Title insurance policy</b><br><b>Mortgage payoff</b></div>"
+    },
+    {
+      "a": "Shredding every spring.",
+      "b": "Anything we keep longer?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">We shred old tax returns every spring. Is there anything we keep longer, and why?</div>"
+    },
+    {
+      "a": "Returns go after 7 years.",
+      "b": "Some house papers are kept longer.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">We shred old tax returns every spring. Is there anything we keep longer, and why?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Yes.<br><br>Tax returns go after 7 years, shredded each spring (the 2018 return in April 2026).<br><br>Kept longer: the improvement receipts back to 2009 (kitchen, roof, windows, furnace and AC), useful for the cost basis if the house is sold; the 1994 closing binder with the title insurance policy; and the mortgage payoff letter and release.</div>"
+    },
+    {
+      "a": "Where are they?",
+      "b": "All in the file cabinet.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Where are those?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The improvement receipts are in an accordion folder in the file cabinet.<br><br>The closing binder, with the title policy and the mortgage release, is in the top drawer.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
