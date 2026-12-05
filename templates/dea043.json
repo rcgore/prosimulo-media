@@ -1,0 +1,57 @@
+{
+  "id": "DEA-043",
+  "link": "prosimulo.ai/elm-street",
+  "chat_title": "Elm Street",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The seller's expenses.",
+      "b": "And ours.",
+      "step": 1,
+      "fs": 42,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Elm Street:</span><br><b>Our expenses vs seller T-12</b><br><b>Seller trailing 12 months</b><br><b>Underwriting expense — real estate taxes</b><br><b>Underwriting expense — repairs and maintenance</b><br><b>Underwriting expense — management</b><br><b>Assumption — operating expense ratio 42%</b><br><b>Expense breakdown check</b></div>"
+    },
+    {
+      "a": "Where do ours differ",
+      "b": "from the seller's?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">Where do our expenses differ from the seller's?</div>"
+    },
+    {
+      "a": "Ours run $6,028 higher.",
+      "b": "Taxes, repairs, management.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Where do our expenses differ from the seller's?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Ours run $6,028 above the seller's $68,856.<br><br>Taxes +$3,500 for reassessment and repairs +$2,400 for deferred maintenance.<br><br>And a 6% management fee the seller doesn't pay, offset by lower amounts in other lines.</div>"
+    },
+    {
+      "a": "Our expense ratio.",
+      "b": "42% of EGI.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 68,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What's our expense ratio?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">42% of EGI.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
