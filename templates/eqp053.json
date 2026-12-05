@@ -1,0 +1,56 @@
+{
+  "id": "EQP-053",
+  "link": "prosimulo.ai/d5-dozer",
+  "chat_title": "Heavy Machinery — D5 Dozer",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Every measurement is saved.",
+      "b": "500 to 1,900 hours.",
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved August 26, 2026</div><b>Custom Track Service — 1,900 Hours</b><br>Overall undercarriage wear measured 42%.<br><br><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved April 5, 2026</div><b>Custom Track Service — 1,500 Hours</b><br>31%.<br><br><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved July 17, 2025</div><b>Custom Track Service — 1,000 Hours</b><br>20%.<br><br><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved October 4, 2024</div><b>Custom Track Service — 500 Hours</b><br>9%.</div>",
+      "step": 1,
+      "hfs": 48
+    },
+    {
+      "a": "The new report arrives.",
+      "b": "It reads 47%.",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:662px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Track-report.pdf</div><div style=\"color:#6e6e73;font-size:0.85em;margin-top:8px\">47%</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The new track measurement came in.</div>",
+      "step": 2
+    },
+    {
+      "a": "Compare it with the record.",
+      "b": "5 points since 1,900 hours.",
+      "fs": 80,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Compare this with past measurements.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">47% would be 5 points since the 1,900-hour measurement of 42%.<br><br>Before that: 9% at 500 hours, 20% at 1,000 and 31% at 1,500.</div>",
+      "step": 2,
+      "hfs": 48
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What was it at 1,900?",
+      "fs": 96,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What was it at 1,900?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">42%, in August 2026.</div>",
+      "step": 3
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
