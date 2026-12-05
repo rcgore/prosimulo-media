@@ -1,0 +1,57 @@
+{
+  "id": "COL-042",
+  "link": "prosimulo.ai/wine-cellar",
+  "chat_title": "Wine Collection",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Past their window.",
+      "b": "Still on the main racks.",
+      "step": 1,
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Wine Collection:</span><br><b>2012 Kistler Vineyards Les Noisetiers Chardonnay — W313-B01</b><br><b>2012 Kistler Vineyards Les Noisetiers Chardonnay — W313-B02</b><br><b>2013 Kistler Vineyards Les Noisetiers Chardonnay — W314-B01</b><br><b>2013 Ramey Wine Cellars Hyde Vineyard Chardonnay — W310-B01</b><br><b>2013 Ramey Wine Cellars Hyde Vineyard Chardonnay — W310-B02</b><br><b>2012 Ramey Wine Cellars Hyde Vineyard Chardonnay — W309-B01</b></div>"
+    },
+    {
+      "a": "Where are the bottles",
+      "b": "past their window?",
+      "step": 2,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">Where are the past-window bottles?</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "A2, A3 and C3.",
+      "b": "And the upper cabinet.",
+      "step": 2,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Where are the past-window bottles?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">On racks A2, A3 and C3, and in the upper cabinet: three 2012 Kistler on A2, three 2013 Kistler on A3, four 2013 Ramey on C3 and three 2012 Ramey in the cabinet.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "How many in all?",
+      "b": "Thirteen.",
+      "step": 3,
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">How many in all?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">13.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

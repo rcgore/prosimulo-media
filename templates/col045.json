@@ -1,0 +1,57 @@
+{
+  "id": "COL-045",
+  "link": "prosimulo.ai/wine-cellar",
+  "chat_title": "Wine Collection",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Twelve of one wine.",
+      "b": "Which ones?",
+      "step": 1,
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Wine Collection:</span><br><b>2009 Álvaro Palacios L'Ermita — W342-B01</b><br><b>2009 Château Canon Grand Vin — W058-B01</b><br><b>2012 Duckhorn Vineyards Three Palms Vineyard Merlot — W269-B01</b><br><b>2013 Joseph Phelps Vineyards Insignia — W254-B01</b><br><b>2015 Vieux Château Certan Grand Vin — W080-B01</b><br><b>2015 Château Margaux Grand Vin — W004-B01</b><br><b>2009 Château Pichon Longueville Baron Grand Vin — W026-B05</b></div>"
+    },
+    {
+      "a": "Which wines do we",
+      "b": "have the most of?",
+      "step": 2,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">Which wines do we have the most of?</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Six wines at 12.",
+      "b": "One is down to eight.",
+      "step": 2,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Which wines do we have the most of?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Six wines at 12 bottles: 2009 L'Ermita (B3), 2009 Château Canon (C3), 2012 Duckhorn Three Palms (B2), 2013 Phelps Insignia (A3), 2015 Vieux Château Certan (C1) and 2015 Château Margaux (Locker 2).<br><br>The 2009 Pichon Baron started at 12; eight are left.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Where are the Margaux?",
+      "b": "Locker 2.",
+      "step": 3,
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Where are the Margaux?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Locker 2.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
