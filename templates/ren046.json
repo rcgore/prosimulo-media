@@ -1,0 +1,57 @@
+{
+  "id": "REN-046",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "chat_title": "Bathroom remodel",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The room, in inches.",
+      "b": "One measurement at a time.",
+      "step": 1,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.58em\">Saved on Upstairs Bathroom Remodel:</span><br><b>Measurement: door opening</b><br><b>Measurement: shower alcove, long wall</b><br><b>Measurement: shower alcove, back wall</b><br><b>Selection: shower base AX&#8209;6030&#8209;L</b><br><b>Measurement: ceiling height</b><br><b>Measurement: shower wall tile area</b><br><b>Measurement: window</b><br><b>Measurement: niche location</b><br><b>Open: confirm drain side</b><br><b>Open: confirm niche is not in an exterior wall</b></div>"
+    },
+    {
+      "a": "Is anything tight?",
+      "b": "Look across the inches.",
+      "step": 2,
+      "fs": 136,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">Look at all our measurements. Is anything tight?</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "About 3 inches at the door.",
+      "b": "The sill matches the niche.",
+      "step": 2,
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Look at all our measurements. Is anything tight?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The door clears a 24&#8209;inch vanity by about 3 inches.<br><br>The alcove is 60½ x 32¼ inches stud to stud for a 60 x 30 base.<br><br>The ceiling slopes to 90½ inches at the shower end, with tile to 84 inches.<br><br>And the window sill sits at 54 inches, the same height as the top of the niche.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Check two at demolition.",
+      "b": "The drain and the back wall.",
+      "step": 3,
+      "fs": 108,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Anything to check at demolition?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The drain location for the left&#8209;drain base, and whether the back wall is exterior.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
