@@ -1,0 +1,54 @@
+{
+  "id": "HOB-053",
+  "link": "prosimulo.ai/vegetable-garden",
+  "chat_title": "Vegetable Garden Log",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The row cover is on record.",
+      "b": "So is the bed size.",
+      "fs": 69,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:48px;font-weight:600\">Saved November 15, 2026</div><b>Row cover option</b><br>Lightweight insect row cover for the zucchini bed costs about $25 with hoops. Not bought yet.<br><br><div style=\"color:#8e8e93;font-size:48px;font-weight:600\">Saved March 1, 2025</div><b>Space per bed</b><br>Spacing rule used: each 4 x 8 ft bed fits 4 staked tomato plants, 6 pepper plants or about 48 garlic cloves.</div>",
+      "step": 1
+    },
+    {
+      "a": "Ordering the row cover.",
+      "b": "6 x 20 ft.",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;width:985px;height:963px;border-radius:40px;background:linear-gradient(160deg,#d3d6db,#a9aeb5);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center\"><div style=\"font-weight:600;color:#3a3d42\">Row cover</div><div style=\"color:#3a3d42;font-size:0.9em;margin-top:12px\">6 x 20 ft</div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">I'm ordering this row cover.</div>",
+      "step": 2
+    },
+    {
+      "a": "Check it against the records.",
+      "b": "Its size isn't recorded.",
+      "fs": 78,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What bed is the row cover for, and what size is it?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">For the zucchini bed, which is a 4 x 8 raised bed.<br><br>The row cover on record is about $25 with hoops; its size isn't recorded.</div>",
+      "step": 2
+    },
+    {
+      "a": "Catch it now.",
+      "b": "When does it go on?",
+      "fs": 110,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">When does it go on?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">At planting, until the zucchini flowers.</div>",
+      "step": 3
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
