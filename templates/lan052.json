@@ -1,0 +1,54 @@
+{
+  "id": "LAN-052",
+  "link": "prosimulo.ai/maple-street",
+  "chat_title": "Maple Street House",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The lease terms are saved.",
+      "b": "12-month terms.",
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved January 15, 2024</div><b>Lease terms used</b><br>Standard lease terms: <span style=\"white-space:nowrap\">12-month</span> term; rent due on the 1st, $75 late fee if not received by the 5th; either side gives 60 days' written notice before the end date to renew or move out; no smoking; no pets.<br><br><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved February 24, 2026</div><b>Lease 2 — current tenant</b><br>Current lease: March 1, 2026 through February 28, 2027, rent $2,150 per month, security deposit $2,150 held in a separate deposit account.</div>",
+      "step": 1
+    },
+    {
+      "a": "The renewal letter is drafted.",
+      "b": "Check it before it goes out.",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:560px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Renewal-letter.pdf</div><div style=\"color:#6e6e73;font-size:0.85em;margin-top:8px\">Lease March 1, 2027 to January 31, 2028.</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Here's the renewal letter draft.</div>",
+      "step": 2
+    },
+    {
+      "a": "Check it against the lease.",
+      "b": "It's 11 months, not 12.",
+      "fs": 70,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Check this renewal letter against our lease terms.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">It's 11 months.<br><br>The lease terms are <span style=\"white-space:nowrap\">12-month</span> terms, so a renewal starting March 1, 2027, right after the current lease ends February 28, would run through February 29, 2028.</div>",
+      "step": 2
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What should it say?",
+      "fs": 108,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What should it say?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">March 1, 2027 through February 29, 2028, <span style=\"white-space:nowrap\">12 months</span>.</div>",
+      "step": 3
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

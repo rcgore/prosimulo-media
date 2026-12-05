@@ -1,0 +1,54 @@
+{
+  "id": "LAN-053",
+  "link": "prosimulo.ai/maple-street",
+  "chat_title": "Maple Street House",
+  "step1": "Save the decision.",
+  "step2": "Check the work.",
+  "step3": "Catch it now.",
+  "strip_fs": 30,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The move-in record is saved.",
+      "b": "So are the deposit rules.",
+      "fs": 46,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved March 1, 2026</div><b>Move-in inspection — March 2026</b><br>Move-in walkthrough March 1, 2026: full furnishings and housewares inventory checked, photos taken, condition notes signed by the tenant.<br><br><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved February 24, 2026</div><b>Security deposit — current tenant</b><br>The current tenant's $2,150 security deposit was received February 24, 2026 and is held in a separate deposit account, not mixed with rent. Must be returned with an itemized list within 30 days of move-out.<br><br><div style=\"color:#8e8e93;font-size:38px;font-weight:600\">Saved February 20, 2026</div><b>Deposit return — first tenant</b></div>",
+      "step": 1
+    },
+    {
+      "a": "The deduction list is drafted.",
+      "b": "Check it against the records.",
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;width:985px;box-sizing:border-box;border:3px solid #d8dbe0;border-radius:40px;background:#f6f7f9;overflow:hidden\"><div style=\"height:560px;background:#e9ebef;display:flex;align-items:center;justify-content:center\"><div style=\"width:220px;height:280px;border-radius:20px;background:#d93025;color:#fff;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center\">PDF</div></div><div style=\"padding:34px 44px\"><div style=\"font-weight:600;color:#1d1d1f\">Deposit-deductions.pdf</div><div style=\"color:#6e6e73;font-size:0.85em;margin-top:8px\">PDF document</div></div></div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Here's our draft deduction list.</div>",
+      "step": 2
+    },
+    {
+      "a": "Check it against the records.",
+      "b": "Itemized, within 30 days.",
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Check our deposit deduction list against the move-in record and the rules.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Check each item against the signed March 1, 2026 move-in notes and photos.<br><br>The deposit, $2,150, has to come back with an itemized list within 30 days.<br><br>Last time's deductions were itemized: carpet cleaning $180, blind $45, wall patch and paint $85.</div>",
+      "step": 2
+    },
+    {
+      "a": "Catch it now.",
+      "b": "What was deducted last time?",
+      "fs": 124,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What was deducted last time?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">$310 of $1,950, itemized.</div>",
+      "step": 3
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
