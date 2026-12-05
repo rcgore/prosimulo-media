@@ -1,0 +1,59 @@
+{
+  "id": "SAL-029",
+  "link": "prosimulo.ai/coffee-prospects",
+  "chat_title": "Prospect list",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The prices are saved.",
+      "b": "Three quantity breaks.",
+      "step": 1,
+      "title": "<span style=\"font-size:34px;line-height:1.15;display:inline-block\">Mid-Atlantic Coffee Roasters<br>— Prospect List</span>",
+      "fs": 54,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8e8e93;font-size:34px\">Saved September 8, 2026</span><br><br><b>Price list — 12 oz printed bags</b><br><br>12 oz printed bag pricing: 2,000 bags at $0.62 each; 5,000 at $0.55; 10,000 at $0.48. One-time plate fee $180 per color on the first order.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "New tiers.",
+      "step": 2,
+      "title": "Price tiers",
+      "fs": 50,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Rethinking the price breaks.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">New tiers, while quotes are still pending.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">A cleaner sheet before anyone replies.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Just sketching. Nothing sent.</div><div style=\"align-self:center;color:#8e8e93;font-size:36px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "Which quotes are out?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Which quotes are out at current prices?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">None has been sent.<br><br>Cobblestone's 10,000-bag quote is drafted at $0.48, $4,800 plus plates, but waits on their print colors.<br><br>Tidewater's 5,000-bag quote, $2,750 plus plates, was prepared for the December 3 meeting.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "Why one is still waiting.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 72,
+      "hfs": 46,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Why isn't Cobblestone's out?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Their print colors are unknown.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
