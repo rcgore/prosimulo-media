@@ -1,0 +1,57 @@
+{
+  "id": "STU-048",
+  "link": "prosimulo.ai/history-paper",
+  "chat_title": "History 210 paper",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The feedback you got,",
+      "b": "and what you did about it.",
+      "step": 1,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on History 210 Research Paper:</span><br><b>Annotated source list submitted</b><br><b>Open: one more primary source</b><br><b>Instructor feedback on thesis</b><br><b>Decision — move tenant farms into section 4</b><br><b>Feedback — classmate on introduction</b><br><b>Fix — added interview date</b><br><b>Outline — section 4: counterarguments</b></div>"
+    },
+    {
+      "a": "All the feedback.",
+      "b": "What's done?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">What feedback have I gotten, and what's done?</div>"
+    },
+    {
+      "a": "Instructor and classmate.",
+      "b": "The classmate fix is done.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 49,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What feedback have I gotten, and what's done?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Instructor, source list: find one more primary source on adoption outside the demonstration townships; still open.<br><br>Instructor, thesis: define \"faster\" in the introduction, and treat tenant farms directly; tenants are moving into section 4.<br><br>Classmate: add when the interview was recorded; done November 15.</div>"
+    },
+    {
+      "a": "What's still open?",
+      "b": "Two things.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 72,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What's still open?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The extra primary source and defining \"faster.\"</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
