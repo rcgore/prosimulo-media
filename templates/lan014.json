@@ -14,7 +14,7 @@
       "b": "Save only the final.",
       "step": 1,
       "fs": 48,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Why furnished, and what we own in there.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Maple Street House:<br><br><b>Plan — renting furnished</b><br>Everything in the furnishings inventory, about $12,850 at cost plus two inherited bookcases (about $1,000), stays with the house and belongs to you.<br><br>The lease lists the furnishings, and tenants can't remove or replace them without permission.<br><br>Furnished draws people relocating for work who want a 12-month lease.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Why furnished, and what we own in there.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Maple Street House:<br><br><b>Plan — renting furnished</b><br>Everything in the furnishings inventory, about $12,850 at cost plus two inherited bookcases (about $1,000), stays with the house and belongs to you.<br><br>The lease lists the furnishings, and tenants can't remove or replace them without permission.</div>"
     },
     {
       "a": "Nothing is saved",
@@ -29,7 +29,7 @@
       "step": 3,
       "title": "New chat",
       "fs": 56,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's in the house that's ours, and what does the lease say about it?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Everything in the furnishings inventory, about $12,850 at cost plus two inherited bookcases (about $1,000), stays with the house and belongs to you.<br><br>The lease lists the furnishings, and tenants can't remove or replace them without permission.<br><br>Furnished draws people relocating for work who want a 12-month lease.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What's in the house that's ours, and what does the lease say about it?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Everything in the furnishings inventory, about $12,850 at cost plus two inherited bookcases (about $1,000), stays with the house and belongs to you.<br><br>The lease lists the furnishings, and tenants can't remove or replace them without permission.</div>"
     },
     {
       "a": "Find your example.",
