@@ -1,0 +1,51 @@
+{
+  "id": "VEH-001",
+  "link": "prosimulo.ai/airstream",
+  "chat_title": "Flying Cloud",
+  "step1": "Snap it.",
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Snap the stain in a casual AI chat.",
+      "b": "Your AI offers to save it.",
+      "step": 1,
+      "fs": 48,
+      "screen": "<img src=\"file:///home/claude/slides/veh001_stain.png\" style=\"align-self:flex-end;width:680px;border-radius:30px\"><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Water stain under the front window.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Flying Cloud:<br><b>Issue — front window gasket leak</b><br>Small water stain under the front window after heavy rain. Likely gasket. Not yet repaired.</div>"
+    },
+    {
+      "a": "Add what matters,",
+      "b": "in your own words.",
+      "step": 1,
+      "fs": 58,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Drawer latch broke; tape for now.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Issue — kitchen drawer latch</b><br>Drawer latch opens on rough roads. Temporary fix: tape on travel days. Replacement latch needed.</div>"
+    },
+    {
+      "a": "Nothing is saved",
+      "b": "until you say so.",
+      "step": 2,
+      "fs": 82,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Flying Cloud.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Flying Cloud.</span></div>"
+    },
+    {
+      "a": "Months later, a new chat.",
+      "b": "What needs fixing?",
+      "step": 3,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">What needs fixing before the first trip?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Two open repairs: the front window leak, where the dealer will check the gasket and the frame sealant on April 6, and the kitchen drawer latch, with a $24 part identified but not ordered.<br><br>Tape it on travel days until then.<br><br>The awning arm squeak from the July trip was never logged as an issue.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
