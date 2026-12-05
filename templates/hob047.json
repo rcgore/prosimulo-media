@@ -1,0 +1,57 @@
+{
+  "id": "HOB-047",
+  "link": "prosimulo.ai/vegetable-garden",
+  "chat_title": "Garden log",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "Aphids, borers,",
+      "b": "blight, and hornworms.",
+      "step": 1,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Vegetable Garden Log:</span><br><b>Pest — aphids on peppers</b><br><b>Squash vine borer — 2026 details</b><br><b>Note — squash vine borer</b><br><b>2026 issue — early blight on Brandywine</b><br><b>Pest — tomato hornworms</b><br><b>Second zucchini planting idea</b><br><b>Row cover option</b><br><b>Squash vine borer — 2025 details</b></div>"
+    },
+    {
+      "a": "Every pest,",
+      "b": "and when it showed up.",
+      "step": 2,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 50px\">List every pest problem with when it showed up.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Mid-June through",
+      "b": "early August.",
+      "step": 2,
+      "fs": 48,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">List every pest problem with when it showed up.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Mid-June: aphids on the peppers, hosed off.<br><br>Mid-July: vine borers in the zucchini, July 16.<br><br>Late July: early blight on Brandywine's lower leaves.<br><br>Early August: seven hornworms, hand-picked, mostly on Celebrity and Juliet.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "For the vine borer.",
+      "b": "Cover, then plant again.",
+      "step": 3,
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 48px\">What's the plan for the worst one?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Row cover over the zucchini until flowering, and a second planting in early July.</div>",
+      "title": "New chat"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
