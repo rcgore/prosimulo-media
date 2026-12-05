@@ -1,0 +1,58 @@
+{
+  "id": "REN-021",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "chat_title": "Upstairs Bathroom Remodel",
+  "step1": "Save the plan.",
+  "step2": "Ask if you're on it.",
+  "step3": "Back on track.",
+  "strip_fs": 28,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "The plan is saved.",
+      "b": "No heated floor.",
+      "step": 1,
+      "title": "Upstairs Bathroom Remodel",
+      "fs": 64,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved October 20, 2026</span><br><b>Decision — no heated floor</b><br>Decision: no electric radiant floor heat.<br><br>Why: about $1,150 extra including a dedicated circuit, and the existing heat register keeps the small room warm.<br><br>Revisit only if the budget has room after demolition.</div>"
+    },
+    {
+      "a": "Down the rabbit hole.",
+      "b": "Radiant mats again.",
+      "step": 2,
+      "title": "Radiant floor mats",
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Can you compare radiant floor mats for a 5&nbsp;x&nbsp;8 bathroom?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Mat or loose cable? Which one heats more evenly?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Do they all need a smart thermostat?</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Let's keep comparing. I'm still reading reviews.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
+    },
+    {
+      "a": "Are we still on plan?",
+      "b": "Why did we say no?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 62,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Why did we say no to the heated floor, and when were we going to revisit it?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">About $1,150 extra, including a dedicated circuit, and the existing heat register keeps the small room warm.<br><br>The plan was to revisit it only if the budget has room after demolition.</div>"
+    },
+    {
+      "a": "Back on track.",
+      "b": "What's next?",
+      "step": 3,
+      "title": "New chat",
+      "fs": 100,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">So what's next?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Demolition on <span style=\"white-space:nowrap\">December 7</span>, when the subfloor gets checked.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
