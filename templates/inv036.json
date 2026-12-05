@@ -1,0 +1,62 @@
+{
+  "id": "INV-036",
+  "link": "prosimulo.ai/home-inventory",
+  "chat_title": "Home Furnishings",
+  "step1": "Change it once.",
+  "step2": "Find what it touches.",
+  "step3": "Update it everywhere.",
+  "strip_fs": 26,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "One thing is changing.",
+      "b": "A new washer.",
+      "step": 1,
+      "fs": 96,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 54px\">We're replacing the washer.</div>",
+      "strip_fs": 26,
+      "strip_gap": 16
+    },
+    {
+      "a": "What does it touch?",
+      "b": "Your AI checks the records.",
+      "step": 2,
+      "fs": 60,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">If we replace the washer, what happens to the warranty and the inventory?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The washer and dryer were bought as a pair, $2,300, March 2024.<br><br>The store plan covers both machines through March 2029.<br><br>Records to update: Laundry Room — washer and dryer purchase and its warranty record, with the new washer added on its own.</div>",
+      "strip_fs": 26,
+      "strip_gap": 16
+    },
+    {
+      "a": "Update them together.",
+      "b": "Nothing is saved until you say so.",
+      "step": 3,
+      "fs": 69,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:24px\"><b>Laundry Room — washer and dryer purchase</b>&nbsp;— new washer added on its own.</div><div style=\"margin-bottom:24px\"><b>Laundry Room — washer and dryer warranty</b>&nbsp;— updated for the new washer.</div><div style=\"margin-top:24px\">2 records ready for Home Furnishings.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div></div>",
+      "strip_fs": 26,
+      "strip_gap": 16
+    },
+    {
+      "a": "Consistent again.",
+      "b": "Every record it touched.",
+      "step": 3,
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:30px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 2 records.</span></div><div style=\"margin-bottom:24px\"><b>Laundry Room — washer and dryer purchase</b>&nbsp;— new washer added on its own.</div><div style=\"margin-bottom:24px\"><b>Laundry Room — washer and dryer warranty</b>&nbsp;— updated for the new washer.</div></div>",
+      "strip_fs": 26,
+      "strip_gap": 16
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

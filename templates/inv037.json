@@ -1,0 +1,62 @@
+{
+  "id": "INV-037",
+  "link": "prosimulo.ai/home-inventory",
+  "chat_title": "Home Furnishings",
+  "step1": "Change it once.",
+  "step2": "Find what it touches.",
+  "step3": "Update it everywhere.",
+  "strip_fs": 26,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "One thing is changing.",
+      "b": "The house is for sale.",
+      "step": 1,
+      "fs": 96,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 54px\">We're selling the house.</div>",
+      "strip_fs": 26,
+      "strip_gap": 16
+    },
+    {
+      "a": "What does it touch?",
+      "b": "Your AI checks the records.",
+      "step": 2,
+      "fs": 53,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">If we move, which items come with us and which stay with the house?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Contents (about $222,000) would move: the furniture, rugs, art, electronics and collections.<br><br>About $107,800 is recorded as likely part of the house: built-in cabinetry, wine racking and cooling, the closet island, light fixtures and blinds.<br><br>Records to update: every room's location.<br><br>Classification to verify with your insurer.</div>",
+      "strip_fs": 26,
+      "strip_gap": 16
+    },
+    {
+      "a": "Update them together.",
+      "b": "Nothing is saved until you say so.",
+      "step": 3,
+      "fs": 41,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:8px\">Every room's location:</div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Foyer — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Great Room — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Dining Room — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Family Room / Kitchen — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Office — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Laundry Room — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>2nd Floor Hall — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Bedroom 1 — Photographic room inventory</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Bedroom 2 — Photographic room inventory</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Bedroom 3 — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Bedroom 4 — photograph and room inventory</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Bedroom 5 — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Master Closet — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Game Room — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Exercise Room — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Wine Cellar — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Garage — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Patio — photo inventory overview</b></div><div style=\"margin-top:16px;max-width:700px\">18 records ready for Home Furnishings.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div></div>",
+      "strip_fs": 26,
+      "strip_gap": 16
+    },
+    {
+      "a": "Consistent again.",
+      "b": "Every record it touched.",
+      "step": 3,
+      "fs": 43,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:30px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 18 records.</span></div><div style=\"margin-bottom:8px\">Every room's location:</div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Foyer — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Great Room — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Dining Room — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Family Room / Kitchen — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Office — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Laundry Room — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>2nd Floor Hall — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Bedroom 1 — Photographic room inventory</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Bedroom 2 — Photographic room inventory</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Bedroom 3 — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Bedroom 4 — photograph and room inventory</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Bedroom 5 — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Master Closet — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Game Room — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Exercise Room — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Wine Cellar — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Garage — photo inventory overview</b></div><div style=\"margin-bottom:0px;line-height:1.18;padding-left:1em;text-indent:-1em\"><b>Patio — photo inventory overview</b></div></div>",
+      "strip_fs": 26,
+      "strip_gap": 16
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}

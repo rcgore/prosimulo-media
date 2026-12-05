@@ -1,0 +1,62 @@
+{
+  "id": "INV-039",
+  "link": "prosimulo.ai/home-inventory",
+  "chat_title": "Home Furnishings",
+  "step1": "Change it once.",
+  "step2": "Find what it touches.",
+  "step3": "Update it everywhere.",
+  "strip_fs": 26,
+  "strip_gap": 16,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "One thing may change.",
+      "b": "A new insurer.",
+      "step": 1,
+      "fs": 96,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 54px\">Shopping for a new policy.</div>",
+      "strip_fs": 26,
+      "strip_gap": 16
+    },
+    {
+      "a": "What does it touch?",
+      "b": "Your AI checks the records.",
+      "step": 2,
+      "fs": 70,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">What would a new insurer need from our inventory?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The current coverage, the inventory's roughly $330,600 in replacement value with photos, the proof (appraisal, rug receipt, purchase prices) and what's excluded (wine, the car, jewelry).<br><br>Records to update: House location, features and insurance.</div>",
+      "strip_fs": 26,
+      "strip_gap": 16
+    },
+    {
+      "a": "Update them together.",
+      "b": "Nothing is saved until you say so.",
+      "step": 3,
+      "fs": 84,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:24px\"><b>House location, features and insurance</b>&nbsp;— updated for the new insurer.</div><div style=\"margin-top:24px\">1 record ready for Home Furnishings.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div></div>",
+      "strip_fs": 26,
+      "strip_gap": 16
+    },
+    {
+      "a": "Consistent again.",
+      "b": "Every record it touched.",
+      "step": 3,
+      "fs": 96,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-bottom:30px\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 1 record.</span></div><div style=\"margin-bottom:24px\"><b>House location, features and insurance</b>&nbsp;— updated for the new insurer.</div></div>",
+      "strip_fs": 26,
+      "strip_gap": 16
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
