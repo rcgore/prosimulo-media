@@ -1,0 +1,57 @@
+{
+  "id": "LAN-047",
+  "link": "prosimulo.ai/maple-street",
+  "chat_title": "Maple Street House",
+  "step1": "Save it all.",
+  "step2": "Ask what you're missing.",
+  "step3": "Act on it.",
+  "strip_fs": 28,
+  "strip_gap": 12,
+  "cy": 540,
+  "slides": [
+    {
+      "a": "A year of rent and bills,",
+      "b": "plus the mortgage.",
+      "step": 1,
+      "fs": 56,
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Maple Street House:</span><br><b>Income and expenses — 2025</b><br><b>Rent collected — 2025</b><br><b>Mortgage payment</b><br><b>Property taxes</b><br><b>Landlord insurance</b><br><b>Utilities split</b><br><b>Lawn service</b><br><b>HVAC tune-ups</b><br><b>Repair costs by year</b><br><b>Vacancy — February 2026</b></div>"
+    },
+    {
+      "a": "Rent, costs, mortgage.",
+      "b": "What's left?",
+      "step": 2,
+      "title": "New chat",
+      "fs": 52,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:40px 50px\">For 2025, show rent, operating costs and the mortgage.</div>"
+    },
+    {
+      "a": "$24,225 in rent.",
+      "b": "About $157 left.",
+      "step": 2,
+      "title": "New chat",
+      "fs": 70,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">For 2025, show rent, operating costs and the mortgage.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2025: rent $24,225; operating costs $9,908; $14,317 before the mortgage.<br><br>Mortgage payments: $14,160.<br><br>About $157 left for the year.</div>"
+    },
+    {
+      "a": "What changes that most?",
+      "b": "The rent and the vacancy.",
+      "step": 3,
+      "title": "New chat",
+      "fs": 92,
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">What changes that most?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The records show the rent and the vacancy: one empty month in 2026 cost about $2,025.</div>"
+    },
+    {
+      "a": "Find your example.",
+      "b": "Assets, business, writing, coding and more.",
+      "step": 0,
+      "title": " ",
+      "full_html": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body{margin:0}</style></head><body>\n<div style=\"width:1125px;height:2436px;background:#0b0d12;position:relative;overflow:hidden;font-family:-apple-system,'Helvetica Neue',Arial,'Liberation Sans',sans-serif\">\n<div style=\"height:150px;display:flex;align-items:flex-end;padding:0 70px 20px;font-size:44px;font-weight:600;color:#fff;box-sizing:border-box\">4:47</div>\n<img src=\"file:///home/claude/slides/showcase_mobile.png\" style=\"position:absolute;top:150px;left:0;width:1125px;height:2232px\">\n</div></body></html>",
+      "ph_top": 120,
+      "scale": 1.95,
+      "cy": 600,
+      "strip_text": "Works with the AI you already use.",
+      "link": "prosimulo.ai/showcase.html",
+      "hfs": 44
+    }
+  ]
+}
