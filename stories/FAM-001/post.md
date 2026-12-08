@@ -26,7 +26,7 @@ prosimulo.ai/family-records
 
 ➡️ 𝗖𝗼𝘂𝗹𝗱 𝘆𝗼𝘂𝗿 𝗸𝗶𝗱𝘀 𝗳𝗶𝗻𝗱 𝘁𝗵𝗲 𝗱𝗲𝗲𝗱?
 ProSimulo saves what matters from your AI chats, so a new chat can find it years later.
-📸 Take a picture. Confirm it. Forget it. Snap the fireproof box, send the photo to your AI and say save it; nothing is saved until you confirm.
+📸 Take a picture. Confirm it. Forget it. Take a picture of the fireproof box, send the photo to your AI and say save it; nothing is saved until you confirm.
 In our Family Records example, a new chat years later brought back where the deed is and where the original wills are.
 Send this to your siblings.
 ProSimulo gives your AI a memory you control.

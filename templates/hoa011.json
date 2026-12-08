@@ -10,30 +10,30 @@
   "cy": 540,
   "slides": [
     {
-      "a": "Will new officers<br>know what's due?",
-      "b": "<span style=\"font-size:46px;font-weight:700\">Save only the final.</span>",
+      "a": "Will new officers<br>know what's due?<div style=\"position:absolute;top:calc(100% + 16px);left:40px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:38px;line-height:1;padding:9px 18px;border-radius:999px;letter-spacing:0;white-space:nowrap\">Planning</div>",
+      "b": "<span style=\"font-size:46px;font-weight:700\">Save the plan before you start.</span>",
       "hfs": 96,
       "ph_top": 470,
       "scale": 1.32,
       "cy": 420,
       "step": 1,
       "fs": 40,
-      "screen": "<div style=\"position:absolute;top:78px;left:230px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">Planning</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Final handoff: contracts, open items, decisions, access.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Oak Hollow HOA Board:<br><br><b>Plan — officer handoff</b><br>You take office in January. Pool gate latch bids were due December 1 and BlueWave's renewal quote is due December 15.<br><br>Decide whether to renew or rebid by February 15; replace the latch before the May opening. Treasurer: 2027 dues stay at $1,560 per home, with $24,000 budgeted for reserves.<br><br>Overdue dues totaled $3,900 on October 31. Checks over $5,000 need two signatures. Use the corrected year-end reserve estimate of $218,350, not $236,000: the $17,650 paving deposit is already paid.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Final handoff: contracts, open items, decisions, access.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Oak Hollow HOA Board:<br><br><b>Plan — officer handoff</b><br>You take office in January. Pool gate latch bids were due December 1 and BlueWave's renewal quote is due December 15.<br><br>Decide whether to renew or rebid by February 15; replace the latch before the May opening. Treasurer: 2027 dues stay at $1,560 per home, with $24,000 budgeted for reserves.<br><br>Overdue dues totaled $3,900 on October 31. Checks over $5,000 need two signatures. Use the corrected year-end reserve estimate of $218,350, not $236,000: the $17,650 paving deposit is already paid.</div>"
     },
     {
-      "a": "Nothing is saved",
+      "a": "Nothing is saved<div style=\"position:absolute;top:calc(100% + 16px);left:40px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:38px;line-height:1;padding:9px 18px;border-radius:999px;letter-spacing:0;white-space:nowrap\">Saving it</div>",
       "b": "until you say so.",
       "step": 2,
       "fs": 64,
-      "screen": "<div style=\"position:absolute;top:78px;left:230px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">Saving it</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Oak Hollow HOA Board.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Oak Hollow HOA Board.</span></div>"
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">1 record ready for Oak Hollow HOA Board.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 1 record to Oak Hollow HOA Board.</span></div>"
     },
     {
-      "a": "A new chat.",
+      "a": "A new chat.<div style=\"position:absolute;top:calc(100% + 16px);left:40px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:38px;line-height:1;padding:9px 18px;border-radius:999px;letter-spacing:0;white-space:nowrap\">A new chat</div>",
       "b": "For the new officers?",
       "step": 3,
       "title": "New chat",
       "fs": 40,
-      "screen": "<div style=\"position:absolute;top:78px;left:230px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">A new chat</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Write a short handoff for our new treasurer and secretary.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">You take office in January. Pool gate latch bids were due December 1 and BlueWave's renewal quote is due December 15.<br><br>Decide whether to renew or rebid by February 15; replace the latch before the May opening. Treasurer: 2027 dues stay at $1,560 per home, with $24,000 budgeted for reserves.<br><br>Overdue dues totaled $3,900 on October 31. Checks over $5,000 need two signatures. Use the corrected year-end reserve estimate of $218,350, not $236,000: the $17,650 paving deposit is already paid.<br><br>The $158,850 due after April's final walk-through leaves about $59,500 before 2027 contributions. Request the insurance quote by February 1.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Write a short handoff for our new treasurer and secretary.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">You take office in January. Pool gate latch bids were due December 1 and BlueWave's renewal quote is due December 15.<br><br>Decide whether to renew or rebid by February 15; replace the latch before the May opening. Treasurer: 2027 dues stay at $1,560 per home, with $24,000 budgeted for reserves.<br><br>Overdue dues totaled $3,900 on October 31. Checks over $5,000 need two signatures. Use the corrected year-end reserve estimate of $218,350, not $236,000: the $17,650 paving deposit is already paid.<br><br>The $158,850 due after April's final walk-through leaves about $59,500 before 2027 contributions. Request the insurance quote by February 1.</div>"
     },
     {
       "a": "Find your example.",

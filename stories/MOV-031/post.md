@@ -40,7 +40,6 @@ prosimulo.ai/family-move
 ## X and Bluesky
 
 ➡️ 𝗪𝗵𝗮𝘁 𝗯𝗿𝗲𝗮𝗸𝘀 𝗶𝗳 𝘁𝗵𝗲 𝗺𝗼𝘃𝗲 𝘀𝗹𝗶𝗽𝘀?
-One date moves, and suddenly ten other things are wrong.
 🔁 Change it once. Update it everywhere.
 In our Family Move example, a two-week slip touched five records.
 Send this to your partner.
