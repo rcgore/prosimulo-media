@@ -2,6 +2,10 @@
 
 ## Long (LinkedIn, Facebook, Instagram)
 
+➡️ 𝗪𝗶𝗹𝗹 𝗻𝗲𝘄 𝗼𝗳𝗳𝗶𝗰𝗲𝗿𝘀 𝗸𝗻𝗼𝘄 𝘄𝗵𝗮𝘁'𝘀 𝗱𝘂𝗲?
+
+ProSimulo saves what matters from your AI chats, so a new chat can find it years later.
+
 Every year, half the board's memory walks out the door.
 
 🗺️ Think it through. Save the final. Then start.
@@ -25,7 +29,8 @@ prosimulo.ai/oak-hollow
 
 ## Threads
 
-Every year, half the board's memory walks out the door.
+➡️ 𝗪𝗶𝗹𝗹 𝗻𝗲𝘄 𝗼𝗳𝗳𝗶𝗰𝗲𝗿𝘀 𝗸𝗻𝗼𝘄 𝘄𝗵𝗮𝘁'𝘀 𝗱𝘂𝗲?
+ProSimulo saves what matters from your AI chats, so a new chat can find it years later.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Oak Hollow example, a new chat brought back the handoff for the incoming treasurer and secretary.
 Send this to the incoming officers.
@@ -34,7 +39,7 @@ prosimulo.ai/oak-hollow
 
 ## X and Bluesky
 
-Every year, half the board's memory walks out the door.
+➡️ 𝗪𝗶𝗹𝗹 𝗻𝗲𝘄 𝗼𝗳𝗳𝗶𝗰𝗲𝗿𝘀 𝗸𝗻𝗼𝘄 𝘄𝗵𝗮𝘁'𝘀 𝗱𝘂𝗲?
 🗺️ Think it through. Save the final. Then start.
 In our Oak Hollow example, a new chat read the handoff.
 Send this to the incoming officers.

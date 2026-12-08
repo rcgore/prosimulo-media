@@ -10,14 +10,18 @@
   "cy": 540,
   "slides": [
     {
-      "a": "Months of bottles.",
-      "b": "One insurance note.",
+      "a": "Is your wine cellar<br>fully insured?<div style=\"position:absolute;top:calc(100% + 16px);left:40px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:38px;line-height:1.15;padding:9px 18px;border-radius:999px;letter-spacing:0;white-space:normal;max-width:268px;box-sizing:border-box\">Months of records</div>",
+      "b": "<span style=\"font-size:46px;font-weight:700\">Save it all. Ask what you're missing.</span>",
+      "hfs": 96,
+      "ph_top": 470,
+      "scale": 1.32,
+      "cy": 420,
       "step": 1,
       "fs": 54,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Wine Collection:</span><br><b>Cellar location and insurance</b><br><b>Plan — cellar housekeeping for 2027</b><br><b>2005 Château Latour Grand Vin — W005-B01</b><br><b>2015 Domaine de la Romanée-Conti Échezeaux — W082-B01</b><br><b>2012 Kistler Vineyards Les Noisetiers Chardonnay — W313-B01</b><br><b>2016 Kistler Vineyards Les Noisetiers Chardonnay — W315-B01</b></div>"
     },
     {
-      "a": "The cellar's value.",
+      "a": "The cellar's value.<div style=\"position:absolute;top:calc(100% + 16px);left:40px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:38px;line-height:1;padding:9px 18px;border-radius:999px;letter-spacing:0;white-space:nowrap\">A new chat</div>",
       "b": "How it's covered.",
       "step": 2,
       "fs": 52,
@@ -25,7 +29,7 @@
       "title": "New chat"
     },
     {
-      "a": "About $333,375.",
+      "a": "About $333,375.<div style=\"position:absolute;top:calc(100% + 16px);left:40px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:38px;line-height:1;padding:9px 18px;border-radius:999px;letter-spacing:0;white-space:nowrap\">The insight</div>",
       "b": "Not scheduled.",
       "step": 2,
       "fs": 52,
@@ -33,7 +37,7 @@
       "title": "New chat"
     },
     {
-      "a": "How much is off-site?",
+      "a": "How much is off-site?<div style=\"position:absolute;top:calc(100% + 16px);left:40px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:38px;line-height:1;padding:9px 18px;border-radius:999px;letter-spacing:0;white-space:nowrap\">What it means</div>",
       "b": "124 bottles.",
       "step": 3,
       "fs": 72,
