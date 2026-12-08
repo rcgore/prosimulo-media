@@ -1,6 +1,6 @@
 # Pending rule changes from review (December 2026)
 
-Collected from Roger's review before the bulk rebuild. Nothing here is applied yet. When approved, each rule moves into STORY_SPEC.md and the Cursor task file, then every affected story is rebuilt.
+Collected from Roger's review before the bulk rebuild. Items 1–5 and 7 were written into STORY_SPEC.md on December 8, 2026. When approved, each rule moves into STORY_SPEC.md and the Cursor task file, then every affected story is rebuilt.
 
 ## Agreed
 
@@ -8,10 +8,12 @@ Collected from Roger's review before the bulk rebuild. Nothing here is applied y
 2. **Caption opens with an arrow and the hook in bold.** First line: ➡️ plus the hook question in look-alike bold letters (Unicode mathematical sans-serif bold, e.g. "➡️ 𝗖𝗼𝘂𝗹𝗱 𝘆𝗼𝘂𝗿 𝗸𝗶𝗱𝘀 𝗳𝗶𝗻𝗱 𝘁𝗵𝗲 𝗱𝗲𝗲𝗱?"), first line only, short enough to stay one line on a phone, alone on its line, matching slide 1. Convert digits and punctuation that have no bold form as plain characters. Roger chose this knowing screen readers and platform search may not read the bold letters.
 3. **"Snap it" becomes "Take a picture."** In the step strip ("Take a picture. / Confirm it. / Forget it.") and in every post line (`📸 Take a picture. Confirm it. Forget it.`). Where a story names the action, say exactly what is photographed: "Take a picture of where the deed is." Affects 47 stories.
 
-## Proposed, awaiting a decision
+## Also agreed (December 8)
 
 4. **Say what ProSimulo is near the top of the caption.** Second paragraph: "ProSimulo saves what matters from your AI chats, so a new chat can find it years later."
 5. **Scene tags on chat slides.** A small tag on the phone photo: "Saving it" on the save slides, "Years later · a new chat" (or the story's own time gap) on the answer slide.
+## Still open
+
 6. **Define "pulls out what matters."** The line in every Remember it caption doesn't say what the AI pulls from. Proposed: "Take a picture, add a line about what it is and where it's kept. Your AI drafts the record from both."
 
 ## Review page
