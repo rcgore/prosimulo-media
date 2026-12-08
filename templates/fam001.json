@@ -2,29 +2,33 @@
   "id": "FAM-001",
   "link": "prosimulo.ai/family-records",
   "chat_title": "Family Records",
-  "step1": "Snap it.",
+  "step1": "Take a picture.",
   "cy": 540,
   "slides": [
     {
-      "a": "Got the fireproof box?",
-      "b": "Send it to your AI and save it.",
+      "a": "Could your kids<br>find the deed?",
+      "b": "<span style=\"font-size:46px;font-weight:700\">Take a picture of where the deed is.</span>",
+      "hfs": 96,
+      "ph_top": 470,
+      "scale": 1.32,
+      "cy": 420,
       "step": 1,
       "fs": 53,
-      "screen": "<img src=\"file:///home/claude/slides/fam001_box.png\" style=\"align-self:flex-end;width:760px;border-radius:30px\"><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:28px 40px\">The original deed is in the fireproof box, office closet, top shelf.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Family Records:<br><b>House deed</b><br>Original deed in the fireproof box in the home office closet, top shelf. Copy with the family attorney.</div>"
+      "screen": "<div style=\"position:absolute;top:78px;left:230px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">Saving it</div><img src=\"file:///home/claude/slides/fam001_box.png\" style=\"align-self:flex-end;width:760px;border-radius:30px\"><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:28px 40px\">The original deed is in the fireproof box, office closet, top shelf.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Here's the record I'd save to Family Records:<br><b>House deed</b><br>Original deed in the fireproof box in the home office closet, top shelf. Copy with the family attorney.</div>"
     },
     {
       "a": "Add what matters,",
       "b": "in your own words.",
       "step": 1,
       "fs": 80,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Yes, and the wills: originals at Henley &amp; Ross, copies in the box.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Wills</b><br>Signed originals held by the family attorney, Henley &amp; Ross. Unsigned copies in the fireproof box.</div>"
+      "screen": "<div style=\"position:absolute;top:78px;left:230px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">Saving it</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">Yes, and the wills: originals at Henley &amp; Ross, copies in the box.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Added a second record:<br><b>Wills</b><br>Signed originals held by the family attorney, Henley &amp; Ross. Unsigned copies in the fireproof box.</div>"
     },
     {
       "a": "Nothing is saved",
       "b": "until you say so.",
       "step": 2,
       "fs": 80,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Family Records.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Family Records.</span></div>"
+      "screen": "<div style=\"position:absolute;top:78px;left:230px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">Saving it</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">2 records ready for Family Records.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 46px\">Confirm</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Saved 2 records to Family Records.</span></div>"
     },
     {
       "a": "Years later, a new chat.",
@@ -32,7 +36,7 @@
       "step": 3,
       "title": "New chat",
       "fs": 76,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Where are the wills and the house deed?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The original deed is in the fireproof box in the home office closet, top shelf, with a copy at Henley &amp; Ross.<br><br>The signed original wills are at Henley &amp; Ross; unsigned copies are in the fireproof box.</div>"
+      "screen": "<div style=\"position:absolute;top:78px;left:230px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">Years later · a new chat</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Where are the wills and the house deed?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The original deed is in the fireproof box in the home office closet, top shelf, with a copy at Henley &amp; Ross.<br><br>The signed original wills are at Henley &amp; Ross; unsigned copies are in the fireproof box.</div>"
     },
     {
       "a": "Find your example.",

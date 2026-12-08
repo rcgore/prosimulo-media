@@ -10,18 +10,22 @@
   "cy": 540,
   "slides": [
     {
-      "a": "Months of bottles.",
-      "b": "One insurance note.",
+      "a": "Is your wine cellar<br>fully insured?",
+      "b": "<span style=\"font-size:46px;font-weight:700\">One insurance note.</span>",
+      "hfs": 96,
+      "ph_top": 470,
+      "scale": 1.32,
+      "cy": 420,
       "step": 1,
       "fs": 54,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Wine Collection:</span><br><b>Cellar location and insurance</b><br><b>Plan — cellar housekeeping for 2027</b><br><b>2005 Château Latour Grand Vin — W005-B01</b><br><b>2015 Domaine de la Romanée-Conti Échezeaux — W082-B01</b><br><b>2012 Kistler Vineyards Les Noisetiers Chardonnay — W313-B01</b><br><b>2016 Kistler Vineyards Les Noisetiers Chardonnay — W315-B01</b></div>"
+      "screen": "<div style=\"position:absolute;top:78px;left:230px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">Months of records</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:0.72em\">Saved on Wine Collection:</span><br><b>Cellar location and insurance</b><br><b>Plan — cellar housekeeping for 2027</b><br><b>2005 Château Latour Grand Vin — W005-B01</b><br><b>2015 Domaine de la Romanée-Conti Échezeaux — W082-B01</b><br><b>2012 Kistler Vineyards Les Noisetiers Chardonnay — W313-B01</b><br><b>2016 Kistler Vineyards Les Noisetiers Chardonnay — W315-B01</b></div>"
     },
     {
       "a": "The cellar's value.",
       "b": "How it's covered.",
       "step": 2,
       "fs": 52,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">Compare the cellar's value with how it's insured.</div>",
+      "screen": "<div style=\"position:absolute;top:78px;left:230px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">A new chat</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:44px 52px\">Compare the cellar's value with how it's insured.</div>",
       "title": "New chat"
     },
     {
@@ -29,7 +33,7 @@
       "b": "Not scheduled.",
       "step": 2,
       "fs": 52,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Compare the cellar's value with how it's insured.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Estimated at about $333,375, with $140,370 of it in the two off-site lockers.<br><br>The wine is covered only under the homeowners policy's general personal property limit, not scheduled, and the Home Furnishings inventory excludes it.</div>",
+      "screen": "<div style=\"position:absolute;top:78px;left:230px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">The insight</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">Compare the cellar's value with how it's insured.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Estimated at about $333,375, with $140,370 of it in the two off-site lockers.<br><br>The wine is covered only under the homeowners policy's general personal property limit, not scheduled, and the Home Furnishings inventory excludes it.</div>",
       "title": "New chat"
     },
     {
@@ -37,7 +41,7 @@
       "b": "124 bottles.",
       "step": 3,
       "fs": 72,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">How much is off-site?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">124 bottles, about $140,370.</div>",
+      "screen": "<div style=\"position:absolute;top:78px;left:230px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">What it means</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:36px 46px\">How much is off-site?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">124 bottles, about $140,370.</div>",
       "title": "New chat"
     },
     {
