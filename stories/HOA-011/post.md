@@ -2,7 +2,7 @@
 
 ## Long (LinkedIn, Facebook, Instagram)
 
-➡️ 𝗖𝗼𝘂𝗹𝗱 𝗻𝗲𝘄 𝗼𝗳𝗳𝗶𝗰𝗲𝗿𝘀 𝗳𝗶𝗻𝗱 𝘁𝗵𝗲 𝗵𝗮𝗻𝗱𝗼𝗳𝗳?
+➡️ 𝗖𝗼𝘂𝗹𝗱 𝘁𝗵𝗲 𝗻𝗲𝘅𝘁 𝗯𝗼𝗮𝗿𝗱 𝗳𝗶𝗻𝗱 𝘁𝗵𝗲 𝗽𝗹𝗮𝗻?
 
 ProSimulo saves what matters from your AI chats, so a new chat can find it years later.
 
@@ -29,9 +29,8 @@ prosimulo.ai/oak-hollow
 
 ## Threads
 
-➡️ 𝗖𝗼𝘂𝗹𝗱 𝗻𝗲𝘄 𝗼𝗳𝗳𝗶𝗰𝗲𝗿𝘀 𝗳𝗶𝗻𝗱 𝘁𝗵𝗲 𝗵𝗮𝗻𝗱𝗼𝗳𝗳?
+➡️ 𝗖𝗼𝘂𝗹𝗱 𝘁𝗵𝗲 𝗻𝗲𝘅𝘁 𝗯𝗼𝗮𝗿𝗱 𝗳𝗶𝗻𝗱 𝘁𝗵𝗲 𝗽𝗹𝗮𝗻?
 ProSimulo saves what matters from your AI chats, so a new chat can find it years later.
-Every year, half the board's memory walks out the door.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Oak Hollow example, a new chat brought back the handoff for the incoming treasurer and secretary.
 Send this to the incoming officers.
@@ -40,8 +39,7 @@ prosimulo.ai/oak-hollow
 
 ## X and Bluesky
 
-➡️ 𝗖𝗼𝘂𝗹𝗱 𝗻𝗲𝘄 𝗼𝗳𝗳𝗶𝗰𝗲𝗿𝘀 𝗳𝗶𝗻𝗱 𝘁𝗵𝗲 𝗵𝗮𝗻𝗱𝗼𝗳𝗳?
-Every year, half the board's memory walks out the door.
+➡️ 𝗖𝗼𝘂𝗹𝗱 𝘁𝗵𝗲 𝗻𝗲𝘅𝘁 𝗯𝗼𝗮𝗿𝗱 𝗳𝗶𝗻𝗱 𝘁𝗵𝗲 𝗽𝗹𝗮𝗻?
 🗺️ Think it through. Save the final. Then start.
 In our Oak Hollow example, a new chat read the handoff.
 Send this to the incoming officers.

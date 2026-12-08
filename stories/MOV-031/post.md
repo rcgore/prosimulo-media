@@ -2,7 +2,7 @@
 
 ## Long (LinkedIn, Facebook, Instagram)
 
-➡️ 𝗪𝗵𝗮𝘁 𝗲𝗹𝘀𝗲 𝗯𝗿𝗲𝗮𝗸𝘀 𝗶𝗳 𝘁𝗵𝗲 𝗱𝗮𝘁𝗲 𝘀𝗹𝗶𝗽𝘀?
+➡️ 𝗪𝗵𝗮𝘁 𝗯𝗿𝗲𝗮𝗸𝘀 𝗶𝗳 𝘁𝗵𝗲 𝗺𝗼𝘃𝗲 𝗱𝗮𝘁𝗲 𝘀𝗹𝗶𝗽𝘀?
 
 ProSimulo saves what matters from your AI chats, so a new chat can find it years later.
 
@@ -28,7 +28,7 @@ prosimulo.ai/family-move
 
 ## Threads
 
-➡️ 𝗪𝗵𝗮𝘁 𝗲𝗹𝘀𝗲 𝗯𝗿𝗲𝗮𝗸𝘀 𝗶𝗳 𝘁𝗵𝗲 𝗱𝗮𝘁𝗲 𝘀𝗹𝗶𝗽𝘀?
+➡️ 𝗪𝗵𝗮𝘁 𝗯𝗿𝗲𝗮𝗸𝘀 𝗶𝗳 𝘁𝗵𝗲 𝗺𝗼𝘃𝗲 𝗱𝗮𝘁𝗲 𝘀𝗹𝗶𝗽𝘀?
 ProSimulo saves what matters from your AI chats, so a new chat can find it years later.
 One date moves, and suddenly ten other things are wrong.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches.
@@ -39,8 +39,7 @@ prosimulo.ai/family-move
 
 ## X and Bluesky
 
-➡️ 𝗪𝗵𝗮𝘁 𝗲𝗹𝘀𝗲 𝗯𝗿𝗲𝗮𝗸𝘀 𝗶𝗳 𝘁𝗵𝗲 𝗱𝗮𝘁𝗲 𝘀𝗹𝗶𝗽𝘀?
-One date moves, and suddenly ten other things are wrong.
+➡️ 𝗪𝗵𝗮𝘁 𝗯𝗿𝗲𝗮𝗸𝘀 𝗶𝗳 𝘁𝗵𝗲 𝗺𝗼𝘃𝗲 𝗱𝗮𝘁𝗲 𝘀𝗹𝗶𝗽𝘀?
 🔁 Change it once. Update it everywhere.
 In our Family Move example, a two-week slip touched five records.
 Send this to your partner.

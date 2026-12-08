@@ -2,7 +2,7 @@
 
 ## Long (LinkedIn, Facebook, Instagram)
 
-➡️ 𝗜𝘀 𝘁𝗵𝗲 𝗰𝗼𝘂𝗻𝘁𝗲𝗿 𝘀𝘁𝗶𝗹𝗹 𝗼𝗽𝗲𝗻?
+➡️ 𝗔𝗿𝗲 𝘆𝗼𝘂 𝘀𝘁𝗶𝗹𝗹 𝘀𝗲𝘁 𝗼𝗻 𝘁𝗵𝗶𝘀 𝗵𝗼𝘂𝘀𝗲?
 
 ProSimulo saves what matters from your AI chats, so a new chat can find it years later.
 
@@ -29,10 +29,9 @@ prosimulo.ai/elm-street
 
 ## Threads
 
-➡️ 𝗜𝘀 𝘁𝗵𝗲 𝗰𝗼𝘂𝗻𝘁𝗲𝗿 𝘀𝘁𝗶𝗹𝗹 𝗼𝗽𝗲𝗻?
+➡️ 𝗔𝗿𝗲 𝘆𝗼𝘂 𝘀𝘁𝗶𝗹𝗹 𝘀𝗲𝘁 𝗼𝗻 𝘁𝗵𝗶𝘀 𝗵𝗼𝘂𝘀𝗲?
 ProSimulo saves what matters from your AI chats, so a new chat can find it years later.
-Browsing another listing while this one's counter sits.
-🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
+🧭 Save the plan. Ask if you're still on it. Save the plan once. When a chat wanders, ask if you're still on it.
 In our Elm Street example, a new chat brought back the offer and the counter, still open.
 Send this to your partner.
 Instructional only, not investment advice.
@@ -41,8 +40,7 @@ prosimulo.ai/elm-street
 
 ## X and Bluesky
 
-➡️ 𝗜𝘀 𝘁𝗵𝗲 𝗰𝗼𝘂𝗻𝘁𝗲𝗿 𝘀𝘁𝗶𝗹𝗹 𝗼𝗽𝗲𝗻?
-Browsing another listing while this one's counter sits.
+➡️ 𝗔𝗿𝗲 𝘆𝗼𝘂 𝘀𝘁𝗶𝗹𝗹 𝘀𝗲𝘁 𝗼𝗻 𝘁𝗵𝗶𝘀 𝗵𝗼𝘂𝘀𝗲?
 🧭 Save the plan. Ask if you're still on it.
 In our Elm Street example, undecided.
 Send this to your partner.

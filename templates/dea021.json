@@ -10,41 +10,41 @@
   "cy": 540,
   "slides": [
     {
-      "a": "Is the counter<br>still open?",
-      "b": "<span style=\"font-size:46px;font-weight:700\">The plan is saved.</span>",
+      "a": "<span style=\"position:absolute;left:148px;top:calc(100% + 30px);background:#F2A900;color:#123A5A;font-weight:700;font-size:38px;line-height:1;padding:10px 18px;border-radius:999px;z-index:6;white-space:nowrap\">Saving it</span>Are you still set<br>on this house?",
+      "b": "<span style=\"font-size:46px;font-weight:700\">Ask if you're still on the plan.</span>",
       "step": 1,
       "title": "Elm Street",
       "fs": 52,
-      "screen": "<div style=\"position:absolute;top:78px;left:200px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">Saving it</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 20, 2026</span><br><b>Status summary</b><br><br>Where the deal stands: our offer $1,985,000; seller counter $2,075,000.<br><br>Open items: how the county reassesses after a sale; the lender term sheet (70% LTV requested, but coverage at 0.98x on base NOI suggests a smaller loan); documents still pending; response to the counter not yet decided.</div>",
+      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 20, 2026</span><br><b>Status summary</b><br><br>Where the deal stands: our offer $1,985,000; seller counter $2,075,000.<br><br>Open items: how the county reassesses after a sale; the lender term sheet (70% LTV requested, but coverage at 0.98x on base NOI suggests a smaller loan); documents still pending; response to the counter not yet decided.</div>",
       "hfs": 96,
-      "ph_top": 440,
-      "scale": 1.32,
-      "cy": 590
+      "ph_top": 400,
+      "scale": 0.88,
+      "cy": 380
     },
     {
-      "a": "Down the rabbit hole.",
+      "a": "<span style=\"position:absolute;left:16px;top:calc(100% + 8px);background:#F2A900;color:#123A5A;font-weight:700;font-size:38px;line-height:1;padding:10px 18px;border-radius:999px;z-index:6;white-space:nowrap\">40 messages later</span>Down the rabbit hole.",
       "b": "Another listing.",
       "step": 2,
       "title": "Another listing",
       "fs": 56,
-      "screen": "<div style=\"position:absolute;top:78px;left:200px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">40 messages later</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Been browsing another listing all evening.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Different block. It looks newer.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Maybe we set Elm Street aside.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Just looking. The counter can wait.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Been browsing another listing all evening.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Different block. It looks newer.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Maybe we set Elm Street aside.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Just looking. The counter can wait.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
     },
     {
-      "a": "Are we still on plan?",
+      "a": "<span style=\"position:absolute;left:16px;top:calc(100% + 8px);background:#F2A900;color:#123A5A;font-weight:700;font-size:38px;line-height:1;padding:10px 18px;border-radius:999px;z-index:6;white-space:nowrap\">A new chat</span>Are we still on plan?",
       "b": "Where does Elm Street stand?",
       "step": 2,
       "title": "New chat",
       "fs": 52,
-      "screen": "<div style=\"position:absolute;top:78px;left:200px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">A new chat</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Where does the Elm Street deal stand?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Our offer is $1,985,000 and the seller countered at $2,075,000.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Open: how the county reassesses after a sale, the lender term sheet (coverage of 0.98x on base NOI suggests a smaller loan), pending documents, and our response to the counter.</div>",
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Where does the Elm Street deal stand?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Our offer is $1,985,000 and the seller countered at $2,075,000.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">Open: how the county reassesses after a sale, the lender term sheet (coverage of 0.98x on base NOI suggests a smaller loan), pending documents, and our response to the counter.</div>",
       "hfs": 46
     },
     {
-      "a": "Back on track.",
+      "a": "<span style=\"position:absolute;left:16px;top:calc(100% + 8px);background:#F2A900;color:#123A5A;font-weight:700;font-size:38px;line-height:1;padding:10px 18px;border-radius:999px;z-index:6;white-space:nowrap\">Back on track</span>Back on track.",
       "b": "How far apart?",
       "step": 3,
       "title": "New chat",
       "fs": 84,
-      "screen": "<div style=\"position:absolute;top:78px;left:200px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">Back on track</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">How far apart?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">$90,000.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The midpoint is $2,030,000.</div>"
+      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">How far apart?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">$90,000.</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">The midpoint is $2,030,000.</div>"
     },
     {
       "a": "Find your example.",

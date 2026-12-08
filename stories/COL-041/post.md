@@ -2,7 +2,7 @@
 
 ## Long (LinkedIn, Facebook, Instagram)
 
-➡️ 𝗛𝗼𝘄 𝗺𝘂𝗰𝗵 𝗼𝗳 𝘁𝗵𝗶𝘀 𝗰𝗲𝗹𝗹𝗮𝗿 𝗶𝘀 𝗰𝗼𝘃𝗲𝗿𝗲𝗱?
+➡️ 𝗜𝘀 𝘁𝗵𝗲 𝘄𝗶𝗻𝗲 𝗮𝗰𝘁𝘂𝗮𝗹𝗹𝘆 𝗶𝗻𝘀𝘂𝗿𝗲𝗱?
 
 ProSimulo saves what matters from your AI chats, so a new chat can find it years later.
 
@@ -24,9 +24,9 @@ prosimulo.ai/wine-cellar
 
 ## Threads
 
-➡️ 𝗛𝗼𝘄 𝗺𝘂𝗰𝗵 𝗼𝗳 𝘁𝗵𝗶𝘀 𝗰𝗲𝗹𝗹𝗮𝗿 𝗶𝘀 𝗰𝗼𝘃𝗲𝗿𝗲𝗱?
+➡️ 𝗜𝘀 𝘁𝗵𝗲 𝘄𝗶𝗻𝗲 𝗮𝗰𝘁𝘂𝗮𝗹𝗹𝘆 𝗶𝗻𝘀𝘂𝗿𝗲𝗱?
 ProSimulo saves what matters from your AI chats, so a new chat can find it years later.
-🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
+🔍 Save it all. Ask what you're missing. Save things as they happen, then ask what no single record shows.
 In our Wine Collection example, a made-up home cellar, a new chat put the estimate at about $333,375, covered only under the homeowners general limit.
 Send this to your spouse.
 ProSimulo gives your AI a memory you control.
@@ -34,7 +34,7 @@ prosimulo.ai/wine-cellar
 
 ## X and Bluesky
 
-➡️ 𝗛𝗼𝘄 𝗺𝘂𝗰𝗵 𝗼𝗳 𝘁𝗵𝗶𝘀 𝗰𝗲𝗹𝗹𝗮𝗿 𝗶𝘀 𝗰𝗼𝘃𝗲𝗿𝗲𝗱?
+➡️ 𝗜𝘀 𝘁𝗵𝗲 𝘄𝗶𝗻𝗲 𝗮𝗰𝘁𝘂𝗮𝗹𝗹𝘆 𝗶𝗻𝘀𝘂𝗿𝗲𝗱?
 🔍 Save it all. Ask what you're missing.
 In our Wine Collection example, a new chat found about $333,375 estimated, and not scheduled.
 Send this to your spouse.
