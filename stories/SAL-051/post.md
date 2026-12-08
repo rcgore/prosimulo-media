@@ -2,6 +2,10 @@
 
 ## Long (LinkedIn, Facebook, Instagram)
 
+➡️ 𝗜𝘀 𝘁𝗵𝗲 𝗖𝗼𝗯𝗯𝗹𝗲𝘀𝘁𝗼𝗻𝗲 𝗽𝗿𝗶𝗰𝗲 𝗿𝗶𝗴𝗵𝘁?
+
+ProSimulo saves what matters from your AI chats, so a new chat can find it years later.
+
 Before the quote goes out, check the math.
 
 ✅ Save the decision. Check the work against it.
@@ -22,6 +26,8 @@ prosimulo.ai/coffee-prospects
 
 ## Threads
 
+➡️ 𝗜𝘀 𝘁𝗵𝗲 𝗖𝗼𝗯𝗯𝗹𝗲𝘀𝘁𝗼𝗻𝗲 𝗽𝗿𝗶𝗰𝗲 𝗿𝗶𝗴𝗵𝘁?
+ProSimulo saves what matters from your AI chats, so a new chat can find it years later.
 Before the quote goes out, check the math.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Mid-Atlantic Coffee Roasters example, the Cobblestone quote was checked against the saved price list: the plates were right, the price wasn't.
@@ -31,6 +37,7 @@ prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
 
+➡️ 𝗜𝘀 𝘁𝗵𝗲 𝗖𝗼𝗯𝗯𝗹𝗲𝘀𝘁𝗼𝗻𝗲 𝗽𝗿𝗶𝗰𝗲 𝗿𝗶𝗴𝗵𝘁?
 Before the quote goes out, check the math.
 ✅ Save the decision. Check the work against it.
 In our Mid-Atlantic Coffee Roasters example, the plates matched. The price didn't.

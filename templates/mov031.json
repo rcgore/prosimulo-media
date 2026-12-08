@@ -8,13 +8,17 @@
   "cy": 540,
   "slides": [
     {
-      "a": "One thing may change.",
-      "b": "Say it once.",
+      "a": "What else breaks<br>if the date slips?",
+      "b": "<span style=\"font-size:46px;font-weight:700\">Say it once.</span>",
       "step": 1,
       "fs": 112,
       "strip_fs": 26,
       "strip_gap": 14,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">The move might slip two weeks.</div>"
+      "screen": "<div style=\"position:absolute;top:78px;left:200px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">What changed</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:34px 44px\">The move might slip two weeks.</div>",
+      "hfs": 96,
+      "ph_top": 440,
+      "scale": 1.32,
+      "cy": 590
     },
     {
       "a": "What does it touch?",
@@ -23,7 +27,7 @@
       "fs": 48,
       "strip_fs": 26,
       "strip_gap": 14,
-      "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The move might slip two weeks. What would that affect?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">A two-week slip moves loading from May 14 to about May 28, four days after the job starts May 24.<br><br>Buckeye is booked May 12–14 with no note on rescheduling fees, and storage past two weeks is $285 a month plus redelivery, with $200 left in the mover line.<br><br>The utilities stop and start dates, mail forwarding and the neighbor's checks shift too.</div>"
+      "screen": "<div style=\"position:absolute;top:78px;left:200px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">What it touches</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">The move might slip two weeks. What would that affect?</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">A two-week slip moves loading from May 14 to about May 28, four days after the job starts May 24.<br><br>Buckeye is booked May 12–14 with no note on rescheduling fees, and storage past two weeks is $285 a month plus redelivery, with $200 left in the mover line.<br><br>The utilities stop and start dates, mail forwarding and the neighbor's checks shift too.</div>"
     },
     {
       "a": "Update them together.",
@@ -32,7 +36,7 @@
       "fs": 54,
       "strip_fs": 26,
       "strip_gap": 14,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-top:0px\"><b>Key dates</b></div><div style=\"margin-top:12px\"><b>Buckeye schedule</b></div><div style=\"margin-top:12px\"><b>Moving-day plan</b></div><div style=\"margin-top:12px\"><b>Open — utilities transfer list</b></div><div style=\"margin-top:12px\"><b>Mail forwarding</b></div></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">5 records ready for Family Move — Spring 2027.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div>"
+      "screen": "<div style=\"position:absolute;top:78px;left:200px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">Saving it</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-top:0px\"><b>Key dates</b></div><div style=\"margin-top:12px\"><b>Buckeye schedule</b></div><div style=\"margin-top:12px\"><b>Moving-day plan</b></div><div style=\"margin-top:12px\"><b>Open — utilities transfer list</b></div><div style=\"margin-top:12px\"><b>Mail forwarding</b></div></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\">5 records ready for Family Move — Spring 2027.<br><br>Nothing has been saved.<br><b>Confirm</b> to save, <b>Edit</b> to revise, or <b>Cancel</b> to discard.</div>"
     },
     {
       "a": "Consistent again.",
@@ -41,7 +45,7 @@
       "fs": 66,
       "strip_fs": 26,
       "strip_gap": 14,
-      "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 5 records.</span></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-top:0px\"><b>Key dates</b></div><div style=\"margin-top:12px\"><b>Buckeye schedule</b></div><div style=\"margin-top:12px\"><b>Moving-day plan</b></div><div style=\"margin-top:12px\"><b>Open — utilities transfer list</b></div><div style=\"margin-top:12px\"><b>Mail forwarding</b></div></div>"
+      "screen": "<div style=\"position:absolute;top:78px;left:200px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:36px;line-height:1;padding:12px 22px;border-radius:999px\">Consistent again</div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#1a7f37;font-weight:600\">✓ Updated 5 records.</span></div><div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><div style=\"margin-top:0px\"><b>Key dates</b></div><div style=\"margin-top:12px\"><b>Buckeye schedule</b></div><div style=\"margin-top:12px\"><b>Moving-day plan</b></div><div style=\"margin-top:12px\"><b>Open — utilities transfer list</b></div><div style=\"margin-top:12px\"><b>Mail forwarding</b></div></div>"
     },
     {
       "a": "Find your example.",
