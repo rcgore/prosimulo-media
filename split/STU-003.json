@@ -1,0 +1,172 @@
+{
+  "id": "STU-003",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The key dates",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Four deadlines in one syllabus.",
+      "h2": "What's still ahead in late November?",
+      "body": [
+        "The dates come back without the PDF."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the syllabus dates."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Topic October 2; annotated sources October 23; thesis November 20",
+              "Peer review December 3; final paper December 12"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Late November · new chat"
+          ],
+          [
+            "user",
+            "What are the remaining deadlines?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Peer review December 3, in class, with two printed copies.\n\nWriting center December 5 at 11:00."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The syllabus",
+      "h1": "The syllabus, on the laptop.",
+      "h2": "Topic, sources, thesis.",
+      "body": [
+        "October 2, October 23, November 20."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The syllabus"
+          ],
+          [
+            "user",
+            "Topic Oct 2, sources Oct 23, thesis Nov 20."
+          ],
+          [
+            "user",
+            "Peer review Dec 3; final Dec 12."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Add peer review and the final.",
+      "h2": "December 3 and December 12.",
+      "body": [
+        "Confirm the dates from the syllabus."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the syllabus dates."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Topic October 2; annotated sources October 23; thesis November 20",
+              "Peer review December 3; final paper December 12"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Late November",
+      "h1": "Late November. What's left?",
+      "h2": "Peer review, then the final.",
+      "body": [
+        "December 3 in class, two printed copies."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Late November · new chat"
+          ],
+          [
+            "user",
+            "What are the remaining deadlines?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Peer review December 3, in class, with two printed copies.\n\nWriting center December 5 at 11:00.\n\nFinal paper December 12."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The dates outlived the syllabus.",
+      "h2": "Send this to a classmate.",
+      "body": [
+        "Writing center December 5 at 11:00."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What are the remaining deadlines?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Peer review December 3, in class, with two printed copies.\n\nWriting center December 5 at 11:00.\n\nFinal paper December 12."
+          ]
+        ]
+      ]
+    }
+  ]
+}

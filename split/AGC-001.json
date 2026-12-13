@@ -1,0 +1,226 @@
+{
+  "id": "AGC-001",
+  "item": "Fernwood Studio",
+  "link": "prosimulo.ai/website-relaunch",
+  "title": "Which brief is current?",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Which brief is current?",
+      "h2": "Your agent just built from last month.",
+      "body": [
+        "v2 is current. v1 is marked superseded."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save brief v2 as current, and tell Cursor to ignore v1."
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Site brief v2, November 13, is current",
+              "Build from v2 and the one-page-per-class decision; ignore v1"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "A new session · new chat"
+          ],
+          [
+            "user",
+            "Which brief is current, and what should I ignore?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Site brief v2 (November 13) is current. Build from it and from \"Decision — one page per class session.\"\n\nIgnore brief v1 (October 23) and the class-type pages; both are marked superseded.\n\nBrief v2 covers a page for each class session plus a calendar at /classes, a shop for 24 pieces with Stripe checkout, newsletter signup and visit counting without cookies.\n\nPrices come from the class price list and are never typed into pages."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The new brief",
+      "h1": "v2 replaces v1.",
+      "h2": "A page per class, and a shop.",
+      "body": [
+        "Prices come from the class list, never typed in."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The new brief"
+          ],
+          [
+            "user",
+            "Brief v2 replaces v1."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "What Cursor reads"
+          ],
+          [
+            "user",
+            "Cursor reads v2 and the November 12 decision. Ignore v1."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Tell Cursor what to read.",
+      "h2": "v2 and the November 12 decision.",
+      "body": [
+        "Ignore brief v1 and the class-type pages."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The new brief"
+          ],
+          [
+            "user",
+            "Brief v2 replaces v1."
+          ],
+          [
+            "user",
+            "Cursor reads v2 and the November 12 decision. Ignore v1."
+          ]
+        ],
+        [
+          [
+            "user",
+            "Save brief v2 as current, and tell Cursor to ignore v1."
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Site brief v2, November 13, is current",
+              "Build from v2 and the one-page-per-class decision; ignore v1"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new session",
+      "h1": "A new session in Cursor.",
+      "h2": "Which brief, and what to ignore?",
+      "body": [
+        "v2, November 13. v1 is October 23."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The new brief"
+          ],
+          [
+            "user",
+            "A new Cursor session. Last month's brief is still in the folder."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Before the build"
+          ],
+          [
+            "user",
+            "Which brief is current, and what should I ignore?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Site brief v2 (November 13) is current. Build from it and from \"Decision — one page per class session.\"\n\nIgnore brief v1 (October 23) and the class-type pages; both are marked superseded.\n\nBrief v2 covers a page for each class session plus a calendar at /classes, a shop for 24 pieces with Stripe checkout, newsletter signup and visit counting without cookies.\n\nPrices come from the class price list and are never typed into pages."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The brief outlived the chat.",
+      "h2": "Send this to your developer.",
+      "body": [
+        "One page per class. Prices stay off the pages."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "When it was saved"
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Site brief v2, November 13, is current",
+              "Build from v2 and the one-page-per-class decision; ignore v1"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Which brief is current, and what should I ignore?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Site brief v2 (November 13) is current. Build from it and from \"Decision — one page per class session.\"\n\nIgnore brief v1 (October 23) and the class-type pages; both are marked superseded.\n\nBrief v2 covers a page for each class session plus a calendar at /classes, a shop for 24 pieces with Stripe checkout, newsletter signup and visit counting without cookies.\n\nPrices come from the class price list and are never typed into pages."
+          ]
+        ]
+      ]
+    }
+  ]
+}

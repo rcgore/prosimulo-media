@@ -1,0 +1,192 @@
+{
+  "id": "INV-004",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "The appraisal",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Art is the thing you can't guess.",
+      "h2": "Appraised at $35,000.",
+      "body": [
+        "September 2026, for insurance replacement."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "APPRAISAL",
+            [
+              "Framed abstract artwork",
+              "$35,000 replacement value",
+              "September 2026",
+              "Independent fine-art appraiser"
+            ]
+          ],
+          [
+            "user",
+            "Save the appraisal and link it to the artwork."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Insurance replacement value $35,000, September 2026",
+              "The artwork by the bar uses that appraisal"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What's the painting appraised at, and when?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "$35,000 replacement value, appraised in September 2026 by an independent fine-art appraiser for insurance.\n\nThe report is saved as Art-Appraisal.pdf, and it's the source of the artwork's value."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The report",
+      "h1": "The report, before the photo.",
+      "h2": "$35,000, by the bar.",
+      "body": [
+        "Green and neutral, right-side wall."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The report"
+          ],
+          [
+            "user",
+            "Appraised at $35,000, September 2026."
+          ],
+          [
+            "user",
+            "Link it to the artwork by the bar."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap the appraisal.",
+      "h2": "Tie it to the artwork.",
+      "body": [
+        "The report is the source of the value."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "APPRAISAL",
+            [
+              "Framed abstract artwork",
+              "$35,000 replacement value",
+              "September 2026",
+              "Independent fine-art appraiser"
+            ]
+          ],
+          [
+            "user",
+            "Save the appraisal and link it to the artwork."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Insurance replacement value $35,000, September 2026",
+              "The artwork by the bar uses that appraisal"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "What's it appraised at?",
+      "h2": "$35,000, September 2026.",
+      "body": [
+        "Saved as Art-Appraisal.pdf."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What's the painting appraised at, and when?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "$35,000 replacement value, appraised in September 2026 by an independent fine-art appraiser for insurance.\n\nThe report is saved as Art-Appraisal.pdf, and it's the source of the artwork's value."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The number outlived the PDF.",
+      "h2": "Send this to your partner.",
+      "body": [
+        "Independent appraiser, insurance replacement."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What's the painting appraised at, and when?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "$35,000 replacement value, appraised in September 2026 by an independent fine-art appraiser for insurance.\n\nThe report is saved as Art-Appraisal.pdf, and it's the source of the artwork's value."
+          ]
+        ]
+      ]
+    }
+  ]
+}

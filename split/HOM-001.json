@@ -1,0 +1,192 @@
+{
+  "id": "HOM-001",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "The flame sensor",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "What did the tech say last fall?",
+      "h2": "The flame sensor was reading low.",
+      "body": [
+        "Six months later the note is still open."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "TUNE-UP",
+            [
+              "October 14, 2026",
+              "North County HVAC",
+              "Flame sensor reading low",
+              "Replace quoted at $95"
+            ]
+          ],
+          [
+            "user",
+            "Save the October tune-up and the open flame sensor."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "October 14 tune-up by North County HVAC, $189",
+              "Flame sensor reading low; replace quoted at $95, still open"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "The furnace keeps shutting off. Did the tech mention anything last fall?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Yes. At the October 14 tune-up, North County HVAC noted the flame sensor reading low and recommended replacing it, quoted at $95.\n\nIt's still open: the plan was to do it at the spring visit, or sooner if the furnace starts shutting off."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "At the furnace",
+      "h1": "At the furnace.",
+      "h2": "The sensor was the small thing.",
+      "body": [
+        "Quoted at $95, planned for the spring visit."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the furnace"
+          ],
+          [
+            "user",
+            "Fall tune-up, $189. Flame sensor reading low."
+          ],
+          [
+            "user",
+            "$95 to replace. Do it at the spring visit."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap the tune-up note.",
+      "h2": "Confirm the sensor is still open.",
+      "body": [
+        "October 14, North County HVAC, $189."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "TUNE-UP",
+            [
+              "October 14, 2026",
+              "North County HVAC",
+              "Flame sensor reading low",
+              "Replace quoted at $95"
+            ]
+          ],
+          [
+            "user",
+            "Save the October tune-up and the open flame sensor."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "October 14 tune-up by North County HVAC, $189",
+              "Flame sensor reading low; replace quoted at $95, still open"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "The furnace keeps shutting off.",
+      "h2": "Did the tech mention anything?",
+      "body": [
+        "The spring visit was the plan, or sooner."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "The furnace keeps shutting off. Did the tech mention anything last fall?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Yes. At the October 14 tune-up, North County HVAC noted the flame sensor reading low and recommended replacing it, quoted at $95.\n\nIt's still open: the plan was to do it at the spring visit, or sooner if the furnace starts shutting off."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The note outlived the visit.",
+      "h2": "Send this to your partner.",
+      "body": [
+        "Still open until the sensor is replaced."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "The furnace keeps shutting off. Did the tech mention anything last fall?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Yes. At the October 14 tune-up, North County HVAC noted the flame sensor reading low and recommended replacing it, quoted at $95.\n\nIt's still open: the plan was to do it at the spring visit, or sooner if the furnace starts shutting off."
+          ]
+        ]
+      ]
+    }
+  ]
+}

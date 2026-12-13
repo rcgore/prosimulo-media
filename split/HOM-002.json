@@ -1,0 +1,192 @@
+{
+  "id": "HOM-002",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "Where the septic lid is",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "The truck is here. Where's the lid?",
+      "h2": "Twenty-two feet off the northeast corner.",
+      "body": [
+        "The leach field is not a parking spot."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SEPTIC",
+            [
+              "1,000-gallon concrete tank",
+              "Lid about 22 feet off the northeast corner",
+              "Leach field behind the barn",
+              "Don't park on the field"
+            ]
+          ],
+          [
+            "user",
+            "Save where the septic lid is, and where not to park."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Access lid about 22 feet from the northeast corner of the house",
+              "Leach field behind the barn; do not park vehicles on it"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "The pumper's coming. Where's the lid, and where can't the truck park?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The 1,000-gallon concrete tank's access lid is about 22 feet from the northeast corner of the house.\n\nThe leach field is in the open area behind the barn; don't park vehicles on it."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "In the yard",
+      "h1": "In the yard, before the photo.",
+      "h2": "Lid off the northeast corner.",
+      "body": [
+        "The field is the open ground behind the barn."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the yard"
+          ],
+          [
+            "user",
+            "1,000-gallon tank, lid about 22 feet off the northeast corner."
+          ],
+          [
+            "user",
+            "Leach field behind the barn. Don't park on it."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap where the lid is.",
+      "h2": "Confirm where the truck can't park.",
+      "body": [
+        "1,000-gallon tank. Field behind the barn."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SEPTIC",
+            [
+              "1,000-gallon concrete tank",
+              "Lid about 22 feet off the northeast corner",
+              "Leach field behind the barn",
+              "Don't park on the field"
+            ]
+          ],
+          [
+            "user",
+            "Save where the septic lid is, and where not to park."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Access lid about 22 feet from the northeast corner of the house",
+              "Leach field behind the barn; do not park vehicles on it"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "The pumper is coming.",
+      "h2": "Where's the lid, and the field?",
+      "body": [
+        "Twenty-two feet out. Don't park behind the barn."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "The pumper's coming. Where's the lid, and where can't the truck park?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The 1,000-gallon concrete tank's access lid is about 22 feet from the northeast corner of the house.\n\nThe leach field is in the open area behind the barn; don't park vehicles on it."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The lid outlived the closing.",
+      "h2": "Send this to a septic buyer.",
+      "body": [
+        "Northeast corner, and the field behind the barn."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "The pumper's coming. Where's the lid, and where can't the truck park?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The 1,000-gallon concrete tank's access lid is about 22 feet from the northeast corner of the house.\n\nThe leach field is in the open area behind the barn; don't park vehicles on it."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "BIZ-003",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "Can we say \"lifetime\"?",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Can we say \"lifetime\"?",
+      "h2": "The warranty is 10 years, limited.",
+      "body": [
+        "The banned words are still on the list."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the claims list and the WTR-04 rules."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "No lifetime warranty. Approved: impact-resistant shell, durable construction",
+              "WTR-04 rebuilds the Reels ad without lifetime, guaranteed for life, or built for a lifetime"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Two months later · new chat"
+          ],
+          [
+            "user",
+            "Can we say ‘lifetime’?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "No. The warranty is a 10-year limited warranty, and it can't be called a lifetime warranty.\n\nWTR-04 rebuilds the Reels ad without “lifetime warranty,” “guaranteed for life,” “built for a lifetime” or equivalents.\n\nApproved durability wording: impact-resistant shell, durable construction, designed for repeated travel."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The claims list",
+      "h1": "The claims list, on the desk.",
+      "h2": "Impact-resistant. Not lifetime.",
+      "body": [
+        "Impact-proof and indestructible are out too."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The claims list"
+          ],
+          [
+            "user",
+            "Approved and unsupported terms."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The Reels ad"
+          ],
+          [
+            "user",
+            "WTR-04 requirements: rebuild without lifetime language."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Add the Reels requirements.",
+      "h2": "Rebuild WTR-04 without lifetime.",
+      "body": [
+        "Designed for repeated travel is the line."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The claims list"
+          ],
+          [
+            "user",
+            "Approved and unsupported terms."
+          ],
+          [
+            "user",
+            "WTR-04 requirements: rebuild without lifetime language."
+          ]
+        ],
+        [
+          [
+            "user",
+            "Save the claims list and the WTR-04 rules."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "No lifetime warranty. Approved: impact-resistant shell, durable construction",
+              "WTR-04 rebuilds the Reels ad without lifetime, guaranteed for life, or built for a lifetime"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Two months later",
+      "h1": "Two months later, the ad is back.",
+      "h2": "Can we say lifetime?",
+      "body": [
+        "No. Ten-year limited, and the Reels ad rebuilds."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The claims list"
+          ],
+          [
+            "user",
+            "The Reels ad is back on the desk. Someone wants the word lifetime in it."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The ad is back"
+          ],
+          [
+            "user",
+            "Can we say ‘lifetime’?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "No. The warranty is a 10-year limited warranty, and it can't be called a lifetime warranty.\n\nWTR-04 rebuilds the Reels ad without “lifetime warranty,” “guaranteed for life,” “built for a lifetime” or equivalents.\n\nApproved durability wording: impact-resistant shell, durable construction, designed for repeated travel."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The no outlived the draft.",
+      "h2": "Send this to your copywriter.",
+      "body": [
+        "Approved wording stays on the claims list."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "When it was saved"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "No lifetime warranty. Approved: impact-resistant shell, durable construction",
+              "WTR-04 rebuilds the Reels ad without lifetime, guaranteed for life, or built for a lifetime"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Can we say ‘lifetime’?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "No. The warranty is a 10-year limited warranty, and it can't be called a lifetime warranty.\n\nWTR-04 rebuilds the Reels ad without “lifetime warranty,” “guaranteed for life,” “built for a lifetime” or equivalents.\n\nApproved durability wording: impact-resistant shell, durable construction, designed for repeated travel."
+          ]
+        ]
+      ]
+    }
+  ]
+}

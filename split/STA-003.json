@@ -1,0 +1,172 @@
+{
+  "id": "STA-003",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Who's the registered agent?",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Who gets the legal mail?",
+      "h2": "You do, at the studio.",
+      "body": [
+        "Months later that's still the answer."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save that you are the registered agent, at the studio."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "The owner serves as registered agent",
+              "At the studio address"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Who's our registered agent?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "You are, at the studio address."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The decision",
+      "h1": "Deciding it out loud.",
+      "h2": "You'll be the registered agent.",
+      "body": [
+        "Not a service. You, at the studio address."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "I'll serve as our registered agent myself."
+          ],
+          [
+            "user",
+            "At the studio address."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the address with the role.",
+      "h2": "Confirm it's you.",
+      "body": [
+        "The studio address is the registered office."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save that you are the registered agent, at the studio."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "The owner serves as registered agent",
+              "At the studio address"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "Months later.",
+      "h2": "Who's our registered agent?",
+      "body": [
+        "You are, at the studio address."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Who's our registered agent?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "You are, at the studio address."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The answer outlived the filing.",
+      "h2": "Send this to your spouse.",
+      "body": [
+        "Legal mail comes to the studio."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Who's our registered agent?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "You are, at the studio address."
+          ]
+        ]
+      ]
+    }
+  ]
+}

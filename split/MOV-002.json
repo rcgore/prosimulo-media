@@ -1,0 +1,172 @@
+{
+  "id": "MOV-002",
+  "item": "Family Move — Spring 2027",
+  "link": "prosimulo.ai/family-move",
+  "title": "The first-night boxes",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Where are the sheets on night one?",
+      "h2": "In the cars, not the truck.",
+      "body": [
+        "The first-night list is still there months later."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save what rides in the cars for the first nights."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Cars, not the truck: sheets, towels, chargers, a kitchen box, dog food and bowls",
+              "A few days of summer clothes. Raleigh mid-May highs near 80°F"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What goes in the cars for the first few days?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Sheets and towels, chargers, a basic kitchen box, dog food and bowls, the important documents folder and a few days of clothes.\n\nRaleigh in mid-May usually has highs near 80°F, so pack summer clothes."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Packing",
+      "h1": "Packing, on the phone.",
+      "h2": "Sheets, towels, chargers, dog food.",
+      "body": [
+        "A kitchen box and a few days of clothes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Packing"
+          ],
+          [
+            "user",
+            "Pack in the cars: sheets, towels, chargers, a kitchen box, dog food."
+          ],
+          [
+            "user",
+            "And a few days of clothes. Summer ones."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Add the summer clothes.",
+      "h2": "Raleigh in May runs warm.",
+      "body": [
+        "Highs near 80°F. A few days in the car."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save what rides in the cars for the first nights."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Cars, not the truck: sheets, towels, chargers, a kitchen box, dog food and bowls",
+              "A few days of summer clothes. Raleigh mid-May highs near 80°F"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "At the table, months later.",
+      "h2": "What goes in the cars?",
+      "body": [
+        "First few days, packed for summer."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the table"
+          ],
+          [
+            "user",
+            "What goes in the cars for the first few days?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Sheets and towels, chargers, a basic kitchen box, dog food and bowls, the important documents folder and a few days of clothes.\n\nRaleigh in mid-May usually has highs near 80°F, so pack summer clothes."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Same sitting. Pack from the list.",
+      "h2": "Summer clothes, not the truck.",
+      "body": [
+        "Sheets, chargers, dog food, a kitchen box."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Packing the cars"
+          ],
+          [
+            "user",
+            "What goes in the cars for the first few days?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Sheets and towels, chargers, a basic kitchen box, dog food and bowls, the important documents folder and a few days of clothes.\n\nRaleigh in mid-May usually has highs near 80°F, so pack summer clothes."
+          ]
+        ]
+      ]
+    }
+  ]
+}

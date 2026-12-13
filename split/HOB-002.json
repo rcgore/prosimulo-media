@@ -1,0 +1,172 @@
+{
+  "id": "HOB-002",
+  "item": "Vegetable Garden Log",
+  "link": "prosimulo.ai/vegetable-garden",
+  "title": "When to start seeds",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "When do you start seeds?",
+      "h2": "Too early and they're leggy.",
+      "body": [
+        "Last year was March 8. The plan says March 6."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save this year's seed start and next year's date."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "2026: seeds March 8 under LED lights on a heat mat, transplant April 30",
+              "2027 plan: about March 6, for a late-April transplant after the April 20 frost"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ],
+          [
+            "tag",
+            "In winter · new chat"
+          ],
+          [
+            "user",
+            "When should I start seeds?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "About March 6, 2027, for a late-April transplant after the April 20 average last frost.\n\nLast year you started March 8 under LED lights on a heat mat, about 7.5 weeks before the April 30 transplant."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Last spring",
+      "h1": "After the transplant, on the phone.",
+      "h2": "March 8 under lights.",
+      "body": [
+        "About 7.5 weeks before April 30."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Last spring"
+          ],
+          [
+            "user",
+            "Started March 8 under lights, transplanted April 30."
+          ],
+          [
+            "user",
+            "2027: about March 6."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save next year's date.",
+      "h2": "About March 6, 2027.",
+      "body": [
+        "Late April, after the April 20 last frost."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save this year's seed start and next year's date."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "2026: seeds March 8 under LED lights on a heat mat, transplant April 30",
+              "2027 plan: about March 6, for a late-April transplant after the April 20 frost"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "In winter",
+      "h1": "In winter, at the table.",
+      "h2": "When should I start seeds?",
+      "body": [
+        "About March 6, for a late-April transplant."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the table"
+          ],
+          [
+            "user",
+            "When should I start seeds?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "About March 6, 2027, for a late-April transplant after the April 20 average last frost.\n\nLast year you started March 8 under LED lights on a heat mat, about 7.5 weeks before the April 30 transplant."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Same sitting. Mark March 6.",
+      "h2": "Last year was March 8.",
+      "body": [
+        "Heat mat, LED lights, 7.5 weeks out."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Same sitting"
+          ],
+          [
+            "user",
+            "When should I start seeds?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "About March 6, 2027, for a late-April transplant after the April 20 average last frost.\n\nLast year you started March 8 under LED lights on a heat mat, about 7.5 weeks before the April 30 transplant."
+          ]
+        ]
+      ]
+    }
+  ]
+}

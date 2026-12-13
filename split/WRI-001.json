@@ -1,0 +1,172 @@
+{
+  "id": "WRI-001",
+  "item": "The Lighthouse Keeper's Daughter — Series Bible",
+  "link": "prosimulo.ai/series-bible",
+  "title": "What color were her eyes?",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Chapter 11 says her eyes are blue.",
+      "h2": "Chapter 1 says gray-green.",
+      "body": [
+        "The bible still has the fix, months later."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save Nora's fixed facts from chapter 1."
+          ],
+          [
+            "review",
+            "Ready to save to The Lighthouse Keeper's Daughter — Series Bible",
+            [
+              "Born 1885. Gray-green eyes, like the water off the ledge",
+              "Dark brown braid. Left-handed"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "I'm revising chapter 11. What color are Nora's eyes, and what's still open?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "Eyes: gray-green, in her character record and in chapter 1\n\nChapter 11: calls them blue. That's already flagged as an open issue"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Chapter 1",
+      "h1": "Chapter 1 is done.",
+      "h2": "Gray-green, braided, left-handed.",
+      "body": [
+        "Born 1885. Eyes like the water off the ledge."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Chapter 1"
+          ],
+          [
+            "user",
+            "Chapter 1 is done. Born 1885, gray-green eyes, dark brown braid, left-handed."
+          ],
+          [
+            "user",
+            "Eyes like the water off the ledge. Check them whenever continuity comes up."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the fixed facts.",
+      "h2": "Confirm them before you revise.",
+      "body": [
+        "Eyes, hair, and which hand she writes with."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save Nora's fixed facts from chapter 1."
+          ],
+          [
+            "review",
+            "Ready to save to The Lighthouse Keeper's Daughter — Series Bible",
+            [
+              "Born 1885. Gray-green eyes, like the water off the ledge",
+              "Dark brown braid. Left-handed"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to The Lighthouse Keeper's Daughter — Series Bible"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "Revising chapter 11.",
+      "h2": "What color, and what's still open?",
+      "body": [
+        "Blue in chapter 11 is already flagged."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "I'm revising chapter 11. What color are Nora's eyes, and what's still open?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "Eyes: gray-green, in her character record and in chapter 1\n\nChapter 11: calls them blue. That's already flagged as an open issue\n\nChapter 7: still open: a fog bell or a steam whistle at a 1903 offshore station?\n\nAlso: chapters 10–13 need about 4,000 words cut to reach your 88,000–90,000 target"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The eye color outlived the draft.",
+      "h2": "Send this to your writing group.",
+      "body": [
+        "Gray-green in the record and in chapter 1."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "I'm revising chapter 11. What color are Nora's eyes, and what's still open?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "Eyes: gray-green, in her character record and in chapter 1\n\nChapter 11: calls them blue. That's already flagged as an open issue\n\nChapter 7: still open: a fog bell or a steam whistle at a 1903 offshore station?\n\nAlso: chapters 10–13 need about 4,000 words cut to reach your 88,000–90,000 target"
+          ]
+        ]
+      ]
+    }
+  ]
+}

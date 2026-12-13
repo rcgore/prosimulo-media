@@ -1,0 +1,192 @@
+{
+  "id": "AGC-002",
+  "item": "Fernwood Studio",
+  "link": "prosimulo.ai/website-relaunch",
+  "title": "Gift cards at checkout?",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The agent added gift cards.",
+      "h2": "Maya already said no.",
+      "body": [
+        "November 9. Revisit in March 2027."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save Maya's no on gift cards, and why."
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Maya, November 9: no gift cards in the January launch",
+              "A second checkout flow, and not in Theo's estimate. Revisit March 2027"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ],
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "Do we take gift cards at checkout?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "No. Maya decided on November 9 that gift cards aren't part of the January launch: they add a second checkout flow and aren't in Theo's estimate.\n\nRevisit in March 2027."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The decision",
+      "h1": "The decision, on the desk.",
+      "h2": "Not in the January launch.",
+      "body": [
+        "A second checkout, missing from the estimate."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "No gift cards at launch; revisit in March."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The reason"
+          ],
+          [
+            "user",
+            "It's a second checkout flow, and it isn't in Theo's estimate."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Save the no, and the why.",
+      "h2": "Confirm it before the next build.",
+      "body": [
+        "Theo's estimate doesn't include gift cards."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "No gift cards at launch; revisit in March."
+          ],
+          [
+            "user",
+            "It's a second checkout flow, and it isn't in Theo's estimate."
+          ]
+        ],
+        [
+          [
+            "user",
+            "Save Maya's no on gift cards, and why."
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Maya, November 9: no gift cards in the January launch",
+              "A second checkout flow, and not in Theo's estimate. Revisit March 2027"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Weeks later",
+      "h1": "Weeks later, checkout again.",
+      "h2": "Do we take gift cards?",
+      "body": [
+        "No. It crept in twice, and both were removed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "Do we take gift cards at checkout?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "No. Maya decided on November 9 that gift cards aren't part of the January launch: they add a second checkout flow and aren't in Theo's estimate.\n\nRevisit in March 2027.\n\nGift cards crept in twice since, on the homepage draft (caught November 22) and as a checkout field (caught by Grok November 28), and both were removed.\n\nClaude's November 30 check found no gift card mentions left."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The no outlived the homepage draft.",
+      "h2": "Send this to your developer.",
+      "body": [
+        "The November 30 check found none left."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Do we take gift cards at checkout?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "No. Maya decided on November 9 that gift cards aren't part of the January launch: they add a second checkout flow and aren't in Theo's estimate.\n\nRevisit in March 2027.\n\nGift cards crept in twice since, on the homepage draft (caught November 22) and as a checkout field (caught by Grok November 28), and both were removed.\n\nClaude's November 30 check found no gift card mentions left."
+          ]
+        ]
+      ]
+    }
+  ]
+}

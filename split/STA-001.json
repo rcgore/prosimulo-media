@@ -1,0 +1,172 @@
+{
+  "id": "STA-001",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "The filing and where the papers are",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "You formed the LLC. Where are the papers?",
+      "h2": "Drawer folder, and the cloud scans.",
+      "body": [
+        "Months later, a new chat still finds both."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the formation filing and where the papers are."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Certificate of Formation filed September 8. State fee $125, paid online",
+              "Originals: office drawer, folder HLS Formation. Scans: cloud folder HLS Admin"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What filings are coming up, and where are my formation papers?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Coming up:\n• Jan 15: first quarterly estimated tax. Your accountant calculates it after November’s books close.\n• Jan 20: first quarterly sales tax return\n• Next September: annual report\n\nYour papers: originals in the office drawer, folder “HLS Formation.” Scans in the cloud folder “HLS Admin.” The EIN letter scan is with your accountant."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The filing",
+      "h1": "The certificate is filed.",
+      "h2": "The fee was $125, paid online.",
+      "body": [
+        "September 8. The confirmation stays with the filing."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The filing"
+          ],
+          [
+            "user",
+            "Filed the Certificate of Formation for Harbor Lane today. $125 state fee, paid online."
+          ],
+          [
+            "user",
+            "Originals in the office drawer, folder HLS Formation. Scans in the HLS Admin cloud folder."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Where the papers live.",
+      "h2": "Drawer folder, and the cloud scans.",
+      "body": [
+        "Confirm both before you close the laptop."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the formation filing and where the papers are."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Certificate of Formation filed September 8. State fee $125, paid online",
+              "Originals: office drawer, folder HLS Formation. Scans: cloud folder HLS Admin"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "Months later, a new chat.",
+      "h2": "What's due, and where are the papers?",
+      "body": [
+        "The drawer folder and the next filings."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What filings are coming up, and where are my formation papers?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Coming up:\n• Jan 15: first quarterly estimated tax. Your accountant calculates it after November’s books close.\n• Jan 20: first quarterly sales tax return\n• Next September: annual report\n\nYour papers: originals in the office drawer, folder “HLS Formation.” Scans in the cloud folder “HLS Admin.” The EIN letter scan is with your accountant.\n\nKeep formation documents permanently."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The filing outlived the chat.",
+      "h2": "Send this to a friend starting out.",
+      "body": [
+        "Originals in HLS Formation. Scans in HLS Admin."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What filings are coming up, and where are my formation papers?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Coming up:\n• Jan 15: first quarterly estimated tax. Your accountant calculates it after November’s books close.\n• Jan 20: first quarterly sales tax return\n• Next September: annual report\n\nYour papers: originals in the office drawer, folder “HLS Formation.” Scans in the cloud folder “HLS Admin.” The EIN letter scan is with your accountant.\n\nKeep formation documents permanently."
+          ]
+        ]
+      ]
+    }
+  ]
+}

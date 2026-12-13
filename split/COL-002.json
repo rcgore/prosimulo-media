@@ -1,0 +1,172 @@
+{
+  "id": "COL-002",
+  "item": "Wine Collection",
+  "link": "prosimulo.ai/wine-cellar",
+  "title": "Where's the Don Melchor?",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "You know you have it. Which rack?",
+      "h2": "Six of the 2019 are on B1.",
+      "body": [
+        "The older vintages are on A2, A3, and A4."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save where the Don Melchor bottles are."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "2019 Don Melchor, six bottles, rack B1, window 2024–2037",
+              "2013 on A2 (two), 2015 on A3 (one), 2017 on A4 (two)"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Where's the Don Melchor?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "Six bottles of the 2019 on rack B1 (window 2024–2037).\n\nOlder vintages: two 2013s on A2, two 2017s on A4 and one 2015 on A3."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The spreadsheet",
+      "h1": "The spreadsheet, at the desk.",
+      "h2": "2019, six bottles, rack B1.",
+      "body": [
+        "Puente Alto. Window 2024 to 2037."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The spreadsheet"
+          ],
+          [
+            "user",
+            "Don Melchor 2019, six on rack B1."
+          ],
+          [
+            "user",
+            "Older vintages on A2, A3, A4."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Add the older vintages.",
+      "h2": "A2, A3, and A4.",
+      "body": [
+        "Two 2013s, one 2015, two 2017s."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save where the Don Melchor bottles are."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "2019 Don Melchor, six bottles, rack B1, window 2024–2037",
+              "2013 on A2 (two), 2015 on A3 (one), 2017 on A4 (two)"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "In the cellar",
+      "h1": "In the cellar. Where is it?",
+      "h2": "Rack B1, and the older racks.",
+      "body": [
+        "Six 2019s. Then A2, A4, and A3."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the cellar"
+          ],
+          [
+            "user",
+            "Where's the Don Melchor?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "Six bottles of the 2019 on rack B1 (window 2024–2037).\n\nOlder vintages: two 2013s on A2, two 2017s on A4 and one 2015 on A3."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Rack B1",
+      "h1": "B1, without walking the racks twice.",
+      "h2": "Send this to your spouse.",
+      "body": [
+        "2013 on A2, 2017 on A4, 2015 on A3."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Rack B1"
+          ],
+          [
+            "user",
+            "Where's the Don Melchor?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "Six bottles of the 2019 on rack B1 (window 2024–2037).\n\nOlder vintages: two 2013s on A2, two 2017s on A4 and one 2015 on A3."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "FAM-002",
+  "item": "Family Records",
+  "link": "prosimulo.ai/family-records",
+  "title": "What's in the box?",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Does anyone else know the box?",
+      "h2": "Deed, titles, certificates.",
+      "body": [
+        "A year later the contents are still listed."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "OPEN BOX",
+            [
+              "Deed, car titles, blue folder",
+              "Birth certificates, red folder",
+              "Unsigned will copies",
+              "Discharge papers and one key"
+            ]
+          ],
+          [
+            "user",
+            "Save what's in the fireproof box."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records",
+            [
+              "Deed, both car titles (blue folder), birth certificates (red folder)",
+              "Unsigned will copies, discharge papers, and one safe deposit key"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records"
+          ],
+          [
+            "tag",
+            "A year later · new chat"
+          ],
+          [
+            "user",
+            "What's in the fireproof box, and who knows the combination?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "The original house deed, both car titles (blue folder), unsigned will copies, birth certificates (red folder), a copy of the marriage certificate, Social Security cards, the military discharge papers and one safe deposit box key.\n\nBoth of you and the older son know the combination; it isn't stored here."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The box",
+      "h1": "The box is open.",
+      "h2": "Blue folder, red folder.",
+      "body": [
+        "Titles in the blue one. Certificates in the red."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The box is open"
+          ],
+          [
+            "user",
+            "Deed, both car titles in the blue folder, birth certificates in the red folder."
+          ],
+          [
+            "user",
+            "The discharge papers and one safe deposit key."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap what's inside.",
+      "h2": "Confirm the key and the papers.",
+      "body": [
+        "Discharge papers and one safe deposit key."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "OPEN BOX",
+            [
+              "Deed, car titles, blue folder",
+              "Birth certificates, red folder",
+              "Unsigned will copies",
+              "Discharge papers and one key"
+            ]
+          ],
+          [
+            "user",
+            "Save what's in the fireproof box."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records",
+            [
+              "Deed, both car titles (blue folder), birth certificates (red folder)",
+              "Unsigned will copies, discharge papers, and one safe deposit key"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "A year later",
+      "h1": "A year later.",
+      "h2": "What's in it, and who knows the combination?",
+      "body": [
+        "The combination is not stored in the record."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A year later · new chat"
+          ],
+          [
+            "user",
+            "What's in the fireproof box, and who knows the combination?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "The original house deed, both car titles (blue folder), unsigned will copies, birth certificates (red folder), a copy of the marriage certificate, Social Security cards, the military discharge papers and one safe deposit box key.\n\nBoth of you and the older son know the combination; it isn't stored here."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The list outlived the box chat.",
+      "h2": "Send this to your partner.",
+      "body": [
+        "Both of you and the older son know the combination."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What's in the fireproof box, and who knows the combination?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "The original house deed, both car titles (blue folder), unsigned will copies, birth certificates (red folder), a copy of the marriage certificate, Social Security cards, the military discharge papers and one safe deposit box key.\n\nBoth of you and the older son know the combination; it isn't stored here."
+          ]
+        ]
+      ]
+    }
+  ]
+}

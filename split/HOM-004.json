@@ -1,0 +1,172 @@
+{
+  "id": "HOM-004",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "The generator's weekly test",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Every Wednesday at noon, it starts.",
+      "h2": "A 12-minute self-test.",
+      "body": [
+        "The sitter doesn't have to be told twice."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Wednesday self-test and the November service."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "22 kW propane generator, 12-minute self-test every Wednesday at noon",
+              "November 6, 2026 service by NorthStar, $340; battery passed"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "When does the generator test itself, and when was it last serviced?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "It runs a 12-minute self-test every Wednesday at noon.\n\nNorthStar Generator Service did the annual service on November 6, 2026: oil and oil filter, air filter, spark plugs, a battery load test (passed) and a transfer switch test, $340."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "In the yard",
+      "h1": "In the yard, on the phone.",
+      "h2": "22 kW, propane, Wednesdays.",
+      "body": [
+        "Noon, for twelve minutes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the yard"
+          ],
+          [
+            "user",
+            "22 kW, propane, self-test every Wednesday at noon."
+          ],
+          [
+            "user",
+            "Serviced in November: oil, filters, plugs, battery passed."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the test and the service.",
+      "h2": "November 6, battery passed.",
+      "body": [
+        "Oil, filters, plugs, transfer switch, $340."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Wednesday self-test and the November service."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "22 kW propane generator, 12-minute self-test every Wednesday at noon",
+              "November 6, 2026 service by NorthStar, $340; battery passed"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Weeks later",
+      "h1": "Weeks later, the sitter asks.",
+      "h2": "When does it run, and who came?",
+      "body": [
+        "Wednesdays at noon. NorthStar on November 6."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "When does the generator test itself, and when was it last serviced?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "It runs a 12-minute self-test every Wednesday at noon.\n\nNorthStar Generator Service did the annual service on November 6, 2026: oil and oil filter, air filter, spark plugs, a battery load test (passed) and a transfer switch test, $340."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The schedule outlived the visit.",
+      "h2": "Send this to a house-sitter.",
+      "body": [
+        "Twelve minutes, every Wednesday at noon."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "When does the generator test itself, and when was it last serviced?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "It runs a 12-minute self-test every Wednesday at noon.\n\nNorthStar Generator Service did the annual service on November 6, 2026: oil and oil filter, air filter, spark plugs, a battery load test (passed) and a transfer switch test, $340."
+          ]
+        ]
+      ]
+    }
+  ]
+}

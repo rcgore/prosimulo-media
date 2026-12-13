@@ -1,0 +1,190 @@
+{
+  "id": "REN-001",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Where the drain is",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Is the drain on the right side?",
+      "h2": "The old tub says left.",
+      "body": [
+        "The base you picked is a left-drain model."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "DRAIN",
+            [
+              "Left end of the alcove",
+              "About 14 inches from the back wall",
+              "Base AX-6030-L is left-drain"
+            ]
+          ],
+          [
+            "user",
+            "Save the drain side and the base we picked."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Existing tub drain: left end of the alcove, about 14 inches from the back wall",
+              "Shower base AX-6030-L is left-drain, so it reuses that location"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Before you order · new chat"
+          ],
+          [
+            "user",
+            "Which side is the drain, and does the base we picked match it?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The old tub drain is at the left end of the alcove, about 14 inches from the back wall.\n\nThe base you chose, AX-6030-L, is a left-drain base, so it reuses that location with a short offset."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "At the old tub",
+      "h1": "At the old tub.",
+      "h2": "Left end, about 14 inches back.",
+      "body": [
+        "A left-drain base would reuse that spot."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the old tub"
+          ],
+          [
+            "user",
+            "Old tub drain is at the left end, about 14 inches from the back wall."
+          ],
+          [
+            "user",
+            "Left-drain base, AX-6030-L."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap the drain.",
+      "h2": "Confirm the base matches it.",
+      "body": [
+        "AX-6030-L is the left-drain base you chose."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "DRAIN",
+            [
+              "Left end of the alcove",
+              "About 14 inches from the back wall",
+              "Base AX-6030-L is left-drain"
+            ]
+          ],
+          [
+            "user",
+            "Save the drain side and the base we picked."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Existing tub drain: left end of the alcove, about 14 inches from the back wall",
+              "Shower base AX-6030-L is left-drain, so it reuses that location"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Before you order",
+      "h1": "Before the base is ordered.",
+      "h2": "Does AX-6030-L match the drain?",
+      "body": [
+        "Still open: confirm the side with the contractor."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before you order · new chat"
+          ],
+          [
+            "user",
+            "Which side is the drain, and does the base we picked match it?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The old tub drain is at the left end of the alcove, about 14 inches from the back wall.\n\nThe base you chose, AX-6030-L, is a left-drain base, so it reuses that location with a short offset.\n\nStill open: confirm the drain side with the contractor before ordering the base."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The side outlived the measurement.",
+      "h2": "Send this to your contractor.",
+      "body": [
+        "Left end, short offset, left-drain base."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Which side is the drain, and does the base we picked match it?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The old tub drain is at the left end of the alcove, about 14 inches from the back wall.\n\nThe base you chose, AX-6030-L, is a left-drain base, so it reuses that location with a short offset.\n\nStill open: confirm the drain side with the contractor before ordering the base."
+          ]
+        ]
+      ]
+    }
+  ]
+}

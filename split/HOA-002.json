@@ -1,0 +1,172 @@
+{
+  "id": "HOA-002",
+  "item": "Oak Hollow HOA Board",
+  "link": "prosimulo.ai/oak-hollow",
+  "title": "The spending limit",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "How much can the board spend alone?",
+      "h2": "Up to $25,000.",
+      "body": [
+        "Above that, the neighborhood gets 30 days."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the board's spending limit and what needs a vote."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "The board can approve any single expense up to $25,000",
+              "Above that: 30 days' notice and a vote. Reserve-study projects are pre-authorized"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What can the board approve on its own?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "Any single expense up to $25,000.\n\nLarger projects need 30 days' notice to owners and a vote at an open board meeting."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The bylaws",
+      "h1": "The bylaws, on the laptop.",
+      "h2": "$25,000 on a single expense.",
+      "body": [
+        "That's the line the board can approve."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The bylaws"
+          ],
+          [
+            "user",
+            "Board can approve up to $25,000 per expense."
+          ],
+          [
+            "user",
+            "Bigger needs 30 days' notice and an open vote."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Add the rule above the line.",
+      "h2": "Thirty days' notice, then a vote.",
+      "body": [
+        "Reserve-study projects are already authorized."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the board's spending limit and what needs a vote."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "The board can approve any single expense up to $25,000",
+              "Above that: 30 days' notice and a vote. Reserve-study projects are pre-authorized"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "What can we approve on our own?",
+      "h2": "$25,000, unless it's in the study.",
+      "body": [
+        "Larger projects need an open-meeting vote."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What can the board approve on its own?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "Any single expense up to $25,000.\n\nLarger projects need 30 days' notice to owners and a vote at an open board meeting.\n\nProjects in the reserve study are pre-authorized."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The limit outlived the binder.",
+      "h2": "Send this to a new board member.",
+      "body": [
+        "Thirty days' notice, then the open vote."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What can the board approve on its own?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "Any single expense up to $25,000.\n\nLarger projects need 30 days' notice to owners and a vote at an open board meeting.\n\nProjects in the reserve study are pre-authorized."
+          ]
+        ]
+      ]
+    }
+  ]
+}

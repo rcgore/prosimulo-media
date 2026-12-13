@@ -1,0 +1,172 @@
+{
+  "id": "HOA-001",
+  "item": "Oak Hollow HOA Board",
+  "link": "prosimulo.ai/oak-hollow",
+  "title": "Why that pool vendor?",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Why that pool vendor?",
+      "h2": "The board that voted isn't here.",
+      "body": [
+        "A year later the reason is still on the record."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save why the board chose BlueWave."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "Chose BlueWave over AquaCare: lifeguards, and it opened two weeks earlier",
+              "AquaCare was $2,100 cheaper but excluded chemicals. $28,400 a season, two seasons"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ],
+          [
+            "tag",
+            "A year later · new chat"
+          ],
+          [
+            "user",
+            "Why did we choose our pool vendor?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "BlueWave, chosen in February 2025 over AquaCare. BlueWave included lifeguard scheduling and opened two weeks earlier.\n\nAquaCare was $2,100 cheaper but left out chemicals. The contract was $28,400 a season for two seasons."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The vote",
+      "h1": "The vote, at the laptop.",
+      "h2": "BlueWave opened two weeks earlier.",
+      "body": [
+        "Lifeguard scheduling was in their contract."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The vote"
+          ],
+          [
+            "user",
+            "BlueWave: lifeguard scheduling, opened two weeks earlier."
+          ],
+          [
+            "user",
+            "AquaCare was $2,100 cheaper but left out chemicals."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Add what AquaCare left out.",
+      "h2": "$2,100 less, and no chemicals.",
+      "body": [
+        "The contract was $28,400 a season, two seasons."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save why the board chose BlueWave."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "Chose BlueWave over AquaCare: lifeguards, and it opened two weeks earlier",
+              "AquaCare was $2,100 cheaper but excluded chemicals. $28,400 a season, two seasons"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "A year later",
+      "h1": "An owner asks, a year on.",
+      "h2": "Why did we choose BlueWave?",
+      "body": [
+        "The cheaper bid left chemicals out."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A year later · new chat"
+          ],
+          [
+            "user",
+            "Why did we choose our pool vendor?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "BlueWave, chosen in February 2025 over AquaCare. BlueWave included lifeguard scheduling and opened two weeks earlier.\n\nAquaCare was $2,100 cheaper but left out chemicals. The contract was $28,400 a season for two seasons."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The reason outlived the board.",
+      "h2": "Send this to the rest of the board.",
+      "body": [
+        "BlueWave, February 2025, over AquaCare."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Why did we choose our pool vendor?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "BlueWave, chosen in February 2025 over AquaCare. BlueWave included lifeguard scheduling and opened two weeks earlier.\n\nAquaCare was $2,100 cheaper but left out chemicals. The contract was $28,400 a season for two seasons."
+          ]
+        ]
+      ]
+    }
+  ]
+}

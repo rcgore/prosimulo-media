@@ -1,0 +1,226 @@
+{
+  "id": "DEA-002",
+  "item": "Elm Street",
+  "link": "prosimulo.ai/elm-street",
+  "title": "The rent roll",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "The rent roll is the deal.",
+      "h2": "One unit has been empty since September.",
+      "body": [
+        "Weeks later, 4A is still the vacant one."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the rent roll and the vacant unit."
+          ],
+          [
+            "review",
+            "Ready to save to Elm Street",
+            [
+              "Gross scheduled rent $187,680 a year; one unit vacant",
+              "Unit 4A, two-bed, original 1972 kitchen, vacant since September 1, scheduled $1,350"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Elm Street"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "What's the rent roll, and what's vacant?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "Gross scheduled rent is $187,680 a year.\n\nTwo-beds average $1,385 a month and one-beds $1,140.\n\nOne unit is vacant: 4A, a two-bed with its original 1972 kitchen, empty since September 1, scheduled at $1,350."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The rent roll",
+      "h1": "The roll, on the desk.",
+      "h2": "Two-beds average $1,385.",
+      "body": [
+        "One-beds average $1,140. One unit is empty."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The rent roll"
+          ],
+          [
+            "user",
+            "$187,680 a year scheduled."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Unit 4A"
+          ],
+          [
+            "user",
+            "4A vacant since September 1."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Add the vacant unit.",
+      "h2": "4A, empty since September 1.",
+      "body": [
+        "Original 1972 kitchen, scheduled at $1,350."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The rent roll"
+          ],
+          [
+            "user",
+            "$187,680 a year scheduled."
+          ],
+          [
+            "user",
+            "4A vacant since September 1."
+          ]
+        ],
+        [
+          [
+            "user",
+            "Save the rent roll and the vacant unit."
+          ],
+          [
+            "review",
+            "Ready to save to Elm Street",
+            [
+              "Gross scheduled rent $187,680 a year; one unit vacant",
+              "Unit 4A, two-bed, original 1972 kitchen, vacant since September 1, scheduled $1,350"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Elm Street"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Weeks later",
+      "h1": "Weeks later. What's vacant?",
+      "h2": "4A, and the year's scheduled rent.",
+      "body": [
+        "Gross scheduled rent is $187,680 a year."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The rent roll"
+          ],
+          [
+            "user",
+            "The rent roll is open again. One unit was empty on September 1."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Back at the roll"
+          ],
+          [
+            "user",
+            "What's the rent roll, and what's vacant?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "Gross scheduled rent is $187,680 a year.\n\nTwo-beds average $1,385 a month and one-beds $1,140.\n\nOne unit is vacant: 4A, a two-bed with its original 1972 kitchen, empty since September 1, scheduled at $1,350."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The vacancy outlived the spreadsheet.",
+      "h2": "Send this to your partner.",
+      "body": [
+        "4A has been empty since September 1."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "When it was saved"
+          ],
+          [
+            "review",
+            "Ready to save to Elm Street",
+            [
+              "Gross scheduled rent $187,680 a year; one unit vacant",
+              "Unit 4A, two-bed, original 1972 kitchen, vacant since September 1, scheduled $1,350"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Elm Street"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What's the rent roll, and what's vacant?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "Gross scheduled rent is $187,680 a year.\n\nTwo-beds average $1,385 a month and one-beds $1,140.\n\nOne unit is vacant: 4A, a two-bed with its original 1972 kitchen, empty since September 1, scheduled at $1,350."
+          ]
+        ]
+      ]
+    }
+  ]
+}

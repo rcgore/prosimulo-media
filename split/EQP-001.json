@@ -1,0 +1,192 @@
+{
+  "id": "EQP-001",
+  "item": "Heavy Machinery - D5 Dozer",
+  "link": "prosimulo.ai/d5-dozer",
+  "title": "Is this the same leak we fixed?",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Is this the same leak we fixed?",
+      "h2": "The seep is on the left blade hose.",
+      "body": [
+        "Two months later the walkaround is still there."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SEEP",
+            [
+              "Left blade-angle hose",
+              "Light hydraulic seep",
+              "Meter 2,012",
+              "Machine working normally"
+            ]
+          ],
+          [
+            "user",
+            "Save the seep at the left blade-angle hose."
+          ],
+          [
+            "review",
+            "Ready to save to Heavy Machinery - D5 Dozer",
+            [
+              "October 4, 2026: light seep at the left blade-angle hose",
+              "Meter 2,012. Blade and machine functions normal"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "tag",
+            "Two months later · new chat"
+          ],
+          [
+            "user",
+            "Is this the same leak we fixed?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "A light seep showed up at the left blade-angle hose connection on October 4, at 2,012.4 hours, with the machine working normally.\n\nThe October 8 inspection found it still there, and nothing since shows a diagnosis or repair."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The walkaround",
+      "h1": "On the walkaround.",
+      "h2": "Light seep, meter at 2,012.",
+      "body": [
+        "The machine is still working normally."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The walkaround"
+          ],
+          [
+            "user",
+            "Light seep at the left blade-angle hose connection. Meter 2,012."
+          ],
+          [
+            "user",
+            "Machine's working fine."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Photograph the seep.",
+      "h2": "Left blade-angle hose connection.",
+      "body": [
+        "October 4. Functions still normal."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SEEP",
+            [
+              "Left blade-angle hose",
+              "Light hydraulic seep",
+              "Meter 2,012",
+              "Machine working normally"
+            ]
+          ],
+          [
+            "user",
+            "Save the seep at the left blade-angle hose."
+          ],
+          [
+            "review",
+            "Ready to save to Heavy Machinery - D5 Dozer",
+            [
+              "October 4, 2026: light seep at the left blade-angle hose",
+              "Meter 2,012. Blade and machine functions normal"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Heavy Machinery - D5 Dozer"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Two months later",
+      "h1": "Two months later.",
+      "h2": "Is it the leak you already fixed?",
+      "body": [
+        "Same circuit as the hose replaced at 1,710 hours."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Two months later · new chat"
+          ],
+          [
+            "user",
+            "Is this the same leak we fixed?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "A light seep showed up at the left blade-angle hose connection on October 4, at 2,012.4 hours, with the machine working normally.\n\nThe October 8 inspection found it still there, and nothing since shows a diagnosis or repair.\n\nIt's a repeat on that circuit: the left blade-angle hose was replaced at 1,710 hours for abrasion.\n\nThe Cat Equipment Protection Plan covers hydraulics but excludes wear and abrasion, which is why you paid $980 for the June hose.\n\nWhether this one is covered depends on what the dealer finds."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "Nothing shows a repair yet.",
+      "h2": "Send this to your mechanic.",
+      "body": [
+        "The October 8 inspection still found it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Is this the same leak we fixed?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "A light seep showed up at the left blade-angle hose connection on October 4, at 2,012.4 hours, with the machine working normally.\n\nThe October 8 inspection found it still there, and nothing since shows a diagnosis or repair.\n\nIt's a repeat on that circuit: the left blade-angle hose was replaced at 1,710 hours for abrasion.\n\nThe Cat Equipment Protection Plan covers hydraulics but excludes wear and abrasion, which is why you paid $980 for the June hose.\n\nWhether this one is covered depends on what the dealer finds."
+          ]
+        ]
+      ]
+    }
+  ]
+}

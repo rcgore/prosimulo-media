@@ -1,0 +1,192 @@
+{
+  "id": "INV-001",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "Snap the office",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Could you list a room from memory?",
+      "h2": "One photo, then a priced list.",
+      "body": [
+        "Months later the office is still 12 items."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "OFFICE",
+            [
+              "Dark wood desk",
+              "Leather desk chair and a guest chair",
+              "Wall display, books, cabinetry",
+              "Lounge chair from the Great Room"
+            ]
+          ],
+          [
+            "user",
+            "Save the office photo and the values to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "12 items, $30,800 estimated replacement value as of October 3, 2026",
+              "Cabinetry $20,000, low confidence; desk $3,000; lounge chair $2,200"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "My insurer wants an office contents list. What's in there and what's it worth?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "12 items, $30,800 in replacement value as of October 3, 2026: the custom dark wood cabinetry and shelving ($20,000, low confidence, likely part of the house), the dark wood desk ($3,000), the leather lounge chair moved in from the Great Room ($2,200), two leather chairs ($1,200 each), the wall display ($800), books ($800) and smaller decor.\n\nValues are estimates from photos, not receipts."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "In the office",
+      "h1": "Standing in the office.",
+      "h2": "The lounge chair moved in here.",
+      "body": [
+        "A desk, two chairs, and the chair from the Great Room."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the office"
+          ],
+          [
+            "user",
+            "Here's the office: desk, chairs, display, books, and the built-in cabinetry."
+          ],
+          [
+            "user",
+            "The leather lounge chair from the Great Room is in here now too."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap the office.",
+      "h2": "Confirm each value before it's kept.",
+      "body": [
+        "Estimates from the photo, not receipts."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "OFFICE",
+            [
+              "Dark wood desk",
+              "Leather desk chair and a guest chair",
+              "Wall display, books, cabinetry",
+              "Lounge chair from the Great Room"
+            ]
+          ],
+          [
+            "user",
+            "Save the office photo and the values to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "12 items, $30,800 estimated replacement value as of October 3, 2026",
+              "Cabinetry $20,000, low confidence; desk $3,000; lounge chair $2,200"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "The insurer wants the list.",
+      "h2": "Twelve items, and what they're worth.",
+      "body": [
+        "October 3, 2026 replacement estimates."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "My insurer wants an office contents list. What's in there and what's it worth?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "12 items, $30,800 in replacement value as of October 3, 2026: the custom dark wood cabinetry and shelving ($20,000, low confidence, likely part of the house), the dark wood desk ($3,000), the leather lounge chair moved in from the Great Room ($2,200), two leather chairs ($1,200 each), the wall display ($800), books ($800) and smaller decor.\n\nValues are estimates from photos, not receipts."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The list outlived the chat.",
+      "h2": "Send this to your partner.",
+      "body": [
+        "Cabinetry is flagged as likely part of the house."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "My insurer wants an office contents list. What's in there and what's it worth?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "12 items, $30,800 in replacement value as of October 3, 2026: the custom dark wood cabinetry and shelving ($20,000, low confidence, likely part of the house), the dark wood desk ($3,000), the leather lounge chair moved in from the Great Room ($2,200), two leather chairs ($1,200 each), the wall display ($800), books ($800) and smaller decor.\n\nValues are estimates from photos, not receipts."
+          ]
+        ]
+      ]
+    }
+  ]
+}

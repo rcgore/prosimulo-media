@@ -1,0 +1,192 @@
+{
+  "id": "BIZ-002",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "Who signs off on product claims?",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Who's allowed to say yes?",
+      "h2": "Two roles, not one.",
+      "body": [
+        "A new hire can ask a year later."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save who signs off on product claims."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Brand Lead: positioning, voice, standards, changes to creative principles",
+              "Product Marketing: capabilities, dimensions, warranty, and other product facts"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ],
+          [
+            "tag",
+            "A year later · new chat"
+          ],
+          [
+            "user",
+            "Who has to sign off on product claims?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Two roles. The Brand Lead owns positioning, voice, brand standards and changes to approved creative principles.\n\nProduct Marketing verifies product capabilities, dimensions, warranty language and other factual product statements."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The roles",
+      "h1": "The sign-off rules, on the desk.",
+      "h2": "Brand Lead owns the voice.",
+      "body": [
+        "Product Marketing verifies the facts."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The Brand Lead"
+          ],
+          [
+            "user",
+            "Brand Lead owns voice."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Product Marketing"
+          ],
+          [
+            "user",
+            "Product Marketing verifies facts."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Save both roles together.",
+      "h2": "Voice on one side, facts on the other.",
+      "body": [
+        "Confirm who signs off before the next campaign."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The Brand Lead"
+          ],
+          [
+            "user",
+            "Brand Lead owns voice."
+          ],
+          [
+            "user",
+            "Product Marketing verifies facts."
+          ]
+        ],
+        [
+          [
+            "user",
+            "Save who signs off on product claims."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Brand Lead: positioning, voice, standards, changes to creative principles",
+              "Product Marketing: capabilities, dimensions, warranty, and other product facts"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "A year later",
+      "h1": "A year later, a new hire asks.",
+      "h2": "Who signs off on product claims?",
+      "body": [
+        "Brand Lead, then Product Marketing."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A year later · new chat"
+          ],
+          [
+            "user",
+            "Who has to sign off on product claims?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Two roles. The Brand Lead owns positioning, voice, brand standards and changes to approved creative principles.\n\nProduct Marketing verifies product capabilities, dimensions, warranty language and other factual product statements."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The roles outlived the campaign.",
+      "h2": "Send this to a new hire.",
+      "body": [
+        "One owns the voice. One checks the facts."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Who has to sign off on product claims?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Two roles. The Brand Lead owns positioning, voice, brand standards and changes to approved creative principles.\n\nProduct Marketing verifies product capabilities, dimensions, warranty language and other factual product statements."
+          ]
+        ]
+      ]
+    }
+  ]
+}

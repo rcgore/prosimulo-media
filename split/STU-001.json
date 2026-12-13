@@ -1,0 +1,172 @@
+{
+  "id": "STU-001",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The extension reports",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Two weeks out, why these sources?",
+      "h2": "The extension reports, and the reason.",
+      "body": [
+        "A new chat lists each one, and why."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the 1936 and 1939 extension reports, and why."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "1936 report, Box 3, pp. 12–18: adoption by township",
+              "1939 report, Box 4, pp. 9–15: the same tables, three years on"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Two weeks later · new chat"
+          ],
+          [
+            "user",
+            "Which primary sources am I using, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Seven primary sources, each with a reason:\n\n1936 and 1939 reports: adoption numbers, compared over three years"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The 1936 report",
+      "h1": "The 1936 report, on the phone.",
+      "h2": "Box 3, pages 12 to 18.",
+      "body": [
+        "Farms by township, so the switch has numbers."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The 1936 report"
+          ],
+          [
+            "user",
+            "Using the 1936 county extension report, Box 3, pp. 12–18. It counts farms by township."
+          ],
+          [
+            "user",
+            "Include the 1939 report too. Same tables, Box 4, pp. 9–15."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Add the 1939 report.",
+      "h2": "Same tables, three years later.",
+      "body": [
+        "Box 4, pages 9 to 15, for the comparison."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the 1936 and 1939 extension reports, and why."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "1936 report, Box 3, pp. 12–18: adoption by township",
+              "1939 report, Box 4, pp. 9–15: the same tables, three years on"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Two weeks later",
+      "h1": "Which sources, and why?",
+      "h2": "Seven primaries, each with a reason.",
+      "body": [
+        "The outside-township visit is still booked."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Two weeks later · new chat"
+          ],
+          [
+            "user",
+            "Which primary sources am I using, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Seven primary sources, each with a reason:\n\n1936 and 1939 reports: adoption numbers, compared over three years\n\nInterviews 14 and 22: a scene for the intro, and counter-evidence\n\nGazette, 1936 and 1937: local opposition, then the 212–41 vote\n\n1936 photos: a possible figure\n\nStill needed: one source outside the demonstration townships. Visit booked Nov 30."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The reasons outlived the chat.",
+      "h2": "Send this to a classmate.",
+      "body": [
+        "1936 and 1939, interviews, the Gazette, the photos."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Which primary sources am I using, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Seven primary sources, each with a reason:\n\n1936 and 1939 reports: adoption numbers, compared over three years\n\nInterviews 14 and 22: a scene for the intro, and counter-evidence\n\nGazette, 1936 and 1937: local opposition, then the 212–41 vote\n\n1936 photos: a possible figure\n\nStill needed: one source outside the demonstration townships. Visit booked Nov 30."
+          ]
+        ]
+      ]
+    }
+  ]
+}

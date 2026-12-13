@@ -1,0 +1,182 @@
+{
+  "id": "SAL-001",
+  "item": "Coffee prospects",
+  "link": "prosimulo.ai/coffee-prospects",
+  "title": "The overdue follow-up",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The deal didn't die. You forgot to call.",
+      "h2": "Ridgeback's follow-up was November 18.",
+      "body": [
+        "On November 25 the open item is still the call."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Ridgeback follow-up for November 18."
+          ],
+          [
+            "review",
+            "Ready to save to Coffee prospects",
+            [
+              "Ridgeback intro: foil bags, testing compostable on single-origin first",
+              "Sample kit shipped, $38. Follow-up was scheduled for November 18"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Coffee prospects"
+          ],
+          [
+            "tag",
+            "November 25 · new chat"
+          ],
+          [
+            "user",
+            "It's November 25. Who do I owe a follow-up?"
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "Ridgeback Roasting Co.\n\nTheir sample went out November 4 and the follow-up was scheduled for November 18; it hasn't happened."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "In the car",
+      "h1": "In the car, after the intro.",
+      "h2": "They're testing single-origin first.",
+      "body": [
+        "Foil bags now. A compostable kit next."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the car"
+          ],
+          [
+            "user",
+            "Ridgeback is testing on single-origin first."
+          ],
+          [
+            "user",
+            "Follow up in two weeks."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "The follow-up is in two weeks.",
+      "h2": "Sample kit, $38, November 18.",
+      "body": [
+        "Confirm the date before you forget the chat."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Ridgeback follow-up for November 18."
+          ],
+          [
+            "review",
+            "Ready to save to Coffee prospects",
+            [
+              "Ridgeback intro: foil bags, testing compostable on single-origin first",
+              "Sample kit shipped, $38. Follow-up was scheduled for November 18"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Coffee prospects"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "November 25",
+      "h1": "November 25. Who do I owe?",
+      "h2": "Ridgeback. The call hasn't happened.",
+      "body": [
+        "The sample went out November 4."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the car"
+          ],
+          [
+            "user",
+            "Sample went out November 4. The November 18 follow-up hasn't happened."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "It's November 25. Who do I owe a follow-up?"
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "Ridgeback Roasting Co.\n\nTheir sample went out November 4 and the follow-up was scheduled for November 18; it hasn't happened.\n\nThe open item says call this week."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The call",
+      "h1": "Make the call.",
+      "h2": "The open item says this week.",
+      "body": [
+        "Ridgeback Roasting, follow-up missed November 18."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The call"
+          ],
+          [
+            "user",
+            "It's November 25. Who do I owe a follow-up?"
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "Ridgeback Roasting Co.\n\nTheir sample went out November 4 and the follow-up was scheduled for November 18; it hasn't happened.\n\nThe open item says call this week."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "FAM-001",
+  "item": "Family Records",
+  "link": "prosimulo.ai/family-records",
+  "title": "Where is the deed?",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Could your family find the deed?",
+      "h2": "Take a picture of the box.",
+      "body": [
+        "Years later, a new chat still knows which shelf."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FIREPROOF BOX",
+            [
+              "Office closet, top shelf",
+              "Original house deed",
+              "Will copies in the box",
+              "Deed copy at Henley & Ross"
+            ]
+          ],
+          [
+            "user",
+            "Save where the deed and the wills are to Family Records."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records",
+            [
+              "House deed: fireproof box, home office closet, top shelf. Copy at Henley & Ross",
+              "Wills: signed originals at Henley & Ross; unsigned copies in the box"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records"
+          ],
+          [
+            "tag",
+            "Years later · new chat"
+          ],
+          [
+            "user",
+            "Where are the wills and the house deed?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "The original deed is in the fireproof box in the home office closet, top shelf, with a copy at Henley & Ross.\n\nThe signed original wills are at Henley & Ross; unsigned copies are in the fireproof box."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "At the closet",
+      "h1": "The box is in the office closet.",
+      "h2": "Original wills are at the attorney.",
+      "body": [
+        "Top shelf. Copies of the wills stay in the box."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the closet"
+          ],
+          [
+            "user",
+            "The original deed is in the fireproof box, office closet, top shelf."
+          ],
+          [
+            "user",
+            "The wills: originals at Henley & Ross, copies in the box."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap the fireproof box.",
+      "h2": "Confirm the shelf and the wills.",
+      "body": [
+        "You see both records before they are kept."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FIREPROOF BOX",
+            [
+              "Office closet, top shelf",
+              "Original house deed",
+              "Will copies in the box",
+              "Deed copy at Henley & Ross"
+            ]
+          ],
+          [
+            "user",
+            "Save where the deed and the wills are to Family Records."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records",
+            [
+              "House deed: fireproof box, home office closet, top shelf. Copy at Henley & Ross",
+              "Wills: signed originals at Henley & Ross; unsigned copies in the box"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Years later",
+      "h1": "One of the kids asks.",
+      "h2": "The deed and the wills come back.",
+      "body": [
+        "A new chat, years after the box was photographed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Years later · new chat"
+          ],
+          [
+            "user",
+            "Where are the wills and the house deed?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "The original deed is in the fireproof box in the home office closet, top shelf, with a copy at Henley & Ross.\n\nThe signed original wills are at Henley & Ross; unsigned copies are in the fireproof box."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The deed outlived the chat.",
+      "h2": "Send this to your siblings.",
+      "body": [
+        "Closet shelf, and the originals at Henley & Ross."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Where are the wills and the house deed?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "The original deed is in the fireproof box in the home office closet, top shelf, with a copy at Henley & Ross.\n\nThe signed original wills are at Henley & Ross; unsigned copies are in the fireproof box."
+          ]
+        ]
+      ]
+    }
+  ]
+}
