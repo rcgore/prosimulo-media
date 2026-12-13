@@ -4,7 +4,7 @@
 
 A client asks your rate. You hesitate.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -20,25 +20,25 @@ The price list outlived the chat it was typed in.
 
 Send this to a friend starting a business.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
 
 A client asks your rate. You hesitate.
-💬 Chat it. Confirm it. Forget it. Send your prices to your AI and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. Send your prices to your AI and say save it; nothing is saved until you confirm.
 In our Harbor Lane Studio example, a new chat brought back every rate, including the brand kit price rising on January 1.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
 
 A client asks your rate. You hesitate.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Harbor Lane Studio example, a new chat had every rate.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -49,4 +49,4 @@ In our made-up Harbor Lane Studio example (a home-based photography studio in My
 
 In a new chat, that question brought back those rates plus the logo and brand kit at $1,800, rising to $2,400 for new clients on January 1, and monthly social graphics, 12 posts, at $400.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

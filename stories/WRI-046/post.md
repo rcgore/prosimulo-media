@@ -19,7 +19,7 @@ No single chapter record shows the whole year.
 
 Send this to your critique partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -28,7 +28,7 @@ The year everything changes.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Lighthouse Keeper's Daughter example, a made-up novel's series bible, a new chat found Gull Rock electrified in spring 1911, chapter 18, and Thomas moving to Port Wren that autumn, chapter 19.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The year everything changes.
 🔍 Save it all. Ask what you're missing.
 In our series bible example, a new chat found the 1911 turns in chapters 18 and 19.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -48,4 +48,4 @@ The series bible for The Lighthouse Keeper's Daughter, a made-up novel, was save
 
 In a new chat, that question brought back both halves of the year. Spring 1911: Gull Rock is electrified, chapter 18, with the kerosene lamp kept as backup; Nora is the only one who knows both systems. Autumn 1911: Thomas, nearly blind, moves to Port Wren to live with Ruth, chapter 19, and his farewell to the lamp mirrors chapter 1.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

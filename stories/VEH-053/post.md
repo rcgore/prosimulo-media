@@ -18,7 +18,7 @@ The saved booking caught the wrong start date.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -27,7 +27,7 @@ Confirmation email arrives. Right dates?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Travel Trailer example, the confirmation was checked against the saved booking: it starts June 15, not June 14.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Confirmation email arrives. Right dates?
 ✅ Save the decision. Check the work against it.
 In our Travel Trailer example, the confirmation's dates didn't match the booking.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -47,4 +47,4 @@ The Acadia reservation was saved: June 14–21, 2027, 7 nights, with a $120 depo
 
 When the confirmation came in showing June 15–21, the check said no: the booking is June 14–21, 7 nights, and this confirmation starts June 15.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

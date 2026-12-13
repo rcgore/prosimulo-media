@@ -18,7 +18,7 @@ The note got fixed before anyone had to use it.
 
 Send this to your kids.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -27,7 +27,7 @@ Your son keeps an emergency note on his phone. When did he last check it?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Family Records example, the son's phone note was checked against the records: where the wills are and who to call first were both off.
 Send this to your kids.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Your son keeps an emergency note on his phone. When did he last check it?
 ✅ Save the decision. Check the work against it.
 In our Family Records example, two things were wrong.
 Send this to your kids.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ The family records were saved with the signed originals of the wills at Henley &
 
 The son's phone note said "Wills are in the fireproof box. Call the bank." The check found both lines off, and listed what the note was missing: the deed's place, the safe deposit box rules and the neighbors' house key.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

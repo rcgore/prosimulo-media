@@ -4,7 +4,7 @@
 
 Your bank, your accountant and your clients all ask for it. Where is it?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ Where the number lives outlived the chat it was saved in.
 
 Send this to a friend starting a business.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
 
 Your bank, your accountant and your clients all ask for it. Where is it?
-💬 Chat it. Confirm it. Forget it. When the tax ID arrives, tell your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. When the tax ID arrives, tell your AI and say save it. Nothing is saved until you confirm.
 In our Harbor Lane Studio example, a new chat brought back where the tax ID is kept, without the number ever being saved.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
 
 Your bank, your accountant and your clients all ask for it. Where is it?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Harbor Lane Studio example, a new chat found it.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Harbor Lane Studio example (a home-based photography studio in My
 
 In a new chat, that question brought back the accountant and the bank's records, the September 10 date, and that the scan of the EIN letter is with the accountant.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

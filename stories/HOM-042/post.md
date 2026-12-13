@@ -19,7 +19,7 @@ No single propane receipt shows what a January outage would draw.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -28,7 +28,7 @@ A summer outage and a winter outage are different problems.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our 72 Bellwether Farm Road example, a made-up 1938 farmhouse, a new chat found the furnace would draw from the same tank that ran the August outage.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ A summer outage and a winter outage are different problems.
 🔍 Save it all. Ask what you're missing.
 In our 72 Bellwether Farm Road example, January would heat off the same tank.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -48,4 +48,4 @@ The August outage, the propane tank, the furnace and the yearly calendar were sa
 
 In a new chat, that question brought back the generator, water heater, range and furnace, all on propane. August used about 30 gallons in 14 hours with no heating. In January the furnace would draw from the same tank, left at 80% by the October fill.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

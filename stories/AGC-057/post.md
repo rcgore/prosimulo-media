@@ -19,7 +19,7 @@ The price list decides the price, not the draft.
 
 Send this to your copywriter.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ Nine session pages. Two still say $65?
 ✅ Save the decision. Check the work against it. When the work arrives, ask your AI to check it against the decision.
 In our Fernwood Studio example, a new chat checked session copy against the November 1 prices and the cancellation line: by November 30, all 8 session pages showed both.
 Send this to your copywriter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Nine session pages. Two still say $65?
 ✅ Save the decision. Check the work against it.
 In our Fernwood Studio example, a new chat checked session copy against the price list.
 Send this to your copywriter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The November 1 class price list was saved (Intro to the wheel $75, Handbuilding 
 
 The check found that on November 18, four of nine drafts had old prices ($65 wheel, $35 kids). By November 30, all 8 session pages showed current prices and the cancellation line.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

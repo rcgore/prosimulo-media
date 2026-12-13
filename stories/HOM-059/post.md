@@ -22,7 +22,7 @@ Imported records don't count as verified until someone checks them.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -31,7 +31,7 @@ The inspector flagged something. The old records say it was fixed.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our 72 Bellwether Farm Road example, an imported December 2024 repair line didn't show which appliance or that it fixed the problem, so the issue stays open until the work order turns up.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -40,7 +40,7 @@ The inspector flagged something. The old records say it was fixed.
 ✅ Save the decision. Check the work against it.
 In our farmhouse example, the fix wasn't shown, so it stays open.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -51,4 +51,4 @@ In our made-up farmhouse example, the old records came over from the previous ow
 
 When the inspector's note said "Appliance repaired December 2024," the check didn't take the old line at face value. To close it: the original work order, the affected appliance and evidence that the repair fixed it.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

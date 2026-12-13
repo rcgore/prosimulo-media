@@ -4,7 +4,7 @@
 
 Late payments start with vague terms.
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The terms outlived the chat they were saved in.
 
 Send this to another freelancer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
 
 Late payments start with vague terms.
-📎 Attach it. Confirm it. Forget it. When the payment terms arrive, send them to your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. When the payment terms arrive, send them to your AI and say save it. Nothing is saved until you confirm.
 In our Client — Cedar & Pine Bakery Rebrand example, a new chat brought back the deposit, the balance and the late fee.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
 
 Late payments start with vague terms.
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Cedar & Pine example, a new chat had the answer.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Cedar & Pine bakery rebrand, the payment terms were attached from
 
 In a new chat, that question brought back the saved answer: A 50% deposit, $3,400, to start; it came in August 19. The other 50% plus approved changes is due on completion, net 15. Late fee: 1.5% a month after 30 days.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

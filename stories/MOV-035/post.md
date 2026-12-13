@@ -19,7 +19,7 @@ One start date. Four records drafted together.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -28,7 +28,7 @@ HR emails: the start date moved.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches.
 In our Family Move example, a June 7 start touched four records tied to May 24.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ HR emails: the start date moved.
 🔁 Change it once. Update it everywhere.
 In our Family Move example, a June 7 start touched four records.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Family Move example, a made-up move from Hilliard, Ohio to Raleigh, the c
 
 May 24 is the confirmed start and orientation date, 8:30 a.m. It's the end of the first-ten-days plan and the last of the key dates. The $7,500 relocation payment comes with the first paycheck, so it would move later too. Four records were drafted together.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

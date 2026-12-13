@@ -20,7 +20,7 @@ Send this to your partner.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -30,7 +30,7 @@ They countered. Lay out the options before deciding.
 In our Elm Street example, a new chat laid out the three options for the counter, and that none is decided yet.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -40,7 +40,7 @@ They countered. Lay out the options before deciding.
 In our Elm Street example.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -53,4 +53,4 @@ In a new chat, the options came back: accept $2,075,000, counter near the $2,030
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

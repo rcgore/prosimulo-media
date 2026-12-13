@@ -19,7 +19,7 @@ The walkthrough plan outlived the chat it was made in.
 
 Send this to your partner, to agree on the plan.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -28,7 +28,7 @@ You got everything organized. The kids still don't know where any of it is.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Family Records example, a new chat had the December 27 order, from the fireproof box to the bank box, and what is not handed over.
 Send this to your partner, to agree on the plan.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ You got everything organized. The kids still don't know where any of it is.
 🗺️ Think it through. Save the final. Then start.
 In our Family Records example, a new chat had the order.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -48,4 +48,4 @@ The walkthrough plan was saved only after several rounds of planning in chat: on
 
 In a new chat, the order came back: the fireproof box, the file cabinet, the green binder, the safe deposit box and where its two keys are, who to call first, and how to ask about this Item from their phones. Not handed over or written down: account numbers, ID numbers, passwords, the alarm code and the box combination, which stays with the older son.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

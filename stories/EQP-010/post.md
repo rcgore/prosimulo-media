@@ -4,7 +4,7 @@
 
 Every job site move is a lowboy bill.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention a lowboy move in a casual chat, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The moving bills outlived the chats they came up in.
 
 Send this to your business partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
 
 Every job site move is a lowboy bill.
-💬 Chat it. Confirm it. Forget it. Mention a lowboy move and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention a lowboy move and your AI drafts the record; nothing is saved until you confirm.
 In our Heavy Machinery - D5 Dozer example, a new chat brought back the lowboy moves and their cost for 2024, 2025 and 2026 so far.
 Send this to your business partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
 
 Every job site move is a lowboy bill.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Heavy Machinery - D5 Dozer example, a new chat brought back the moves, year by year.
 Send this to your business partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Heavy Machinery - D5 Dozer example (a 2024 Caterpillar D5 grading
 
 In a new chat, that question brought back six round trips in 2024 ($7,850), eight in 2025 including two longer moves to remote sites ($11,620), and six through September 2026 ($9,450).
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

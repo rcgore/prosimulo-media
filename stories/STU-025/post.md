@@ -22,7 +22,7 @@ The outline outlived the price tables.
 
 Send this to a classmate.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -31,7 +31,7 @@ Three hours on wheat futures in 1937.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a chat wanders, the answer comes from the plan, not the last ten messages.
 In our History 210 Research Paper example, section 4 is about 2 pages on prices and tenants. The timing finding is in hand. About 450 words.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -40,7 +40,7 @@ Three hours on wheat futures in 1937.
 🧭 Save the plan. Ask if you're still on it.
 In our History 210 Research Paper example, section 4 is mapped, about 450 words.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -51,4 +51,4 @@ A made-up History 210 paper has section 4 saved in the outline: about 2 pages on
 
 In a new chat, that question brought back what is already in hand: the timing finding (adoption jumped 1936–1938; prices rose mainly after 1937), the tenant finding and the Interview 22 quote. Ochoa's page is still to confirm. The section is about 450 words.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

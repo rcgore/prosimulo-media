@@ -4,7 +4,7 @@
 
 Going away for two weeks? Your house-sitter needs more than a key.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a list. When you mention the spare keys or the trash days, your AI drafts a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -20,25 +20,25 @@ The house-sitter note outlived the chats it came from.
 
 Send this to the house-sitter.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
 
 Going away for two weeks? Your house-sitter needs more than a key.
-💬 Chat it. Confirm it. Forget it. Mention the spare keys or the trash days in any chat and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention the spare keys or the trash days in any chat and your AI drafts the record; nothing is saved until you confirm.
 In our Family Records example, a new chat turned the saved records into a short house-sitter note: keys, trash days, shutoffs and who to call.
 Send this to the house-sitter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
 
 Going away for two weeks? Your house-sitter needs more than a key.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Family Records example, a new chat wrote the house-sitter note.
 Send this to the house-sitter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -49,4 +49,4 @@ In our made-up Family Records example, "spare keys on the hook inside the pantry
 
 Before a two-week trip, a new chat turned that request into a short note from the saved records: spare keys on the pantry hook (the next-door neighbors have a house key too), trash Tuesdays and recycling every other Friday, the water shutoff behind the water heater, the gas shutoff at the meter, the older son to call first and Hollis Plumbing as the plumber. The alarm code isn't written in the records.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

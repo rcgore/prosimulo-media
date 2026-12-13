@@ -20,7 +20,7 @@ Each task was saved on its own. June 14 is when they meet.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -29,7 +29,7 @@ June 14 is the deadline for everything.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Flying Cloud example, a made-up 2021 Airstream Flying Cloud 25, a new chat found the April 6 service conflicts with the mid-April pickup.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ June 14 is the deadline for everything.
 🔍 Save it all. Ask what you're missing.
 In our Flying Cloud example, a new chat found April 6 vs mid-April pickup.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -49,5 +49,5 @@ Open issues, the dealer appointment, registration, the batteries and the shakedo
 
 In a new chat, that question brought back the April 6 service, which conflicts with the mid-April storage pickup, plus the window check and anode replacement, registration by April 30, reinstalling the batteries and de-winterizing, the $24 drawer latch, and the mid-May shakedown.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream
 

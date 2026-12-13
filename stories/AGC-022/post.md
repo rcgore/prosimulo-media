@@ -19,7 +19,7 @@ The answer came from the plan, not the last hour of chat.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ An hour on calendar animations, with the Pay button still hidden on small phones
 🧭 Save the plan. Ask if you're still on it. Save the plan once; when a chat wanders, the answer comes from the plan, not the last ten messages.
 In our Fernwood Studio example, one question brought back Script 4: keep the Pay button visible on small phones.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ An hour on calendar animations, with the Pay button still hidden on small phones
 🧭 Save the plan. Ask if you're still on it.
 In our Fernwood Studio example, Script 4 came back.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The pre-launch sprint was saved as a plan: close the November 30 mismatches and 
 
 An hour into calendar animations, that question brought back Script 4: keep the Pay button visible on small-screen phones without scrolling past the cancellation text. Maya found the problem on staging on November 25, and 62% of visits are on phones.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

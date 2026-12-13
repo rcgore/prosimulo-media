@@ -4,11 +4,11 @@
 
 The inventory is done. Then you buy a chair.
 
-📸 Snap it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
-You don't keep a log. When you snap a new purchase, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
+You don't keep a log. When you take a picture of a new purchase, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
-In our Home Furnishings example, a made-up house at 87 Cliff Road, a new reading chair was snapped in a casual chat when it arrived and saved with its $1,100 purchase price, noted as added after the October inventory. A few weeks later, in a brand-new chat: "What have we bought since the inventory?"
+In our Home Furnishings example, a made-up house at 87 Cliff Road, a new reading chair was photographed in a casual chat when it arrived and saved with its $1,100 purchase price, noted as added after the October inventory. A few weeks later, in a brand-new chat: "What have we bought since the inventory?"
 
 • One new purchase: a light gray upholstered reading chair for the corner of Bedroom 3.
 • Delivered November 14, 2026, $1,100, with a delivery photo.
@@ -18,25 +18,25 @@ The chair's $1,100 is what was paid and the mattress's $2,400 is an estimate; bo
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
 
 The inventory is done. Then you buy a chair.
-📸 Snap it. Confirm it. Forget it. Snap the new purchase in any chat, and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Take a picture of the new purchase in any chat, and your AI drafts the record; nothing is saved until you confirm.
 In our Home Furnishings example, a made-up house, a new chat brought back the $1,100 reading chair delivered November 14 and what else changed since the inventory.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
 
 The inventory is done. Then you buy a chair.
-📸 Snap it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our made-up Home Furnishings example, a new chat knew what came in after the inventory.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -49,4 +49,4 @@ In a new chat, that question brought back the chair as the one new purchase, plu
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

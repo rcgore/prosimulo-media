@@ -18,7 +18,7 @@ The notes got fixed before anyone had to rely on them.
 
 Send this to your kids.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -27,7 +27,7 @@ After the family walkthrough, everyone remembers it a little differently.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Family Records example, the daughter's notes were checked against the records: the deed's place and the first call were both off.
 Send this to your kids.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ After the family walkthrough, everyone remembers it a little differently.
 ✅ Save the decision. Check the work against it.
 In our Family Records example, two lines didn't match.
 Send this to your kids.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ The family records were saved with the original deed in the fireproof box in the
 
 The daughter's notes from the walkthrough said "Deed in the bank box. Call the bank first." The check found two mismatches: where the deed is and who to call first.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

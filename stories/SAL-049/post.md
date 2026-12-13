@@ -17,7 +17,7 @@ No single record shows both lessons side by side.
 
 Send this to a new hire.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -26,7 +26,7 @@ Two lessons, both about speed.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Mid-Atlantic Coffee Roasters example, a made-up wholesale prospect list, a new chat brought back two lessons: ask who approves suppliers on the first call, and send a price range the same day.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Two lessons, both about speed.
 🔍 Save it all. Ask what you're missing.
 In our Mid-Atlantic Coffee Roasters example, a new chat found two lessons from the quarter.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -46,4 +46,4 @@ Two lessons, the Cobblestone and Ironworks activity, a Cobblestone pricing note 
 
 In a new chat, that question brought back: "Owners decide, not roasters: ask who approves suppliers on the first call. And send a price range the same day, then refine; Cobblestone's quote slipped six weeks."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

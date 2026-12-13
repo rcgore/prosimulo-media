@@ -19,7 +19,7 @@ The schedule showed what three invoices left out.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ Tender service invoice. Same work as last year?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Cool Change example, the check found no tender service that mentions the water pump, though the schedule calls for it.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Tender service invoice. Same work as last year?
 ✅ Save the decision. Check the work against it.
 In our Cool Change example, no tender service mentions the water pump.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ The tender's schedule was saved, including fuel, cooling, spark-plug and water-p
 
 The check laid out the work each year and then what the schedule calls for that's missing: spark plugs were last mentioned in 2024, and no tender service mentions the water pump.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

@@ -19,7 +19,7 @@ The draft is checked against the quote you actually sent.
 
 Send this to the client.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
@@ -28,7 +28,7 @@ A new add-on needs its own agreement.
 ✅ Save the decision. Check the work against it. When the work arrives, ask your AI to check it against the decision.
 In our Cedar & Pine example, a new chat checked the draft agreement against the saved quote: nine templates, $900, a two-week turnaround.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ A new add-on needs its own agreement.
 ✅ Save the decision. Check the work against it.
 In our Cedar & Pine example, a new chat checked the draft against the saved $900 quote.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -48,4 +48,4 @@ The Instagram templates quote was saved as a separate project: nine editable pos
 
 When the draft agreement for the add-on arrived, a new chat brought the quote back: nine editable post templates, three layouts × three uses, for $900 with a two-week turnaround, as a separate project.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

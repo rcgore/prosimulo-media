@@ -18,7 +18,7 @@ What worked outlived the chat it was saved in.
 
 Send this to your study group.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -27,7 +27,7 @@ What worked this time? Do it again.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our History 210 example, a new chat read what to repeat on the next paper.
 Send this to your study group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ What worked this time? Do it again.
 🗺️ Think it through. Save the final. Then start.
 In our History 210 example, a new chat read what to repeat.
 Send this to your study group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -47,4 +47,4 @@ What worked was saved only after the planning chat was finished: one record for 
 
 Narrowing to one county, on the professor's suggestion, so primary sources could carry the argument. Saving why each source is in the paper, and why three were rejected. Checking quotes against originals as you went. Submitting the thesis a day early. It earned 9/10 on the source list and 14/15 on the thesis.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

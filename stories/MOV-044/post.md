@@ -18,7 +18,7 @@ The payment arrives after those bills.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ The relocation money is coming. Just not when the bills are.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Family Move example, a made-up move from Hilliard to Raleigh, a new chat found Buckeye's $8,400 and the rental due before the $7,500 arrives in June.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The relocation money is coming. Just not when the bills are.
 🔍 Save it all. Ask what you're missing.
 In our Family Move example, a new chat found the $7,500 after the May bills.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ The relocation payment, the mover balance and the rental listings for a made-up 
 
 In a new chat, that question brought back Buckeye's $8,400 at delivery and the first two months of a rental before the $7,500 payment, which comes with the first paycheck in early June.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

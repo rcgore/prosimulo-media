@@ -18,7 +18,7 @@ The outage plan outlived the chat it was made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -27,7 +27,7 @@ The storm knocks out power. What still works?
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our 72 Bellwether Farm Road example, a new chat explained what keeps running in an outage and how the August storm went.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The storm knocks out power. What still works?
 🗺️ Think it through. Save the final. Then start.
 In our 72 Bellwether Farm Road example, a new chat knew what keeps running.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -47,4 +47,4 @@ The outage plan was saved only after the planning chat was finished: one record 
 
 In a new chat, the answer: the 22 kW propane generator starts automatically through the transfer switch and carries the whole house. In the August 18 storm, the power was out about 14 hours; it started within 15 seconds and used roughly 30 gallons of propane, from the same 500-gallon tank as the water heater and range.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

@@ -4,9 +4,9 @@
 
 What did you actually see when you walked it?
 
-📸 Snap it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
-You don't keep a log. When you snap or mention what you saw on a walk-through, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
+You don't keep a log. When you take a picture of or mention what you saw on a walk-through, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
 In our Elm Street example, a made-up 12-unit garden apartment deal at 610 Elm St, Lancaster, PA, the site visit findings were saved, with the boiler replacement timing added in a few words. Weeks later, in a brand-new chat: "What did we find on the site visit?"
 
@@ -21,27 +21,27 @@ Send this to your partner.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
 
 What did you actually see when you walked it?
-📸 Snap it. Confirm it. Forget it. Snap or mention what you saw and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Take a picture of what you saw, or mention it, and your AI drafts the record; nothing is saved until you confirm.
 In our made-up Elm Street example, a new chat brought back the roof, the 2009 boilers, two original kitchens and the parking lot, each with its estimate.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
 
 What did you actually see when you walked it?
-📸 Snap it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Elm Street example, a new chat brought it back.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -54,4 +54,4 @@ In a new chat, that question brought back the roof (about 18 years old, replacem
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

@@ -20,7 +20,7 @@ Instructional only, not investment advice.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -30,7 +30,7 @@ The seller's new rent roll shows 4A leased.
 In our Elm Street example, the saved rent roll had 11 of 12 occupied, with 4A vacant since September 1 at $1,350.
 Instructional only, not investment advice.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -40,7 +40,7 @@ The seller's new rent roll shows 4A leased.
 In our Elm Street example, 4A vacant since 9/1.
 Instructional only, not investment advice.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -53,4 +53,4 @@ Market two-beds on file were $1,490–$1,525.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

@@ -20,7 +20,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to a friend starting a business.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -29,7 +29,7 @@ Three months in, redesigning your own logo.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Harbor Lane Studio example, a new chat said the $60,000 goal isn't on pace yet.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Three months in, redesigning your own logo.
 🧭 Save the plan. Ask if you're still on it.
 In our Harbor Lane Studio example, the year-one goal isn't on pace.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -49,4 +49,4 @@ Harbor Lane Studio, a made-up home-based photography and design studio, already 
 
 In a new chat, that question brought the pace back, about $26,000, with 44 of 71 November hours billable. The biggest open lead is Seaside Grill, $1,150 for menu photos.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

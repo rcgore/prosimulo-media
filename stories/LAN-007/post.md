@@ -4,7 +4,7 @@
 
 Your policy doesn't cover the tenant's stuff. Does the tenant know?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention the insurance, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The coverage outlived the chat it was saved in.
 
 Send this to a first-time landlord.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
 
 Your policy doesn't cover the tenant's stuff. Does the tenant know?
-💬 Chat it. Confirm it. Forget it. When you mention the insurance, your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. When you mention the insurance, your AI drafts the record; nothing is saved until you confirm.
 In our Maple Street House example, a new chat brought back the house, liability, loss of rent and $25,000 of furnishings, and renters insurance for the tenant.
 Send this to a first-time landlord.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
 
 Your policy doesn't cover the tenant's stuff. Does the tenant know?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Maple Street House example, a new chat had the coverage.
 Send this to a first-time landlord.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Maple Street House example, a furnished rental in Lititz, the ins
 
 In a new chat, that question brought back a Ridgeway policy covering the house, liability and loss of rent, plus $25,000 of furnishings, at $1,380 a year, renewing each January. It doesn't cover the tenant's belongings.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

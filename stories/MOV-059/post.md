@@ -18,7 +18,7 @@ The saved lists caught what the addendum added.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ The mover sent an addendum. Read what was added.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Family Move example, the mover's addendum added the bunk beds and the snowblower. Both were on the saved sell list.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The mover sent an addendum. Read what was added.
 ✅ Save the decision. Check the work against it.
 In our Family Move example, both were on the sell list.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ The sell list was saved with the snowblower and the bunk beds on it, along with 
 
 When the mover's addendum added bunk beds and a snowblower, the check said: "No. Both were to be sold: the bunk beds ($200) and the snowblower ($350), which you decided not to move because Raleigh gets little snow."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

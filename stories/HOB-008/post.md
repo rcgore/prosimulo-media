@@ -4,7 +4,7 @@
 
 Half the seed you're about to order is in your fridge.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a garden log. When you mention leftover seed in passing, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The seed list outlived the chat it was saved in.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
 
 Half the seed you're about to order is in your fridge.
-💬 Chat it. Confirm it. Forget it. Mention the leftover seed, and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention the leftover seed, and your AI drafts the record; nothing is saved until you confirm.
 In our Vegetable Garden Log example, a new chat before the seed order brought back four tomato varieties already in the fridge.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
 
 Half the seed you're about to order is in your fridge.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our garden example, a new chat had the answer.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Vegetable Garden Log example (a six-bed garden in West Chester, P
 
 In a new chat before the seed order, that question brought back the four leftover varieties and that 2027 may need only a new Brandywine packet, if kept, and peppers.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

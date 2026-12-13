@@ -4,9 +4,9 @@
 
 A bug you fixed in November is back in January.
 
-📸 Snap it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
-You don't keep a bug log. When you snap a bug on staging, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
+You don't keep a bug log. When you take a picture of a bug on staging, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
 In our Fernwood Studio example, a made-up pottery studio's website relaunch, the seat-count bug was saved from a staging screenshot, with the cause, the fix and the check added. In a new Cursor session: "Seats look off by one. Have we seen this before?"
 
@@ -19,25 +19,25 @@ The fix outlived the session it was made in.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
 
 A bug you fixed in November is back in January.
-📸 Snap it. Confirm it. Forget it. Snap a bug and your AI offers to save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. Take a picture of a bug and your AI offers to save it. Nothing is saved until you confirm.
 In our Fernwood Studio example, a new Cursor session brought back the November seat bug, its fix and the check that should catch it.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
 
 A bug you fixed in November is back in January.
-📸 Snap it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Fernwood Studio example, a new Cursor session brought back the seat bug and its fix.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ A staging screenshot went into a casual chat and the bug was saved: the calendar
 
 In a new Cursor session, that question brought back the November 26 bug, the November 27 fix, and check 8, which should be failing if it's back.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

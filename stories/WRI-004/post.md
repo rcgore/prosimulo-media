@@ -4,7 +4,7 @@
 
 Tuesday in chapter 4. Monday in chapter 12.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a calendar of the book's rules. When you mention which day the mail comes, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The mail day outlived the chat it was set in.
 
 Send this to your writing group.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
 
 Tuesday in chapter 4. Monday in chapter 12.
-💬 Chat it. Confirm it. Forget it. When you mention the mail day, your AI drafts the record. Nothing is saved until you confirm.
+AI forgets. Don't let it. When you mention the mail day, your AI drafts the record. Nothing is saved until you confirm.
 In our series bible example, a new chat brought back Tuesdays and Fridays.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
 
 Tuesday in chapter 4. Monday in chapter 12.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our series bible example, a new chat had the mail day.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up series bible, a casual chat saved the mail-boat rule: Tuesdays an
 
 Months later, "Which day does the mail come?" brought back Tuesdays and Fridays, weather permitting, and that chapter 5's Monday letter has been moved to Tuesday.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

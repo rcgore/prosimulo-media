@@ -4,7 +4,7 @@
 
 'How fast can you ship?' Know the answer.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -19,25 +19,25 @@ The terms outlived the chat they were typed in.
 
 Send this to a new hire.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
 
 'How fast can you ship?' Know the answer.
-💬 Chat it. Confirm it. Forget it. When the terms are set, send them to your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. When the terms are set, send them to your AI and say save it. Nothing is saved until you confirm.
 In our made-up Mid-Atlantic Coffee Roasters example, a new chat brought back the minimum, both lead times and the payment terms.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
 
 'How fast can you ship?' Know the answer.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our made-up Mid-Atlantic Coffee Roasters example, a new chat brought back the lead times and terms.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -48,4 +48,4 @@ In our made-up Mid-Atlantic Coffee Roasters example (a Fieldstone Packaging pros
 
 In a new chat, that question brought back the minimum, both lead times and the payment terms, plus the stock-bag option for roasters under 300 lb a week: 500 minimum, $0.58 each.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

@@ -18,7 +18,7 @@ One date. Three records drafted together.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -27,7 +27,7 @@ One date change makes a broken link go away.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Your AI finds every record and drafts the updates together. Nothing is saved until you confirm.
 In our Fernwood Studio example, moving the email to launch day closed an open item, removed a risk and moved the announcement.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ One date change makes a broken link go away.
 🔁 Change it once. Update it everywhere.
 In our Fernwood Studio example, the launch-day email closed an open item and removed a risk.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -47,4 +47,4 @@ The announcement email moves from January 11 to January 18, launch day.
 
 Asked what changes, the AI named three records: the open item on the announcement email date closes, risk 3 on the November 25 risk list is removed, and the announcement record moves to January 18, sent after Theo confirms the site is live. The Instagram teaser still runs the week before.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

@@ -19,7 +19,7 @@ Each new bottle gets its own record.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -28,7 +28,7 @@ New case, new records.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Your AI finds every record and drafts the updates together. Nothing is saved until you confirm.
 In our Wine Collection example, a case of 2021 Riesling arrived, and the AI drafted a bottle record for each new bottle.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ New case, new records.
 🔁 Change it once. Update it everywhere.
 In our Wine Collection example, a new case meant a bottle record for each new bottle.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Wine Collection example, a made-up cellar, the change came as one line: "
 
 The records showed 35 bottles of German wine, about $4,940, all Riesling. The 2021s, 11 bottles including six Dönnhoff Hermannshöhle on B1, are ready from 2028; the 2015, 2017 and 2019 bottles are ready now. The AI drafted a bottle record for each new bottle.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

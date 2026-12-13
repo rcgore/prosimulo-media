@@ -17,7 +17,7 @@ The renewal was checked against the policy on file.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -26,7 +26,7 @@ Renewal notice. Same agreed value?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Travel Trailer example, the renewal was checked against the policy on file: $72,000 agreed value, $500 deductible, $612 a year.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Renewal notice. Same agreed value?
 ✅ Save the decision. Check the work against it.
 In our Travel Trailer example, the renewal was checked against the policy on file.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -46,4 +46,4 @@ The policy was saved: Ridgeway, comprehensive and collision, $72,000 agreed valu
 
 When the renewal notice came in, the check pulled up those terms and the note about the agreed value. The deductible on file: $500.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

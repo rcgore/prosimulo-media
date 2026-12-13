@@ -19,7 +19,7 @@ No single bottle could answer that.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -28,7 +28,7 @@ One question, a thousand bottles.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Wine Collection example, a made-up home cellar, a new chat summed the cellar: 1,005 bottles, about $333,375, 13 past their window.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ One question, a thousand bottles.
 🔍 Save it all. Ask what you're missing.
 In our Wine Collection example, a new chat found 1,005 bottles, about $333,375.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -48,4 +48,4 @@ Bottles, locations, windows and a short insurance note for a made-up home cellar
 
 In a new chat, the cellar was 1,005 bottles across the racks, the cabinet and two lockers, estimated at about $333,375, with 13 past their window and 7 closing by 2028.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

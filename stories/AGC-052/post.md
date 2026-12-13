@@ -18,7 +18,7 @@ The rule was in the record, not in someone's memory.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -27,7 +27,7 @@ One line in a diff undoes a decision.
 ✅ Save the decision. Check the work against it. When the work arrives, ask your AI to check it against the decision.
 In our Fernwood Studio example, a new chat checked the diff line "price: 65" against the saved price rule: prices are never typed into pages, and the wheel has been $75 since November 1.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ One line in a diff undoes a decision.
 ✅ Save the decision. Check the work against it.
 In our Fernwood Studio example, a new chat caught a hard-coded $65 in a diff.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -47,4 +47,4 @@ Site brief v2 was saved with its rule: prices come from the class price list rec
 
 When a diff arrived with the line "price: 65", the check said it breaks two rules: the price is typed into the page, and $65 is the old price. Script 1's check should fail the build on it.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

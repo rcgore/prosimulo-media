@@ -17,7 +17,7 @@ Four of those values are low confidence: the audio and video group, bedding, art
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -26,7 +26,7 @@ Ask two assistants the same question. Do they agree?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Home Furnishings example, Bedroom 5 is 11 items, and four of the values are low confidence.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Ask two assistants the same question. Do they agree?
 ✅ Save the decision. Check the work against it.
 In our Home Furnishings example, Bedroom 5 is 11 items.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -46,4 +46,4 @@ Bedroom 5 was saved from the October 3 photograph: a wood bed, nightstand and la
 
 Asked what's in the room, the saved records list 11 items, $9,000. Low confidence: the audio and video group, bedding, artwork and the vase.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

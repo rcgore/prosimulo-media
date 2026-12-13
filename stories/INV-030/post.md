@@ -18,7 +18,7 @@ Two months on, the changes were saved and the plan was still waiting.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -27,7 +27,7 @@ You made an inventory in October. Is it still right?
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Home Furnishings example, a new chat listed four changes since October and said nothing on the plan is marked done yet, starting with the close-ups.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ You made an inventory in October. Is it still right?
 🧭 Save the plan. Ask if you're still on it.
 In our Home Furnishings example, a new chat listed four changes since October.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -47,4 +47,4 @@ Title: Two months after the inventory: "It's December 3. What's changed since Oc
 
 In a new chat on December 3, the answer listed those four changes and said nothing on the plan is marked done yet. First up is step 1: close-ups for the closet cabinetry, wine racking, office cabinetry and shoe collection.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

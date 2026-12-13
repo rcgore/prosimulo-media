@@ -19,7 +19,7 @@ Instructional only, not investment advice.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -29,7 +29,7 @@ Your partner's model uses different numbers.
 In our Elm Street example, the saved base case was 5% vacancy, expenses at 42%, NOI of $103,412 and a 6.75% cap.
 Instructional only, not investment advice.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -39,7 +39,7 @@ Your partner's model uses different numbers.
 In our Elm Street example, expenses at 42%.
 Instructional only, not investment advice.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -52,4 +52,4 @@ What the seller showed for expenses was 38%.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

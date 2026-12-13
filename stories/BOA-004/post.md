@@ -4,7 +4,7 @@
 
 The coolant service is every two years. Which year is this?
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The interval outlived the chat it was saved in.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
 
 The coolant service is every two years. Which year is this?
-📎 Attach it. Confirm it. Forget it. When the service record arrives, send it to your AI and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. When the service record arrives, send it to your AI and say save it; nothing is saved until you confirm.
 In our Cool Change example, a new chat brought back the last coolant service and that the next is due May 2027.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
 
 The coolant service is every two years. Which year is this?
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Cool Change example, a new chat brought back when the coolant is due.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Cool Change example (a 2023 Sabre 45), the coolant service record
 
 In a new chat, that question brought back May 30, 2025, at 301 hours, on both Volvo D6-440 engines, and a 24-month interval, so it's due in May 2027, before the season.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

@@ -18,7 +18,7 @@ The cart was checked before anything was bought twice.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -27,7 +27,7 @@ Check your cart before you click buy.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Vegetable Garden Log example, four of the five tomatoes in the seed cart were already in the fridge as leftover seed.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Check your cart before you click buy.
 ✅ Save the decision. Check the work against it.
 In our Vegetable Garden Log example, four of the five seeds were already in the fridge.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -47,4 +47,4 @@ The 2027 seed order was saved as an open decision (order by February 1: Sungold,
 
 With all five tomatoes in the cart, the check found four already in the fridge as leftover seed. Only Brandywine is new, and keeping it is the decision still open.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

@@ -19,7 +19,7 @@ The records remembered what the chat forgot.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ Troubleshooting an AC problem that's already been fixed.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Cool Change example, a new chat said the yard already cleaned a clogged seawater strainer, but the issue is still marked open.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Troubleshooting an AC problem that's already been fixed.
 🧭 Save the plan. Ask if you're still on it.
 In our Cool Change example, a new chat found the yard's strainer repair.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ Cool Change, a made-up 2023 Sabre 45, has an open issue saved: during winterizat
 
 In a new chat, that question brought back yes: the yard found a clogged seawater strainer, cleaned it and confirmed normal cooling ($285). The issue is still marked open, neither record has a date, and the warranty plan says to close or confirm it before June 2028.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

@@ -21,7 +21,7 @@ Send this to your partner.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -31,7 +31,7 @@ Two hours on neighborhood forums.
 In our Elm Street example, a new chat brought the neighborhood notes back: west side, a grocery, a bus line.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -41,7 +41,7 @@ Two hours on neighborhood forums.
 In our Elm Street example, notes were saved.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -54,4 +54,4 @@ In a new chat, that question brought the notes back, including School District o
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

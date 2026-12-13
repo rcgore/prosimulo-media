@@ -18,7 +18,7 @@ The rule and the last slip were both on record.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -27,7 +27,7 @@ A personal charge slipped onto the business card again.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Harbor Lane Studio example, a new chat checked the statement against the saved card rule: supplies and subscriptions only, and the $38 lunch reimbursed November 9.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ A personal charge slipped onto the business card again.
 ✅ Save the decision. Check the work against it.
 In our Harbor Lane Studio example, the saved card rule came back.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -47,4 +47,4 @@ The business card was saved September 22: supplies and subscriptions, $5,000 lim
 
 When the statement arrived, the check brought back the rule, the accountant's note to keep all personal spending off the card, and the $38 lunch.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

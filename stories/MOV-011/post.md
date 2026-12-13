@@ -19,7 +19,7 @@ The move plan outlived the chat it was made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -28,7 +28,7 @@ A move has a hundred moving parts. Most people plan it one panic at a time.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Family Move — Spring 2027 example, a new chat walked through the whole move, from the January declutter to the first day of work on May 24.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ A move has a hundred moving parts. Most people plan it one panic at a time.
 🗺️ Think it through. Save the final. Then start.
 In our Family Move — Spring 2027 example, it came back.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -48,4 +48,4 @@ The move was saved only after the planning chat was finished: three records, the
 
 In a new chat, the whole timeline came back: declutter January 9 to February 20, list the house March 1, rental secured by April 1, load May 14, drive May 15 and the first day of work May 24, with $1,757 of the $14,000 budget spent and Buckeye booked.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

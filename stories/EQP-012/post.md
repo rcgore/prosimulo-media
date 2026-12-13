@@ -20,7 +20,7 @@ The seep plan outlived the chat it was made in.
 
 Send this to your dealer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -29,7 +29,7 @@ Before you call the dealer, know what to ask.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our D5 Dozer example, a new chat read back the saved seep plan, from photos at each walkaround to the coverage question for the dealer.
 Send this to your dealer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Before you call the dealer, know what to ask.
 🗺️ Think it through. Save the final. Then start.
 In our D5 Dozer example, a new chat read back the seep plan.
 Send this to your dealer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -49,4 +49,4 @@ The plan for the October 4 seep at the left blade-angle hose connection was save
 
 In a new chat, the plan came back with the question for the dealer: do the connection and fitting fall under the protection plan's hydraulics coverage, or are they a wear item? The plan excludes wear, abrasion and routine maintenance.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

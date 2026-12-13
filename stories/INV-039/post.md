@@ -19,7 +19,7 @@ One possible switch. One record, one review.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -28,7 +28,7 @@ New insurer, same house. What carries over?
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Home Furnishings example, a made-up house at 87 Cliff Road, shopping for a new policy touched one record: House location, features and insurance.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ New insurer, same house. What carries over?
 🔁 Change it once. Update it everywhere.
 In our Home Furnishings example, shopping for a new policy touched one record.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Home Furnishings example, a made-up house at 87 Cliff Road, the change ca
 
 The answer listed the current coverage, the inventory's roughly $330,600 in replacement value with photos, the proof (appraisal, rug receipt, purchase prices), the one claim and what's excluded (wine, the car, jewelry). The AI drafted one update: House location, features and insurance.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

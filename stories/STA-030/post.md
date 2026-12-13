@@ -19,7 +19,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -28,7 +28,7 @@ One quarter in. Honest check.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Harbor Lane Studio example, a new chat set month 4 in January and found no monthly break-even figure on record.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ One quarter in. Honest check.
 🧭 Save the plan. Ask if you're still on it.
 In our Harbor Lane Studio example, month 4 is January, and no monthly break-even is on record.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -48,4 +48,4 @@ Harbor Lane Studio, a made-up photography studio, had the year-one goal saved, a
 
 In a new chat, through November 20: $3,550 received and $2,425 booked, against about $9,093 spent, most of it one-time startup costs like $5,723 of equipment. Month 4 is January. The records don't show a monthly break-even figure yet.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

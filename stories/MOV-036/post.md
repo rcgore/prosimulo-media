@@ -18,7 +18,7 @@ One patio set. Two records drafted together.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ You decided to keep something. The movers' price just changed.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches.
 In our Family Move example, keeping the patio set touched the sell list and the binding estimate.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ You decided to keep something. The movers' price just changed.
 🔁 Change it once. Update it everywhere.
 In our Family Move example, the patio set touched two records.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Family Move example, a made-up move from Hilliard, Ohio to Raleigh, the c
 
 The patio set isn't in Buckeye's walkthrough inventory, so it needs a written addendum before moving day, and the $8,950 price can change. The mover line has $200 left, and the sell list loses about $200. Two records were drafted together.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

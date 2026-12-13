@@ -21,7 +21,7 @@ The record outlived the chat that wandered off it.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -30,7 +30,7 @@ Researching smart irrigation controllers.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Vegetable Garden Log example, a new chat brought back how the current drip setup did: it covered the dry spells in June and early July.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -39,7 +39,7 @@ Researching smart irrigation controllers.
 🧭 Save the plan. Ask if you're still on it.
 In our Vegetable Garden Log example, the current drip setup covered the dry spells.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -50,4 +50,4 @@ Vegetable Garden Log is a made-up six-bed garden in West Chester, PA. Its drip t
 
 After a long chat about Wi-Fi timers, a new chat said it worked: about 19 inches of rain fell May through September, and the drip covered the dry spells in June and early July.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

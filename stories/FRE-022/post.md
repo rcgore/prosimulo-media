@@ -17,7 +17,7 @@ The approval was still there when the kerning started.
 
 Send this to another freelancer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
@@ -26,7 +26,7 @@ Still tweaking an approved logo.
 🧭 Save the plan. Ask if you're still on it. When a long chat wanders, the answer comes from the plan, not from the last ten messages.
 In our Client — Cedar & Pine Bakery Rebrand example, a new chat brought back the logo approval: September 23, both rounds used.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Still tweaking an approved logo.
 🧭 Save the plan. Ask if you're still on it.
 In our Cedar & Pine example, the logo was approved September 23.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -46,4 +46,4 @@ The logo approval was saved September 23: approved in writing by email, with no 
 
 In a new chat, "When was the logo approved, and how many rounds did it use?" brought back the saved records: Approved in writing September 23, after both revision rounds. Rotating the pine cone afterward was absorbed as goodwill.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

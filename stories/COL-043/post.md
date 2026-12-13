@@ -18,7 +18,7 @@ No single bottle shows that share.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -27,7 +27,7 @@ One small locker holds a fifth of the value.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Wine Collection example, a made-up home cellar, a new chat found Locker 1 holds 60 bottles, about 6% of the count and about 22% of the value.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ One small locker holds a fifth of the value.
 🔍 Save it all. Ask what you're missing.
 In our Wine Collection example, a new chat found Locker 1 is about 22% of the value.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -47,4 +47,4 @@ Every bottle in a made-up home cellar was saved with where it sits and what it i
 
 In a new chat, Locker 1 was 60 bottles, about 6% of the count, and about $74,725, roughly 22% of the value. The two lockers together were 42%.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

@@ -18,7 +18,7 @@ One approval. Two records, one review.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -27,7 +27,7 @@ Approval comes in. Who records it?
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Northline Travel example, a made-up luggage brand, final approval has to name the role, then a publication record keeps the launch date, channel, version and offer.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Approval comes in. Who records it?
 🔁 Change it once. Update it everywhere.
 In our Northline Travel example, final approval touched two records.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -47,4 +47,4 @@ The Brand Lead approved the corrected assets. In our Northline Travel example, a
 
 Approval must be attributable to the responsible role, not inferred from publication. Then the publication record keeps the launch date, channel, principal creative version and offer. Records to update: the Creative Review and Approval Decision, plus a publication record.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

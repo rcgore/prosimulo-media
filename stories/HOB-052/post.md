@@ -18,7 +18,7 @@ The sketch was checked before anything went in the ground.
 
 Send this to your garden partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -27,7 +27,7 @@ You sketched next year's beds. Check it.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Vegetable Garden Log example, the sketch put tomatoes in bed 1, which had them in 2025, and bed 6, which has garlic until early July.
 Send this to your garden partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ You sketched next year's beds. Check it.
 ✅ Save the decision. Check the work against it.
 In our Vegetable Garden Log example, bed 1 had tomatoes in 2025; bed 6 has garlic.
 Send this to your garden partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -47,4 +47,4 @@ The 2025 and 2026 bed maps were saved (tomatoes in beds 1–2 in 2025, beds 4–
 
 When the 2027 sketch put tomatoes in beds 1 and 6, the check caught both: bed 1 had tomatoes in 2025, and bed 6 has garlic until the early-July harvest. Beds 3 and 6 were clear both years.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

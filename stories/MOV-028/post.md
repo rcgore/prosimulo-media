@@ -18,7 +18,7 @@ The wish list grew. The must-haves didn't.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ The must-haves list keeps getting longer.
 🧭 Save the plan. Ask if you're still on it. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Family Move example, after a chat adding a pool and a three-car garage, a new chat brought back the five must-haves and the one nice-to-have: a screened porch.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The must-haves list keeps getting longer.
 🧭 Save the plan. Ask if you're still on it.
 In our Family Move example, a new chat said the only nice-to-have is a screened porch.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ Our Family Move example, a made-up move from Hilliard, Ohio to Raleigh, has save
 
 After a long chat that kept adding to the wish list, that question brought back the five must-haves and the one nice-to-have. A second question brought back the price range: $450,000–$500,000, with a pre-approval up to $480,000.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

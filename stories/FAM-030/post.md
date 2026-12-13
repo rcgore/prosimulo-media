@@ -19,7 +19,7 @@ The purpose outlived every side project.
 
 Send this to your siblings.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -28,7 +28,7 @@ A year after you started organizing, are you finished or just busy?
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Family Records example, a new chat brought back the purpose: all key papers are located, three things still open.
 Send this to your siblings.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ A year after you started organizing, are you finished or just busy?
 🧭 Save the plan. Ask if you're still on it.
 In our Family Records example, all key papers are located.
 Send this to your siblings.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -48,4 +48,4 @@ The purpose was saved on June 1, 2026, when the records were started: where the 
 
 After a sprawling chat about recipes, photo scans, scanners and insurance quotes, a new chat brought back that purpose, said all key papers are located, and listed what's still open: the beneficiary review, walking the adult children through the records, and the photo scans. Next is the walkthrough on December 27.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

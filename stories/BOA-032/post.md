@@ -19,7 +19,7 @@ One extra month. Two records, one review.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ Extending the season by a month moves every service.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Cool Change example, cruising through October touched the slip, the propulsion service, the fall layup work and winter storage, with updates drafted for the spring 2027 plan and the warranty plan.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Extending the season by a month moves every service.
 🔁 Change it once. Update it everywhere.
 In our Cool Change example, an October season touched two records.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Cool Change example, a made-up 2023 Sabre 45 Salon Express, the change ca
 
 The answer showed the slip covers June 1–October 1 and the propulsion service is due by October 1, 2027 or 811 hours, now inside the season. The AI drafted updates to two records: the spring 2027 plan and the warranty plan.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

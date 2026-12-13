@@ -18,7 +18,7 @@ One proposed move. Two records drafted together.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -27,7 +27,7 @@ Change the bed map and the rotation changes with it.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Vegetable Garden Log example, tomatoes in beds 3 and 4 touched two records: Rotation idea for 2027 and Plan — 2027 season roadmap.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Change the bed map and the rotation changes with it.
 🔁 Change it once. Update it everywhere.
 In our Vegetable Garden Log example, the move touched two records.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Vegetable Garden Log example, a made-up six-bed garden in West Chester, P
 
 The answer: bed 3 had beans in 2025 and peppers and basil in 2026, no tomatoes either year. Bed 4 had zucchini in 2025, but tomatoes in 2026. The AI drafted updates to two records: Rotation idea for 2027 and Plan — 2027 season roadmap.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

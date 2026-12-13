@@ -21,7 +21,7 @@ One price. Three records drafted together.
 Send this to your partner.
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -31,7 +31,7 @@ Agree at $2,030,000. What moves?
 In our Elm Street example, a made-up 12-unit deal, a $2,030,000 midpoint touched the counter options, cap rates and yield on cost.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -41,7 +41,7 @@ Agree at $2,030,000. What moves?
 In our Elm Street example, the midpoint touches three records.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -54,4 +54,4 @@ About $169,200 a unit. Going-in cap rate about 5.09%, between 5.21% at the offer
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

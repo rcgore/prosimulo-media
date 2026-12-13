@@ -18,7 +18,7 @@ The number was checked before the money went out.
 
 Send this to whoever pays the bills.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -27,7 +27,7 @@ You're paying the big bill by hand. Is that the right number?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Family Records example, the payment was checked against the saved tax schedule before it went out: the amount matched.
 Send this to whoever pays the bills.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ You're paying the big bill by hand. Is that the right number?
 ✅ Save the decision. Check the work against it.
 In our Family Records example, the amount matched.
 Send this to whoever pays the bills.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ The property tax schedule was saved: two installments of about $6,570, due July 
 
 Before the January payment went out, the check confirmed the amount, gave the late date (after the first business day of February) and named the next one: July 1, along with the car tax.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

@@ -4,7 +4,7 @@
 
 When something happens, the hardest part is knowing who to call first.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The first call outlived the chat it was saved in.
 
 Send this to your kids.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
 
 When something happens, the hardest part is knowing who to call first.
-💬 Chat it. Confirm it. Forget it. Tell your AI who to call first and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. Tell your AI who to call first and say save it; nothing is saved until you confirm.
 In our Family Records example, a new chat brought back who the kids call first, where the papers are, and that the neighbors have a key.
 Send this to your kids.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
 
 When something happens, the hardest part is knowing who to call first.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Family Records example, a new chat knew who the kids call first.
 Send this to your kids.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Family Records example (a household's "where things are" records)
 
 In a new chat, that question brought back the older son first, then Henley & Ross, the family attorney; the fireproof box in the home office closet for the deed, titles, certificates and will copies, with the original wills at the attorney's office; and the neighbors with a house key.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

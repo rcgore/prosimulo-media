@@ -19,7 +19,7 @@ One new lot. Four records, one review.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -28,7 +28,7 @@ New storage lot, new pickup routine.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Airstream example, switching storage touched Storage, Storage check visit, Spring 2027 to-do order and Home base and storage location.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ New storage lot, new pickup routine.
 🔁 Change it once. Update it everywhere.
 In our Airstream example, switching storage touched four records.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Airstream example, a made-up 2021 Airstream Flying Cloud 25, the change c
 
 The answer from the records: "Pine Hollow Storage, covered, $140 a month from November to April, $840 a winter. The January check visit and the mid-April pickup are planned there. The batteries come home for the winter either way. Records to update: Storage, Storage check visit, Spring 2027 to-do order and Home base and storage location."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

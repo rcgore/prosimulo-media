@@ -4,7 +4,7 @@
 
 Who gets the legal mail?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a file of who does what. When you mention a decision in a casual chat, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -16,25 +16,25 @@ The decision outlived the chat it was made in.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
 
 Who gets the legal mail?
-💬 Chat it. Confirm it. Forget it. Mention the decision in a casual chat, and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention the decision in a casual chat, and your AI drafts the record; nothing is saved until you confirm.
 In our Harbor Lane Studio example, a new chat brought back who the registered agent is, and at what address.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
 
 Who gets the legal mail?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Harbor Lane Studio example, a new chat knew who gets the legal mail.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -45,4 +45,4 @@ In our made-up Harbor Lane Studio example (a home-based photography studio in My
 
 In a new chat, that question brought back: "You are, at the studio address."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

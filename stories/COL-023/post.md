@@ -19,7 +19,7 @@ The saved plan outlived the vintage charts.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -28,7 +28,7 @@ Reading vintage charts for wines you don't own.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Wine Collection example, a new chat brought back the 2027 plan. First: move the 13 past-window Chardonnays.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Reading vintage charts for wines you don't own.
 🧭 Save the plan. Ask if you're still on it.
 In our Wine Collection example, first is the 13 past-window Chardonnays.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -48,4 +48,4 @@ Plan — cellar housekeeping for 2027 is saved: move the past-window Chardonnays
 
 After a long read of vintage charts for wines that aren't in the cellar, that question brought the plan back. First is moving the 13 past-window Chardonnays out of the main racks.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

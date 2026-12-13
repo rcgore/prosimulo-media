@@ -17,7 +17,7 @@ The quote was checked against the tires' own records.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -26,7 +26,7 @@ The tire shop says you need new tires.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Travel Trailer example, the tire quote was checked against the records: all four replaced in May 2025, replacement planned around 2030.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ The tire shop says you need new tires.
 ✅ Save the decision. Check the work against it.
 In our Travel Trailer example, the tires were replaced May 2025, due around 2030.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -46,4 +46,4 @@ The tire replacement was saved: all four in May 2025 for $860, with a date code 
 
 When the shop's quote for new tires came in, the check answered from those records: May 2025, all four, and due again around 2030.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

@@ -20,7 +20,7 @@ The record outlived the chat that wandered off it.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -29,7 +29,7 @@ An evening on pressure canners.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Vegetable Garden Log example, a new chat brought back 14 pints of sauce from about 40 lb of tomatoes, mostly Celebrity and Cherokee Purple.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ An evening on pressure canners.
 🧭 Save the plan. Ask if you're still on it.
 In our Vegetable Garden Log example, 14 pints of sauce took about 40 lb of tomatoes.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -49,4 +49,4 @@ Vegetable Garden Log is a made-up six-bed garden in West Chester, PA. Its tomato
 
 After a long chat about pressure canners, a new chat brought back the same numbers: 14 pints in August and September, from about 40 lb of tomatoes, mostly Celebrity and Cherokee Purple.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

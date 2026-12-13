@@ -20,7 +20,7 @@ Send this to your partner.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -30,7 +30,7 @@ What breaks the deal?
 In our Elm Street example, a made-up 12-unit garden apartment deal, a new chat found reassessment taking NOI to $99,012, and a five-year exit below the offer.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -40,7 +40,7 @@ What breaks the deal?
 In our Elm Street example, reassessment cuts NOI to $99,012.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -53,4 +53,4 @@ In a new chat, that question brought back: Vacancy at 7%: NOI about $99,658. Ful
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

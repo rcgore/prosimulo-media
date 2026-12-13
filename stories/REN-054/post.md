@@ -19,7 +19,7 @@ The slip gets counted against the order.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
@@ -28,7 +28,7 @@ The delivery driver wants a signature. Count first.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Upstairs Bathroom Remodel example, the slip showed 96 square feet of wall tile. The order was 110, plus floor tile and mosaic.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The delivery driver wants a signature. Count first.
 ✅ Save the decision. Check the work against it.
 In our example, the slip said 96 sq ft. The order was 110.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -48,4 +48,4 @@ The wall tile order was saved at 110 square feet: 96 square feet of wall plus ab
 
 The delivery slip said wall tile 96 square feet. That leaves no waste, and the floor tile and mosaic should be on it too. The saved check is to count the boxes against the order and check one box per lot before tile is set.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

@@ -18,7 +18,7 @@ Five pieces of proof. The rest is a guess.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -27,7 +27,7 @@ Your inventory says $328,000. How much of that could you prove?
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Home Furnishings example, a new chat found five values with real proof, and about $155,000 in low-confidence estimates.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Your inventory says $328,000. How much of that could you prove?
 🔍 Save it all. Ask what you're missing.
 In our Home Furnishings example, five values had real proof.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -47,4 +47,4 @@ The appraisal, the rug receipt, the sofa and armchair prices and a new chair wer
 
 In a new chat, that question brought back five values with real proof. About 100 items are medium confidence and 76 are low, worth about $155,000. Everything except the proven items is estimated from photos.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

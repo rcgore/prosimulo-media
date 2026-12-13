@@ -18,7 +18,7 @@ What's the most urgent? The vanity decision. Then the remaining finishes by Dece
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
@@ -27,7 +27,7 @@ Mid-remodel, are you on schedule or just busy?
 🧭 Save the plan. Ask if you're still on it. Save the plan once; when a chat wanders, the answer comes from the plan, not the last ten messages.
 In our Upstairs Bathroom Remodel example, after a sprawling chat about tile, mirrors and paint, one question sorted done, due and late: the vanity decision and the budget overrun decision are late.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Mid-remodel, are you on schedule or just busy?
 🧭 Save the plan. Ask if you're still on it.
 In our Upstairs Bathroom Remodel example, the plan sorted done, due and late.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Upstairs Bathroom Remodel example, the schedule was saved on Nove
 
 On December 10, after a sprawling chat about tile, mirrors and paint, that question brought it back. Scheduled so far: tile and toilet delivered December 2, demolition December 7, rough-in December 8–11. Due this week: the remaining finishes, ordered by December 10, and the inspections on December 14. Late: the vanity decision (due December 1) and the budget overrun decision.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

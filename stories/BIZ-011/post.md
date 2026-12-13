@@ -20,7 +20,7 @@ The plan outlived the chat it was made in.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -29,7 +29,7 @@ Most campaigns start with the creative. The good ones start with the plan.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Northline Travel example, a made-up luggage brand, a new chat read back the saved campaign plan: the $60,000 budget, the rules and all six assets.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Most campaigns start with the creative. The good ones start with the plan.
 🗺️ Think it through. Save the final. Then start.
 In our Northline Travel example, a new chat read the plan.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -49,4 +49,4 @@ The Work Trip Ready plan was saved only after the planning chat was finished: ei
 
 In a new chat, the plan came back: a $60,000 budget starting with Meta Reels at $36,000, ChatGPT Ads at $15,000 and Google AI at $9,000; CAC ≤ $85 and ROAS ≥ 3.5 as the rules; the six assets; and final approval still waiting on the corrected assets.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

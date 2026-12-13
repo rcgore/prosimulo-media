@@ -4,7 +4,7 @@
 
 Which printer did we recommend?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention the printer, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The printer note outlived the chat it was saved in.
 
 Send this to the client.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
 
 Which printer did we recommend?
-💬 Chat it. Confirm it. Forget it. When you mention the printer, your AI drafts the record. Nothing is saved until you confirm.
+AI forgets. Don't let it. When you mention the printer, your AI drafts the record. Nothing is saved until you confirm.
 In our Client — Cedar & Pine Bakery Rebrand example, a new chat brought back Riverside Label Print, and that the first labels look right.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
 
 Which printer did we recommend?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Cedar & Pine example, a new chat had the answer.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Cedar & Pine bakery rebrand, the printer recommendation came up i
 
 In a new chat, that question brought back the saved answer: Riverside Label Print; the printer bills the bakery directly, and the owners ordered 500 per product. On November 18 they shared photos of the first labels: colors match well, and the cream stock prints slightly warmer than on screen, which they like.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

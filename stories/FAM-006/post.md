@@ -4,7 +4,7 @@
 
 Ask three family members where the safe deposit key is. You'll get three answers.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ Where the keys are outlived the chat it was saved in. The fireproof box combinat
 
 Send this to your siblings.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
 
 Ask three family members where the safe deposit key is. You'll get three answers.
-💬 Chat it. Confirm it. Forget it. After checking the box, send the contents to your AI and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. After checking the box, send the contents to your AI and say save it; nothing is saved until you confirm.
 In our Family Records example, a new chat brought back what's in the box, where both keys are and what it takes to open it.
 Send this to your siblings.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
 
 Ask three family members where the safe deposit key is. You'll get three answers.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Family Records example, a new chat found both keys.
 Send this to your siblings.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Family Records example, the safe deposit box contents were saved 
 
 Years later, in a new chat, that question brought back First Valley Bank, main branch, everything in the box, the two keys (one in the fireproof box, one with the attorney), and that both spouses are on the box and it takes the key and photo ID. The fireproof box combination isn't stored in the records; both spouses and the older son know it.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

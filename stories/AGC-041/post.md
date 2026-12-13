@@ -20,7 +20,7 @@ Three checks, one repeated mistake.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -29,7 +29,7 @@ Your agents keep shipping things you already decided against.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Fernwood Studio example, a new chat found the old $65 price flagged three times, and gift cards back after they were deferred.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Your agents keep shipping things you already decided against.
 🔍 Save it all. Ask what you're missing.
 In our Fernwood Studio example, a new chat found $65 flagged three times.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -49,4 +49,4 @@ The November 18 copy check, the November 22 check and Grok's November 28 review 
 
 In a new chat, the answer: "Yes. Decisions keep getting undone by text someone typed by hand. The old $65 wheel price was flagged three times. Gift cards, deferred November 9, showed up on the homepage draft and as a checkout field."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

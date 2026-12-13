@@ -19,7 +19,7 @@ One notice. Three records, one review.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -28,7 +28,7 @@ One email: the tenant is leaving. Ten things follow.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Your AI finds every record and drafts the updates together. Nothing is saved until you confirm.
 In our Maple Street House example, a February 28 move-out touched the lease, the status summary and the renewal decision.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ One email: the tenant is leaving. Ten things follow.
 🔁 Change it once. Update it everywhere.
 In our Maple Street House example, a February 28 move-out touched three records.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Maple Street House example, a made-up furnished rental, the tenant gave n
 
 Asked what has to happen and by when, the answer listed a move-out walkthrough that day against the move-in inventory, the deposit back with an itemized list within 30 days, then the turnover, and about $2,025 from the last empty month. Three records to update: Lease 2 — current tenant, Status summary and Open — renewal decision.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

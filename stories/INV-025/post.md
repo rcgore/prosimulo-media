@@ -18,7 +18,7 @@ The bottles have their own Item. This inventory covers the cellar around them.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -27,7 +27,7 @@ Pricing every bottle in the cellar for an inventory that excludes wine.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Home Furnishings example, a new chat said no: the wine is excluded and tracked in its own Item.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Pricing every bottle in the cellar for an inventory that excludes wine.
 🧭 Save the plan. Ask if you're still on it.
 In our Home Furnishings example, a new chat said no.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -47,4 +47,4 @@ Title: An evening after starting the bottle spreadsheet: "Is the wine part of th
 
 In a new chat, the answer was no: the wine is excluded and tracked in its own Item, and the cellar's racking, cooling unit, light, table and cases are in the inventory. What the insurer needs for it is question 3 on the list for the agent, before the January 1 renewal.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

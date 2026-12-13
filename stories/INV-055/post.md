@@ -17,7 +17,7 @@ The store plan covers the pair through March 2029. The manufacturer warranty end
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -26,7 +26,7 @@ The dryer repair quote is $480. Should it be?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Home Furnishings example, the dryer is still on the store plan through March 2029.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ The dryer repair quote is $480. Should it be?
 ✅ Save the decision. Check the work against it.
 In our Home Furnishings example, the plan runs to 2029.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -46,4 +46,4 @@ The washer and dryer were bought in March 2024. The 1-year manufacturer warranty
 
 Asked "Is the dryer still under the store plan?" the answer is yes, through March 2029. For a claim, the purchase record is the LG pair, March 2024, $2,300, plus the store plan.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

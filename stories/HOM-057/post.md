@@ -21,7 +21,7 @@ What's on file, laid out next to the renewal.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -30,7 +30,7 @@ Renewal notices change quietly.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our 72 Bellwether Farm Road example, the renewal's $5,000 deductible was checked against the $2,500 on file, along with the dwelling and other structures amounts and the premium.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -39,7 +39,7 @@ Renewal notices change quietly.
 ✅ Save the decision. Check the work against it.
 In our farmhouse example, the renewal's $5,000 deductible was checked against the $2,500 on file.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -50,4 +50,4 @@ In our made-up farmhouse example, the homeowners policy details were saved: dwel
 
 When the renewal showed a $5,000 deductible, the check laid out what's on file, $2,500, and the other lines to compare: the dwelling and other structures amounts and the premium.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

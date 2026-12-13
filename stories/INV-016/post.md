@@ -19,7 +19,7 @@ The movers' list outlived the chat it was made in.
 
 Send this to your movers.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -28,7 +28,7 @@ Moving? Your insurance inventory is also your packing list.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Home Furnishings example, a new chat gave a room-by-room list of about 160 movable items, with the built-ins left out.
 Send this to your movers.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Moving? Your insurance inventory is also your packing list.
 🗺️ Think it through. Save the final. Then start.
 In our Home Furnishings example, a new chat made the movers' list.
 Send this to your movers.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -48,4 +48,4 @@ A contents-only list, room by room, was saved as one record, only after the plan
 
 In a new chat: about 160 movable items, with the built-ins left out. Light fixtures, built-in cabinetry and blinds stay with the house. Classification to verify with your insurer.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

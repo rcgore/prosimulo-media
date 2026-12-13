@@ -18,7 +18,7 @@ The hours and the new price were saved apart.
 
 Send this to a friend starting a business.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -27,7 +27,7 @@ Your best seller might be your worst-paid.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Harbor Lane Studio example, a made-up studio, a new chat found the first brand kit took about 34 hours, about $53 an hour.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Your best seller might be your worst-paid.
 🔍 Save it all. Ask what you're missing.
 In our Harbor Lane Studio example, the first brand kit came to about $53 an hour.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -47,4 +47,4 @@ The Dockside job, the hours lesson and the January price decision for Harbor Lan
 
 In a new chat, that question brought back about 34 hours on the Dockside brand kit, about $53 an hour at $1,800, below the $75 target, so new brand kits are $2,400 from January 1, with existing proposals honored.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

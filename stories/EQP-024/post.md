@@ -18,7 +18,7 @@ The setup was already on the machine. The manual didn't add a second system.
 
 Send this to your operator.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -27,7 +27,7 @@ Reading telematics manuals at midnight.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Heavy Machinery - D5 Dozer example, a new chat brought back Product Link, already on the machine.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Reading telematics manuals at midnight.
 🧭 Save the plan. Ask if you're still on it.
 In our Heavy Machinery - D5 Dozer example, Product Link is already on it.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -47,4 +47,4 @@ Product Link was saved with the machine: hours, location, utilization and select
 
 In a new chat, that question brought the setup back. Nothing separate is on record for a cost. It came with the machine.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

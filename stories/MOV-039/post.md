@@ -18,7 +18,7 @@ One expiration date. Two records drafted together.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ Your mortgage pre-approval has an expiration date.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches.
 In our Family Move example, the February expiration touched the pre-approval and the key dates.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Your mortgage pre-approval has an expiration date.
 🔁 Change it once. Update it everywhere.
 In our Family Move example, the expiration touched two records.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Family Move example, a made-up move from Hilliard, Ohio to Raleigh, the c
 
 The November 18 pre-approval, up to $480,000, ran 90 days, to February 16, and the record says it needs a refresh in spring. The house search happens from the rental in May and June, against a $450,000–$500,000 target. Two records were drafted together.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

@@ -18,7 +18,7 @@ The plan outlived forty messages of quotes.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -27,7 +27,7 @@ It's easy to spend the year-end review comparing insurance quotes.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Family Records example, a new chat said another month: the homeowners and umbrella policies renew in March.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ It's easy to spend the year-end review comparing insurance quotes.
 🧭 Save the plan. Ask if you're still on it.
 In our Family Records example, the plan said: another month.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ The year-end review was saved as a plan, done by December 20, with a line for wh
 
 After a long chat comparing homeowners quotes, a new chat answered: another month. Before the end of the year come the review by December 20, the December charitable gifts, and the January 1 property tax installment, paid by hand.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

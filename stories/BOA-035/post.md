@@ -19,7 +19,7 @@ One subscription. One record to review.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ Cut one subscription, what else changes?
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Cool Change example, a possible Starlink cancellation touched one record: the spring 2027 plan, whose June 1 renewals include Starlink.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Cut one subscription, what else changes?
 🔁 Change it once. Update it everywhere.
 In our Cool Change example, a possible Starlink cancellation touched one record.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Cool Change example, a made-up 2023 Sabre 45 Salon Express, the change ca
 
 The records showed Starlink at $2,880 for the 2026 season, renewed June 1, and navigation data and marine subscriptions at $695 in early June. The AI drafted an update to one record: the spring 2027 plan, whose June 1 renewals include Starlink.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

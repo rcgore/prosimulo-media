@@ -4,7 +4,7 @@
 
 The deal didn't die. You just forgot to call back.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a follow-up log. When you mention a call in passing, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The follow-up outlived the chat it was mentioned in.
 
 Send this to your sales manager.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
 
 The deal didn't die. You just forgot to call back.
-💬 Chat it. Confirm it. Forget it. Mention a follow-up in passing and your AI offers to save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. Mention a follow-up in passing and your AI offers to save it. Nothing is saved until you confirm.
 In our made-up Mid-Atlantic Coffee Roasters example, a new chat brought back the Ridgeback follow-up that slipped past November 18.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
 
 The deal didn't die. You just forgot to call back.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our made-up Mid-Atlantic Coffee Roasters example, a new chat named the overdue call.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Mid-Atlantic Coffee Roasters example (a Fieldstone Packaging pros
 
 In a new chat, that question brought back Ridgeback Roasting Co.: the November 18 follow-up hasn't happened, and the open item says call this week.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

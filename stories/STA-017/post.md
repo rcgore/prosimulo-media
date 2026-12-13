@@ -19,7 +19,7 @@ The budget outlived the chat it was made in.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -28,7 +28,7 @@ Ten thousand dollars to start a business. Where did it go?
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Harbor Lane Studio example, a new chat read back each category against its budget, from equipment $77 under to insurance exactly on.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Ten thousand dollars to start a business. Where did it go?
 🗺️ Think it through. Save the final. Then start.
 In our Harbor Lane Studio example, a new chat read back the budget.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -48,4 +48,4 @@ The budget was saved only after the planning chat was finished: one record, $9,5
 
 In a new chat, each category came back against its budget: equipment $5,723 against $5,800, formation and legal $575 against $900, insurance $650 exactly on, website $298 against $450, marketing $709 against $1,000 and software about $270 so far against $700. Total spending through November 20 is about $9,093, including items beyond the budget like professional fees and supplies.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

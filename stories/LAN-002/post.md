@@ -4,7 +4,7 @@
 
 Security deposits come with a clock.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention the security deposit, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The deposit rules outlived the chat they were saved in.
 
 Send this to a first-time landlord.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
 
 Security deposits come with a clock.
-💬 Chat it. Confirm it. Forget it. When you mention the deposit, your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. When you mention the deposit, your AI drafts the record; nothing is saved until you confirm.
 In our Maple Street House example, a new chat brought back the $2,150 deposit in its own account, and a 30-day itemized return.
 Send this to a first-time landlord.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
 
 Security deposits come with a clock.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Maple Street House example, a new chat had the deposit and the 30-day clock.
 Send this to a first-time landlord.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Maple Street House example, a furnished rental in Lititz, the dep
 
 In a new chat, that question brought back the February 24, 2026 deposit, the 30-day rule, and last time's return: $1,640 of $1,950, with $310 deducted for carpet cleaning, a blind and a wall patch.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

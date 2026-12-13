@@ -18,7 +18,7 @@ One word. Two records, one review.
 
 Send this to a classmate.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -27,7 +27,7 @@ One word, defined with numbers.
 🔁 Change it once. Update it everywhere. When one thing changes, your AI finds every record it touches and drafts the updates; nothing is saved until you confirm.
 In our History 210 Research Paper example, 'faster' meant 14.8% of farms in 1936 and 72.1% in 1939, with a footnote because 1939 also counts strip cropping.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ One word, defined with numbers.
 🔁 Change it once. Update it everywhere.
 In our History 210 Research Paper example, defining 'faster' touched two records.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -47,4 +47,4 @@ In our History 210 Research Paper example, a made-up student's history paper, th
 
 The answer: in 1936, 61 of 412 farms (14.8%) used contour methods; in 1939, 287 of 398 (72.1%) used contour or strip methods. The catch: 1939 also counts strip cropping, and fewer farms were surveyed, so it needs a footnote. The AI drafted updates to two records: the adoption rate calculation and the caveat note.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

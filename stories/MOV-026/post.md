@@ -18,7 +18,7 @@ The dates outlived the restaurant list.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ The fun part of moving is the new city. The rental is due April 1.
 🧭 Save the plan. Ask if you're still on it. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Family Move example, after a chat about restaurants, a new chat brought back the next date on the plan: decluttering the garage, January 9–10.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The fun part of moving is the new city. The rental is due April 1.
 🧭 Save the plan. Ask if you're still on it.
 In our Family Move example, next up: the garage, January 9–10.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ Our Family Move example, a made-up move from Hilliard, Ohio to Raleigh, has save
 
 After a long chat about places to eat, that question brought back the next date: decluttering, starting with the garage January 9–10, then listing photos by February 22 and the listing on March 1. Nothing is overdue; the pre-approval expires February 16 and will need a refresh.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

@@ -18,7 +18,7 @@ The listing notes outlived the chat they were made in.
 
 Send this to a first-time landlord.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -27,7 +27,7 @@ Fourteen inquiries, five showings, one tenant. What worked?
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Maple Street House example, a new chat read the February listing: 14 inquiries, 5 showings, two applications, and a lease that started March 1.
 Send this to a first-time landlord.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Fourteen inquiries, five showings, one tenant. What worked?
 🗺️ Think it through. Save the final. Then start.
 In our Maple Street House example, a new chat read the listing.
 Send this to a first-time landlord.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -47,4 +47,4 @@ The listing was saved only after the planning chat was finished: one record for 
 
 In a new chat, it came back: listed furnished at $2,150 on February 6, 2026, with 14 inquiries, 5 showings and two applications. The household that met the income and reference requirements was chosen, and the lease started March 1.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

@@ -19,7 +19,7 @@ The process outlived the chat it was made in.
 
 Send this to a friend starting a business.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -28,7 +28,7 @@ Inquiry to invoice, every time the same way.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Harbor Lane Studio example, a new chat read back the process step by step, from inquiry and proposal to the balance due on delivery, net 15.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Inquiry to invoice, every time the same way.
 🗺️ Think it through. Save the final. Then start.
 In our Harbor Lane Studio example, a new chat read back the process.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -48,4 +48,4 @@ The process was saved only after the planning chat was finished: one record, fro
 
 In a new chat, the steps came back: inquiry, proposal, a 50% deposit to book the date, the contract's scope, delivery dates, two rounds of revisions and image license, then shoot, deliver and the balance due on delivery, net 15. The intake form for product shoots is still an open item.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

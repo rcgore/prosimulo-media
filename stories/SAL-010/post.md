@@ -4,7 +4,7 @@
 
 Every sales trip is miles you'll want later.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a mileage log. When you mention the miles in passing, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -16,25 +16,25 @@ The miles outlived the chat they were mentioned in.
 
 Send this to your accountant.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
 
 Every sales trip is miles you'll want later.
-💬 Chat it. Confirm it. Forget it. Mention the miles in passing and your AI offers to save them. Nothing is saved until you confirm.
+AI forgets. Don't let it. Mention the miles in passing and your AI offers to save them. Nothing is saved until you confirm.
 In our made-up Mid-Atlantic Coffee Roasters example, a new chat brought back the quarter's sales miles and the trips behind them.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
 
 Every sales trip is miles you'll want later.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our made-up Mid-Atlantic Coffee Roasters example, a new chat had the quarter's miles.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -45,4 +45,4 @@ In our made-up Mid-Atlantic Coffee Roasters example (a Fieldstone Packaging pros
 
 In a new chat, that question brought back 486 miles and the trips behind them.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

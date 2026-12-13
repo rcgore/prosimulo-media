@@ -19,7 +19,7 @@ The walkaround outlived the chat it was made in.
 
 Send this to your operator.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -28,7 +28,7 @@ Ten minutes every morning saves a breakdown.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our D5 Dozer example, a new chat read back the daily walkaround, from engine oil to fault codes, plus the Topcon function check.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Ten minutes every morning saves a breakdown.
 🗺️ Think it through. Save the final. Then start.
 In our D5 Dozer example, a new chat read back the daily walkaround.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -48,4 +48,4 @@ The daily walkaround was saved only after the planning chat was finished: one re
 
 In a new chat, the list came back: engine oil, coolant, fuel-water separator and leaks; hoses, cylinders, fittings and oil level; track frames, rollers, idlers, sprockets and shoes; cutting edges, end bits, pins and cylinder mounts; the fast-fill cap and seal; safety systems and fault codes; and a daily Topcon function check.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

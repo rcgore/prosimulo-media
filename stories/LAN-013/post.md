@@ -19,7 +19,7 @@ The calendar outlived the chat it was made in.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -28,7 +28,7 @@ Owning a rental is a calendar more than a job.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Maple Street House example, a new chat on December 3 read the next three months: the renewal notice, the January insurance and filter, and the February packet.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Owning a rental is a calendar more than a job.
 🗺️ Think it through. Save the final. Then start.
 In our Maple Street House example, a new chat read the next months.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -48,4 +48,4 @@ The landlord's year was saved only after the planning chat was finished: one cal
 
 In a new chat dated December 3, the next three months came back: the renewal offer or notice by December 30, the landlord insurance and a furnace filter in January, the accountant's packet in February, and the lease ending February 28.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

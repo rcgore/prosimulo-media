@@ -17,7 +17,7 @@ Last time, the deductible took most of the claim.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -26,7 +26,7 @@ Last time, most of the claim went to the deductible.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Home Furnishings example, a new chat found the deductible took $2,500 of a $3,200 claim.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Last time, most of the claim went to the deductible.
 🔍 Save it all. Ask what you're missing.
 In our Home Furnishings example, the deductible took $2,500 of $3,200.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -46,4 +46,4 @@ The Game Room leak claim and the room-by-room inventory were saved as records fo
 
 In a new chat: the deductible took $2,500 of a $3,200 claim, and the insurer paid $700. Only the 2nd Floor Hall ($2,800) is close to that; every other room has more than $3,000 in it.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

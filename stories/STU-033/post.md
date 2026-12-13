@@ -17,7 +17,7 @@ One new date. Three records, one review.
 
 Send this to a classmate.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -26,7 +26,7 @@ Final due December 10 instead.
 🔁 Change it once. Update it everywhere. When one thing changes, your AI finds every record it touches and drafts the updates; nothing is saved until you confirm.
 In our History 210 Research Paper example, a December 10 deadline touched three records: key dates, the last-ten-days plan and the final-checks reminder.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Final due December 10 instead.
 🔁 Change it once. Update it everywhere.
 In our History 210 Research Paper example, the new deadline touched three records.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -46,4 +46,4 @@ In our History 210 Research Paper example, a made-up student's history paper, th
 
 The answer: everything on the plan from December 4 to 12, from section 4 and the writing center to the bibliography, the photo credit, the AI note and the final checklist. The AI drafted updates to three records: Key dates, the last-ten-days plan and the final-checks reminder.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

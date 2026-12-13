@@ -18,7 +18,7 @@ One mover. Two records drafted together.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ A cheaper mover calls back. What would switching really change?
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches.
 In our Family Move example, switching movers touched the Buckeye decision and the budget status.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ A cheaper mover calls back. What would switching really change?
 🔁 Change it once. Update it everywhere.
 In our Family Move example, a new mover touched two records.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Family Move example, a made-up move from Hilliard, Ohio to Raleigh, the c
 
 You'd give up Buckeye's binding $8,950, the two weeks of included storage and probably the $900 deposit, which is applied to Buckeye's balance. Carolina's $7,400 is non-binding, with storage extra. Two records were drafted together.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

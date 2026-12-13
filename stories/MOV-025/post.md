@@ -18,7 +18,7 @@ The decision outlived the ad.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ The movers are booked and paid. You're still comparing quotes.
 🧭 Save the plan. Ask if you're still on it. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Family Move example, after a chat about a new mover's ad, a new chat brought back why Buckeye was chosen: a binding price and storage included.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The movers are booked and paid. You're still comparing quotes.
 🧭 Save the plan. Ask if you're still on it.
 In our Family Move example, Buckeye: a binding price, storage included.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ Our Family Move example, a made-up move from Hilliard, Ohio to Raleigh, has a sa
 
 After a long chat about a new moving company's ad, that question brought back the reasons. A second question brought back what's still owed: $8,400 at delivery, the $8,950 binding price plus $350 full value protection, minus the $900 deposit.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

@@ -19,7 +19,7 @@ The spares list outlived the chat it was made in.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ The part you need is always the one you didn't bring.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Cool Change example, a new chat brought back the spares on board from one saved record.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The part you need is always the one you didn't bring.
 🗺️ Think it through. Save the final. Then start.
 In our Cool Change example, a new chat listed the spares aboard.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ The spares on board were saved as one record, and only after the planning chat w
 
 In a new chat, the answer came back by when each was added: the May 28, 2026 replenishment, the 2025 spares for longer cruises, and two spare bronze propellers aboard since delivery.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

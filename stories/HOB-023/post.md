@@ -21,7 +21,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -30,7 +30,7 @@ The tomato decision isn't made. You're on peppers.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Vegetable Garden Log example, a new chat brought back the one open decision: whether to drop Brandywine, the lowest yield both years.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -39,7 +39,7 @@ The tomato decision isn't made. You're on peppers.
 🧭 Save the plan. Ask if you're still on it.
 In our Vegetable Garden Log example, the open decision is Brandywine.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -50,4 +50,4 @@ Vegetable Garden Log is a made-up six-bed garden in West Chester, PA. Its 2027 s
 
 After a long chat about hot peppers, a new chat answered: "Whether to drop Brandywine." It has been the lowest yield both years (5.5 lb, then 6 lb a plant), with cracking, early blight and heat blossom drop. The saved replacement idea is a large slicing tomato listed with early blight tolerance and crack resistance.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

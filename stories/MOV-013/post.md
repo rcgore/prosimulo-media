@@ -19,7 +19,7 @@ The prep order outlived the chat it was made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -28,7 +28,7 @@ Listing photos are February 22. The carpet takes two weeks to arrive.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Family Move — Spring 2027 example, a new chat read back the prep order, from the declutter to the February 22 photos, and when to book the carpet: by about February 8.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Listing photos are February 22. The carpet takes two weeks to arrive.
 🗺️ Think it through. Save the final. Then start.
 In our Family Move — Spring 2027 example, the date came back.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -48,4 +48,4 @@ The listing prep was saved only after the planning chat was finished: the showin
 
 In a new chat, the order came back: declutter, paint touch-ups, the new hall carpet, a deep clean, then listing photos by February 22. With about a two-week lead time, the carpet has to be booked by about February 8.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

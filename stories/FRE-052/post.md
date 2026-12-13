@@ -18,7 +18,7 @@ The draft is checked against the brief, not against memory.
 
 Send this to the client.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
@@ -27,7 +27,7 @@ Check the sign against the brief.
 ✅ Save the decision. Check the work against it. When the work arrives, ask your AI to check it against the decision.
 In our Cedar & Pine example, a new chat checked the sign draft against the saved brief and readability check: 8 × 2 ft, pine green background with cream lettering, and 9-inch lettering readable to about 90 ft.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Check the sign against the brief.
 ✅ Save the decision. Check the work against it.
 In our Cedar & Pine example, a new chat checked the sign draft against the saved sign brief.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -47,4 +47,4 @@ The storefront sign brief was saved: 8 ft x 2 ft, painted aluminum, pine green b
 
 In a new chat, the check listed what the draft has to match: 8 × 2 ft, pine green background with cream lettering, the stacked pine cone logo on the left and "Cedar & Pine Bakery" on the right, and 9-inch lettering readable to about 90 ft against the 60-ft requirement.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

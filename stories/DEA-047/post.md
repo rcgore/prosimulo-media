@@ -20,7 +20,7 @@ Send this to your partner.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -30,7 +30,7 @@ The tour and the listing tell different stories.
 In our Elm Street example, a made-up 12-unit garden apartment deal, a new chat found the site visit adding the roof, the boilers and the parking lot.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -40,7 +40,7 @@ The tour and the listing tell different stories.
 In our Elm Street example, we found the roof.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -53,4 +53,4 @@ In a new chat, that question brought back: The broker tour on September 18 cover
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

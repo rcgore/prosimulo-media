@@ -19,7 +19,7 @@ The roles outlived the kickoff call they were set in.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ Three AIs and a human. Write down who does what.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Fernwood Studio example, a new chat brought back who does what, and that the record wins when a chat disagrees.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Three AIs and a human. Write down who does what.
 🗺️ Think it through. Save the final. Then start.
 In our Fernwood Studio example, a new chat brought back who does what.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The kickoff was saved as one record: who decides, who builds, which AI plans, dr
 
 In a new chat: Maya decides, Theo builds in Cursor, Claude plans, ChatGPT drafts copy and Grok checks outside rules, prices and listings. If a chat and a record disagree, the record wins.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

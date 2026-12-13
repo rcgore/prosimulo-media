@@ -19,7 +19,7 @@ The review was checked against the decisions, not the other way around.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ One AI reviewing another's code.
 ✅ Save the decision. Check the work against it. When the work arrives, ask your AI to check it against the decision.
 In our Fernwood Studio example, a new chat sorted Grok's review: three issues Cursor accepted, and a 15-minute seat hold declined because the saved decision says 10.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ One AI reviewing another's code.
 ✅ Save the decision. Check the work against it.
 In our Fernwood Studio example, a new chat sorted Grok's review against the saved decisions.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The seat check decision was saved: seats are checked again at payment, a seat is
 
 The check found that Grok confirmed the one-page layout, the 10-minute hold, $12 flat shipping and free pickup, and raised three issues that Cursor accepted on November 29: the missing cancellation line at checkout, a leftover gift card field and the wheel class at $65 in the cart. Grok's fourth comment, a 15-minute seat hold, was declined because the saved decision says 10; it's waiting on Maya.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

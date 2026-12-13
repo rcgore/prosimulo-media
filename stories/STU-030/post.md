@@ -20,7 +20,7 @@ The dates outlived the sprawl.
 
 Send this to a parent.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -29,7 +29,7 @@ Two weeks left. Honest check.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a chat wanders, the answer comes from the plan, not the last ten messages.
 In our History 210 Research Paper example, on November 28 the order starts with section 4 on November 29, then the library, the conclusion and the checks.
 Send this to a parent.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Two weeks left. Honest check.
 🧭 Save the plan. Ask if you're still on it.
 In our History 210 Research Paper example, on November 28 section 4 is first, due November 29.
 Send this to a parent.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -49,4 +49,4 @@ A made-up History 210 paper has the milestone dates saved: topic approval Octobe
 
 In a new chat set on November 28, what was left came back in order: section 4 by November 29, the library visit for the committee minutes on November 30, the conclusion December 1, two printed copies December 2, peer review December 3, the writing center December 5, then by December 11 the quote checks, bibliography, photo credit, AI note and final checklist. First is section 4.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

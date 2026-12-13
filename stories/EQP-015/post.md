@@ -19,7 +19,7 @@ The coverage map outlived the chat it was made in.
 
 Send this to your business partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -28,7 +28,7 @@ Under warranty? Depends which part.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our D5 Dozer example, a new chat read back what the protection plan covers through February 28, 2029 or 4,000 hours, and which warranties have ended.
 Send this to your business partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Under warranty? Depends which part.
 🗺️ Think it through. Save the final. Then start.
 In our D5 Dozer example, a new chat read back what's covered and until when.
 Send this to your business partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -48,4 +48,4 @@ What's covered, what isn't and until when was saved only after the planning chat
 
 In a new chat, it came back: powertrain, hydraulics and technology through February 28, 2029 or 4,000 hours, whichever comes first, with no deductible; routine maintenance, wear parts, consumables and external damage excluded; the cab HVAC warranty ended March 1, 2026 and the Topcon warranty March 4, 2025.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

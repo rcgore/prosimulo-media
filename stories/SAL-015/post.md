@@ -19,7 +19,7 @@ The quarter plan outlived the chat it was made in.
 
 Send this to your sales manager.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -28,7 +28,7 @@ Three more accounts by March. Plan how.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Mid-Atlantic Coffee Roasters example, a new chat read the seven steps to five accounts by March.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Three more accounts by March. Plan how.
 🗺️ Think it through. Save the final. Then start.
 In our prospect-list example, a new chat read the plan to five accounts.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -48,4 +48,4 @@ The quarter plan was saved only after the planning chat was finished: one record
 
 In a new chat, the order came back: close the Ridgeback follow-up, send Cobblestone's quote, one more touch for Brandywine, contact the five untouched prospects starting with Shenandoah Valley, call Pine Barrens in January, prepare Capitol Hill's reorder, and revisit Second Street in June.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

@@ -18,7 +18,7 @@ The plan outlived a winter of wandering chats.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -27,7 +27,7 @@ February: are we ready for May?
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Cool Change example, a new chat in February brought back the six-item plan, none marked done, starting with the coolant service in May 2027.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ February: are we ready for May?
 🧭 Save the plan. Ask if you're still on it.
 In our Cool Change example, a new chat said none of the six items is marked done yet.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -47,4 +47,4 @@ Cool Change, a made-up 2023 Sabre 45, has a saved spring 2027 plan with six item
 
 In a new chat, that question brought back the plan as saved, with none marked done yet. Asked what to book on February 15, it said the coolant service and spring launch and commissioning first.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

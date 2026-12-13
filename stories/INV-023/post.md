@@ -19,7 +19,7 @@ The plan was about the sofa you have, not the next one.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -28,7 +28,7 @@ Updating the inventory turned into redecorating.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Home Furnishings example, a new chat said the plan's Great Room step is finding receipts for the sofa and armchairs.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Updating the inventory turned into redecorating.
 🧭 Save the plan. Ask if you're still on it.
 In our Home Furnishings example, a new chat said the plan's step is finding receipts.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -48,4 +48,4 @@ Title: An hour after the first sofa listing: "What did we actually set out to do
 
 In a new chat, the answer was short: to document what's there for insurance, and the plan's Great Room step is finding receipts for the sofa and armchairs. Asked whether we have those receipts: not yet.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

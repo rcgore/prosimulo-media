@@ -19,7 +19,7 @@ Day one started from the saved records, not 40 Slack threads.
 
 Send this to a new hire.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -28,7 +28,7 @@ Day one shouldn't be 40 Slack threads.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Northline Travel example, a made-up luggage brand, a new chat got a new teammate up to speed: roles, claims, top results and where Work Trip Ready stands.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Day one shouldn't be 40 Slack threads.
 🗺️ Think it through. Save the final. Then start.
 In our Northline Travel example, a new chat got a new teammate up to speed.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -48,4 +48,4 @@ The brief was saved only after the planning chat was finished: one record with e
 
 In a new chat, it came back: the Brand Lead owns voice and standards and Product Marketing verifies facts; the claims are impact-resistant shell, never lifetime or indestructible, never every airline; 30-Second Pack and Five Days lead at 8.88 and 8.30 ROAS; and Work Trip Ready is approved at $60,000 but waits on corrected assets before final approval.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

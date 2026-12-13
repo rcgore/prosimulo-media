@@ -20,7 +20,7 @@ Instructional only, not investment advice.
 
 Send this to your lender.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -30,7 +30,7 @@ Term sheet arrives. Check the questions.
 In our Elm Street example, the term sheet was checked against 70% LTV at 6.5% over 30 years, and a loan of about $1,090,700 at 1.25x.
 Instructional only, not investment advice.
 Send this to your lender.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -40,7 +40,7 @@ Term sheet arrives. Check the questions.
 In our Elm Street example, 70% LTV, 6.5%, 30 years.
 Instructional only, not investment advice.
 Send this to your lender.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -53,4 +53,4 @@ The follow-up on the required report came back as a Phase I environmental.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

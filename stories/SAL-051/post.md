@@ -17,7 +17,7 @@ The price list caught the quote before it went out.
 
 Send this to your sales manager.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -26,7 +26,7 @@ Before the quote goes out, check the math.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Mid-Atlantic Coffee Roasters example, the Cobblestone quote was checked against the saved price list: the plates were right, the price wasn't.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Before the quote goes out, check the math.
 ✅ Save the decision. Check the work against it.
 In our Mid-Atlantic Coffee Roasters example, the plates matched. The price didn't.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -46,4 +46,4 @@ The 12 oz price list was saved September 8, 2026: 2,000 bags at $0.62 each, 5,00
 
 The quote read 10,000 at $0.55, three colors, $540 plates. In a new chat, the check found the price off (10,000 bags are $0.48 each, $4,800) and the plates right (three colors at $180 is $540).
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

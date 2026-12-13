@@ -19,7 +19,7 @@ No single season's notes show that.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -28,7 +28,7 @@ Is your garden getting better?
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Vegetable Garden Log example, a new chat found 98 lb of tomatoes, up from 80, every variety improved per plant, and first ripe Sungold six days sooner.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Is your garden getting better?
 🔍 Save it all. Ask what you're missing.
 In our Vegetable Garden Log example, a new chat found 98 lb of tomatoes, up from 80.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -48,4 +48,4 @@ Two seasons of harvest totals, per-plant yields, soil tests and first-ripe dates
 
 In a new chat, that question brought back 98 lb of tomatoes from 8 plants, up from 80 (12.3 lb a plant, from 10). Every variety improved per plant; Celebrity, new, led at 17 lb. Zucchini: 22 lb, up from 18, but lost to borers both years. Soil pH: 6.5, from 6.4. First ripe Sungold six days sooner.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

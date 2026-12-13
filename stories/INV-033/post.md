@@ -19,7 +19,7 @@ One burst pipe. Eleven records, one review.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -28,7 +28,7 @@ Water damage in one room. What's on the list for it now?
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Home Furnishings example, a made-up house at 87 Cliff Road, a burst pipe in Bedroom 3 touched the room's 11 items, worth $7,760.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Water damage in one room. What's on the list for it now?
 🔁 Change it once. Update it everywhere.
 In our Home Furnishings example, a burst pipe touched 11 Bedroom 3 items.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Home Furnishings example, a made-up house at 87 Cliff Road, the change ca
 
 The answer listed 11 items worth $7,760: the upholstered bed ($1,800), the new reading chair ($1,100, with a purchase price and delivery photo), the desk or vanity, the bookcase, bedding, the two shades (likely part of the house), the rug, the nightstand and smaller items. The AI drafted updates to the 11 Bedroom 3 item records.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

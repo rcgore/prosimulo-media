@@ -19,7 +19,7 @@ One what-if. Five records, one review.
 
 Send this to your critique partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -28,7 +28,7 @@ Change one date, and ten chapters shift.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Lighthouse Keeper's Daughter example, moving the wreck to 1904 touched five records: the chapter 7 and 8 timelines, Captain Elias Ward, the ledge and the open fog signal question.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Change one date, and ten chapters shift.
 🔁 Change it once. Update it everywhere.
 In our Lighthouse Keeper's Daughter example, moving the wreck to 1904 touched five records.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Lighthouse Keeper's Daughter example, a made-up series bible, the change 
 
 Asked what's affected, the AI noted that chapter 7 is set in 1903, and Nora would be 19, not 18. Chapter 8's aftermath is autumn 1903, and chapter 9 is already 1904. The ledge, Ward and chapter 17 all point to the 1903 bell, and the fog signal question is for 1903. It drafted updates to five records: the chapter 7 and 8 timelines, Captain Elias Ward, the ledge and the open question on the fog signal type.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

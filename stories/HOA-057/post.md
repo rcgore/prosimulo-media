@@ -17,7 +17,7 @@ The guidelines are what the request has to meet.
 
 Send this to the architectural committee.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -26,7 +26,7 @@ A request comes in. Check it against the guidelines.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Oak Hollow example, a new chat checked a 160-square-foot shed, 3 feet from the line, against the guidelines: 120 square feet and 5 feet.
 Send this to the architectural committee.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ A request comes in. Check it against the guidelines.
 ✅ Save the decision. Check the work against it.
 In our Oak Hollow example, the shed misses the guidelines.
 Send this to the architectural committee.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -46,4 +46,4 @@ The shed guidelines were saved: up to 120 square feet, behind the house, at leas
 
 The request is 160 square feet and 3 feet from the line. It misses the size and the setback. The architectural review committee decides. Two sheds were approved in 2026.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

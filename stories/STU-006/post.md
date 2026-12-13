@@ -4,7 +4,7 @@
 
 You have a question. When can you ask it?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention office hours in passing, your AI drafts them as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -16,25 +16,25 @@ The hours outlived the chat they were saved in.
 
 Send this to a classmate.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
 
 You have a question. When can you ask it?
-💬 Chat it. Confirm it. Forget it. Mention office hours and your AI drafts them; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention office hours and your AI drafts them; nothing is saved until you confirm.
 In our History 210 Research Paper example, a new chat brought back Tuesdays 2:00–3:30, Humanities Room 214.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
 
 You have a question. When can you ask it?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our History 210 example, a new chat had the office hours.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -45,4 +45,4 @@ In our made-up History 210 Research Paper example, office hours came up in a cas
 
 In a new chat, that question brought back Tuesdays 2:00–3:30 p.m., Humanities Room 214, or by appointment through the course page.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

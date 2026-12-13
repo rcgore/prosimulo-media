@@ -18,7 +18,7 @@ In our Lighthouse Keeper's Daughter example, a made-up novel, the chapter 16 sty
 
 Send this to your critique partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -27,7 +27,7 @@ Chapter 16 revised. Did it lose 'the Rock'?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Lighthouse Keeper's Daughter example, a new chat found "the Rock" three times in the narration. Her logbook has the time.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Chapter 16 revised. Did it lose 'the Rock'?
 ✅ Save the decision. Check the work against it.
 In our Series Bible example, "the Rock" is still in the narration three times.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -47,4 +47,4 @@ Chapter 16 was already on record: "the Rock" three times in narration, and March
 
 One open item: "the Rock" in narration. The style sheet says Gull Rock only, though characters may say it in dialogue. Nora's private logbook records the exact time.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

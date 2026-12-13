@@ -18,7 +18,7 @@ Neither hour meter shows that on its own.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -27,7 +27,7 @@ The Seakeeper ran almost as much as the engines.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Cool Change example, a made-up 2023 Sabre 45, a new chat found the Seakeeper ran 552 hours against the engines' 611, about 90%.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The Seakeeper ran almost as much as the engines.
 🔍 Save it all. Ask what you're missing.
 In our Cool Change example, a new chat found 552 hours against 611, about 90%.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -47,4 +47,4 @@ At the end of each season, the Seakeeper and engine hours for Cool Change, a mad
 
 In a new chat, that question brought back 552 Seakeeper hours against 611 engine hours, about 90%, close every season. A follow-up explained the midseason zinc each July: zinc is every 200 hours or 3 months, and at about 140 hours a season, the 3-month clock comes first.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

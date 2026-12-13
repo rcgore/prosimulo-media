@@ -19,7 +19,7 @@ The person who decided gets to change it, not the chat.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ Ten minutes or fifteen? It's decided.
 🧭 Save the plan. Ask if you're still on it. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not the last ten messages.
 In our Fernwood Studio example, a chat re-arguing the seat hold got the saved answer: 10 minutes until Maya decides otherwise.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Ten minutes or fifteen? It's decided.
 🧭 Save the plan. Ask if you're still on it.
 In our Fernwood Studio example, the seat hold stayed at 10 minutes until Maya decides otherwise.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The decision was saved on November 14: the booking form checks seats again at th
 
 In a Cursor chat re-arguing 10 versus 15, that question brought back 10 minutes: Cursor kept 10 because the saved decision says 10 and the record wins until Maya decides otherwise. The question is still open for Maya.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

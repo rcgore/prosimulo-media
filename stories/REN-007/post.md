@@ -4,7 +4,7 @@
 
 Most warranties need registering. Most people never do it.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention a warranty, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The registration date outlived the chat it was mentioned in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
 
 Most warranties need registering. Most people never do it.
-💬 Chat it. Confirm it. Forget it. When you mention a warranty, your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. When you mention a warranty, your AI drafts the record; nothing is saved until you confirm.
 In our Upstairs Bathroom Remodel example, a new chat brought back the valve, fan and toilet, to register by about February 8, 2027.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
 
 Most warranties need registering. Most people never do it.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our bathroom remodel example, a new chat had the answer.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Upstairs Bathroom Remodel example, the valve warranty came up in 
 
 In a new chat on January 15, that question brought back the shower valve, the exhaust fan and the toilet, within 30 days of installation, by about February 8, 2027. The valve finish is covered 5 years, the cartridge for the original owner. The fan has a 6-year motor warranty; keep the photo of the model and serial label.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

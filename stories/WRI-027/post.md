@@ -18,7 +18,7 @@ The open item was still on record after the weather hunt.
 
 Send this to your editor.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -27,7 +27,7 @@ Hunting real 1903 weather for a fictional storm.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Lighthouse Keeper's Daughter example, a new chat after a weather-archive tangent brought back the open item: fog bell or steam whistle in 1903.
 Send this to your editor.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Hunting real 1903 weather for a fictional storm.
 🧭 Save the plan. Ask if you're still on it.
 In our Lighthouse Keeper's Daughter example, the open item was the fog signal.
 Send this to your editor.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -47,4 +47,4 @@ The Lighthouse Keeper's Daughter, a made-up novel, has a series bible with a sav
 
 After a detour into weather archives, that question in a new chat brought back the fog bell or steam whistle question, which chapter 7 depends on.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

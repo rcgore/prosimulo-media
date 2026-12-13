@@ -18,7 +18,7 @@ The decision outlived the engagement numbers.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -27,7 +27,7 @@ It got more engagement. It also got more doubt.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our made-up Northline Travel example, a new chat said no: more engagement, but more questioning of the claim and weaker trust feedback.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ It got more engagement. It also got more doubt.
 🧭 Save the plan. Ask if you're still on it.
 In our made-up Northline Travel example, a new chat said no: scaling it was rejected.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -47,4 +47,4 @@ Northline Travel, a made-up luggage brand, has a decision saved from February 20
 
 In a new chat, that question brought back: "No. The sensational version won more engagement but drew more questioning of the claim and weaker trust feedback." Asked whether it could be tested again: "No. Scaling it was rejected; those claims won't be adopted."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

@@ -21,7 +21,7 @@ Send this to your lender.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -31,7 +31,7 @@ The term sheet arrives. Know what to look for.
 In our Elm Street example, a new chat read back the four things to check when the term sheet arrives.
 Send this to your lender.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -41,7 +41,7 @@ The term sheet arrives. Know what to look for.
 In our Elm Street example, it came back.
 Send this to your lender.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -54,4 +54,4 @@ In a new chat, the checks came back: is an interest-only period available, can r
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

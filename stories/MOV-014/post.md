@@ -18,7 +18,7 @@ The house rules outlived the chat they were made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ Touring houses before you know your rules is how you fall for the wrong one.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Family Move — Spring 2027 example, a new chat checked Wake Forest, North Raleigh and Cary against the saved commute rule and price range.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Touring houses before you know your rules is how you fall for the wrong one.
 🗺️ Think it through. Save the final. Then start.
 In our Family Move — Spring 2027 example, one area fit.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ The house-search rules were saved only after the planning chat was finished: the
 
 In a new chat, each area came back against the rules: Wake Forest at about 30 minutes and $420,000–$470,000; North Raleigh at 15 minutes but $460,000–$520,000, partly above the $480,000 pre-approval; and Cary at about 35 minutes and $480,000–$550,000.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

@@ -18,7 +18,7 @@ What changed, what's weak, and what to ask are already saved. Ask before January
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -27,7 +27,7 @@ Before renewal, check the whole inventory once.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Home Furnishings example, the check names what changed, what's weak, and what to ask before renewal.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Before renewal, check the whole inventory once.
 ✅ Save the decision. Check the work against it.
 In our Home Furnishings example, the questions are saved.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -47,4 +47,4 @@ Questions for the agent were saved December 3, 2026, to ask before the January 1
 
 Checked against the inventory: changed since October are the Bedroom 3 chair, the separate mattress, the chair moved to the Office and the bunk bed sold. Weak: 76 low-confidence values, led by the cabinetry, wine racking and shoe collection, and the collections never counted. Ask before the January 1, 2027 renewal.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

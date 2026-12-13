@@ -4,7 +4,7 @@
 
 Rentals, vets and new towns all ask about the dog.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a moving binder. When you mention it, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -19,25 +19,25 @@ The dog's papers outlived the chat they were saved in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
 
 Rentals, vets and new towns all ask about the dog.
-💬 Chat it. Confirm it. Forget it. Mention it in chat and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention it in chat and your AI drafts the record; nothing is saved until you confirm.
 In our Family Move example, a new chat brought back no pet license in Raleigh, a current rabies vaccination with the tag on the collar, and the vet records copy from November 10.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
 
 Rentals, vets and new towns all ask about the dog.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Family Move example, a new chat had the dog's answer.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -48,4 +48,4 @@ In our made-up Family Move example (a move from Columbus to Raleigh), a casual c
 
 In a new chat, that question brought back no pet license in Raleigh or Wake County, a current rabies vaccination required by North Carolina with the tag on the collar, the November 10 vet records copy for the new vet and the rental, and the $300–$500 pet deposit most rentals charged.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

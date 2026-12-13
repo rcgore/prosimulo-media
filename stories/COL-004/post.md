@@ -4,7 +4,7 @@
 
 Your best bottles might not be in your house.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The locker list outlived the chat it was saved in.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
 
 Your best bottles might not be in your house.
-💬 Chat it. Confirm it. Forget it. Tell your AI what's in the lockers and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. Tell your AI what's in the lockers and say save it; nothing is saved until you confirm.
 In our Wine Collection example, a new chat brought back all 124 off-site bottles, locker by locker.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
 
 Your best bottles might not be in your house.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Wine Collection example, a new chat listed what's in both off-site lockers.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Wine Collection example (a home cellar), the off-site lockers wer
 
 In a new chat, that question brought back 124 bottles, about $140,370. Locker 1 has 60 bottles (about $74,725): DRC Échezeaux 2014 and 2017, 2005 and 2010 first growths, Hill of Grace, Grange, Masseto, Rousseau and Vega Sicilia. Locker 2 has 64 (about $65,645), including twelve 2015 Château Margaux.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

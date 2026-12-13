@@ -19,7 +19,7 @@ The draft was checked against the dates that were saved.
 
 Send this to your copywriter.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ An email to 874 people. Check it.
 ✅ Save the decision. Check the work against it. When the work arrives, ask your AI to check it against the decision.
 In our Fernwood Studio example, a new chat caught that the announcement goes out January 11, a week before the January 18 launch, and links to the shop and calendar before they exist.
 Send this to your copywriter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ An email to 874 people. Check it.
 ✅ Save the decision. Check the work against it.
 In our Fernwood Studio example, a new chat caught an email scheduled a week before launch.
 Send this to your copywriter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The launch date (January 18, 2027) was saved in the site brief, along with the s
 
 The check found the email links to the shop and calendar a week before they exist; ChatGPT suggested moving it to January 18, and it's waiting on Maya. The newsletter name isn't chosen yet. The list was 874 subscribers on November 24.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

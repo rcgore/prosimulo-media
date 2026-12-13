@@ -18,7 +18,7 @@ The reason outlived the chat that tried to reopen it.
 
 Send this to your neighbors.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -27,7 +27,7 @@ The contract's signed. Someone wants to revisit the cheaper bid.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Oak Hollow example, a new chat brought back why: Hartley Bros. was lowest at $171,200 but excluded curb repair.
 Send this to your neighbors.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The contract's signed. Someone wants to revisit the cheaper bid.
 🧭 Save the plan. Ask if you're still on it.
 In our Oak Hollow example, a new chat said the low bid excluded curbs.
 Send this to your neighbors.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -47,4 +47,4 @@ Oak Hollow, a made-up 86-home association in Frederick, Maryland, saved its road
 
 In a new chat, that question brought back the reasons: Hartley Bros. was lowest at $171,200 but excluded curb repair, and the board voted 5–0 in September after 30 days' notice to owners. Asked whether it's settled: yes. The $17,650 deposit was paid October 22, and work starts in April 2027.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

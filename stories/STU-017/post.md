@@ -17,7 +17,7 @@ The citation rules outlived the chat they were saved in.
 
 Send this to your study group.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -26,7 +26,7 @@ Footnotes have rules. Save them once.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our History 210 example, a new chat read how a short note works after the full note.
 Send this to your study group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Footnotes have rules. Save them once.
 🗺️ Think it through. Save the final. Then start.
 In our History 210 example, a new chat read how short notes work.
 Send this to your study group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -46,4 +46,4 @@ The rules were saved only after the planning chat was finished: one record for a
 
 The first time you cite a source, give a full note. After that, a short note: author, short title and page. Footnotes, not parenthetical citations. You have 23 so far.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

@@ -18,7 +18,7 @@ Two hundred dollars is what's left on the mover line.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ Your mover line has $200 of room. What could use it up?
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Family Move example, a made-up move from Hilliard to Raleigh, a new chat found $200 left on the mover line after $9,300 committed, with storage after two weeks at $285 a month.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Your mover line has $200 of room. What could use it up?
 🔍 Save it all. Ask what you're missing.
 In our Family Move example, a new chat found $200 left on the mover line.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ The mover budget, the binding estimate and the sell list for a made-up family mo
 
 In a new chat, that question brought back $200 left after $9,300 committed. Anything added past the walkthrough inventory needs a written addendum, and storage past two weeks is $285 a month.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

@@ -18,7 +18,7 @@ The values and locations were still on record long after the chat that saved the
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -27,7 +27,7 @@ The insurer asks for a schedule.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Wine Collection example, the insurer's blank schedule was filled from the saved records: the top 10 bottles by estimated value, with their lockers.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The insurer asks for a schedule.
 ✅ Save the decision. Check the work against it.
 In our Wine Collection example, the top 10 bottles by estimated value were in two lockers.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -47,4 +47,4 @@ Each bottle was saved with its storage location and estimated value, including f
 
 When a blank schedule arrived, the check filled in the top 10: all DRC Échezeaux, $2,240 to $2,630 a bottle, together about $25,575. Next after those is the 2005 Latour at $1,550 a bottle.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

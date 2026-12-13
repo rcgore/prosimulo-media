@@ -19,7 +19,7 @@ One vacancy rate. Two records drafted together.
 Send this to your partner.
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -29,7 +29,7 @@ prosimulo.ai/elm-street
 In our Elm Street example, a made-up 12-unit deal, an 8% vacancy assumption touched the vacancy sensitivity and the vacancy assumption.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -39,7 +39,7 @@ prosimulo.ai/elm-street
 In our Elm Street example, vacancy touches two records.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -52,4 +52,4 @@ At 7% vacancy, EGI drops to $174,542 and NOI to about $99,658, holding expenses 
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

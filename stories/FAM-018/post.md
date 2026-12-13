@@ -19,7 +19,7 @@ The digital plan outlived the chat it was made in.
 
 Send this to your kids.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -28,7 +28,7 @@ Your will covers the house. Who can get into your email?
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Family Records example, a new chat knew who's named: the older son, for the password manager's emergency access and as the inactive-account contact on both email accounts. No passwords are stored.
 Send this to your kids.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Your will covers the house. Who can get into your email?
 🗺️ Think it through. Save the final. Then start.
 In our Family Records example, a new chat knew who's named.
 Send this to your kids.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -48,4 +48,4 @@ The digital plan was saved only after the chat was finished: one record covering
 
 In a new chat, it came back: the family password manager has emergency access for both of you, and the older son was added in October 2026, with a 7-day wait. Both email accounts name the older son as the inactive-account contact. About 12,000 photos since 2005 are in a shared library both adult children can see.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

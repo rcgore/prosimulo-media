@@ -18,7 +18,7 @@ The source count outlived the urge to add one more book.
 
 Send this to a classmate.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -27,7 +27,7 @@ One more source would make it perfect.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a chat wanders, the answer comes from the plan, not the last ten messages.
 In our History 210 Research Paper example, a new chat brought back the count: 11 sources, 7 primary, already past the minimum. Still open: one more primary on adoption outside the demonstration townships.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ One more source would make it perfect.
 🧭 Save the plan. Ask if you're still on it.
 In our History 210 Research Paper example, 11 sources already meet the minimum.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -47,4 +47,4 @@ A made-up History 210 paper has the source count saved: 11 total after dropping 
 
 In a new chat, that question came back yes. The sources already meet the requirements. What is still missing is a primary source on adoption outside the demonstration townships.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

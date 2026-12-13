@@ -17,7 +17,7 @@ The offer list outlived the chat it was made in.
 
 Send this to a new hire.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -26,7 +26,7 @@ Big roasters get printed; small ones get stock.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Mid-Atlantic Coffee Roasters example, a new chat read the offer: samples for the larger cold prospects, stock bags for the smaller ones.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Big roasters get printed; small ones get stock.
 🗺️ Think it through. Save the final. Then start.
 In our prospect-list example, a new chat read the offer by size.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -46,4 +46,4 @@ The offers were saved only after the planning chat was finished: one record, sam
 
 In a new chat, the cold list came back: Shenandoah Valley and Blue Heron get a sample offer. Laurel Highlands, Delaware Valley and Chesapeake Grind get unprinted stock bags, 500 minimum at $0.58.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

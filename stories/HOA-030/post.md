@@ -19,7 +19,7 @@ The calendar outlived the side chat.
 
 Send this to the rest of the board.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -28,7 +28,7 @@ January board, are we ready for spring?
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Oak Hollow example, a new chat on January 15 brought back what's next: the insurance renewal quote by February 1 and the pool contract decision by February 15.
 Send this to the rest of the board.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ January board, are we ready for spring?
 🧭 Save the plan. Ask if you're still on it.
 In our Oak Hollow example, a new chat brought back what's done and what's next.
 Send this to the rest of the board.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -48,4 +48,4 @@ Oak Hollow, a made-up 86-home association in Frederick, Maryland, saved a 2027 c
 
 In a new chat, that question brought back what was due by now (the handoff summary, the bank signature cards and the parking rule discussion) and what's next: the insurance renewal quote by February 1, the pool contract decision by February 15, insurance renewal March 1, and the owner paving notice by early March.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

@@ -20,7 +20,7 @@ The decision outlived the chart.
 
 Send this to a classmate.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -29,7 +29,7 @@ Designing a chart the paper doesn't need.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a chat wanders, the answer comes from the plan, not the last ten messages.
 In our History 210 Research Paper example, the figure decision is one 1936 photo. It does not count toward the page limit.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Designing a chart the paper doesn't need.
 🧭 Save the plan. Ask if you're still on it.
 In our History 210 Research Paper example, the decision was one figure, not a chart.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -49,4 +49,4 @@ A made-up History 210 paper has one figure decision saved: a 1936 demonstration-
 
 In a new chat, that question brought the number back: one. Asked whether it counts toward pages, the answer was no.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

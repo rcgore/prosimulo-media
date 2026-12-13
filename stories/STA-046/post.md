@@ -18,7 +18,7 @@ Three dates, saved as they were set.
 
 Send this to your accountant.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -27,7 +27,7 @@ Three open items all due by December 31.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Harbor Lane Studio example, a made-up studio, a new chat found November's books due December 5 and an estimate the accountant calculates for January 15.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Three open items all due by December 31.
 🔍 Save it all. Ask what you're missing.
 In our Harbor Lane Studio example, November's books are due to the accountant December 5.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -47,4 +47,4 @@ Open items, the accountant's estimate note and the compliance dates for Harbor L
 
 In a new chat, that question brought back November's books, to the accountant by December 5; the retirement plan question, before December 31; and the January 15 estimate, which the accountant calculates after November closes.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

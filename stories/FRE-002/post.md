@@ -4,7 +4,7 @@
 
 Two owners, two kinds of yes.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ Who says yes outlived the chat it was saved in.
 
 Send this to another freelancer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
 
 Two owners, two kinds of yes.
-💬 Chat it. Confirm it. Forget it. Send who approves what to your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. Send who approves what to your AI and say save it. Nothing is saved until you confirm.
 In our Client — Cedar & Pine Bakery Rebrand example, a new chat brought back who approves design and who approves cost.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
 
 Two owners, two kinds of yes.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Cedar & Pine example, a new chat had the answer.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Cedar & Pine bakery rebrand, who approves what was saved on purpo
 
 In a new chat, that question brought back the saved answer: Marta approves design choices; Dev approves anything that changes cost. Both must be copied on approvals. Your lesson: splitting approvals that way worked well.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

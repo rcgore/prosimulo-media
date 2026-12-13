@@ -4,7 +4,7 @@
 
 The campground ranger asks for the registration.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a list of where the papers are. When you mention it, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ Where the papers are outlived the day they were filed.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
 
 The campground ranger asks for the registration.
-💬 Chat it. Confirm it. Forget it. Mention where the papers are, and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention where the papers are, and your AI drafts the record; nothing is saved until you confirm.
 In our Flying Cloud example, a new chat brought back originals in the home file cabinet, copies in the trailer pouch, renewal by April 30, 2027.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
 
 The campground ranger asks for the registration.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Flying Cloud example, a new chat had where they are.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Flying Cloud example (a 2021 Airstream), where the title and regi
 
 In a new chat, that question brought back the title and registration originals in the home file cabinet, and copies of the registration and insurance card in the trailer's document pouch. Registration expires April 30, 2027; renew online in April.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

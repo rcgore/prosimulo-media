@@ -20,7 +20,7 @@ One bigger season. One plan to review.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -29,7 +29,7 @@ A big cruise year hits the 811-hour service early.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Cool Change example, a 200-hour season lands exactly on the 811-hour propulsion service. One record changes: the spring 2027 plan.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ A big cruise year hits the 811-hour service early.
 🔁 Change it once. Update it everywhere.
 In our Cool Change example, a 200-hour season lands on the 811-hour service.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -49,4 +49,4 @@ In our Cool Change example, a made-up 2023 Sabre 45 Salon Express, the change ca
 
 The boat is at 611 hours, so 200 hours lands exactly on the 811-hour propulsion service, and engine oil, Seakeeper zinc and generator oil run on 200-hour intervals too. The AI drafted an update to one record: the spring 2027 plan.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

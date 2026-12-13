@@ -18,7 +18,7 @@ No single date shows that.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -27,7 +27,7 @@ Three days of planting difference, six days of tomatoes.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Vegetable Garden Log example, a new chat found the transplant moved from May 3 to April 30, and the first ripe Sungold came July 2 instead of July 8, six days sooner.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Three days of planting difference, six days of tomatoes.
 🔍 Save it all. Ask what you're missing.
 In our Vegetable Garden Log example, a new chat found July 2, not July 8.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -47,4 +47,4 @@ The 2025 and 2026 transplant dates for Vegetable Garden Log, a made-up garden in
 
 In a new chat, that question brought back yes: the transplant moved from May 3 to April 30, and the first ripe Sungold came July 2 instead of July 8, six days sooner. The last frost was April 17, three days before the average.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

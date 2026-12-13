@@ -18,7 +18,7 @@ The plan caught what the invoice added.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -27,7 +27,7 @@ The spring bill lists work you didn't ask for.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Cool Change example, the yard's spring invoice was checked against the plan: the coolant matched, the bottom paint didn't.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The spring bill lists work you didn't ask for.
 ✅ Save the decision. Check the work against it.
 In our Cool Change example, the coolant matched the plan. The paint didn't.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -47,4 +47,4 @@ The spring 2027 plan was saved with the Volvo two-year coolant service booked fo
 
 When the yard's invoice listed coolant service and bottom paint, the check matched the coolant to the plan and found no bottom paint due: the September 30, 2026 inspection records no repaint.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

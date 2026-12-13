@@ -17,7 +17,7 @@ That comment was already fixed.
 
 Send this to your peer review partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -26,7 +26,7 @@ Your partner's notes vs. what you already fixed.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our History 210 Research Paper example, a new chat checked a partner's comment against the saved fix: the interview date, 1978, was added November 15.
 Send this to your peer review partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Your partner's notes vs. what you already fixed.
 ✅ Save the decision. Check the work against it.
 In our History 210 example, the interview date was already fixed.
 Send this to your peer review partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -46,4 +46,4 @@ A classmate asked for the interview's date on the introduction. The next day the
 
 Asked which comments were already handled, the check names that one: Interview 14 was recorded in 1978, fixed November 15.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

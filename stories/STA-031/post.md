@@ -19,7 +19,7 @@ One move. Five records, one review.
 
 Send this to your accountant.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -28,7 +28,7 @@ Renting a studio changes your permit, insurance and deductions.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Harbor Lane Studio example, taking a studio downtown touched five records: Home occupation permit, Home office, Local business license, Business location and Where documents are kept.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Renting a studio changes your permit, insurance and deductions.
 🔁 Change it once. Update it everywhere.
 In our Harbor Lane Studio example, a move downtown touched five records.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Harbor Lane Studio example, a made-up one-person product photography stud
 
 Asked what records change if we move out of the home office, the answer pointed to the home occupation permit and the home office share, about 7.8%; the city license for a home-based business; the equipment policy, which covers gear on and off premises; and the formation papers in the office file drawer. The AI drafted updates to five records: Home occupation permit, Home office, Local business license, Business location and Where documents are kept.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

@@ -17,7 +17,7 @@ The purchase record was still there long after the chat that saved it.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -26,7 +26,7 @@ New case invoice. Right vintage?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Wine Collection example, a merchant's invoice was checked against the saved records: the same wine and vintage is already on rack B1.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ New case invoice. Right vintage?
 ✅ Save the decision. Check the work against it.
 In our Wine Collection example, the invoice was for a vintage already on rack B1.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -46,4 +46,4 @@ The 2019 Concha y Toro Don Melchor Cabernet Sauvignon was saved with six bottles
 
 When a merchant's invoice listed six bottles of 2019 Don Melchor, the check found the same wine and vintage already on rack B1.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

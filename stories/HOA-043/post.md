@@ -19,7 +19,7 @@ The latch's whole history outlasts the chat it was pulled together in.
 
 Send this to the pool committee.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -28,7 +28,7 @@ A broken latch can keep a pool closed.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Oak Hollow HOA Board example, a made-up homeowners association, a new chat brought back the open latch issue, bids due December 1, and a replacement needed before the May opening and the county inspection.
 Send this to the pool committee.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ A broken latch can keep a pool closed.
 🔍 Save it all. Ask what you're missing.
 In our Oak Hollow HOA Board example, a new chat found the latch must be replaced before May.
 Send this to the pool committee.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -48,4 +48,4 @@ The pool gate latch issue, the bid request, BlueWave's performance notes, the bo
 
 In a new chat, that question brought back a self-closing latch that fails intermittently and has a volunteer's temporary fix, with bids for a code-compliant magnetic latch due December 1. It has to be replaced before the May opening, and the county inspection comes before the season.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

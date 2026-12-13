@@ -21,7 +21,7 @@ The plan was on record before the first quote came in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -30,7 +30,7 @@ The first quote is in. Is it for what you planned?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our 72 Bellwether Farm Road example, the first quote was checked against the saved plan and caught two mismatches: 8 x 7 doors for 9 x 7 openings, and chain-drive openers instead of belt-drive.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -39,7 +39,7 @@ The first quote is in. Is it for what you planned?
 ✅ Save the decision. Check the work against it.
 In our farmhouse example, the quote had 8 x 7 doors for 9 x 7 openings.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -50,4 +50,4 @@ In our made-up farmhouse example, the garage door plan was saved: two openings, 
 
 The first quote said "Two 8 x 7 doors, chain-drive openers." The check caught two mismatches, the door size and the opener type, and listed what else the quote should include from the plan's scope.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

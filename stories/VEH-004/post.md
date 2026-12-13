@@ -4,7 +4,7 @@
 
 Two numbers you should never guess on a trailer.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a spec sheet. When you mention tire pressure or lug torque, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The two numbers outlived the chat they were saved in.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
 
 Two numbers you should never guess on a trailer.
-💬 Chat it. Confirm it. Forget it. Mention the two numbers, and your AI drafts the records; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention the two numbers, and your AI drafts the records; nothing is saved until you confirm.
 In our Flying Cloud example, a new chat brought back 50 psi cold, and lug nuts at 110 ft-lb.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
 
 Two numbers you should never guess on a trailer.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Flying Cloud example, a new chat had both numbers.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Flying Cloud example (a 2021 Airstream), tire pressure came up in
 
 In a new chat, that question brought back 50 psi cold on all four tires, checked before every trip, and lug nuts at 110 ft-lb, re-torqued after the first 50 miles following any tire or wheel work.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

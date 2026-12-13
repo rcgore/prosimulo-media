@@ -4,7 +4,7 @@
 
 After a fire or a break-in, the insurer asks for a list of everything you owned. Could you make it from memory?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a list. When you mention the inventory video, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The video outlived the chat it was mentioned in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
 
 After a fire or a break-in, the insurer asks for a list of everything you owned. Could you make it from memory?
-💬 Chat it. Confirm it. Forget it. Mention the inventory video in any chat and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention the inventory video in any chat and your AI drafts the record; nothing is saved until you confirm.
 In our Family Records example, a new chat brought back where the video is, who to call for the claim and where the policy papers are.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
 
 After a fire or a break-in, the insurer asks for a list of everything you owned. Could you make it from memory?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our example, a chat found it.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Family Records example, a room-by-room home inventory video recor
 
 Years later, in a new chat, that question brought back the video in the family cloud folder, the Harbor Mutual local agent to call for any home or auto claim, and the homeowners policy papers in the green binder on the office bookshelf.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

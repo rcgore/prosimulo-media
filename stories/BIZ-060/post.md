@@ -17,7 +17,7 @@ Brand approval sits with the Brand Lead.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -26,7 +26,7 @@ Was it approved, or did it just get published?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Northline Travel example, a new chat checked the publication log against the saved approval rule.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Was it approved, or did it just get published?
 ✅ Save the decision. Check the work against it.
 In our Northline Travel example, the log was checked against the saved approval rule.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -46,4 +46,4 @@ The approval rule and the publication record were already saved. Final approval 
 
 Checked against those records, publication is not approval. Brand approval sits with the Brand Lead.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

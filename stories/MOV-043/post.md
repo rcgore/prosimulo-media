@@ -19,7 +19,7 @@ The favorite area and the pre-approval only partly overlap.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -28,7 +28,7 @@ The neighborhood you loved and the number the bank gave you.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Family Move example, a made-up move from Hilliard to Raleigh, a new chat found Wake Forest under $480,000 and North Raleigh, the favorite, only partly under it.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The neighborhood you loved and the number the bank gave you.
 🔍 Save it all. Ask what you're missing.
 In our Family Move example, a new chat found the favorite area only partly fits.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -48,4 +48,4 @@ The mortgage pre-approval and the notes on Wake Forest, North Raleigh and Cary f
 
 In a new chat, that question brought back Wake Forest at $420,000–$470,000 under the $480,000 pre-approval, and North Raleigh, the favorite, at $460,000–$520,000, so only part of it fits.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

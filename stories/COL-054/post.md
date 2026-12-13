@@ -18,7 +18,7 @@ The windows were on record long after the chat that saved them.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -27,7 +27,7 @@ Your spouse picked the wine for Saturday.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Wine Collection example, a photo of two bottles was checked against the saved windows: one is in its window, one isn't yet.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Your spouse picked the wine for Saturday.
 ✅ Save the decision. Check the work against it.
 In our Wine Collection example, one of the two bottles was in its window.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -47,4 +47,4 @@ The 2016 Ramey Wine Cellars Hyde Vineyard Chardonnay was saved on rack C4 with a
 
 When a photo showed both bottles on the counter, the check found the Ramey in its window and the Il Poggione not yet: its window opens in 2028.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

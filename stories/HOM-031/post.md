@@ -19,7 +19,7 @@ One supplier change. Two records, one review.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -28,7 +28,7 @@ A cheaper propane price. But the tank isn't yours.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our 72 Bellwether Farm Road example, switching suppliers touched the propane tank and the owner's maintenance list.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ A cheaper propane price. But the tank isn't yours.
 🔁 Change it once. Update it everywhere.
 In our farmhouse example, a supplier change touched two records.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -48,4 +48,4 @@ In our 72 Bellwether Farm Road example, a made-up 1938 farmhouse, the change cam
 
 Asked what that affects, the answer said the 500-gallon tank is leased from the current supplier and feeds the furnace, generator, water heater and range. The last fill was 380 gallons at $2.79 on October 21, and the owner's list has a tank safety check to ask the supplier for. The AI drafted updates to two records: Propane tank and Owner's upcoming maintenance list.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

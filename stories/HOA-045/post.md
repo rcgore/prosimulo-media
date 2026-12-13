@@ -18,7 +18,7 @@ The rule's track record outlasts the chat that checked it.
 
 Send this to the social committee.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -27,7 +27,7 @@ A rule passed in August. Did it work?
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Oak Hollow HOA Board example, a made-up homeowners association, a new chat brought back 4 noise complaints in 2026, most before the 10 p.m. rule, and no drop in rentals: 18 events through October.
 Send this to the social committee.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ A rule passed in August. Did it work?
 🔍 Save it all. Ask what you're missing.
 In our Oak Hollow HOA Board example, a new chat found most noise complaints came before it.
 Send this to the social committee.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -47,4 +47,4 @@ The July and August board minutes, the 2026 owner complaints log, the parking op
 
 In a new chat, that question brought back two noise complaints about late rentals in July and the 10 p.m. end time adopted in August. Of 4 noise complaints in 2026, most came before the rule. Rentals didn't drop: 18 events through October, $3,600, matching budget.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

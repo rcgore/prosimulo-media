@@ -19,7 +19,7 @@ Each date made sense alone. Together, they didn't.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ Two dates that can't both be true.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Fernwood Studio example, a new chat found photos due December 6, inside the December 5–14 freeze, and a January 11 email linking to pages that won't exist until January 18.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Two dates that can't both be true.
 🔍 Save it all. Ask what you're missing.
 In our Fernwood Studio example, a new chat found photos due inside the freeze.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The photo deadline, the risk list, the announcement email, the Makers Guild opti
 
 In a new chat, the answer: "Yes. Photos are due December 6, inside the December 5–14 freeze, so the shop can't go live until December 15. The January 11 announcement email links to pages that won't exist until January 18."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

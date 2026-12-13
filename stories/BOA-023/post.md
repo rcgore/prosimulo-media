@@ -18,7 +18,7 @@ The records outlasted the additive reading.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -27,7 +27,7 @@ An hour reading about diesel additives.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Cool Change example, a new chat said no fuel additive is in the plans or records, and brought back the real number: about 22.5 gallons an hour.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ An hour reading about diesel additives.
 🧭 Save the plan. Ask if you're still on it.
 In our Cool Change example, a new chat found no additive in our plans or records.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -47,4 +47,4 @@ Cool Change, a made-up 2023 Sabre 45, has a saved fuel system record: twin 225-g
 
 In a new chat, that question brought back no: neither plan mentions one, and no fuel record shows a problem. Asked about fuel use, it brought back about 22.5 gallons an hour, 13,800 gallons over 611 hours.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

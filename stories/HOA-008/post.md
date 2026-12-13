@@ -4,7 +4,7 @@
 
 The new secretary asks where the signed minutes are.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't hunt through old emails. When you mention where the files live, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ Where the files live outlived the chat it was saved in.
 
 Send this to the incoming secretary.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
 
 The new secretary asks where the signed minutes are.
-💬 Chat it. Confirm it. Forget it. When someone asks where the files live, your AI drafts it as a record. Nothing is saved until you confirm.
+AI forgets. Don't let it. When someone asks where the files live, your AI drafts it as a record. Nothing is saved until you confirm.
 In our Oak Hollow example, a new chat brought back the shared drive, the clubhouse cabinet, and the website.
 Send this to the incoming secretary.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
 
 The new secretary asks where the signed minutes are.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Oak Hollow example, a made-up HOA, a new chat brought the answer back.
 Send this to the incoming secretary.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Oak Hollow example, where the files live was saved from a casual 
 
 In a new chat, that question brought back governing documents, contracts, insurance and signed minutes in the shared drive, paper originals in the locked cabinet with the secretary holding the key, and bylaws, rules, minutes and forms on the website.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

@@ -18,7 +18,7 @@ The shutoff date and the showing plan don't match.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ Two good plans can quietly contradict each other.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Family Move example, a made-up move from Hilliard to Raleigh, a new chat found the utilities stop May 15 while the thermostat plan keeps them on until closing.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Two good plans can quietly contradict each other.
 🔍 Save it all. Ask what you're missing.
 In our Family Move example, a new chat found a May 15 shutoff while showings need power.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ The utilities list, the thermostat settings and the neighbor's weekly house chec
 
 In a new chat, that question brought back a May 15 shutoff against a plan to keep the utilities on until closing, heat at 55°F and cooling at 82°F.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

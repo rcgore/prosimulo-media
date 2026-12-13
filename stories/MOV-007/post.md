@@ -4,7 +4,7 @@
 
 New state, new licenses, new plates, and a 60-day clock.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a moving binder. When you mention it, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -20,25 +20,25 @@ The 60-day order outlived the chat it was saved in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
 
 New state, new licenses, new plates, and a 60-day clock.
-💬 Chat it. Confirm it. Forget it. Mention it in chat and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention it in chat and your AI drafts the record; nothing is saved until you confirm.
 In our Family Move example, a new chat brought back the order and the deadline: NC licenses first, then title and register both cars by mid-July, then rewrite the auto policy for NC.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
 
 New state, new licenses, new plates, and a 60-day clock.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Family Move example, a new chat had the order and the deadline.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -49,4 +49,4 @@ In our made-up Family Move example (a move from Columbus to Raleigh), a casual c
 
 In a new chat, that question brought back the deadline (mid-July), NC driver's licenses first for both adults, then title and registration for both cars with proof of NC insurance, no inspection for the first NC registration, and then the auto policy rewritten for NC, with the agent estimating about 10% lower.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

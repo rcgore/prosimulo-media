@@ -19,7 +19,7 @@ The setup outlived the chat it was made in.
 
 Send this to your operator.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -28,7 +28,7 @@ GPS grade control is only as good as its setup.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our D5 Dozer example, a new chat read back the Topcon routine from one saved plan: a daily function check, calibration after blade or geometry changes, and a yearly firmware and license review.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ GPS grade control is only as good as its setup.
 🗺️ Think it through. Save the final. Then start.
 In our D5 Dozer example, a new chat read back the Topcon routine.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -48,4 +48,4 @@ The Topcon grade-control setup was saved as one record, and only after the plann
 
 In a new chat, it came back: a daily function check, calibration after blade or geometry changes, and a yearly firmware and license review plus the correction and data service, $1,475 in 2026. The radio modem was replaced in February 2026 for $1,960.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

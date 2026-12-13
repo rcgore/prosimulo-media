@@ -17,7 +17,7 @@ The credit line is still an open item.
 
 Send this to a classmate.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -26,7 +26,7 @@ The figure caption needs a credit line.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our History 210 Research Paper example, a new chat checked the caption against the saved open item. The 1936 photo credit is not on record. Ask Special Collections.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ The figure caption needs a credit line.
 ✅ Save the decision. Check the work against it.
 In our History 210 example, the photo credit is still an open item.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -46,4 +46,4 @@ An open item was saved: ask Special Collections for the credit line and any perm
 
 Asked whether the credit line was done, the check says it is not on record, and that asking Special Collections is still open.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

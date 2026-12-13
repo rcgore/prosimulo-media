@@ -19,7 +19,7 @@ The log answered it, not anyone's memory.
 
 Send this to the owner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ Hours on the invoice vs. hours in the log.
 ✅ Save the decision. Check the work against it. When the work arrives, ask your AI to check it against the decision.
 In our Fernwood Studio example, a new chat checked an invoice bringing Theo's total to 34 hours against his log: 30 hours are on record through November 25, so 4 hours aren't on record yet.
 Send this to the owner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Hours on the invoice vs. hours in the log.
 ✅ Save the decision. Check the work against it.
 In our Fernwood Studio example, a new chat checked Theo's invoice against his log.
 Send this to the owner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ Theo's time log was saved: 30 hours through November 25. So were his invoices: $
 
 The check found that 4 of the logged hours ($300) were not yet invoiced, and that an invoice bringing the total to 34 hours would cover 4 hours after November 25 that aren't on record yet. His projected total is 48 hours ($3,600).
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

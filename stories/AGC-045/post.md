@@ -19,7 +19,7 @@ The deadline passed quietly, but it was still on record.
 
 Send this to the owner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ Some deadlines pass quietly.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Fernwood Studio example, a new chat found the Makers Guild listing choice was due November 30, and no choice is on record.
 Send this to the owner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Some deadlines pass quietly.
 🔍 Save it all. Ask what you're missing.
 In our Fernwood Studio example, a new chat found the Makers Guild choice overdue.
 Send this to the owner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The Makers Guild listing options, Grok's check of the Guild's rules and each ope
 
 In a new chat, the answer: "One is overdue: the Makers Guild listing, Option A or B, was due November 30, and the Guild needed the January class listing by December 1. No choice is on record. Coming up: photos due December 6 and the newsletter name by December 10."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

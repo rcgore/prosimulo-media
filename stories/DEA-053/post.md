@@ -19,7 +19,7 @@ Instructional only, not investment advice.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -29,7 +29,7 @@ Final quote vs. underwriting.
 In our Elm Street example, insurance was saved at $9,600 a year, $800 a unit, and a final quote is still part of due diligence.
 Instructional only, not investment advice.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -39,7 +39,7 @@ Final quote vs. underwriting.
 In our Elm Street example, insurance saved at $9,600.
 Instructional only, not investment advice.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -52,4 +52,4 @@ Asked whether that quote is final, the check said no. A final quote is part of d
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

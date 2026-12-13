@@ -18,7 +18,7 @@ The 2025 bed map had the answer all along.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -27,7 +27,7 @@ Your rotation plan says one thing. Your old bed map says another.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Vegetable Garden Log example, a new chat found the 2027 draft puts tomatoes in bed 2, which held them in 2025; only beds 3 and 6 were clear both years.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Your rotation plan says one thing. Your old bed map says another.
 🔍 Save it all. Ask what you're missing.
 In our Vegetable Garden Log example, a new chat flagged bed 2.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -47,4 +47,4 @@ The 2025 and 2026 bed maps for Vegetable Garden Log, a made-up garden in West Ch
 
 In a new chat, that question brought back that the draft puts tomatoes in beds 2–3 and calls them unused for tomatoes in 2025 and 2026, but the 2025 bed map has tomatoes in beds 1–2, so bed 2 did hold them. Only beds 3 and 6 were clear both years, and bed 6 has garlic until July.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

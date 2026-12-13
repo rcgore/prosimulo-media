@@ -4,7 +4,7 @@
 
 The service appointment is in April. What's on the list?
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The service list outlived the booking chat.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
 
 The service appointment is in April. What's on the list?
-📎 Attach it. Confirm it. Forget it. Send the appointment and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. Send the appointment and say save it. Nothing is saved until you confirm.
 In our Flying Cloud example, a new chat brought back April 6, the window gasket and frame sealant, and the anode at that service.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
 
 The service appointment is in April. What's on the list?
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Flying Cloud example, a new chat had the list.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Flying Cloud example (a 2021 Airstream), the dealer appointment w
 
 In a new chat, that question brought back April 6, 2027. They were asked to inspect the front window gasket; they said the stain could come from the frame sealant and will check both. The water heater anode, about 50% left in April 2026, gets replaced at that service (about $25).
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

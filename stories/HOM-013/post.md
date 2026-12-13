@@ -18,7 +18,7 @@ The plan outlived the chat it was made in.
 
 Send this to anyone who bought a house with records included.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -27,7 +27,7 @@ You inherited the previous owner's records. Half of them don't make sense.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our 72 Bellwether Farm Road example, a new chat read back the plan: one system at a time, and nothing imported counts until it's checked.
 Send this to anyone who bought a house with records included.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ You inherited the previous owner's records. Half of them don't make sense.
 🗺️ Think it through. Save the final. Then start.
 In our 72 Bellwether Farm Road example, a new chat knew.
 Send this to a new owner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -47,4 +47,4 @@ The plan for the imported records was saved only after the planning chat was fin
 
 In a new chat, the plan came back: start with the open issues (HVAC, water heater, plumbing, roof, safety, pest control, drainage, appliances), find the original invoice or work order for each, check the vendor against the owner's vendor list, and confirm, correct or mark it unverified. The owner's records win any conflict; nothing imported counts until it's checked.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

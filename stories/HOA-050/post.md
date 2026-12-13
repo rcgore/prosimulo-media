@@ -18,7 +18,7 @@ The handoff outlasts the chat, and the officers who are leaving.
 
 Send this to the incoming officers.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -27,7 +27,7 @@ New officers in January. Are they set up to succeed?
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Oak Hollow HOA Board example, a made-up homeowners association, a new chat brought back five things, from the February 15 pool decision to tight reserves after paving.
 Send this to the incoming officers.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ New officers in January. Are they set up to succeed?
 🔍 Save it all. Ask what you're missing.
 In our Oak Hollow HOA Board example, a new chat found five things to inherit.
 Send this to the incoming officers.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -47,4 +47,4 @@ The status summary for new officers, the 2027 calendar, open items, the reserve 
 
 In a new chat, that question brought back five things: the pool contract renewal or rebid by February 15; road resurfacing in April, with $158,850 from reserves; the gate latch before the May opening; tight reserves after paving; and the parking and pool rules. Bank signers have to be updated in January, and four homes are behind on dues ($3,900). The first deadline: the handoff summary, January 10.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

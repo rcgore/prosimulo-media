@@ -18,7 +18,7 @@ The idea waits for Maya, not in the sprint.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -27,7 +27,7 @@ A new feature idea mid-sprint.
 🧭 Save the plan. Ask if you're still on it. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not the last ten messages.
 In our Fernwood Studio example, a chat about a wishlist asked what's in scope for launch: Scripts 1–6, and ideas outside that wait for Maya.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ A new feature idea mid-sprint.
 🧭 Save the plan. Ask if you're still on it.
 In our Fernwood Studio example, ideas outside the sprint wait for Maya.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -47,4 +47,4 @@ The sprint was saved with its scope: in scope, Scripts 1–6; out of scope, fram
 
 In a Cursor chat about a wishlist for the shop, that question brought back the launch scope from brief v2, and the rule that new ideas get saved as a record for Maya to decide after launch, the way gift cards were parked for March 2027.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

@@ -4,7 +4,7 @@
 
 Two leases end December 31. Renew or renovate?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention when leases end, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,27 +18,27 @@ Send this to your partner.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
 
 Two leases end December 31. Renew or renovate?
-💬 Chat it. Confirm it. Forget it. Mention the lease dates in passing and your AI drafts the records; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention the lease dates in passing and your AI drafts the records; nothing is saved until you confirm.
 In our made-up Elm Street example, a new chat in December brought back both: unit 2B, a two-bed at $1,340, and unit 6B, a one-bed at $1,125.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
 
 Two leases end December 31. Renew or renovate?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Elm Street example, a new chat had both rents.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -51,4 +51,4 @@ In a new chat in December, that question brought back two leases, both ending De
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

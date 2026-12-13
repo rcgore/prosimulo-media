@@ -4,7 +4,7 @@
 
 The lender's first call is the most honest one.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention what the lender said after the call, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -19,27 +19,27 @@ Send this to your partner.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
 
 The lender's first call is the most honest one.
-💬 Chat it. Confirm it. Forget it. Mention the call afterward and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention the call afterward and your AI drafts the record; nothing is saved until you confirm.
 In our made-up Elm Street example, a new chat brought back the November 3 call: sized to 1.25x coverage on in-place income, a Phase I required, term sheet still pending.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
 
 The lender's first call is the most honest one.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Elm Street example, a new chat brought it back.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -52,4 +52,4 @@ In a new chat, that question brought back that on November 3 the loan officer sa
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

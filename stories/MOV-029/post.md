@@ -19,7 +19,7 @@ An hour of research. The answer was already saved.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -28,7 +28,7 @@ An hour reading about how to move a piano.
 🧭 Save the plan. Ask if you're still on it. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Family Move example, after an hour on piano movers, a new chat said the piano is handled: Buckeye included it in the $8,950 binding price.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ An hour reading about how to move a piano.
 🧭 Save the plan. Ask if you're still on it.
 In our Family Move example, piano handling was already in the binding price.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -48,4 +48,4 @@ Our Family Move example, a made-up move from Hilliard, Ohio to Raleigh, has a sa
 
 After an hour of reading about how to move a piano, that question brought back a plain yes: Buckeye included piano handling in the $8,950 binding price.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

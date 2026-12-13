@@ -19,7 +19,7 @@ The plan outlived the chat it was made in.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ Where you fuel up matters as much as how much.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Cool Change example, a new chat brought back the cheapest and most expensive fuel docks from one saved plan.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Where you fuel up matters as much as how much.
 🗺️ Think it through. Save the final. Then start.
 In our Cool Change example, a new chat found the cheapest dock.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ The fuel-dock comparison was saved as one record, and only after the planning ch
 
 In a new chat, the cheapest was Cap Sante at $6.28 a gallon on June 20 and the most expensive was Roche Harbor at $7.92 on September 17, across six docks in 2026.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

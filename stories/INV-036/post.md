@@ -18,7 +18,7 @@ One new washer. Two records, one review.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -27,7 +27,7 @@ New washer, new warranty, old records.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Home Furnishings example, a made-up house at 87 Cliff Road, replacing the washer touched the washer and dryer purchase and its warranty record.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ New washer, new warranty, old records.
 🔁 Change it once. Update it everywhere.
 In our Home Furnishings example, a new washer touched the purchase and warranty records.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Home Furnishings example, a made-up house at 87 Cliff Road, the change ca
 
 The answer: the washer and dryer were bought as a pair, $2,300, March 2024, and the store plan covers both machines through March 2029. The AI drafted updates to two records: the washer and dryer purchase and its warranty record, with the new washer added on its own.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

@@ -18,7 +18,7 @@ The plan is the list the season gets checked against.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -27,7 +27,7 @@ End of season: did the plan happen?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Travel Trailer example, the 2027 plan was checked: no trips logged yet, about 22 nights planned.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ End of season: did the plan happen?
 ✅ Save the decision. Check the work against it.
 In our Travel Trailer example, no 2027 trips logged yet; about 22 nights planned.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -47,4 +47,4 @@ The 2027 season plan was saved: the April dealer service, a mid-May shakedown, A
 
 When the season summary came in, the check said no 2027 trips are logged yet. The plan comes to about 22 nights; 2026 was 20 nights across three trips.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

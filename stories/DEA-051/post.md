@@ -21,7 +21,7 @@ Instructional only, not investment advice.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -31,7 +31,7 @@ The broker's pro forma looks great. Check it.
 In our Elm Street example, the pro forma's 32% and $121,000 didn't match the saved 42% and NOI of $103,412.
 Instructional only, not investment advice.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -41,7 +41,7 @@ The broker's pro forma looks great. Check it.
 In our Elm Street example, 32% vs saved 42%.
 Instructional only, not investment advice.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -54,4 +54,4 @@ When the pro forma arrived at 32% and NOI of $121,000, the check said it was lig
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

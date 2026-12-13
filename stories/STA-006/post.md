@@ -4,7 +4,7 @@
 
 Freelancers spend too much time remembering who hasn't paid.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep an invoice spreadsheet. When you mention a payment in a casual chat, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The money owed outlived the chats it came up in.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
 
 Freelancers spend too much time remembering who hasn't paid.
-💬 Chat it. Confirm it. Forget it. Mention who owes what in a casual chat, and your AI drafts the records; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention who owes what in a casual chat, and your AI drafts the records; nothing is saved until you confirm.
 In our Harbor Lane Studio example, a new chat brought back who owes what: $2,425 in all.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
 
 Freelancers spend too much time remembering who hasn't paid.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Harbor Lane Studio example, a new chat knew who owes what: $2,425 in all.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Harbor Lane Studio example (a home-based photography studio in My
 
 In a new chat, that question brought back Cove's $475 plus what's booked but not yet received: Dockside's $900, Pier 9's second shoot at $650 and Harborview's December $400. $2,425 in all.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

@@ -18,7 +18,7 @@ New cooling unit. One record to review.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -27,7 +27,7 @@ New cooling unit, same racks.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Your AI finds every record and drafts the updates together. Nothing is saved until you confirm.
 In our Wine Collection example, replacing the cellar cooler touched one record: Cellar location and insurance.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ New cooling unit, same racks.
 🔁 Change it once. Update it everywhere.
 In our Wine Collection example, replacing the cellar cooler touched one record.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Wine Collection example, a made-up cellar, the change came as one line: "
 
 The records showed the cellar kept at about 55°F and 65% humidity, with 847 bottles on racks A–D, about $185,185. The AI drafted an update to one record: Cellar location and insurance.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

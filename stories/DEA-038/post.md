@@ -19,7 +19,7 @@ One cap rate. Two records drafted together.
 Send this to your partner.
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -29,7 +29,7 @@ Rates move, cap rates follow.
 In our Elm Street example, a made-up 12-unit deal, moving the cap rate to 7% touched the cap-rate assumption and base value.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -39,7 +39,7 @@ Rates move, cap rates follow.
 In our Elm Street example, the cap rate touches two records.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -52,4 +52,4 @@ On base NOI of $103,412: 6.5% about $1,591,000; 6.75% about $1,532,000; 7.0% abo
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

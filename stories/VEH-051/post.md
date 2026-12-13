@@ -19,7 +19,7 @@ The saved request caught what the work order left out.
 
 Send this to your dealer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -28,7 +28,7 @@ The service write-up should list what you asked for.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Travel Trailer example, the dealer's work order was checked against the appointment notes: it didn't cover everything asked for.
 Send this to your dealer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The service write-up should list what you asked for.
 ✅ Save the decision. Check the work against it.
 In our Travel Trailer example, the work order didn't cover it all.
 Send this to your dealer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -48,4 +48,4 @@ The April 6, 2027 dealer service was saved with a request to inspect the front w
 
 When the work order came in, the check answered: not all of it. The visit was booked to cover the window gasket, with the frame sealant checked too, and the water heater anode replacement. The drawer latch is a separate part to order.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

@@ -4,7 +4,7 @@
 
 Flares expire. Do you know when yours do?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention the safety gear in passing, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The dates outlived the chats they came up in.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
 
 Flares expire. Do you know when yours do?
-💬 Chat it. Confirm it. Forget it. Mention the safety gear in a chat, and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention the safety gear in a chat, and your AI drafts the record; nothing is saved until you confirm.
 In our Cool Change example, a new chat brought back when the flares were replaced and when the life raft was last serviced.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
 
 Flares expire. Do you know when yours do?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Cool Change example, a new chat brought back the last safety refresh and inspection.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Cool Change example (a 2023 Sabre 45), replacing dated flares, PF
 
 In a new chat, that question brought back August 25, 2026 for the safety consumables, June 3, 2026 for the inspection with the life raft serviced and repacked, and an inspection every June since delivery.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

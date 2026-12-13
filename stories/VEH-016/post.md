@@ -18,7 +18,7 @@ The towing setup outlived the chat it was made in.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -27,7 +27,7 @@ Hitch, weight distribution, limits. Settle it once.
 🗺️ Think it through. Save the final. Then start. You don't hand your travel partner the first draft. You think it through, then save only the final version. Nothing is saved until you confirm.
 In our Airstream example, a made-up 2021 Flying Cloud 25, a new chat read the saved hitch settings and the measured weights.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Hitch, weight distribution, limits. Settle it once.
 🗺️ Think it through. Save the final. Then start.
 In our Airstream example, a new chat read the towing setup.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -47,4 +47,4 @@ The towing setup was saved only after the planning chat was finished: one record
 
 In a new chat, the saved figures came back: spring bars at 5 chain links, brake gain 6.5 (7 on hilly routes), loaded weight 6,650 lb against a 7,300 lb GVWR, the pickup's 11,000 lb tow rating, and hitch weight about 830 lb against about 1,650 lb of payload.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

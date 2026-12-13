@@ -4,7 +4,7 @@
 
 One sentence that sells the book.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -16,25 +16,25 @@ The pitch line outlived the chat it was made in.
 
 Send this to your writing group.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
 
 One sentence that sells the book.
-💬 Chat it. Confirm it. Forget it. Send the pitch line to your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. Send the pitch line to your AI and say save it. Nothing is saved until you confirm.
 In our series bible example, a new chat brought back the pitch line.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
 
 One sentence that sells the book.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our series bible example, a new chat had the pitch.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -45,4 +45,4 @@ In our made-up series bible, the pitch line was saved on purpose, and marked as 
 
 Weeks later, "What's my pitch line?" brought back: "A keeper's daughter keeps a Maine lighthouse burning for fourteen years before anyone will admit she's the one doing it."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

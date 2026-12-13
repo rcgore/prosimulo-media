@@ -20,7 +20,7 @@ The brief outlived the chat it was planned in.
 
 Send this to your copywriter.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -29,7 +29,7 @@ A new channel needs its own playbook.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Northline Travel example, a made-up luggage brand, a new chat outlined the next ChatGPT ad brief from the saved records: audience, strategy, titles, images and where each ad should send people.
 Send this to your copywriter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ A new channel needs its own playbook.
 🗺️ Think it through. Save the final. Then start.
 In our Northline Travel example, a new chat outlined the next ChatGPT brief.
 Send this to your copywriter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -49,4 +49,4 @@ The brief was saved only after the planning chat was finished: one record for Ch
 
 In a new chat, the outline came back: people evaluating luggage for frequent business travel; product utility, replaceable components, organization and the 10-year limited warranty; materially different benefit angles; and each ad sent to the most relevant Waypoint page. Last time, specific use-case language beat generic premium-luggage variants.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

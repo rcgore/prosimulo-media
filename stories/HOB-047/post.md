@@ -19,7 +19,7 @@ No single note shows the schedule.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -28,7 +28,7 @@ Pests show up on a schedule.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Vegetable Garden Log example, a new chat found aphids in mid-June, vine borers in mid-July, early blight in late July and seven hornworms in early August.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Pests show up on a schedule.
 🔍 Save it all. Ask what you're missing.
 In our Vegetable Garden Log example, a new chat: aphids in June, borers in July, hornworms in August.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -48,4 +48,4 @@ Each pest problem in Vegetable Garden Log, a made-up garden in West Chester, PA,
 
 In a new chat, that question brought back aphids on the peppers in mid-June, hosed off; vine borers in the zucchini in mid-July, July 16; early blight on Brandywine's lower leaves in late July; and seven hornworms in early August, hand-picked, mostly on Celebrity and Juliet.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

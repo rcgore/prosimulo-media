@@ -4,7 +4,7 @@
 
 Never make the last payment before the last thing is done.
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When the signed contract arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The payment terms outlived the chat the contract was saved in.
 
 Send this to a friend about to hire a contractor.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
 
 Never make the last payment before the last thing is done.
-📎 Attach it. Confirm it. Forget it. When the signed contract arrives, send it to your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. When the signed contract arrives, send it to your AI and say save it. Nothing is saved until you confirm.
 In our Upstairs Bathroom Remodel example, a new chat brought back the final 30% ($7,380) only after the January 11 inspection and the punch list, with lien waivers.
 Send this to a friend about to hire a contractor.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
 
 Never make the last payment before the last thing is done.
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our bathroom remodel example, a new chat had the answer.
 Send this to a friend about to hire a contractor.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Upstairs Bathroom Remodel example, the signed Brookside contract 
 
 In a new chat, that question brought back the final 30%, $7,380, only after the final inspection passes (January 11) and the punch list is complete, with lien waivers from Brookside.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

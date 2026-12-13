@@ -19,7 +19,7 @@ The year on one page outlived the chat it was made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -28,7 +28,7 @@ Most of the year's important deadlines come once a year, which is exactly why th
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Family Records example, a new chat laid out December through March, from the charitable gifts to the homeowners and umbrella renewal.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Most of the year's important deadlines come once a year, which is why they get f
 🗺️ Think it through. Save the final. Then start.
 In our Family Records example, what's next.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -48,4 +48,4 @@ The year was put in order and saved only after the chat was finished: one record
 
 In a new chat, the next three months came back. December: this review and the charitable gifts. January 1: the second property tax installment, about $6,570, with no bill mailed. January: the attorney meeting (the 14th) and the advisor review (the 21st), with tax documents due to the accountant by March 1. March: the homeowners and umbrella renewal.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

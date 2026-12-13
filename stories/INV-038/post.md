@@ -18,7 +18,7 @@ One reappraisal. Two records, one review.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -27,7 +27,7 @@ Art values change. One new appraisal updates one line.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Home Furnishings example, a made-up house at 87 Cliff Road, a new appraisal of the painting touched the artwork record and its appraisal record.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Art values change. One new appraisal updates one line.
 🔁 Change it once. Update it everywhere.
 In our Home Furnishings example, a new appraisal touched two records.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Home Furnishings example, a made-up house at 87 Cliff Road, the change ca
 
 The answer named the artwork record ($35,000), the appraisal, and the Great Room total ($67,700), which includes it. The questions plan also asks whether the appraisal is enough. The AI drafted updates to two records: the framed abstract wall artwork and its appraisal record.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

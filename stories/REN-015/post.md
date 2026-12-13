@@ -19,7 +19,7 @@ The tile plan outlived the chat it was made in.
 
 Send this to your tile setter.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
@@ -28,7 +28,7 @@ Tile is a dozen small decisions. Write them down once.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Upstairs Bathroom Remodel example, a new chat brought back the tile plan: 3 x 12 walls stacked vertically, a floor centered on the doorway and light warm gray grout.
 Send this to your tile setter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Tile is a dozen small decisions. Write them down once.
 🗺️ Think it through. Save the final. Then start.
 In our Upstairs Bathroom Remodel example, a new chat read the tile plan.
 Send this to your tile setter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -48,4 +48,4 @@ The tile plan was saved only after the planning chat was finished: one record fo
 
 In a new chat, every choice came back: 3 x 12 glossy white stacked vertically on the walls, 12 x 24 matte gray porcelain on the floor, centered on the doorway, a 2-inch hexagon marble mosaic in the niche, and light warm gray grout, sanded on the floor and unsanded for the wall joints.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

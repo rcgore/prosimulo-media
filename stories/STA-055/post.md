@@ -17,7 +17,7 @@ The standard terms were on record when the markup arrived.
 
 Send this to your attorney.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -26,7 +26,7 @@ The client crossed out the cancellation clause.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Harbor Lane Studio example, a new chat checked a marked-up contract against the saved template: a 50% non-refundable deposit, forfeited for cancelling within 48 hours.
 Send this to your attorney.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ The client crossed out the cancellation clause.
 ✅ Save the decision. Check the work against it.
 In our Harbor Lane Studio example, the saved template showed what the clause said.
 Send this to your attorney.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -46,4 +46,4 @@ The client services contract template from the attorney was saved September 15: 
 
 When a client crossed out the cancellation clause, the check brought back the standard terms: a 50% non-refundable deposit, forfeited by cancelling within 48 hours.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

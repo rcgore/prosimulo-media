@@ -4,7 +4,7 @@
 
 A style sheet saves a copyedit.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The style sheet outlived the chat it was written in.
 
 Send this to your editor.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
 
 A style sheet saves a copyedit.
-💬 Chat it. Confirm it. Forget it. Send the style sheet to your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. Send the style sheet to your AI and say save it. Nothing is saved until you confirm.
 In our series bible example, a new chat brought back Gull Rock, never the Rock.
 Send this to your editor.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
 
 A style sheet saves a copyedit.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our series bible example, a new chat had the name.
 Send this to your editor.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up series bible, the style sheet was saved on purpose: "Gull Rock," 
 
 Months later, that question brought back the rule, including that characters may say "the Rock" in dialogue, and that chapter 16 is still an open fix.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

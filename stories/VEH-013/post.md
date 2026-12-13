@@ -17,7 +17,7 @@ The de-winterizing steps outlived the chat they were made in.
 
 Send this to a friend who just bought a trailer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -26,7 +26,7 @@ Spring is winterizing in reverse. Mostly.
 🗺️ Think it through. Save the final. Then start. You don't hand a new owner the first draft. You think it through, then save only the final version. Nothing is saved until you confirm.
 In our Airstream example, a made-up 2021 Flying Cloud 25, a new chat read the de-winterizing steps back, including a spring with no leaks.
 Send this to a friend who just bought a trailer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Spring is winterizing in reverse. Mostly.
 🗺️ Think it through. Save the final. Then start.
 In our Airstream example, a new chat read the spring steps.
 Send this to a friend who just bought a trailer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -46,4 +46,4 @@ De-winterizing was saved only after the planning chat was finished: one record f
 
 In a new chat, the steps came back: flush the antifreeze, sanitize the fresh water tank, and check the water pump and fixtures. Spring 2026 found no leaks.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

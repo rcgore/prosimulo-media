@@ -18,7 +18,7 @@ One reader's notes can't show where they all agree.
 
 Send this to your writing group.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -27,7 +27,7 @@ Four readers, three agreements.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Lighthouse Keeper's Daughter example, a made-up novel's series bible, a new chat found chapter 7, the wreck, is the strongest, the two-logbooks device works, and the middle, chapters 10–13, drags.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Four readers, three agreements.
 🔍 Save it all. Ask what you're missing.
 In our series bible example, a new chat found chapter 7 strongest and the middle dragging.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -47,4 +47,4 @@ The series bible for The Lighthouse Keeper's Daughter, a made-up novel, was save
 
 In a new chat, that question brought back three agreements. Chapter 7, the wreck, is the strongest, and the two-logbooks device works. The middle, chapters 10–13, drags, and Walter is too flat. The sailor caught two nautical terms used wrongly, now fixed in chapters 3 and 7.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

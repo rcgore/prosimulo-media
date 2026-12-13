@@ -17,7 +17,7 @@ A group is not a count.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -26,7 +26,7 @@ prosimulo.ai/home-inventory
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Home Furnishings example, a new chat named the shoes, handbags, books and glassware as counts never verified.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ prosimulo.ai/home-inventory
 🔍 Save it all. Ask what you're missing.
 In our Home Furnishings example, those collections were never counted.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -46,4 +46,4 @@ Shoes, handbags, books, glassware and other grouped lots were each saved as one 
 
 In a new chat, the unverified counts were the shoes, handbags, books and glassware, plus grouped lots such as the patio pillows, string lights, lanterns, bedding sets and shelf decor.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

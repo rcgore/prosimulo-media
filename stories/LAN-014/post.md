@@ -18,7 +18,7 @@ The list outlived the chat it was made in.
 
 Send this to a first-time landlord.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -27,7 +27,7 @@ Renting furnished is a choice with a list attached.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Maple Street House example, a new chat read what stays with the house, and that tenants can't remove it without permission.
 Send this to a first-time landlord.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Renting furnished is a choice with a list attached.
 🗺️ Think it through. Save the final. Then start.
 In our Maple Street House example, a new chat read the furnishings.
 Send this to a first-time landlord.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -47,4 +47,4 @@ The furnished plan was saved only after the planning chat was finished: one reco
 
 In a new chat, the answer came back: everything in the furnishings inventory, about $12,850 at cost plus two inherited bookcases (about $1,000), stays with the house. The lease lists the furnishings, and tenants can't remove or replace them without permission. Furnished draws people relocating for work who want a 12-month lease.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

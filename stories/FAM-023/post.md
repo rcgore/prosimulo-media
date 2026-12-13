@@ -19,7 +19,7 @@ The plan outlived forty messages of recipe cards.
 
 Send this to a sibling.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -28,7 +28,7 @@ Typing up Grandma's recipes feels important. So does the thing you keep putting 
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Family Records example, a new chat said recipes aren't on the review, and thirty are already typed.
 Send this to a sibling.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Typing up Grandma's recipes feels important. So does the thing you keep putting 
 🧭 Save the plan. Ask if you're still on it.
 In our Family Records example, recipes aren't on it.
 Send this to a sibling.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -48,4 +48,4 @@ The year-end review was saved as a plan in six steps, done by December 20: check
 
 Forty messages into formatting Grandma's recipe cards, a new chat answered: recipes aren't on it, and thirty are already typed. Step 1 is checking every paper against the document checklist.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

@@ -4,7 +4,7 @@
 
 In May, you'll wonder what the yard did in September.
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -19,25 +19,25 @@ The yard's work outlived the chat it was saved in.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
 
 In May, you'll wonder what the yard did in September.
-📎 Attach it. Confirm it. Forget it. When the yard's invoice arrives, send it to your AI and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. When the yard's invoice arrives, send it to your AI and say save it; nothing is saved until you confirm.
 In our Cool Change example, a new chat brought back every service done before haul-out, $12,515 in all.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
 
 In May, you'll wonder what the yard did in September.
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Cool Change example, a new chat brought back every service done before haul-out.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ In our made-up Cool Change example (a 2023 Sabre 45), the yard's September paper
 
 In a new chat, that question brought back the full pre-layup list, including the end-of-season underwater inspection, $12,515 in all.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

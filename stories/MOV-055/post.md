@@ -18,7 +18,7 @@ The saved plan caught the date.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ You booked the internet. For which day?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Family Move example, the internet install was booked for May 20. The plan was internet on by May 13.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ You booked the internet. For which day?
 ✅ Save the decision. Check the work against it.
 In our Family Move example, the install was booked for May 20. The plan said May 13.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ The install lead time was saved: Raleigh providers book about two weeks out, so 
 
 When the confirmation said "Install May 20," the check said: "No. The plan is internet on at the rental by May 13, ordered by April 29. May 20 is five days after you arrive."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

@@ -19,7 +19,7 @@ The question outlived the other topic.
 
 Send this to a classmate.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -28,7 +28,7 @@ The other topic is still calling.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a chat wanders, the answer comes from the plan, not the last ten messages.
 In our History 210 Research Paper example, a new chat brought the research question back: in Lakeview County, 1935 to 1940, did federal soil conservation programs or market forces change farming practice faster?
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The other topic is still calling.
 🧭 Save the plan. Ask if you're still on it.
 In our History 210 Research Paper example, the question is programs against markets.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -48,4 +48,4 @@ A made-up History 210 paper has the research question saved: in Lakeview County 
 
 In a new chat, that question came back in those words. It compares federal soil conservation programs against market forces.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

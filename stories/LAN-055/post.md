@@ -17,7 +17,7 @@ The coverage was on record, so the difference stood out.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -26,7 +26,7 @@ January renewal. Same coverage?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Maple Street House example, the renewal showed furnishings at $15,000; the saved policy covers $25,000 of owner furnishings.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ January renewal. Same coverage?
 ✅ Save the decision. Check the work against it.
 In our Maple Street House example, the renewal shows furnishings at $15,000, not $25,000.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -46,4 +46,4 @@ The landlord policy was saved: it covers the house, liability and loss of rent, 
 
 When the renewal arrived showing furnishings at $15,000, the check found it doesn't match: the current policy covers $25,000 of owner furnishings at $1,380 a year.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

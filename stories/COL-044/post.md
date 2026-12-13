@@ -17,7 +17,7 @@ The gap only shows up when the paid price and the estimate are both on record.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -26,7 +26,7 @@ Which bottles grew the most?
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Wine Collection example, a made-up home cellar, a new chat found the 2005 Latour up about $3,990, the 2015 Margaux about $3,900 and the 2017 DRC Échezeaux about $3,300.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Which bottles grew the most?
 🔍 Save it all. Ask what you're missing.
 In our Wine Collection example, a new chat found the 2005 Latour up about $3,990 across six bottles.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -46,4 +46,4 @@ Each bottle in a made-up home cellar was saved with what was paid and a later es
 
 In a new chat, the largest gaps were the 2005 Latour, about $3,990 more across six bottles, the 2015 Château Margaux, about $3,900, and the 2017 DRC Échezeaux, about $3,300.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

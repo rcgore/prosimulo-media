@@ -4,7 +4,7 @@
 
 Every checkout change has a history.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a list of what broke. When you mention a bug in passing, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The history outlived the chats it was made in.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
 
 Every checkout change has a history.
-💬 Chat it. Confirm it. Forget it. Mention a bug in passing and your AI offers to save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. Mention a bug in passing and your AI offers to save it. Nothing is saved until you confirm.
 In our Fernwood Studio example, a new chat brought back the two things that broke the last times checkout changed, and the checks added.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
 
 Every checkout change has a history.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Fernwood Studio example, a new chat brought back what broke the last two times checkout changed.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -47,4 +47,4 @@ A checkout bug came up in a casual chat and was saved: after the 8% sales tax wa
 
 In a new chat, that question brought back two things: the November 26 seat count bug (check 8) and the November 28 shipping tax bug (check 9), each with its fix.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

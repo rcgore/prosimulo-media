@@ -19,7 +19,7 @@ The discovery notes outlived the chat they were mapped in.
 
 Send this to another freelancer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
@@ -28,7 +28,7 @@ The first week sets the brand.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Cedar & Pine example, a new chat brought back the brand words, the audience and the mood board.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The first week sets the brand.
 🗺️ Think it through. Save the final. Then start.
 In our Cedar & Pine example, a new chat recalled discovery.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -48,4 +48,4 @@ What discovery found was saved only after the planning chat was finished: one re
 
 Brand words: warm, honest, small-batch, neighborly; avoid fancy, rustic-chic, trendy. Audience: neighborhood regulars, farmers market shoppers and two local grocers, so labels must read on a crowded shelf. Most of six local bakeries use script logos and kraft labels. The owners chose the "Woodshop" mood board.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

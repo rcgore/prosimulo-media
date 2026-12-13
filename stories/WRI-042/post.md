@@ -19,7 +19,7 @@ No single open note lays that out.
 
 Send this to your editor.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -28,7 +28,7 @@ Open items scattered across 22 chapters.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Lighthouse Keeper's Daughter example, a new chat listed what's open by chapter, from chapter 7's fog bell or steam whistle to book 2's title.
 Send this to your editor.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Open items scattered across 22 chapters.
 🔍 Save it all. Ask what you're missing.
 In our Lighthouse Keeper's Daughter example, a new chat listed what's open, chapter by chapter.
 Send this to your editor.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -48,4 +48,4 @@ Each open question in The Lighthouse Keeper's Daughter, a made-up novel, was sav
 
 In a new chat, that question brought back "Chapter 7: fog bell or steam whistle. Chapters 10–13: cut about 4,000 words." and "Part 3: whether Ballast is alive. Book 2's title is open too."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

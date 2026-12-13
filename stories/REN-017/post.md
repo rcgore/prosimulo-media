@@ -18,7 +18,7 @@ The waterproofing plan outlived the chat it was made in.
 
 Send this to a friend doing a shower.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
@@ -27,7 +27,7 @@ The part of a shower you'll never see is the part that matters most.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Upstairs Bathroom Remodel example, a new chat brought back the method, from the sheet membrane to the 24-hour flood test, and the December dates.
 Send this to a friend doing a shower.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The part of a shower you'll never see is the part that matters most.
 🗺️ Think it through. Save the final. Then start.
 In our bathroom example, a new chat read the method.
 Send this to a friend doing a shower.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -47,4 +47,4 @@ The waterproofing plan was saved only after the planning chat was finished: one 
 
 In a new chat, both came back: a sheet membrane over cement board, lapped onto the base flange, with preformed corners and the niche and window return wrapped, then a 24-hour flood test before tile, scheduled for December 15–16 with tile December 17–23.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

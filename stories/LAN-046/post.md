@@ -19,7 +19,7 @@ No single receipt shows how old it all is.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -28,7 +28,7 @@ Most of the appliances were bought the same year.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Maple Street House example, a made-up furnished house in Lititz, PA, a new chat found the furnace and AC are from 2011, with the igniter replaced in 2025 and the capacitor in 2026.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Most of the appliances were bought the same year.
 🔍 Save it all. Ask what you're missing.
 In our Maple Street House example, a new chat found the furnace and AC date from 2011.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -48,4 +48,4 @@ The appliance and system years at Maple Street House, a made-up furnished house 
 
 In a new chat, that question brought back the furnace and AC from 2011, with the igniter replaced in 2025 and the capacitor in 2026; the water heater from 2017; the refrigerator from 2022; and the washer and dryer from 2023, with a washer door seal in 2026. The dishwasher needed a drain hose cleared in 2026.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

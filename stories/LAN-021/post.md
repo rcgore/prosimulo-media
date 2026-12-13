@@ -20,7 +20,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -29,7 +29,7 @@ Choosing throw pillows for a house you don't live in.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Maple Street House example, a new chat said the renewal offer or notice is due December 30.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Choosing throw pillows for a house you don't live in.
 🧭 Save the plan. Ask if you're still on it.
 In our Maple Street example, a new chat said the renewal notice is due December 30.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -49,4 +49,4 @@ Maple Street House, a made-up furnished rental in Lititz, has the renewal decisi
 
 In a new chat, "What's actually due on the rental this month?" brought back that decision: the offer or notice has to go out by December 30, 2026, 60 days before the lease ends February 28.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

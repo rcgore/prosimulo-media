@@ -18,7 +18,7 @@ The request is what the bid has to match.
 
 Send this to the pool committee.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -27,7 +27,7 @@ One latch bid in. Right latch?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Oak Hollow example, a new chat checked the latch bid against the request: a gravity latch is not the code-compliant magnetic latch the board asked for.
 Send this to the pool committee.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ One latch bid in. Right latch?
 ✅ Save the decision. Check the work against it.
 In our Oak Hollow example, the bid is the wrong latch.
 Send this to the pool committee.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -47,4 +47,4 @@ The board saved a request for bids from two fence companies, due December 1, to 
 
 The bid that came in offers a standard gravity latch. It does not match what was requested.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

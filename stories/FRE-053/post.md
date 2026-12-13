@@ -18,7 +18,7 @@ The saved list did the checking, not memory.
 
 Send this to the client.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
@@ -27,7 +27,7 @@ The client sent label text. Is it complete?
 ✅ Save the decision. Check the work against it. When the work arrives, ask your AI to check it against the decision.
 In our Cedar & Pine example, a new chat checked the client's label text against the saved label requirements, including the 1 × 0.75 inch barcode area for the grocer.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The client sent label text. Is it complete?
 ✅ Save the decision. Check the work against it.
 In our Cedar & Pine example, a new chat checked the label text against the saved list.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -47,4 +47,4 @@ The label requirements were saved: each label must include product name, net wei
 
 When the client's label text came in, the check in a new chat listed what every label needs, plus the 1 × 0.75 inch barcode area for the grocer. The owners confirm the text.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

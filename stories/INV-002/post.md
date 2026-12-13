@@ -4,7 +4,7 @@
 
 One photo of your living room is worth more than you think.
 
-📸 Snap it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The price list outlived the chat it was made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
 
 One photo of your living room is worth more than you think.
-📸 Snap it. Confirm it. Forget it. Send the photo to your AI and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. Send the photo to your AI and say save it; nothing is saved until you confirm.
 In our Home Furnishings example, a made-up house, a new chat brought back the room's top item (art appraised at $35,000) and its $67,700 total.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
 
 One photo of your living room is worth more than you think.
-📸 Snap it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our made-up Home Furnishings example, a new chat priced the room.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -49,4 +49,4 @@ In a new chat, that question brought back the framed abstract artwork, appraised
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

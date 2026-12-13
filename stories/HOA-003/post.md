@@ -4,7 +4,7 @@
 
 A neighbor's behind on dues. What does the policy say?
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -19,25 +19,25 @@ The late-dues policy outlived the chat it was saved in.
 
 Send this to the incoming treasurer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
 
 A neighbor's behind on dues. What does the policy say?
-📎 Attach it. Confirm it. Forget it. When the policy arrives, send it to your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. When the policy arrives, send it to your AI and say save it. Nothing is saved until you confirm.
 In our Oak Hollow example, a new chat brought back four homes behind, totaling $3,900, and the late-dues policy.
 Send this to the incoming treasurer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
 
 A neighbor's behind on dues. What does the policy say?
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Oak Hollow example, a made-up HOA, a new chat brought the answer back.
 Send this to the incoming treasurer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -48,4 +48,4 @@ In our made-up Oak Hollow example, the late-dues policy was attached and saved o
 
 In a new chat, that question brought back four homes behind as of October 31, totaling $3,900, two on payment plans and two sent second notices, plus that policy.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

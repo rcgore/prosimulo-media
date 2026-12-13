@@ -17,7 +17,7 @@ What's first? The vanity decision, which was due December 1.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
@@ -26,7 +26,7 @@ Halfway through one remodel, planning the next.
 🧭 Save the plan. Ask if you're still on it. Save the plan once; when a chat wanders, the answer comes from the plan, not the last ten messages.
 In our Upstairs Bathroom Remodel example, after a long chat about the downstairs bath, one question brought back what's left on this one, through the final inspection January 11.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Halfway through one remodel, planning the next.
 🧭 Save the plan. Ask if you're still on it.
 In our Upstairs Bathroom Remodel example, the plan listed what's left on this one.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Upstairs Bathroom Remodel example, the project overview was saved
 
 After a long chat redesigning the downstairs bathroom, that question brought back the open items: the vanity, mirror or medicine cabinet, the remaining finishes by December 10, the subfloor and niche wall at demolition, the GFCI outlet, the glass door templating, and the budget decision. Then the schedule through the final inspection January 11.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

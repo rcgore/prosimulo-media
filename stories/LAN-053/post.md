@@ -18,7 +18,7 @@ The move-in notes and the deposit rules were on record before the list was draft
 
 Send this to a first-time landlord.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -27,7 +27,7 @@ Deposit deductions need to hold up.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Maple Street House example, the draft deduction list was checked against the signed March 1, 2026 move-in notes and the saved rule: the $2,150 deposit comes back with an itemized list within 30 days.
 Send this to a first-time landlord.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Deposit deductions need to hold up.
 ✅ Save the decision. Check the work against it.
 In our Maple Street House example, the check started from the signed move-in notes.
 Send this to a first-time landlord.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -47,4 +47,4 @@ The March 1, 2026 move-in walkthrough was saved (inventory checked, photos taken
 
 The check said to match each item against the signed move-in notes and photos, return the $2,150 with an itemized list within 30 days, and showed last time's itemized deductions: carpet cleaning $180, blind $45, wall patch and paint $85.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

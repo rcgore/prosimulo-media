@@ -18,7 +18,7 @@ Done is what the records say, not what it feels like.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -27,7 +27,7 @@ Sprint done? Check every script against its record.
 ✅ Save the decision. Check the work against it. When the work arrives, ask your AI to check it against the decision.
 In our Fernwood Studio example, a new chat compared each script with what's been reported: no script has a build report on record yet, so none of the checks can be marked as passed.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Sprint done? Check every script against its record.
 ✅ Save the decision. Check the work against it.
 In our Fernwood Studio example, a new chat found no script build reports yet.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -47,4 +47,4 @@ The pre-launch sprint was saved as a master record, a roadmap and one record per
 
 The check found that no script has a build report on record yet, so none of the acceptance checks can be marked as passed. Next up is Script 1.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

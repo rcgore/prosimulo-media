@@ -23,7 +23,7 @@ What the records already knew about the softener, before saying yes.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -32,7 +32,7 @@ The water guy says the softener needs a new resin bed. Does that fit?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our 72 Bellwether Farm Road example, before saying yes to the estimate, the saved records brought back the softener's age, its salt use and the 2025 water results.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -41,7 +41,7 @@ The water guy says the softener needs a new resin bed. Does that fit?
 ✅ Save the decision. Check the work against it.
 In our farmhouse example, the 2025 water test came back first.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -52,4 +52,4 @@ In our made-up farmhouse example, the water softener was saved (installed 2020, 
 
 When ClearFlow (fictional) sent an estimate, the check laid out what's on record and two things to ask about: the iron, and the 2026 water test, which isn't done yet.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

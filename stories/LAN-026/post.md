@@ -22,7 +22,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -31,7 +31,7 @@ The sofa's worn. You're shopping instead of deciding.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Maple Street House example, a new chat said the left cushion shows wear, a gray three-seat sofa from 2023 at $1,400.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -40,7 +40,7 @@ The sofa's worn. You're shopping instead of deciding.
 🧭 Save the plan. Ask if you're still on it.
 In our Maple Street example, a new chat said the sofa cushions show wear.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -51,4 +51,4 @@ Maple Street House, a made-up furnished rental in Lititz, has an October 13, 202
 
 In a new chat, that question brought the wear and the $1,400 back. Asked whether the tenant can replace it: not without permission. The lease lists the furnishings as yours.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

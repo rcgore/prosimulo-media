@@ -18,7 +18,7 @@ The utilities list outlived the chat it was made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ Two houses, ten utilities, two different dates.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Family Move — Spring 2027 example, a new chat listed the Raleigh utilities and the one to order early: internet, by April 29 for a May 13 start.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Two houses, ten utilities, two different dates.
 🗺️ Think it through. Save the final. Then start.
 In our Family Move — Spring 2027 example, a new chat found what to order early.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ The utilities plan was saved only after the planning chat was finished: three re
 
 In a new chat, the Raleigh list came back (electric, water and sewer, and internet) with the one to order early: internet installs book about two weeks out, so order by April 29 for a May 13 start.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

@@ -21,7 +21,7 @@ The upgrade list outlived the chat it was made in.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -30,7 +30,7 @@ Upgrades add up. Track them like the boat.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Cool Change example, a new chat brought back five upgrades, when each was done and what they cost in all.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -39,7 +39,7 @@ Upgrades add up. Track them like the boat.
 🗺️ Think it through. Save the final. Then start.
 In our Cool Change example, a new chat listed five upgrades.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -50,4 +50,4 @@ The upgrades were saved as one record, and only after the planning chat was fini
 
 In a new chat, the answer came back in order: five upgrades from May 2024 to May 2026, from the Starlink terminal to the ground-tackle upgrade, $30,350 in all.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

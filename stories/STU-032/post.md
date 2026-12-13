@@ -18,7 +18,7 @@ One new source. Four records, one review.
 
 Send this to a classmate.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -27,7 +27,7 @@ A new source changes the count and the argument.
 🔁 Change it once. Update it everywhere. When one thing changes, your AI finds every record it touches and drafts the updates; nothing is saved until you confirm.
 In our History 210 Research Paper example, adding the committee minutes took primary sources from 7 to 8 and touched four records.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ A new source changes the count and the argument.
 🔁 Change it once. Update it everywhere.
 In our History 210 Research Paper example, one new source touched four records.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -47,4 +47,4 @@ In our History 210 Research Paper example, a made-up student's history paper, th
 
 The answer: primary sources go from 7 to 8 and the bibliography from 11 to 12, and the minutes answer the instructor's request for adoption outside the demonstration townships. The AI drafted updates to four records: the open item for one more primary source, the lead for the missing primary source, sources by type and the bibliography.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

@@ -19,7 +19,7 @@ The spring list outlived the chat it was made in.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ Launch day goes smoothly when the spring list was made in December.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Cool Change example, a new chat read the saved spring plan back in order, from the May coolant service to the June 1 renewals.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Launch day goes smoothly when the spring list was made in December.
 🗺️ Think it through. Save the final. Then start.
 In our Cool Change example, a new chat read the spring plan.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ The spring list was saved only after the planning chat was finished: one record 
 
 In a new chat, the order came back: the Volvo coolant service in May 2027, launch and commissioning, the watermaker, the safety inspection, spares and the June 1 renewals, with the propulsion service due by October 1, 2027 or 811 hours.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

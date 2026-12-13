@@ -19,7 +19,7 @@ The risk is on record before the shop goes live.
 
 Send this to the owner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ One-of-a-kind pieces, two shops, no sync.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Fernwood Studio example, a new chat found all 24 pieces listed in both shops with nothing syncing stock, so a one-of-a-kind piece could sell twice.
 Send this to the owner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ One-of-a-kind pieces, two shops, no sync.
 🔍 Save it all. Ask what you're missing.
 In our Fernwood Studio example, a new chat found a one-of-a-kind piece could sell twice.
 Send this to the owner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The decision to keep Etsy open for three months, the inventory summary, Grok's c
 
 In a new chat, the answer: "All 24 pieces imported into the new shop are also listed on Etsy, which stays open until April 18, and nothing syncs stock between them, so a one-of-a-kind piece could sell twice. The options on record: split the pieces between the shops, or remove an Etsy listing by hand when a piece sells on the site."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

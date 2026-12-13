@@ -19,7 +19,7 @@ No single bill shows the empty month.
 
 Send this to a first-time landlord.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -28,7 +28,7 @@ A vacancy month isn't just one month of rent.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Maple Street House example, a made-up furnished house in Lititz, PA, a new chat added up about $3,608 for the last turnover, including about $2,025 of lost rent for February.
 Send this to a first-time landlord.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ A vacancy month isn't just one month of rent.
 🔍 Save it all. Ask what you're missing.
 In our Maple Street House example, a new chat found about $3,608 in all.
 Send this to a first-time landlord.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -48,4 +48,4 @@ The move-out inspection, the deposit return, the turnover work, the replaced hou
 
 In a new chat, that question brought back $1,775 of work, with $310 covered by the deposit: $1,465 out of pocket. About $2,025 of lost rent for February, plus $118 for housewares and mattress protectors. About $3,608 in all.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

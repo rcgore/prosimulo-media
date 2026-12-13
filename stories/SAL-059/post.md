@@ -17,7 +17,7 @@ The follow-up and the lesson were saved, so any plan can be checked against them
 
 Send this to your sales manager.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -26,7 +26,7 @@ Another assistant's plan says call Ironworks today.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Mid-Atlantic Coffee Roasters example, a new chat checked the other plan against the saved follow-up: call the week of December 1, and include the owner early.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Another assistant's plan says call Ironworks today.
 ✅ Save the decision. Check the work against it.
 In our Mid-Atlantic Coffee Roasters example, it's the week of December 1.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -46,4 +46,4 @@ The Ironworks follow-up was saved November 11, 2026: the head roaster likes the 
 
 In a new chat, the check came back with the week of December 1 and the reason: the owner was back December 1, and the lesson says include the owner early.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

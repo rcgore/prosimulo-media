@@ -20,7 +20,7 @@ The agent started from the records, not from a chat.
 
 Send this to anyone who uses a coding agent.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -29,7 +29,7 @@ Can a coding agent build from records alone?
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Fernwood Studio example, a coding agent in an empty folder read every record and listed which ones conflict and which one wins.
 Send this to anyone who uses a coding agent.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Can a coding agent build from records alone?
 🗺️ Think it through. Save the final. Then start.
 In our Fernwood Studio example, a coding agent listed the conflicts.
 Send this to anyone who uses a coding agent.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -49,4 +49,4 @@ The demo build kit was saved once it was final: two exercises, from an empty fol
 
 In a new session, the agent listed five conflicts and which record wins each, from brief v1 vs. v2 to Grok's 15-minute hold suggestion vs. the 10-minute decision. One is unresolved: the blue-rim mug at $40 on staging vs. $42 in the spreadsheet.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

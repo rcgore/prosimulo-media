@@ -20,7 +20,7 @@ The note outlived the chat it was made in.
 
 Send this to your house-sitter.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -29,7 +29,7 @@ Leaving a farmhouse with a house-sitter means leaving a manual.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our 72 Bellwether Farm Road example, a new chat wrote the house-sitter one page: generator, sump pump, propane, water, septic and who to call.
 Send this to your house-sitter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Leaving a farmhouse with a house-sitter means leaving a manual.
 🗺️ Think it through. Save the final. Then start.
 In our 72 Bellwether Farm Road example, a new chat wrote it.
 Send this to your house-sitter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -49,4 +49,4 @@ A one-page house-sitter note was saved only after the planning chat was finished
 
 In a new chat, the note came back: the generator, the sump pump, propane, water and septic, then who to call: North County HVAC (heat and AC), NorthStar (generator), ClearFlow (well and water heater) and Bellwether Plumbing.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

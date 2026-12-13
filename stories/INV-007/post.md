@@ -4,7 +4,7 @@
 
 Is the mattress part of the bed? Your adjuster will ask.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention it, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The answer outlived the chat it came up in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
 
 Is the mattress part of the bed? Your adjuster will ask.
-💬 Chat it. Confirm it. Forget it. Mention it in any chat, and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention it in any chat, and your AI drafts the record; nothing is saved until you confirm.
 In our Home Furnishings example, a made-up house, a new chat brought back that the mattress has its own record and the bed's value covers only the frame and headboard.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
 
 Is the mattress part of the bed? Your adjuster will ask.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our made-up Home Furnishings example, a new chat kept the mattress and bed apart.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -49,4 +49,4 @@ In a new chat, that question came back with no: the bed is a king, the mattress 
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

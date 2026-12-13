@@ -18,7 +18,7 @@ One dealer finding. Three records, one review.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -27,7 +27,7 @@ The dealer finds the cause. Now what?
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Airstream example, resealing the window frame touched Issue — front window gasket leak, Possible link: window leak and sealant and Roof sealant inspection.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The dealer finds the cause. Now what?
 🔁 Change it once. Update it everywhere.
 In our Airstream example, resealing the window frame touched three records.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Airstream example, a made-up 2021 Airstream Flying Cloud 25, the change c
 
 The answer from the records: "The roof. The dealer resealed the roof seams in two spots in April 2026, and the next roof inspection is at the April 2027 service. Check it after any heavy-rain trip too. Records to update: Issue — front window gasket leak, Possible link: window leak and sealant and Roof sealant inspection."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

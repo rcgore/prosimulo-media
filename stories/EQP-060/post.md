@@ -19,7 +19,7 @@ The schedule was saved once. The check is one question.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -28,7 +28,7 @@ End of year: did every service happen on time?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our D5 Dozer example, the PM history was checked against the saved program: each PM landed on its checkpoint, and the PM4 came at 2,004 hours.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ End of year: did every service happen on time?
 ✅ Save the decision. Check the work against it.
 In our D5 Dozer example, each PM hit its checkpoint. The PM4 came at 2,004 hours.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -48,4 +48,4 @@ The planned maintenance program was saved in March 2024: PM1 at each 250-hour ch
 
 When the year's hours and PM history came in, the check found each PM on its checkpoint from 250 to 1,750 hours, and the PM4 at 2,004 hours, 4 hours past 2,000. Next is PM1 at 2,250.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

@@ -18,7 +18,7 @@ One replacement. Three records, one review.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -27,7 +27,7 @@ The water heater gives out. What else is connected to it?
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our 72 Bellwether Farm Road example, replacing the water heater touched the vendor list, the propane tank and a new water heater record.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The water heater gives out. What else is connected to it?
 🔁 Change it once. Update it everywhere.
 In our farmhouse example, a new water heater touched three records.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -47,4 +47,4 @@ In our 72 Bellwether Farm Road example, a made-up 1938 farmhouse, the change cam
 
 Asked which records tie to it, the answer said it runs on propane from the leased tank, ClearFlow Water Systems is the vendor, the imported water heater records aren't verified, and one older water heater issue is still open. The AI drafted updates to three records: Vendors the owner actually uses, Propane tank, and a new water heater record.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

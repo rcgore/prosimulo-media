@@ -18,7 +18,7 @@ No single receipt shows where the clients came from.
 
 Send this to a friend starting a business.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -27,7 +27,7 @@ You paid for ads. Clients came from somewhere else.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Harbor Lane Studio example, a made-up studio, a new chat found $709 on marketing and no client traced to the ads.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ You paid for ads. Clients came from somewhere else.
 🔍 Save it all. Ask what you're missing.
 In our Harbor Lane Studio example, no client came from the ads.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -47,4 +47,4 @@ Marketing expenses and client sources for Harbor Lane Studio, a made-up one-pers
 
 In a new chat, that question brought back $709 on marketing: $214 on cards and samples, $195 on the chamber and $300 on local ads. The chamber brought two clients, referrals two and the website one. No client is traced to the ads.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

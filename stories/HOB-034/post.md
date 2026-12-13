@@ -18,7 +18,7 @@ One crop out. Two records drafted together.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -27,7 +27,7 @@ Give up on zucchini? It frees a bed.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Vegetable Garden Log example, skipping zucchini touched two records: Plan — 2027 season roadmap and Row cover option.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Give up on zucchini? It frees a bed.
 🔁 Change it once. Update it everywhere.
 In our Vegetable Garden Log example, skipping zucchini touched two records.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Vegetable Garden Log example, a made-up six-bed garden in West Chester, P
 
 The answer: the zucchini bed frees up, and the row cover ($25, not bought) and the early-July second planting go away. Zucchini gave 18 lb in 2025 and 22 lb in 2026 before the borers. The AI drafted updates to two records: Plan — 2027 season roadmap and Row cover option.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

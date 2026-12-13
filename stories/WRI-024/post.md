@@ -19,7 +19,7 @@ The decision held through another rewrite.
 
 Send this to your critique partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -28,7 +28,7 @@ The fifth version of chapter one.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Lighthouse Keeper's Daughter example, a new chat after the fifth opening brought back the decision: cut the 1912 prologue, because it gave away the ending.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The fifth version of chapter one.
 🧭 Save the plan. Ask if you're still on it.
 In our Lighthouse Keeper's Daughter example, a new chat said: cut the prologue.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -48,4 +48,4 @@ The Lighthouse Keeper's Daughter, a made-up novel, has a series bible with a sav
 
 Five openings in, that question in a new chat brought back the decision and the reason: cut it, because it gave away the ending. The lamp going dark is now in chapter 22.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

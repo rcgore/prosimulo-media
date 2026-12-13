@@ -18,7 +18,7 @@ The checklist outlived the chat it was made in.
 
 Send this to your operator.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -27,7 +27,7 @@ First day back after winter should be routine.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our D5 Dozer example, a new chat read back the preseason routine, from the battery to the emergency shutdown, plus the Product Link check.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ First day back after winter should be routine.
 🗺️ Think it through. Save the final. Then start.
 In our D5 Dozer example, a new chat read back the preseason routine.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -47,4 +47,4 @@ The preseason checklist was saved only after the planning chat was finished: one
 
 In a new chat, the routine came back: battery, fire extinguisher, lights, backup alarm, seat belt, steps and handrails, guards, camera, HVAC and emergency shutdown, plus the structural-crack, fluid-leak and grade-control startup checks from February 2026.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

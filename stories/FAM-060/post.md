@@ -18,7 +18,7 @@ The plan showed what the notes left out.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -27,7 +27,7 @@ You finished the December review. Did it actually do what you planned?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Family Records example, the review notes were checked against the saved plan: three of the six steps weren't in the notes.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ You finished the December review. Did it actually do what you planned?
 ✅ Save the decision. Check the work against it.
 In our Family Records example, three steps weren't listed.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ The December review plan was saved with six steps, done by December 20: check th
 
 The review notes said "Checked the papers, updated the summary, gave to the food bank." The check found three steps not in the notes: the tax installment, the meeting lists and the backup.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

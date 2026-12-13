@@ -19,7 +19,7 @@ No single record holds those three years.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -28,7 +28,7 @@ Some deadlines are years away, which makes them easy to forget.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Family Records example, a new chat found a warranty ending and the advisor review in 2027, both passports expiring in 2028 and both term life policies ending in 2029.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Some deadlines are years away, which makes them easy to forget.
 🔍 Save it all. Ask what you're missing.
 In our Family Records example, a new chat put 2027 to 2029 on one page.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -48,4 +48,4 @@ The passports, the appliance warranties, the life insurance policies, the saving
 
 In a new chat, that question laid out the next three years: the refrigerator's extended warranty ends, the passport renewals are planned and the advisor review is January 21 in 2027; both passports expire in 2028; and both term life policies end in 2029. Some of the 1990s savings bonds are past 30 years and no longer earn interest.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

@@ -19,7 +19,7 @@ The rollback was decided once, not re-argued in every chat.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ The changelog looks great. You rolled back once already.
 🧭 Save the plan. Ask if you're still on it. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not the last ten messages.
 In our Fernwood Studio example, a chat asked if the calendar library upgrade was in the sprint: no, stay on version 4 until after launch.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The changelog looks great. You rolled back once already.
 🧭 Save the plan. Ask if you're still on it.
 In our Fernwood Studio example, the library upgrade was out of scope.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The decision was saved as a note: Cursor tried version 5 of the calendar library
 
 Later, in a Cursor chat about version 5 features, that question brought back the answer: no, it's out of scope, and the decision is to stay on version 4 until after the launch.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

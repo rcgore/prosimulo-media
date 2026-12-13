@@ -18,7 +18,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -27,7 +27,7 @@ Fiddling with the website instead of following up on proposals.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Harbor Lane Studio example, a new chat named the two proposals still out.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Fiddling with the website instead of following up on proposals.
 🧭 Save the plan. Ask if you're still on it.
 In our Harbor Lane Studio example, two proposals are still out.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -47,4 +47,4 @@ Harbor Lane Studio, a made-up photography studio, had the lead pipeline saved as
 
 In a new chat, that question named Seaside Grill, menu photos, $1,150, and Harbor Wine Cellars, bottle shots, $650. A boutique and a coffee shop are still in conversation. The proposals total $1,800.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

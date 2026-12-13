@@ -4,7 +4,7 @@
 
 The camera acts up. Is it still covered?
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, attach it in your AI chat and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The warranty date outlived the chat it was saved in.
 
 Send this to a photographer friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
 
 The camera acts up. Is it still covered?
-📎 Attach it. Confirm it. Forget it. Attach the receipt and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. Attach the receipt and say save it; nothing is saved until you confirm.
 In our Harbor Lane Studio example, a new chat brought back when the camera warranty ends.
 Send this to a photographer friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
 
 The camera acts up. Is it still covered?
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Harbor Lane Studio example, a new chat knew when the camera warranty ends.
 Send this to a photographer friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Harbor Lane Studio example (a home-based photography studio in My
 
 In a new chat, that question brought back September 25, 2027: a one-year manufacturer warranty, registered online.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

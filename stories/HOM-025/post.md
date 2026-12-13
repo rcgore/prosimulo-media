@@ -20,7 +20,7 @@ An hour in the barn. One question brought the list back.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -29,7 +29,7 @@ The barn could be a studio. The well test is still not done.
 🧭 Save the plan. Ask if you're still on it. Save the plan once; when a chat wanders, the answer comes from the plan, not the last ten messages.
 In our 72 Bellwether Farm Road example, one question brought back the list before any new project: septic, well water, propane check, softener service, imported history.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ The barn could be a studio. The well test is still not done.
 🧭 Save the plan. Ask if you're still on it.
 In our 72 Bellwether Farm Road example, septic and well test are overdue.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -49,4 +49,4 @@ The owner's November 2026 status was saved: generator serviced and outage-tested
 
 An hour into a chat about turning the barn into a studio, that question brought back the list: the septic pumping, the 2026 well water sample, the propane supplier's tank safety check, the spring softener service, and reconciling the imported history. A follow-up showed which are overdue: the septic pumping, due by August 2026, and the 2026 well test.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

@@ -17,7 +17,7 @@ The source list is the count the bibliography has to match.
 
 Send this to a classmate.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -26,7 +26,7 @@ Eleven entries. Did you list twelve?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our History 210 Research Paper example, a new chat checked a bibliography draft against the saved source list: 11 entries, and Reyes was dropped.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Eleven entries. Did you list twelve?
 ✅ Save the decision. Check the work against it.
 In our History 210 example, the list has 11 entries. Reyes was dropped.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -46,4 +46,4 @@ The source count was saved after dropping Reyes: 11 total, seven primary and fou
 
 Asked whether the bibliography matches that list, the check names the 11 entries and says Reyes was dropped.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

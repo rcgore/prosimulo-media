@@ -18,7 +18,7 @@ The brief outlived the chat it was made in.
 
 Send this to your sales manager.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -27,7 +27,7 @@ Walk into the meeting knowing more than they expect.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Mid-Atlantic Coffee Roasters example, a new chat read the Tidewater brief: three bag sizes, the 5,000-bag quote, Capitol Hill as a reference.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Walk into the meeting knowing more than they expect.
 🗺️ Think it through. Save the final. Then start.
 In our prospect-list example, a new chat read the Tidewater brief.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -47,4 +47,4 @@ The meeting brief was saved only after the planning chat was finished: one recor
 
 In a new chat, it came back: about 900 lb a week and three cafes, the head roaster at the roastery, all three bag sizes, a printed quote for 5,000 12 oz bags at $2,750 plus plates, and permission to mention Capitol Hill.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

@@ -18,7 +18,7 @@ The plan was checked against the season, line by line.
 
 Send this to your garden partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -27,7 +27,7 @@ You made a plan in February. Did you follow it?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Vegetable Garden Log example, the February plan was followed: beds 4–5 got the tomatoes, Celebrity was the most productive plant, and 8 plants gave 98 lb.
 Send this to your garden partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ You made a plan in February. Did you follow it?
 ✅ Save the decision. Check the work against it.
 In our Vegetable Garden Log example, the plan was followed.
 Send this to your garden partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -47,4 +47,4 @@ The 2026 plan was saved on February 20: rotate tomatoes from beds 1–2 to beds 
 
 The check matched the plan to the season: beds 4–5 got the tomatoes, Celebrity was the most productive plant, and the 8 plants gave 98 lb. For 2027: keep the winners, decide on Brandywine, and move the tomatoes off beds 4–5.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

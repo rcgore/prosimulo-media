@@ -19,7 +19,7 @@ Whether he's alive in Part 3 is still undecided.
 
 Send this to your critique partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -28,7 +28,7 @@ A second assistant says Ballast dies in 1908.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Lighthouse Keeper's Daughter example, a new chat kept Ballast to 1912 and left Part 3 undecided.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ A second assistant says Ballast dies in 1908.
 ✅ Save the decision. Check the work against it.
 In our Series Bible example, whether Ballast is alive in Part 3 is undecided.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -48,4 +48,4 @@ Ballast is a black-and-white collie who arrives with Samuel in 1899, stays when 
 
 He barks at fog before anyone sees it. Whether he's alive in Part 3 is undecided.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

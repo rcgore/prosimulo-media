@@ -19,7 +19,7 @@ No single service call shows the whole history.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -28,7 +28,7 @@ Two emergencies and two tune-ups a year.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Maple Street House example, a made-up furnished house in Lititz, PA, a new chat pulled together two tune-ups a year at $129 a visit, a same-evening furnace repair and a next-day AC repair.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Two emergencies and two tune-ups a year.
 🔍 Save it all. Ask what you're missing.
 In our Maple Street House example, a new chat found two tune-ups a year and two fast repairs.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -48,4 +48,4 @@ Each tune-up and each heating or cooling repair at Maple Street House, a made-up
 
 In a new chat, that question brought back tune-ups by North County HVAC each spring and fall at $129 a visit, the furnace igniter in January 2025 (same evening, $280) and the AC capacitor in July 2026 during a heat wave (next day, $310). Furnace and AC are both from 2011.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

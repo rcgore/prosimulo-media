@@ -18,7 +18,7 @@ The rack map outlived the chat it was made in.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -27,7 +27,7 @@ The cellar cooler fails while you're away.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Wine Collection example, a new chat said what's at risk at home: 847 bottles on racks A–D, about $185,185. The 124 off-site bottles aren't in the house.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The cellar cooler fails while you're away.
 🗺️ Think it through. Save the final. Then start.
 In our Wine Collection example, a new chat mapped the risk by rack.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -47,4 +47,4 @@ What's at risk at home was mapped by rack and saved only after the planning chat
 
 In a new chat, the answer came back: 847 bottles on racks A–D, about $185,185, with C3, A2 and C1 the highest-value racks. The 124 off-site bottles, about $140,370, aren't in the house.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

@@ -19,7 +19,7 @@ The question comes before the payment.
 
 Send this to your dealer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -28,7 +28,7 @@ The dealer billed the seep repair. Should it be covered?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our D5 Dozer example, the dealer's seep invoice was checked against the protection plan and the June repair: hydraulics are covered, but wear and abrasion are excluded.
 Send this to your dealer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The dealer billed the seep repair. Should it be covered?
 ✅ Save the decision. Check the work against it.
 In our D5 Dozer example, the plan covers hydraulics but excludes wear.
 Send this to your dealer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -48,4 +48,4 @@ The protection plan was saved: powertrain, hydraulics and technology, no repair 
 
 When the dealer billed a hose and fitting at $1,240, customer pay, the check found the plan covers hydraulics but excludes wear and abrasion, and the June hose was paid because it was abrasion. The next step: ask the dealer to show whether this is a covered hydraulic failure or a wear item before paying.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

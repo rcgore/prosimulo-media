@@ -18,7 +18,7 @@ The checklist outlived the chat it was made in.
 
 Send this to your critique partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -27,7 +27,7 @@ Before revising a chapter, know what it must get right.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Series Bible example, a new chat read back the saved chapter 13 checklist: summer 1908, Nora at 23, and about 4,000 words to cut from chapters 10–13.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Before revising a chapter, know what it must get right.
 🗺️ Think it through. Save the final. Then start.
 In our Series Bible example, a new chat read the checklist.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -47,4 +47,4 @@ The checklist was saved only after the planning chat was finished: one record of
 
 In a new chat, the checks came back: summer 1908, Margaret's week at Gull Rock, Nora at 23, letters and arrivals on a Tuesday or Friday, and the goal of cutting about 4,000 words from chapters 10–13.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

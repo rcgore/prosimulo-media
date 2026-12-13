@@ -21,7 +21,7 @@ The tank size was on record before the invoice arrived.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -30,7 +30,7 @@ The pumper left an invoice. Did they do the right tank?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our 72 Bellwether Farm Road example, the invoice said 1,500 gallons; the saved record says the tank is 1,000, last pumped in August 2023 for $425.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -39,7 +39,7 @@ The pumper left an invoice. Did they do the right tank?
 ✅ Save the decision. Check the work against it.
 In our farmhouse example, the invoice said 1,500 gallons; the tank is 1,000.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -50,4 +50,4 @@ In our made-up farmhouse example, the septic system was saved: a 1,000-gallon co
 
 When the pumper's invoice said "Pumped 1,500-gallon tank," the check caught it: the tank is 1,000 gallons, not 1,500. The question for Valley Septic: whether they pumped the 1,000-gallon tank, and why the invoice says 1,500 gallons.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

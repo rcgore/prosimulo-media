@@ -18,7 +18,7 @@ The schedule outlived the chat it was made in.
 
 Send this to your writing group.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -27,7 +27,7 @@ Three chapters a week until January 31.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Series Bible example, a new chat checked the pace: around chapter 16 by December 3, with progress on record only through chapter 9.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Three chapters a week until January 31.
 🗺️ Think it through. Save the final. Then start.
 In our Series Bible example, a new chat checked the pace.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -47,4 +47,4 @@ The read-aloud schedule was saved only after the planning chat was finished: one
 
 In a new chat on December 3, it said the read-aloud pass isn't until February; at 3 chapters a week from November 16, the revision would be around chapter 16, but on record it's complete only through chapter 9, with no later progress logged.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

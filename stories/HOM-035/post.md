@@ -18,7 +18,7 @@ One pumping. Four records, one review.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -27,7 +27,7 @@ One job done updates more than one line.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our 72 Bellwether Farm Road example, one pumping updated the history, the owner's list, the status summary and the yearly calendar.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ One job done updates more than one line.
 🔁 Change it once. Update it everywhere.
 In our farmhouse example, pumping the septic touched four records.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -47,4 +47,4 @@ In our 72 Bellwether Farm Road example, a made-up 1938 farmhouse, the change cam
 
 Asked what changes, the answer said the next pumping would be due three years later, and the overdue item comes off the owner's list and the status summary. The AI drafted updates to four records: Septic pumping history, Owner's upcoming maintenance list, Status summary and Plan — yearly maintenance calendar.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

@@ -19,7 +19,7 @@ The plan outlived the chat it was made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -28,7 +28,7 @@ Most home projects go over budget because the plan was a phone call.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our 72 Bellwether Farm Road example, a new chat read back the saved garage door plan: the scope, the $9,750 budget with contingency and what to verify before quotes.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Most home projects go over budget because the plan was a phone call.
 🗺️ Think it through. Save the final. Then start.
 In our 72 Bellwether Farm Road example, a new chat had the plan.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -48,4 +48,4 @@ The garage door plan was saved only after the planning chat was finished: one re
 
 In a new chat, the plan came back: two insulated steel doors for the two 9 x 7 openings, quiet belt-drive openers with smartphone control and battery backup, $8,500 plus $1,250 contingency ($9,750), and the electrical, framing and headroom, door and opener specs and permits to verify before quotes. Nothing is authorized.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

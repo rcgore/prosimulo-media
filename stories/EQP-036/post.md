@@ -20,7 +20,7 @@ What a buyer would ask. Three records, nothing saved yet.
 
 Send this to your business partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -29,7 +29,7 @@ A buyer asks about the warranty.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our D5 Dozer example, a possible 2027 sale touched the purchase, the condition note and the protection plan.
 Send this to your business partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ A buyer asks about the warranty.
 🔁 Change it once. Update it everywhere.
 In our D5 Dozer example, a possible sale touched three records.
 Send this to your business partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -49,4 +49,4 @@ In our D5 Dozer example, a made-up 2024 Caterpillar D5 grading dozer, the change
 
 Asked what we know about the warranty and history, the answer said the factory warranty ended March 1, 2026, the protection plan runs to February 28, 2029 or 4,000 hours and is transferable subject to Caterpillar's regional terms, every PM is on record through the PM4 at 2,004 hours, and the left blade-angle seep is open. The AI drafted updates to Purchase and Delivery, Current Condition and the Cat Equipment Protection Plan.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

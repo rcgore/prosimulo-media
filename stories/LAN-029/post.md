@@ -21,7 +21,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -30,7 +30,7 @@ Reading the whole rental ordinance at midnight.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Maple Street House example, a new chat said the house is registered, and the open item is to confirm the next inspection date.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -39,7 +39,7 @@ Reading the whole rental ordinance at midnight.
 🧭 Save the plan. Ask if you're still on it.
 In our Maple Street example, a new chat said to confirm the inspection date.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -50,4 +50,4 @@ Maple Street House, a made-up furnished rental in Lititz, is registered and lice
 
 In a new chat, "What's actually open with the borough?" brought back one open item: confirm the inspection date with code enforcement. The registration is about $100 a year, per the records.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

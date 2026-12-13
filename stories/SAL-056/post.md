@@ -17,7 +17,7 @@ The costs were already in the records when the report was due.
 
 Send this to your accountant.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -26,7 +26,7 @@ Expense report time.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Mid-Atlantic Coffee Roasters example, a new chat totaled the quarter's sales costs from the saved records: $402 plus 486 miles.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Expense report time.
 ✅ Save the decision. Check the work against it.
 In our Mid-Atlantic Coffee Roasters example, the records came back as $402 plus 486 miles.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -46,4 +46,4 @@ Three costs were saved: sample kits to Capitol Hill, Old Line, Ironworks and Rid
 
 In a new chat, the answer was $402 plus 486 miles. Asked for revenue against that, it said $4,530.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

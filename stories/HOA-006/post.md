@@ -4,7 +4,7 @@
 
 Every owner wants to know: when can't I drive out?
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The paving schedule outlived the chat it was saved in.
 
 Send this to your neighbors.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
 
 Every owner wants to know: when can't I drive out?
-📎 Attach it. Confirm it. Forget it. When the schedule arrives, send it to your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. When the schedule arrives, send it to your AI and say save it. Nothing is saved until you confirm.
 In our Oak Hollow example, a new chat brought back April 2027, one section at a time, with every home keeping access.
 Send this to your neighbors.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
 
 Every owner wants to know: when can't I drive out?
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Oak Hollow example, a made-up HOA, a new chat brought the answer back.
 Send this to your neighbors.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Oak Hollow example, the paving schedule was attached and saved on
 
 In a new chat, that question brought back April 2027, about three weeks, one section at a time so every home keeps access, with 30 days' notice and a section map.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

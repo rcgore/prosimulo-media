@@ -19,7 +19,7 @@ The breakdown outlived the chat it was made in.
 
 Send this to your business partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -28,7 +28,7 @@ Running a dozer has a dozen line items.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our D5 Dozer example, a new chat read back 2026 by category: about $46,800 through October, fuel first at about $15,259.
 Send this to your business partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Running a dozer has a dozen line items.
 🗺️ Think it through. Save the final. Then start.
 In our D5 Dozer example, a new chat read back the 2026 costs.
 Send this to your business partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -48,4 +48,4 @@ Every 2026 cost was laid out by category and saved only after the chat was finis
 
 In a new chat, the year came back: about $46,800 through October, with fuel at about $15,259, lowboy moves at $9,450, services at $7,885 and insurance at $6,120 at the top.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

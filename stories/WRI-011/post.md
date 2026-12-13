@@ -18,7 +18,7 @@ The map outlived the chat it was made in.
 
 Send this to your writing group.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -27,7 +27,7 @@ Revising without a map is how chapter 14 ends up contradicting chapter 3.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Series Bible example, a new chat gave the structure part by part, from the November storm to Nora's appointment as acting keeper.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Revising without a map is how chapter 14 ends up contradicting chapter 3.
 🗺️ Think it through. Save the final. Then start.
 In our Series Bible example, a new chat had the map.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -47,4 +47,4 @@ The structure was saved only after the planning chat was finished: one record fo
 
 In a new chat, the parts came back in order: Part 1, chapters 1–7, from the November storm to the wreck of the Abigail Ross; Part 2, chapters 8–14, until the Board names Walter Grange keeper; Part 3, chapters 15–22, to Nora's appointment as acting keeper.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

@@ -19,7 +19,7 @@ The spares list came from the records, not a guess at the dock.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ Before a long trip, check the spares list.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Cool Change example, the locker was checked against the spares on record: belts and hose clamps aren't in the 2026 replenishment.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Before a long trip, check the spares list.
 ✅ Save the decision. Check the work against it.
 In our Cool Change example, the 2026 list doesn't name belts or hose clamps.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ Each year's spares were saved: the 2024 kit, the 2025 additions for longer cruis
 
 With a photo of the spares locker, the check said the records list kinds of parts, not counts, so check by kind, and that belts and hose clamps were in the 2024 kit but aren't named in the 2026 replenishment.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

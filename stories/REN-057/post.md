@@ -19,7 +19,7 @@ The quote gets checked against the door we picked.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
@@ -28,7 +28,7 @@ The glass quote is in. Same door you picked?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Upstairs Bathroom Remodel example, the quote was a 48-inch pivot door. The selection is a 60-inch frameless slider.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The glass quote is in. Same door you picked?
 ✅ Save the decision. Check the work against it.
 In our example, the quote was a 48-inch pivot. We picked a 60-inch slider.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -48,4 +48,4 @@ The saved selection is the GD-60-BN: a 60-inch frameless sliding door, 3/8-inch 
 
 The quote was for a 48-inch pivot door. Templating is after tile and grout cure, target December 28, with installation about January 12.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

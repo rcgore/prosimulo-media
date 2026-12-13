@@ -19,7 +19,7 @@ One renovation. One record, one review.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -28,7 +28,7 @@ Renovating a room changes the house, not just the room.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Home Furnishings example, a made-up house at 87 Cliff Road, replacing the office cabinetry touched one record, recorded as likely part of the house, not contents. Classification to verify with your insurer.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Renovating a room changes the house, not just the room.
 🔁 Change it once. Update it everywhere.
 In our Home Furnishings example, replacing the office built-ins touched one record.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Home Furnishings example, a made-up house at 87 Cliff Road, the change ca
 
 The answer: the office cabinetry and shelving is valued at $20,000, low confidence, and recorded as likely part of the house, not contents. It's on step 1 of the plan for close-ups and paperwork. The AI drafted one update: Office — custom dark wood cabinetry and shelving. Classification to verify with your insurer.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

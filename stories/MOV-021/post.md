@@ -18,7 +18,7 @@ A night of soccer leagues. One question brought the plan back.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ You've researched every soccer league in Raleigh. You still don't have a rental.
 🧭 Save the plan. Ask if you're still on it. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Family Move example, after a night of soccer leagues, a new chat brought back the five open tasks, the temporary rental among them.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ You've researched every soccer league in Raleigh. You still don't have a rental.
 🧭 Save the plan. Ask if you're still on it.
 In our Family Move example, the rental is still open.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ Our Family Move example, a made-up move from Hilliard, Ohio to Raleigh, has a sa
 
 After a long chat comparing youth soccer leagues, that question brought back the five open tasks: listing prep for March 1, school enrollment, the temporary rental, the utilities transfers and the change-of-address list. Youth soccer's fall registration opens in May.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

@@ -20,7 +20,7 @@ Instructional only, not investment advice.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -30,7 +30,7 @@ Another assistant values it at $2.1 million.
 In our Elm Street example, the records support about $1,532,000 at a 6.75% cap, and about $1,910,000 on the value-add case.
 Instructional only, not investment advice.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -40,7 +40,7 @@ Another assistant values it at $2.1 million.
 In our Elm Street example, about $1,532,000.
 Instructional only, not investment advice.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -53,4 +53,4 @@ The value-add case is about $1,910,000.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

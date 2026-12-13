@@ -4,7 +4,7 @@
 
 Tax time asks one question first.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention the rent that came in, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -19,25 +19,25 @@ The year's rent outlived the chat it was saved in.
 
 Send this to your accountant.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
 
 Tax time asks one question first.
-💬 Chat it. Confirm it. Forget it. When you mention the rent that came in, your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. When you mention the rent that came in, your AI drafts the record; nothing is saved until you confirm.
 In our Maple Street House example, a new chat brought back $21,375 through November, with February vacant.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
 
 Tax time asks one question first.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Maple Street House example, a new chat had $21,375 through November.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -48,4 +48,4 @@ In our made-up Maple Street House example, a furnished rental in Lititz, the yea
 
 In a new chat, that question brought back $21,375 through November: January $2,025, February vacant during the turnover, and March through November at $2,150.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

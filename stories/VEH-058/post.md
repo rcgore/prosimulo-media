@@ -18,7 +18,7 @@ The notice was checked against what's on file.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -27,7 +27,7 @@ Registration renewal notice.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Travel Trailer example, the renewal notice was checked against the file: $135 paid in April 2026, expires April 30, 2027.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Registration renewal notice.
 ✅ Save the decision. Check the work against it.
 In our Travel Trailer example, the registration expires April 30, 2027. Last paid: $135.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -47,4 +47,4 @@ The registration was saved: it expires April 30, 2027 and renews online in April
 
 When the notice came in, the check pulled it together: paid $135 in April 2026, expires April 30, 2027, and the original is in the home file cabinet with a copy in the trailer's document pouch.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

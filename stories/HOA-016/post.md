@@ -18,7 +18,7 @@ The parking facts outlived the chat they were planned in.
 
 Send this to the rest of the board.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -27,7 +27,7 @@ Boats on the street overnight. Draft a rule before the shouting.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Oak Hollow example, a new chat brought back the two open parking complaints and the January 12 agenda.
 Send this to the rest of the board.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Boats on the street overnight. Draft a rule before the shouting.
 🗺️ Think it through. Save the final. Then start.
 In our Oak Hollow example, a new chat read the facts.
 Send this to the rest of the board.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -47,4 +47,4 @@ The parking facts were saved only after the planning chat was finished: one reco
 
 In a new chat, the facts came back: two open complaints about boats and trailers overnight, parking was 3 of 14 complaints in 2026, and a draft rule is on the January 12, 2027 agenda.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

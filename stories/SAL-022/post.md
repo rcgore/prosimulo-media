@@ -18,7 +18,7 @@ The kit on record beat a prettier box.
 
 Send this to your sales manager.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -27,7 +27,7 @@ Making the sample box prettier instead of sending it.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Mid-Atlantic Coffee Roasters example, a new chat said nobody is waiting on a sample. Four kits went out; two became customers.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Making the sample box prettier instead of sending it.
 🧭 Save the plan. Ask if you're still on it.
 In our Mid-Atlantic Coffee Roasters example, nobody is waiting on a sample.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -47,4 +47,4 @@ The sample kit was already saved: one bag of each size, a valve spec card and th
 
 In a new chat, nobody is waiting to receive one. Four kits went out; Capitol Hill and Old Line became customers. Ironworks is waiting on its owner, back December 1, and Ridgeback's follow-up is overdue.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

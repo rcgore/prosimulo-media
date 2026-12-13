@@ -19,7 +19,7 @@ No single imported record shows which of them you can trust.
 
 Send this to anyone who bought a house with records included.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -28,7 +28,7 @@ You bought the house and the previous owner's records. How much of that can you 
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our 72 Bellwether Farm Road example, a made-up 1938 farmhouse, a new chat found about 100 imported records still open.
 Send this to anyone who bought a house with records included.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ You bought the house and the previous owner's records. How much of that can you 
 🔍 Save it all. Ask what you're missing.
 In our Bellwether example, the import is still open.
 Send this to a new buyer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -48,4 +48,4 @@ The owner's own notes and about 100 records imported from the previous owner wer
 
 In a new chat, that question brought back the owner's own 2026 records, the 2023 septic pumping and the 2025 well test as the ones to rely on. About 100 imported records are not reconciled yet: of those that name a vendor, 33 of 58 don't match the system, eight older issues are still open, and a 2024 appliance repair can't be linked to its problem.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

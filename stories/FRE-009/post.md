@@ -4,7 +4,7 @@
 
 A year later the client asks for the logo files.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention the logo files, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -16,25 +16,25 @@ The file list outlived the chat it was saved in.
 
 Send this to the client.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
 
 A year later the client asks for the logo files.
-💬 Chat it. Confirm it. Forget it. When you mention the logo files, your AI drafts the record. Nothing is saved until you confirm.
+AI forgets. Don't let it. When you mention the logo files, your AI drafts the record. Nothing is saved until you confirm.
 In our Client — Cedar & Pine Bakery Rebrand example, a new chat brought back which logo files were delivered on September 25.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
 
 A year later the client asks for the logo files.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Cedar & Pine example, a new chat had the answer.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -45,4 +45,4 @@ In our made-up Cedar & Pine bakery rebrand, the delivered logo files came up in 
 
 In a new chat, that question brought back the saved answer: Delivered September 25: full-color, one-color and reversed versions, in horizontal and stacked layouts, as SVG, PDF and PNG.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

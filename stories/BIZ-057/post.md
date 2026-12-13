@@ -18,7 +18,7 @@ Demo-first is a candidate, not an approved rule.
 
 Send this to your agency.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -27,7 +27,7 @@ The agency's plan uses a rejected practice.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Northline Travel example, a new chat checked the plan against the saved practices. Demo-first is a candidate.
 Send this to your agency.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The agency's plan uses a rejected practice.
 ✅ Save the decision. Check the work against it.
 In our Northline Travel example, the plan was checked against the saved practices.
 Send this to your agency.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -47,4 +47,4 @@ The practice records were already saved. Sensational durability language was rej
 
 Checked against those records: look for sensational durability language or always-on discounting, keep destinations matched to intent, and treat demonstration-first as a test rather than an approved rule. Demo-first is not approved.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

@@ -4,7 +4,7 @@
 
 Every time jump is an age to recalculate.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep an age chart. When you mention an age, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The ages outlived the chat they were written in.
 
 Send this to your critique partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
 
 Every time jump is an age to recalculate.
-💬 Chat it. Confirm it. Forget it. When you mention an age in chat, your AI drafts the record. Nothing is saved until you confirm.
+AI forgets. Don't let it. When you mention an age in chat, your AI drafts the record. Nothing is saved until you confirm.
 In our series bible example, a new chat brought back that Nora is 24 in 1909.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
 
 Every time jump is an age to recalculate.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our series bible example, a new chat had her age.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up series bible, a casual chat saved the ages rule: Nora, born in 18
 
 Months later, a new chat asked "How old is Nora in 1909?" and got 24, with Walter Grange arriving in October 1909, in chapter 15.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

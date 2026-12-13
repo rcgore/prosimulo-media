@@ -18,7 +18,7 @@ The ROAS, on its own, doesn't show the contribution gap.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -27,7 +27,7 @@ Great ROAS, less money.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Northline Travel example, a made-up luggage brand, a new chat found strong ROAS and a much smaller contribution gain.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Great ROAS, less money.
 🔍 Save it all. Ask what you're missing.
 In our Northline Travel example, a new chat found strong ROAS and a smaller contribution gain.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -47,4 +47,4 @@ A 72-hour 20%-off test for Northline Travel, a made-up luggage brand, was saved 
 
 In a new chat, that question brought back a higher conversion, a lower CAC and strong ROAS, and a contribution gain much smaller than the ROAS suggested. Management decided in December 2025 not to make discounting normal.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

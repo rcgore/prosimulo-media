@@ -19,7 +19,7 @@ One yard. Two records that don't say the same place.
 
 Send this to your business partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -28,7 +28,7 @@ Move the yard, move the paperwork.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our D5 Dozer example, a yard move touched two records, and they disagree: Calera, Oklahoma, and a yard near Purcellville, Virginia.
 Send this to your business partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Move the yard, move the paperwork.
 🔁 Change it once. Update it everywhere.
 In our D5 Dozer example, a yard move touched two records that disagree.
 Send this to your business partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -48,4 +48,4 @@ In our D5 Dozer example, a made-up 2024 Caterpillar D5 grading dozer, the change
 
 Asked where the records say the dozer lives, the answer said they disagree: the purchase record says home base is Calera, Oklahoma, and the November 2026 location record says the owner's yard near Purcellville, Virginia. The AI drafted updates to Purchase and Delivery and Equipment yard and work area.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

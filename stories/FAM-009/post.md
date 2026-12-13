@@ -4,7 +4,7 @@
 
 If your checking account changed tomorrow, how many bills would quietly fail?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The autopay list outlived the chat it was saved in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
 
 If your checking account changed tomorrow, how many bills would quietly fail?
-💬 Chat it. Confirm it. Forget it. Send your autopay list to your AI and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. Send your autopay list to your AI and say save it; nothing is saved until you confirm.
 In our Family Records example, a new chat brought back every bill on autopay, the taxes paid by hand and which card the subscriptions are on.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
 
 If your checking account changed tomorrow, how many bills would quietly fail?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Family Records example, a new chat listed every one.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Family Records example, the autopay list was saved on purpose: el
 
 When the bank sent a new card, a new chat answered that question with everything paid from joint checking, the real estate taxes (July and January) and the car tax (July) paid by hand, and the subscriptions (the newspaper, two streaming services, a gardening magazine) on her credit card.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

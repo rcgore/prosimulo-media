@@ -19,7 +19,7 @@ The records showed what's there and what isn't.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -28,7 +28,7 @@ The district sent its checklist. Do you have everything?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Family Move example, the district checklist was checked against the records: the birth certificates are in the fireproof box, and the report cards aren't in the records.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The district sent its checklist. Do you have everything?
 ✅ Save the decision. Check the work against it.
 In our Family Move example, report cards weren't in the records.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -48,4 +48,4 @@ The district's registration list was saved (proof of residence, each child's bir
 
 When the district checklist arrived, the check said: "Birth certificates: the fireproof box, which travels in the car. Recent report cards: not listed in the records."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

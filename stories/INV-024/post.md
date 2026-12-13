@@ -18,7 +18,7 @@ The plan already said what the closet needs.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -27,7 +27,7 @@ Counting every pair of shoes in the closet.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Home Furnishings example, a new chat said the plan wants close-up photos and any paperwork for the shoe collection in step 1, and a count in step 3.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Counting every pair of shoes in the closet.
 🧭 Save the plan. Ask if you're still on it.
 In our Home Furnishings example, a new chat said: close-ups of the shoes first, then a count.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -47,4 +47,4 @@ Title: An hour after starting on the closet shelves: "What does the plan say to 
 
 In a new chat, the answer came from the plan: close-up photos and any paperwork for the shoe collection in step 1, and a count of the shoes and handbags in step 3, along with books and glassware.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

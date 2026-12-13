@@ -18,7 +18,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to a photographer friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -27,7 +27,7 @@ One more lens will fix everything.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Harbor Lane Studio example, a new chat brought back $77 left in the equipment budget, and a strobe to watch.
 Send this to a photographer friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ One more lens will fix everything.
 🧭 Save the plan. Ask if you're still on it.
 In our Harbor Lane Studio example, the gear came in $77 under budget.
 Send this to a photographer friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -47,4 +47,4 @@ Harbor Lane Studio, a made-up photography studio, had the equipment total saved:
 
 In a new chat, that question brought the total back, plus one strobe that misfired twice at the Cove shoot. New trigger batteries fixed it so far. The camera warranty runs through September 25, 2027.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

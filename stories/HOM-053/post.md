@@ -22,7 +22,7 @@ The tank's size was on record before the bill arrived.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -31,7 +31,7 @@ A propane bill you didn't expect.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our 72 Bellwether Farm Road example, a 450-gallon delivery was checked against the saved tank: 500 gallons, filled to 80%, about 400. The October fill was 380.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -40,7 +40,7 @@ A propane bill you didn't expect.
 ✅ Save the decision. Check the work against it.
 In our farmhouse example, a 450-gallon delivery was more than the tank's fill can hold.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -51,4 +51,4 @@ In our made-up farmhouse example, the propane tank was saved: 500 gallons, lease
 
 When a bill came in for 450 gallons, the check said no: that would be more than a fill can hold. The question for the supplier: check the delivery amount against a 500-gallon tank filled to 80%.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

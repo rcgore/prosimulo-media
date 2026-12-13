@@ -18,7 +18,7 @@ Four saved contracts put the new price in context.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -27,7 +27,7 @@ Renewal storage price up again.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Cool Change example, the $11,900 renewal was checked against four saved contracts: up $1,050, the biggest jump yet.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Renewal storage price up again.
 ✅ Save the decision. Check the work against it.
 In our Cool Change example, the $11,900 renewal was $1,050 over the last contract.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -47,4 +47,4 @@ Every winter storage contract was saved: $9,600, $10,000, $10,400 and $10,850 fo
 
 When the $11,900 renewal arrived, the check put it $1,050 over the 2026/27 contract, the biggest jump yet after increases of $400, $400 and $450. The question for the yard: whether haul-out and spring launch are still included.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

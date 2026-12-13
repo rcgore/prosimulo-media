@@ -4,7 +4,7 @@
 
 Historical fiction lives or dies on names like this.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The agency name outlived the chat it was saved in.
 
 Send this to your editor.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
 
 Historical fiction lives or dies on names like this.
-💬 Chat it. Confirm it. Forget it. Send the agency rule to your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. Send the agency rule to your AI and say save it. Nothing is saved until you confirm.
 In our series bible example, a new chat brought back Board, then Bureau.
 Send this to your editor.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
 
 Historical fiction lives or dies on names like this.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our series bible example, a new chat had the agency name.
 Send this to your editor.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up series bible, the agency rule was saved on purpose: the Lighthous
 
 Months later, that question brought back the rule, and that chapter 20's draft still says "Lighthouse Board" inquiry.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

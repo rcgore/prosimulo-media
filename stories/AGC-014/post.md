@@ -18,7 +18,7 @@ The brief changed once, and the reason didn't get lost.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -27,7 +27,7 @@ Brief v1 was wrong in a useful way.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Fernwood Studio example, a new chat explained what changed between brief v1 and v2, and why.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Brief v1 was wrong in a useful way.
 🗺️ Think it through. Save the final. Then start.
 In our Fernwood Studio example, a new chat explained why the brief changed.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -47,4 +47,4 @@ Brief v2 was saved once it was final, after the session decision, and brief v1 w
 
 In a new chat: v2 replaced the class-type pages with a page for each session plus a /classes calendar, and added Stripe checkout and visit counting without cookies. The reason: 71% of booking questions asked about a date, not a class type.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

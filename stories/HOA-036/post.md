@@ -19,7 +19,7 @@ One big winter. Two records to review.
 
 Send this to the incoming treasurer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -28,7 +28,7 @@ Twelve storms instead of seven.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Your AI finds every record and drafts the updates together. Nothing is saved until you confirm.
 In our Oak Hollow example, the answer was $650 per event beyond ten, with two records to update.
 Send this to the incoming treasurer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Twelve storms instead of seven.
 🔁 Change it once. Update it everywhere.
 In our Oak Hollow example, it's $650 per plow event beyond ten.
 Send this to the incoming treasurer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Oak Hollow example, a made-up homeowners association, the change came as 
 
 The records showed $650 per event beyond ten; Greenline's contract covers up to ten a season at no extra charge, within its $41,000 a year through 2027. Last winter used seven. The AI drafted updates to two records: a 2026–27 snow plowing season record and Year-to-date spending.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

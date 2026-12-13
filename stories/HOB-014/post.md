@@ -18,7 +18,7 @@ The seed-starting steps outlived the chat they were made in.
 
 Send this to a beginner gardener.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -27,7 +27,7 @@ Seed starting is five steps you only do once a year.
 🗺️ Think it through. Save the final. Then start. You think it through, then save only the final version.
 In our Vegetable Garden Log example, a new chat walked through last year from the March 8 start under lights to the April 30 transplant.
 Send this to a beginner gardener.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Seed starting is five steps you only do once a year.
 🗺️ Think it through. Save the final. Then start.
 In our Vegetable Garden Log example, a new chat walked through the steps.
 Send this to a beginner gardener.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -47,4 +47,4 @@ The seed-starting steps were saved only after the planning chat was finished: on
 
 In a new chat, last year came back step by step: seeds in March 8 under LED grow lights on a heat mat, tomatoes 22 of 24 and peppers 9 of 12, hardening off April 20–29, and transplant April 30.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

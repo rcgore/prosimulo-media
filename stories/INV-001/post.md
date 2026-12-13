@@ -4,7 +4,7 @@
 
 Your insurer asks for a list of everything in a room. Could you write it from memory?
 
-📸 Snap it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -20,25 +20,25 @@ The list outlived the chat it was made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
 
 Your insurer asks for a list of everything in a room. Could you write it from memory?
-📸 Snap it. Confirm it. Forget it. Send the room photo to your AI and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. Send the room photo to your AI and say save it; nothing is saved until you confirm.
 In our Home Furnishings example, a made-up house, a new chat brought back the office's 12 items and $30,800 in estimated replacement value.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
 
 Your insurer asks for a list of everything in a room. Could you write it from memory?
-📸 Snap it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our made-up Home Furnishings example, the list came back.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -51,4 +51,4 @@ In a new chat, that question brought back 12 items and $30,800 in replacement va
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

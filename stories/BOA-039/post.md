@@ -18,7 +18,7 @@ One storage question. Two records, one review.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -27,7 +27,7 @@ Storing in the water changes three bills.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Cool Change example, the storage contract includes haul-out and spring launch, so wintering in the water touches the home port record and the spring 2027 plan.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Storing in the water changes three bills.
 🔁 Change it once. Update it everywhere.
 In our Cool Change example, the storage contract includes haul-out and launch.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Cool Change example, a made-up 2023 Sabre 45 Salon Express, the change ca
 
 The answer showed the 2026/27 contract is winter storage on the hard at an Anacortes boatyard, with haul-out and spring launch included, and each haul is when the bottom is inspected. The AI drafted updates to two records: the home port record and the spring 2027 plan.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

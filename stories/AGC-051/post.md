@@ -18,7 +18,7 @@ Done is measured against the record, not the report.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -27,7 +27,7 @@ The agent says done. Done against what?
 ✅ Save the decision. Check the work against it. When the work arrives, ask your AI to check it against the decision.
 In our Fernwood Studio example, a new chat checked Cursor's report against Script 1's saved acceptance checks: if the report doesn't mention the mug, that check is still open.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The agent says done. Done against what?
 ✅ Save the decision. Check the work against it.
 In our Fernwood Studio example, a new chat checked Cursor's report against Script 1.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -47,4 +47,4 @@ Script 1 of the sprint was saved with its acceptance checks: one data file is th
 
 In a new chat, the check listed what the report has to show: the price data file as the only source, and the check failing on a hard-coded test price. If the report doesn't mention the mug, that check is still open.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

@@ -4,7 +4,7 @@
 
 Six weeks into a deal, you can't remember why you picked that cap rate.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention a cap rate in passing, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -19,27 +19,27 @@ Send this to your partner.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
 
 Six weeks into a deal, you can't remember why you picked that cap rate.
-💬 Chat it. Confirm it. Forget it. Mention it in passing and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention it in passing and your AI drafts the record; nothing is saved until you confirm.
 In our made-up Elm Street example, a new chat brought back the 6.75% cap rate and why: the midpoint of the comps, weighted toward the 6.8% Birch Hollow sale.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
 
 Six weeks into a deal, you can't remember why you picked that cap rate.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 Our Elm Street example: 6.75%.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -52,4 +52,4 @@ In a new chat, that question brought back 6.75%: the midpoint of the comparable 
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

@@ -19,7 +19,7 @@ The saved plan caught three mismatches before the signature.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -28,7 +28,7 @@ Read the lease before you sign it, against what you actually need.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Family Move example, the rental lease was checked against the plan: the rent, the three-month minimum and the no-pets rule didn't fit.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Read the lease before you sign it, against what you actually need.
 ✅ Save the decision. Check the work against it.
 In our Family Move example, the lease missed the plan three ways.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -48,4 +48,4 @@ The plan was saved: a two-month rental in Raleigh while house hunting, a $2,000 
 
 When the lease said $2,650 a month, 3-month minimum, no pets, the check found "Three mismatches": the rent is above the budget for even one month, the lease requires three months, and no pets doesn't fit.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

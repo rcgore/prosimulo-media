@@ -4,7 +4,7 @@
 
 Rent's late. What does the lease actually say?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention the late fee, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The late fee outlived the chat it was saved in.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
 
 Rent's late. What does the lease actually say?
-💬 Chat it. Confirm it. Forget it. When you mention the late fee, your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. When you mention the late fee, your AI drafts the record; nothing is saved until you confirm.
 In our Maple Street House example, a new chat brought back rent due the 1st, a $75 fee after the 5th, and one late August.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
 
 Rent's late. What does the lease actually say?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Maple Street House example, a new chat had the $75 fee and one late August.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Maple Street House example, a furnished rental in Lititz, the lat
 
 In a new chat, that question brought back the $75 fee after the 5th, August 2026 rent on August 9, the fee paid with September's rent, and no other late payment so far.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

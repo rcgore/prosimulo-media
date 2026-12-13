@@ -18,7 +18,7 @@ The sectional was on the list all along.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ Shopping for a sectional for a living room you haven't seen.
 🧭 Save the plan. Ask if you're still on it. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Family Move example, after a chat about new sofas, a new chat brought back the keep list: the sectional is already moving.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Shopping for a sectional for a living room you haven't seen.
 🧭 Save the plan. Ask if you're still on it.
 In our Family Move example, the sectional was already on the keep list.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ Our Family Move example, a made-up move from Hilliard, Ohio to Raleigh, has a sa
 
 After a long chat shopping for sofas, that question brought back the list and where it goes: most furniture into Buckeye storage, and a smaller delivery of essentials to the Raleigh rental.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

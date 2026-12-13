@@ -18,7 +18,7 @@ The year's costs outlived the chat they were added up in.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -27,7 +27,7 @@ What does a year of camping really cost?
 🗺️ Think it through. Save the final. Then start. You don't hand your travel partner the first draft. You think it through, then save only the final version. Nothing is saved until you confirm.
 In our Airstream example, a made-up 2021 Flying Cloud 25, a new chat read the 2026 costs back, about $296 a night.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ What does a year of camping really cost?
 🗺️ Think it through. Save the final. Then start.
 In our Airstream example, a new chat read the year's cost.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -47,4 +47,4 @@ The year's costs were saved only after the planning chat was finished: one recor
 
 In a new chat, the total came back at about $296 a night, or about $222 without the one-time batteries. The $320 solar panel is an upgrade and is not in that total.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

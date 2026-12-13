@@ -4,7 +4,7 @@
 
 Bookkeeping is a habit, not a weekend.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't write down how the books work. When you mention a habit in a casual chat, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The habit outlived the chat it was mentioned in.
 
 Send this to a friend starting a business.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
 
 Bookkeeping is a habit, not a weekend.
-💬 Chat it. Confirm it. Forget it. Mention the habit in a casual chat, and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention the habit in a casual chat, and your AI drafts the record; nothing is saved until you confirm.
 In our Harbor Lane Studio example, a new chat brought back how the books are kept: receipts every Friday, reconcile monthly.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
 
 Bookkeeping is a habit, not a weekend.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Harbor Lane Studio example, a new chat knew how the books are kept.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Harbor Lane Studio example (a home-based photography studio in My
 
 In a new chat, that question brought back the software setup, the Friday receipt photos and the monthly reconcile.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

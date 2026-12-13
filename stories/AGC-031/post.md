@@ -19,7 +19,7 @@ One decision. Five records drafted together.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ One owner decision rewrites a script and the roadmap.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Your AI finds every record and drafts the updates together. Nothing is saved until you confirm.
 In our Fernwood Studio example, splitting the pieces 12 and 12 touched five records, including Script 5 and the roadmap.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ One owner decision rewrites a script and the roadmap.
 🔁 Change it once. Update it everywhere.
 In our Fernwood Studio example, the split touched five records, including Script 5.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ Maya decided to split the pieces: 12 stay on Etsy, 12 on the site.
 
 Asked which records and scripts change, the AI named five: the open item on pieces listed on both Etsy and the new shop, Script 5, the sprint roadmap, brief v2's shop of 24 pieces, and ChatGPT's product descriptions. The decision to keep Etsy open until April 18 stays as it is.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

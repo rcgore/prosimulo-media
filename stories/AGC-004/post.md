@@ -4,7 +4,7 @@
 
 Someone's about to upgrade a dependency you already rolled back.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a dependency log. When you mention a rollback in passing, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -19,25 +19,25 @@ The rollback outlived the session it happened in.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
 
 Someone's about to upgrade a dependency you already rolled back.
-💬 Chat it. Confirm it. Forget it. Mention a rollback in passing and your AI offers to save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. Mention a rollback in passing and your AI offers to save it. Nothing is saved until you confirm.
 In our Fernwood Studio example, a new Cursor session brought back why the calendar library stays on version 4 until after launch.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
 
 Someone's about to upgrade a dependency you already rolled back.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Fernwood Studio example, a new Cursor session brought back the rollback.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ A rollback came up in a casual chat and was saved: version 5 of the calendar lib
 
 In a new Cursor session, that question brought back "not before launch," the November 29 rollback, and the plan to revisit in February.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

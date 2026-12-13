@@ -19,7 +19,7 @@ No single renewal shows the trend.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ Insurance, slip and storage all went up. How much?
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Cool Change example, a made-up 2023 Sabre 45, a new chat added up insurance, slip and winter storage: $26,900 the first year and $30,150 now, $3,250 more, about 12%.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Insurance, slip and storage all went up. How much?
 🔍 Save it all. Ask what you're missing.
 In our Cool Change example, a new chat found $3,250 more, about 12%.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ Each year's insurance premium, home slip and winter storage contract for Cool Ch
 
 In a new chat, that question laid out all four years: insurance from $10,900 to $12,100, the slip from $6,400 to $7,200 and winter storage from $9,600 to $10,850. Together: $26,900 the first year and $30,150 now, $3,250 more, about 12%.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

@@ -19,7 +19,7 @@ The book's role was already in the bible.
 
 Send this to your critique partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -28,7 +28,7 @@ Testing Ada's recipes for authenticity.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Lighthouse Keeper's Daughter example, a new chat after 1890s recipes brought back the book's role: Nora learns her penmanship from it.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Testing Ada's recipes for authenticity.
 🧭 Save the plan. Ask if you're still on it.
 In our Lighthouse Keeper's Daughter example, Nora learns her penmanship from the book.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -48,4 +48,4 @@ The Lighthouse Keeper's Daughter, a made-up novel, has a series bible with a sav
 
 After a detour into testing old recipes, that question in a new chat brought back what the book does in the story: Nora finds it in chapter 2 and keeps the logbook in the same careful hand, and writes her own note on its last blank page in chapter 22.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

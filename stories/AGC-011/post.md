@@ -19,7 +19,7 @@ The sprint outlived the chat it was planned in.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ Twenty-five rounds of planning in chat. One clean sprint saved.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Fernwood Studio example, a new session read script 1 from the saved sprint, and what it must not do.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Twenty-five rounds of planning in chat. One clean sprint saved.
 🗺️ Think it through. Save the final. Then start.
 In our Fernwood Studio example, a new session read script 1.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The sprint was saved only after the planning chat was finished: a master record,
 
 In a new Cursor session, script 1 is one price source, and it must not change frameworks, upgrade the calendar library, or add gift cards, live chat or new features.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

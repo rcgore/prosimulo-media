@@ -18,7 +18,7 @@ Neither note shows that on its own.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -27,7 +27,7 @@ Half the seed order is already in your fridge.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Vegetable Garden Log example, a new chat found leftover seed for all four tomatoes on the 2027 order already in the fridge, so only a Brandywine packet (if kept) and peppers may be needed.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Half the seed order is already in your fridge.
 🔍 Save it all. Ask what you're missing.
 In our Vegetable Garden Log example, a new chat found leftover seed for all four.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -47,4 +47,4 @@ The 2026 seed purchase, plantings, germination and leftover seed for Vegetable G
 
 In a new chat, that question brought back that the order note lists Sungold, Juliet, Celebrity and Cherokee Purple, but leftover seed for all four is already in the fridge, and tomato seed keeps 4+ years. By that note, only a Brandywine packet (if kept) and peppers may be needed.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

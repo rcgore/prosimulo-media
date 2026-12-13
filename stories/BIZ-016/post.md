@@ -19,7 +19,7 @@ The page plan outlived the chat it was made in.
 
 Send this to your web team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -28,7 +28,7 @@ The product page is the ad's last step.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Northline Travel example, a made-up luggage brand, a new chat read back what the product page rewrite needs: the headline, the supported callouts and what to remove.
 Send this to your web team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The product page is the ad's last step.
 🗺️ Think it through. Save the final. Then start.
 In our Northline Travel example, a new chat read back the page plan.
 Send this to your web team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -48,4 +48,4 @@ The plan was saved only after the planning chat was finished: one record for the
 
 In a new chat, the plan came back: the headline "Designed for repeated travel," callouts limited to the impact-resistant polycarbonate shell, replaceable wheel assemblies and selected serviceable handle and hardware parts, and "Weather Resistant," "Impact Protection" and undefined comparisons removed.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

@@ -19,7 +19,7 @@ One new tender. One record to review.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ New tender, new outboard, new lift?
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Cool Change example, the lift is custom-fitted to the transom, so a new tender has to fit it. One record changes: the tender record.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ New tender, new outboard, new lift?
 🔁 Change it once. Update it everywhere.
 In our Cool Change example, a new tender has to fit the lift.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Cool Change example, a made-up 2023 Sabre 45 Salon Express, the change ca
 
 The records showed a Walker Bay Generation 11 LTE with a Tohatsu 30 hp, a five-year outboard warranty, a two-year lift warranty and a lift custom-fitted to the transom. The AI drafted an update to one record: the tender record.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

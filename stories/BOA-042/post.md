@@ -19,7 +19,7 @@ No single bill shows what an hour costs.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ What does an hour on your boat really cost, all in?
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Cool Change example, a made-up 2023 Sabre 45, a new chat added up $84,977.19 in dated 2026 costs over 145 hours: about $586 an hour.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ What does an hour on your boat really cost, all in?
 🔍 Save it all. Ask what you're missing.
 In our Cool Change example, a new chat found about $586 an engine hour.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ Fuel, insurance, the slip, winter storage, upgrades and the engine hours for Coo
 
 In a new chat, that question brought back $84,977.19 in dated 2026 costs over 145 hours, about $586 an hour, or about $563 without the $3,400 ground-tackle upgrade. Insurance, storage and the slip were about $208 an hour, whether the boat moved or not.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

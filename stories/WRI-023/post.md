@@ -18,7 +18,7 @@ The answer was already in the bible.
 
 Send this to your critique partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -27,7 +27,7 @@ Three hours on Fresnel lenses.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Lighthouse Keeper's Daughter example, a new chat after three hours on lens orders brought back the saved lens: fourth order, fixed white, about 13 nautical miles.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Three hours on Fresnel lenses.
 🧭 Save the plan. Ask if you're still on it.
 In our Lighthouse Keeper's Daughter example, the lens was already saved: fourth order.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -47,4 +47,4 @@ The Lighthouse Keeper's Daughter, a made-up novel, has a series bible with a sav
 
 After three hours of lens research, that question in a new chat brought back what was already there: the fourth-order lens and its fixed white light, the daily polishing and curtains, and the half-tide ledge north of the rock where the Abigail Ross grounds in 1903.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

@@ -19,7 +19,7 @@ One yes. Three records drafted together.
 
 Send this to the client.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
@@ -28,7 +28,7 @@ The client says yes to the add-on. Now it's a new project.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Your AI finds every record and drafts the updates together. Nothing is saved until you confirm.
 In our Cedar & Pine example, approving the templates starts a separate $900 project, not a change to this one.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The client says yes to the add-on. Now it's a new project.
 🔁 Change it once. Update it everywhere.
 In our Cedar & Pine example, the templates stay a separate project.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -48,4 +48,4 @@ The client approved the Instagram templates. Social templates are excluded from 
 
 The quote was nine editable templates for $900 with a two-week turnaround. Dev approves cost, by email. The AI drafted updates to three records: Instagram templates — quote sent, Open — Instagram decision and Change request log.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

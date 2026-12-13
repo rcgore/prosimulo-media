@@ -18,7 +18,7 @@ The routine outlived the chat it was made in.
 
 Send this to your sales manager.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -27,7 +27,7 @@ A pipeline is a habit.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Mid-Atlantic Coffee Roasters example, a new chat read this week: Ridgeback, a call to Brandywine, and Shenandoah Valley.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ A pipeline is a habit.
 🗺️ Think it through. Save the final. Then start.
 In our prospect-list example, a new chat read this week's touches.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -47,4 +47,4 @@ The weekly routine was saved only after the planning chat was finished: Monday, 
 
 In a new chat, this week came back as the overdue Ridgeback follow-up, a phone call to Brandywine, and Shenandoah Valley, the largest prospect not yet contacted.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

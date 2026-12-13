@@ -17,7 +17,7 @@ The limits to compare against were already on record.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -26,7 +26,7 @@ Renewal notice. Same limit?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Harbor Lane Studio example, a new chat set the renewal next to both saved policies: limits, deductible and premiums.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Renewal notice. Same limit?
 ✅ Save the decision. Check the work against it.
 In our Harbor Lane Studio example, both policies' limits were on record.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -46,4 +46,4 @@ Both policies were saved October 1: general liability from Seaboard Mutual (fict
 
 When the renewal notice arrived, the check listed both policies' limits, deductible and premiums to compare against.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

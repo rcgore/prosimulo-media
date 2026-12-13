@@ -18,7 +18,7 @@ Last year's answer was on record, down to the dates.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -27,7 +27,7 @@ Same fertilizer as last year?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Vegetable Garden Log example, last year was one bag of organic granular tomato fertilizer, applied at transplant and at first fruit set.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Same fertilizer as last year?
 ✅ Save the decision. Check the work against it.
 In our Vegetable Garden Log example, last year was one $22 bag, organic granular.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -47,4 +47,4 @@ Last year's fertilizer was saved as an expense (organic granular tomato fertiliz
 
 With a photo of the new bag label in hand, the check pulled up both: an organic granular tomato fertilizer, one bag for $22, applied at transplant and at first fruit set.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

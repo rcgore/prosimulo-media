@@ -18,7 +18,7 @@ Layup was saved. What's left is the startup, not the truck.
 
 Send this to your operator.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -27,7 +27,7 @@ February: ready for spring work?
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Heavy Machinery - D5 Dozer example, a new chat brought back what's left: preseason, the open seep, and PM1 at 2,250.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ February: ready for spring work?
 🧭 Save the plan. Ask if you're still on it.
 In our Heavy Machinery - D5 Dozer example, preseason and the open seep are what's left.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -47,4 +47,4 @@ The 2025 winter layup was saved: the machine was cleaned, greased, fueled, disco
 
 In a new chat dated February 20, that question brought back what's left: the dealer's preseason inspection, with grade-control startup and Product Link checks, the still-open left blade-angle seep, and PM1 at 2,250 hours.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

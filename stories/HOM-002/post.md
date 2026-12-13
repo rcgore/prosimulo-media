@@ -4,7 +4,7 @@
 
 The septic truck is here. Nobody knows where the lid is.
 
-📸 Snap it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The lid's location outlived the chat it was saved in.
 
 Send this to anyone who's ever bought a house with septic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
 
 The septic truck is here. Nobody knows where the lid is.
-📸 Snap it. Confirm it. Forget it. Snap the yard, say where the lid is, and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Take a picture of the yard, say where the lid is, and your AI drafts the record; nothing is saved until you confirm.
 In our 72 Bellwether Farm Road example, a new chat brought back where the lid is and where the truck can't park.
 Send this to anyone who's ever bought a house with septic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
 
 The septic truck is here. Nobody knows where the lid is.
-📸 Snap it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our 72 Bellwether Farm Road example, a new chat knew.
 Send this to anyone who's ever bought a house with septic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up 72 Bellwether Farm Road example (a 1938 farmhouse), a photo of th
 
 In a new chat, the answer came back from the saved record: "The 1,000-gallon concrete tank's access lid is about 22 feet from the northeast corner of the house. The leach field is in the open area behind the barn; don't park vehicles on it."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

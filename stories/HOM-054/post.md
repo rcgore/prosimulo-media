@@ -21,7 +21,7 @@ The quote and the warranty dates, side by side with the invoice.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -30,7 +30,7 @@ The invoice says 'parts covered.' Then why is there a charge?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our 72 Bellwether Farm Road example, the invoice was checked against the saved $95 quote and the warranty: parts covered to June 2031, labor billed since June 2023.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -39,7 +39,7 @@ The invoice says 'parts covered.' Then why is there a charge?
 ✅ Save the decision. Check the work against it.
 In our farmhouse example, the $95 quote and warranty dates came back.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -50,4 +50,4 @@ In our made-up farmhouse example, the October 2026 furnace tune-up left an open 
 
 When the invoice came in, flame sensor $95 plus labor, the check laid it out: the part may be covered by the parts warranty, but labor is billed. The invoice should show the part, possibly covered, and labor billed separately.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

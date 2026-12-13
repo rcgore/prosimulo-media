@@ -17,7 +17,7 @@ What belongs on A1 was on record long after the chat that saved it.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -26,7 +26,7 @@ Rack labels drift from records.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Wine Collection example, a photo of rack A1 was checked against the saved records: 59 bottles should be there.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Rack labels drift from records.
 ✅ Save the decision. Check the work against it.
 In our Wine Collection example, the records said what belongs on rack A1: 59 bottles.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -46,4 +46,4 @@ Each bottle was saved with its rack, including six 2019 Marchesi Antinori Guado 
 
 When a photo of the rack arrived, the check listed what should be there, 59 bottles, about $11,590, to compare against the labels.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

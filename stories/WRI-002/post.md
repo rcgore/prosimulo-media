@@ -4,7 +4,7 @@
 
 One small trait, twenty-two chapters to keep straight.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a series bible in a spreadsheet. When you mention a trait, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The handedness rule outlived the chat it was made in.
 
 Send this to your critique partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
 
 One small trait, twenty-two chapters to keep straight.
-💬 Chat it. Confirm it. Forget it. When you mention a trait in chat, your AI drafts the record. Nothing is saved until you confirm.
+AI forgets. Don't let it. When you mention a trait in chat, your AI drafts the record. Nothing is saved until you confirm.
 In our series bible example, a new chat brought back that she writes left-handed.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
 
 One small trait, twenty-two chapters to keep straight.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our series bible example, a new chat had the answer.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up series bible for The Lighthouse Keeper's Daughter, a casual chat 
 
 Months later, in a new chat, "Is Nora left-handed, and where does it show?" brought back that answer, including the official log from 1898 and the private logbook as evidence at the 1912 inquiry.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

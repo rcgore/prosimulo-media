@@ -4,7 +4,7 @@
 
 Readers love the dog. Don't let it come back from the dead.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a character sheet. When you mention the dog, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The dog's record outlived the chat it was made in.
 
 Send this to your critique partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
 
 Readers love the dog. Don't let it come back from the dead.
-💬 Chat it. Confirm it. Forget it. When you mention the dog, your AI drafts the record. Nothing is saved until you confirm.
+AI forgets. Don't let it. When you mention the dog, your AI drafts the record. Nothing is saved until you confirm.
 In our series bible example, a new chat brought back that it's undecided.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
 
 Readers love the dog. Don't let it come back from the dead.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our series bible example, a new chat had the dog.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up series bible, a casual chat saved Ballast: a black-and-white coll
 
 Months later, "Is Ballast still alive in 1912?" came back undecided. He arrives about 2 in 1899, so he is about 15 in 1912, and whether he is alive in Part 3 is an open decision.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

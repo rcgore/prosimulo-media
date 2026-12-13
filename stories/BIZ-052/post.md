@@ -18,7 +18,7 @@ The approved title is "Organize every work trip."
 
 Send this to your designer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -27,7 +27,7 @@ The mockup looks just like a ChatGPT answer.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Northline Travel example, a new chat checked the mockup against the saved ChatGPT ad rules.
 Send this to your designer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The mockup looks just like a ChatGPT answer.
 ✅ Save the decision. Check the work against it.
 In our Northline Travel example, the mockup was checked against the saved ad rules.
 Send this to your designer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -47,4 +47,4 @@ The ChatGPT ad rules were already saved. Creative has to stay distinguishable fr
 
 Checked against those rules, the mockup has two things to clear: it can't look like ChatGPT's own interface or voice, and it has to follow that square-image pattern. The approved title is "Organize every work trip."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

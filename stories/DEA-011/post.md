@@ -22,7 +22,7 @@ Send this to your partner.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -32,7 +32,7 @@ Most bad deals start with an offer and end with a spreadsheet.
 In our Elm Street example, a new chat walked the underwriting from rent and vacancy through the cap rate and the value-add.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -42,7 +42,7 @@ Most bad deals start with an offer and end with a spreadsheet.
 In our Elm Street example.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -55,4 +55,4 @@ In a new chat, it came back: EGI $178,296, expenses $74,884, NOI $103,412, value
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

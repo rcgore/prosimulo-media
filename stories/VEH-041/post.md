@@ -18,7 +18,7 @@ One mention in a trip note never became an open issue.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -27,7 +27,7 @@ The problem you mentioned once is the one nobody fixes.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Flying Cloud example, a made-up 2021 Airstream Flying Cloud 25, a new chat found the awning arm squeak from July was never logged as an open issue.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The problem you mentioned once is the one nobody fixes.
 🔍 Save it all. Ask what you're missing.
 In our Flying Cloud example, a new chat found the squeak was never logged.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -47,5 +47,5 @@ The trip notes and open issues for the Flying Cloud, a made-up 2021 Airstream, w
 
 In a new chat, that question brought back the awning arm squeak from the July Outer Banks trip. It was never logged as an open issue. The drawer latch and window stain were written down the day they happened, so they're still on the list.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream
 

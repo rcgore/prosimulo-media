@@ -19,7 +19,7 @@ The list was saved before the zip was made.
 
 Send this to the client.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
@@ -28,7 +28,7 @@ Zip file ready. Anything missing?
 ✅ Save the decision. Check the work against it. When the work arrives, ask your AI to check it against the decision.
 In our Cedar & Pine example, a new chat compared the delivery folder with the saved delivery list, from the logo pack to the brand guidelines sheet. It goes out December 11.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Zip file ready. Anything missing?
 ✅ Save the decision. Check the work against it.
 In our Cedar & Pine example, a new chat compared the folder with the saved delivery list.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -48,4 +48,4 @@ The final file delivery list was saved for the December 11 package: logo pack; p
 
 With the zip file ready, a new chat brought back the delivery list to compare against the folder, and when it goes out: December 11.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

@@ -4,7 +4,7 @@
 
 Art is the one thing an adjuster won't take your word on.
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The appraisal outlived the chat it was saved in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
 
 Art is the one thing an adjuster won't take your word on.
-📎 Attach it. Confirm it. Forget it. Send the appraisal to your AI and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. Send the appraisal to your AI and say save it; nothing is saved until you confirm.
 In our Home Furnishings example, a made-up house, a new chat brought back the $35,000 appraisal from September 2026 and the report behind it.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
 
 Art is the one thing an adjuster won't take your word on.
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our made-up Home Furnishings example, a new chat had the appraisal and its date.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -49,4 +49,4 @@ In a new chat, that question brought back $35,000 replacement value, appraised i
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

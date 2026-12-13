@@ -17,7 +17,7 @@ The records showed what was still open.
 
 Send this to your accountant.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -26,7 +26,7 @@ Before you send the year to your accountant, check it.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Maple Street House example, the check found rent recorded through November and a $240 garage door repair with only a phone quote on file.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Before you send the year to your accountant, check it.
 ✅ Save the decision. Check the work against it.
 In our Maple Street House example, a $240 repair had no invoice on file.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -46,4 +46,4 @@ Title: When the 2026 totals arrived: "Check our 2026 rent and repair totals for 
 
 The check found rent at $21,375 through November, so December would make it $23,525, and repairs at $950, but the garage door's $240 is a phone quote with no invoice on file.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

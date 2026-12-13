@@ -19,7 +19,7 @@ One frost forecast. One record to review.
 
 Send this to your garden partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -28,7 +28,7 @@ A late frost moves the whole spring.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Vegetable Garden Log example, a possible April 28 frost touched one record: Plan — 2027 season roadmap.
 Send this to your garden partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ A late frost moves the whole spring.
 🔁 Change it once. Update it everywhere.
 In our Vegetable Garden Log example, a possible April 28 frost touched one record.
 Send this to your garden partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Vegetable Garden Log example, a made-up six-bed garden in West Chester, P
 
 The answer: the plan is to transplant in late April, after the April 20 average last frost, following hardening off April 20–29. Last year's last frost was April 17. A frost on April 28 would fall right at transplant time. The AI drafted an update to one record: Plan — 2027 season roadmap.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

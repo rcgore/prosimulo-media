@@ -17,7 +17,7 @@ The open list outlived the chat that wandered off it.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -26,7 +26,7 @@ Browsing 30-footers when the window still leaks.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Flying Cloud example, a new chat brought back what's open: the window leak, the unordered latch part, and a squeak never logged.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Browsing 30-footers when the window still leaks.
 🧭 Save the plan. Ask if you're still on it.
 In our Flying Cloud example, a new chat named what's still open.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -46,4 +46,4 @@ The Flying Cloud, a made-up 2021 Airstream Flying Cloud 25, has a saved status s
 
 After a long chat about bigger trailers, a new chat asked what's open on the trailer we have. The answer: "The front window leak, with the dealer checking the gasket and frame sealant on April 6, and the drawer latch, with a $24 part identified but not ordered. The awning arm squeak from July was never logged."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

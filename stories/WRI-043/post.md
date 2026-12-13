@@ -19,7 +19,7 @@ No single chapter record shows that conflict.
 
 Send this to your critique partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -28,7 +28,7 @@ A secret is only a secret if you track who knows.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Lighthouse Keeper's Daughter example, a new chat traced who knew, and caught chapter 17 having Ward learn it in 1910, which conflicts with chapter 8.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ A secret is only a secret if you track who knows.
 🔍 Save it all. Ask what you're missing.
 In our Lighthouse Keeper's Daughter example, chapter 17 conflicts with chapter 8.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -48,4 +48,4 @@ The chapter timeline of The Lighthouse Keeper's Daughter, a made-up novel, was s
 
 In a new chat, that question brought back "In chapter 8 Samuel tells Ward privately it was Nora." and "But chapter 17 has Ward learn it from Samuel's old letter in 1910, which conflicts with chapter 8."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

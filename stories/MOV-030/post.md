@@ -19,7 +19,7 @@ A chat about everything. One question showed where the plan stands.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -28,7 +28,7 @@ Halfway through planning a move, are you ahead or just busy?
 🧭 Save the plan. Ask if you're still on it. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Family Move example, after a chat about schools, sofas and soccer, a new chat laid out what's done and what's due in February.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Halfway through planning a move, are you ahead or just busy?
 🧭 Save the plan. Ask if you're still on it.
 In our Family Move example, a new chat showed what's done and what's due.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -48,4 +48,4 @@ Our Family Move example, a made-up move from Hilliard, Ohio to Raleigh, has a sa
 
 After a sprawling chat, that question brought back where things stand: the movers, the realtor, the pre-approval and the start date are done; decluttering runs through February 20; the painter, the hall carpet and the pre-approval refresh (it expires February 16) are due this month; and the listing is March 1.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

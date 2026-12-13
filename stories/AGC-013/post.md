@@ -18,7 +18,7 @@ The script outlived the chat it was written in.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -27,7 +27,7 @@ One prompt per job. Saved where every agent can read it.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Fernwood Studio example, a new Cursor session read what Script 1 changes and how to know it worked.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ One prompt per job. Saved where every agent can read it.
 🗺️ Think it through. Save the final. Then start.
 In our Fernwood Studio example, Cursor read what Script 1 changes.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -47,4 +47,4 @@ Script 1 was saved as its own record only once the planning was final: prices fr
 
 In a new Cursor session, it makes one data file the only source of prices and adds a check that fails the build if any page or template contains a price not in that file. You'll know it worked when no page shows $65 and the check fails when a test price is hard-coded.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

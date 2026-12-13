@@ -18,7 +18,7 @@ One firm closing. Seven records, one review.
 
 Send this to your kids.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -27,7 +27,7 @@ Your attorney retires. They hold your originals and a key.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Your AI finds every record and drafts the updates together. Nothing is saved until you confirm.
 In our Family Records example, a made-up household, a new firm would touch seven records.
 Send this to your kids.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Your attorney retires. They hold your originals and a key.
 🔁 Change it once. Update it everywhere.
 In our Family Records example, seven records change.
 Send this to your kids.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Family Records example, a made-up household, the change came as one line:
 
 The signed original wills, the original powers of attorney, a copy of the deed, a copy of the military discharge papers and the second safe deposit box key. The emergency note names them as the second call. Records to update: Wills, Power of attorney, House deed, Military discharge papers, Spare keys, Contact — family attorney, and Where to start in an emergency.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

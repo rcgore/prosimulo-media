@@ -19,7 +19,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -28,7 +28,7 @@ Researching more solar before the anode is replaced.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Flying Cloud example, a new chat brought back the spring list, from the mid-April pickup and April 6 service to a May shakedown.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Researching more solar before the anode is replaced.
 🧭 Save the plan. Ask if you're still on it.
 In our Flying Cloud example, a new chat brought back the spring list.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -48,4 +48,4 @@ The Flying Cloud, a made-up 2021 Airstream Flying Cloud 25, has a saved 2027 sea
 
 After a long chat about more solar, a new chat asked what's actually on our spring list. The answer: "Pick up from storage mid-April, de-winterize, the April 6 dealer service with the window inspection, registration by April 30, install the drawer latch, then a three-night shakedown in May."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

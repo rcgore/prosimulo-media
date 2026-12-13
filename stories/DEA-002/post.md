@@ -4,7 +4,7 @@
 
 The rent roll is the deal.
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -20,27 +20,27 @@ Send this to your partner.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
 
 The rent roll is the deal.
-📎 Attach it. Confirm it. Forget it. Attach the rent roll and say save it; your AI pulls out what matters and drafts the record, and nothing is saved until you confirm.
+AI forgets. Don't let it. Attach the rent roll and say save it; your AI pulls out what matters and drafts the record, and nothing is saved until you confirm.
 In our made-up Elm Street example, a new chat brought back $187,680 a year scheduled and the one vacancy: 4A, empty since September 1.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
 
 The rent roll is the deal.
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our made-up Elm Street example, a new chat brought back the rent roll.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -53,4 +53,4 @@ In a new chat, that question brought back gross scheduled rent of $187,680 a yea
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

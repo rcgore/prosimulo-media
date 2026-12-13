@@ -16,7 +16,7 @@ The count of bottles and the estimate per bottle tell different stories.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -25,7 +25,7 @@ Burgundy is a small share of bottles. Is it a small share of value?
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Wine Collection example, a made-up home cellar, a new chat found Bordeaux about $634 a bottle and Burgundy about $493, across 105 Burgundy bottles.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -34,7 +34,7 @@ Burgundy is a small share of bottles. Is it a small share of value?
 🔍 Save it all. Ask what you're missing.
 In our Wine Collection example, a new chat found Bordeaux at about $634.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -45,4 +45,4 @@ Each bottle in a made-up home cellar was saved with its region and its estimate.
 
 In a new chat, Bordeaux was about $634 a bottle across 204 bottles and Burgundy about $493 across 105. Australia led by country, about $594, then France, about $500.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

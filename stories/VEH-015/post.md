@@ -17,7 +17,7 @@ The shakedown plan outlived the chat it was made in.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -26,7 +26,7 @@ Find problems 50 miles from home, not 500.
 🗺️ Think it through. Save the final. Then start. You don't hand your travel partner the first draft. You think it through, then save only the final version. Nothing is saved until you confirm.
 In our Airstream example, a made-up 2021 Flying Cloud 25, a new chat read what the mid-May shakedown is for, and what is still open.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Find problems 50 miles from home, not 500.
 🗺️ Think it through. Save the final. Then start.
 In our Airstream example, a new chat read the shakedown plan.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -46,4 +46,4 @@ The shakedown was saved only after the planning chat was finished: one record fo
 
 In a new chat, the open items came back with the plan: the front window leak (gasket or frame sealant), the drawer latch part not yet ordered, and the awning arm squeak noted on the July trip.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

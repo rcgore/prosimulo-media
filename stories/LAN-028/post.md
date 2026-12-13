@@ -22,7 +22,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -31,7 +31,7 @@ Picking paint for a turnover that may not happen.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Maple Street House example, a new chat said a turnover is not planned yet. The renewal decision is open through December 30.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -40,7 +40,7 @@ Picking paint for a turnover that may not happen.
 🧭 Save the plan. Ask if you're still on it.
 In our Maple Street example, a new chat said no turnover is planned yet.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -51,4 +51,4 @@ Maple Street House, a made-up furnished rental in Lititz, has the renewal decisi
 
 In a new chat, "Is a turnover even planned?" came back not yet. Asked what a turnover would involve: the eight-step checklist from last February's turnover.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

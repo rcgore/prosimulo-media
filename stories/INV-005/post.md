@@ -4,7 +4,7 @@
 
 The dryer quits. Is it still under warranty?
 
-📸 Snap it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -19,30 +19,30 @@ The warranty date outlived the chat it was saved in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
 
 The dryer quits. Is it still under warranty?
-📸 Snap it. Confirm it. Forget it. Send a photo of the labels to your AI and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. Send a photo of the labels to your AI and say save it; nothing is saved until you confirm.
 In our Home Furnishings example, a made-up house, a new chat brought back the March 2024 purchase and the store plan that runs through March 2029.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
 
 The dryer quits. Is it still under warranty?
-📸 Snap it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our made-up Home Furnishings example, a new chat knew which plan still covers it.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
 
-Title: Months after snapping the appliance labels: "The dryer's not heating. Is it still covered?"
+Title: Months after taking a picture of the appliance labels: "The dryer's not heating. Is it still covered?"
 
 The dryer quits. Is it still under warranty? In our made-up Home Furnishings example (a house at 87 Cliff Road), a photo of the washer and dryer labels was sent to the AI to save: an LG pair bought in March 2024 for $2,300. The owner added the store protection plan that runs through March 2029. Nothing was saved until Confirm.
 
@@ -50,4 +50,4 @@ In a new chat, that question came back with yes, by the store plan: the 1-year m
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

@@ -18,7 +18,7 @@ No single record puts the chapters and the feedback side by side.
 
 Send this to your critique partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -27,7 +27,7 @@ Every reader said the middle. What's there?
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Lighthouse Keeper's Daughter example, a new chat set chapters 10–13 beside the beta feedback: cut about 4,000 words, possibly by combining chapters 12 and 13.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Every reader said the middle. What's there?
 🔍 Save it all. Ask what you're missing.
 In our Lighthouse Keeper's Daughter example, the goal is to cut about 4,000 words.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -47,4 +47,4 @@ The middle chapters of The Lighthouse Keeper's Daughter, a made-up novel, were s
 
 In a new chat, that question brought back "Beta readers said the middle drags." and "The goal is to cut about 4,000 words, possibly by combining chapters 12 and 13."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

@@ -18,7 +18,7 @@ The bed history outlived the chat it was made in.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -27,7 +27,7 @@ Crop rotation is easy if you know where everything was.
 🗺️ Think it through. Save the final. Then start. You think it through, then save only the final version.
 In our Vegetable Garden Log example, a new chat caught that bed 2 held tomatoes in 2025, so only beds 3 and 6 were clear both years.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Crop rotation is easy if you know where everything was.
 🗺️ Think it through. Save the final. Then start.
 In our Vegetable Garden Log example, a new chat caught the bed 2 slip.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -47,4 +47,4 @@ The plan for the 2027 tomato beds was saved only after the planning chat was fin
 
 In a new chat, the answer caught the problem: the draft says beds 2–3, but bed 2 held tomatoes in 2025. Only beds 3 and 6 were clear both years, bed 6 has garlic until early July, and 8 plants need two beds.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

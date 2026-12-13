@@ -18,7 +18,7 @@ The compost routine outlived the chat it was made in.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -27,7 +27,7 @@ Two bins, six months, free soil.
 🗺️ Think it through. Save the final. Then start. You think it through, then save only the final version.
 In our Vegetable Garden Log example, a new chat explained the two bins, what goes in, and why the blighted Brandywine leaves stayed out.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Two bins, six months, free soil.
 🗺️ Think it through. Save the final. Then start.
 In our Vegetable Garden Log example, a new chat explained the two bins and what stays out.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -47,4 +47,4 @@ The compost routine was saved only after the planning chat was finished: one rec
 
 In a new chat, it came back: two bins behind the shed for kitchen scraps, leaves and spent plants, but not diseased ones; turned monthly, with one bin ready about every 6 months for the beds in spring. The blighted Brandywine leaves were bagged, not composted.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

@@ -19,7 +19,7 @@ One roof. Two records drafted together.
 Send this to your partner.
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -29,7 +29,7 @@ The roof can't wait. What moves?
 In our Elm Street example, a made-up 12-unit deal, putting the roof in year one touched equity needed and the capital summary.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -39,7 +39,7 @@ The roof can't wait. What moves?
 In our Elm Street example, the roof touches two records.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -52,4 +52,4 @@ The cash plan excludes the roof. $635,200 at closing, or $707,200 with the renov
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

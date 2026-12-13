@@ -18,7 +18,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -27,7 +27,7 @@ February: is the trailer ready for spring?
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Flying Cloud example, a new chat on February 20 brought back what's left, starting with the March 18 insurance renewal.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ February: is the trailer ready for spring?
 🧭 Save the plan. Ask if you're still on it.
 In our Flying Cloud example, a new chat said what's next: the March 18 renewal.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -47,4 +47,4 @@ The Flying Cloud, a made-up 2021 Airstream Flying Cloud 25, has a saved status s
 
 In a new chat, that question brought back the January storage visit as due by now, then everything still to come, from the March 18 insurance renewal to Acadia on June 14. It also flagged that the April 6 dealer service conflicts with the mid-April storage pickup.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

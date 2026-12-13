@@ -19,7 +19,7 @@ The plan outlived the chat it was made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -28,7 +28,7 @@ Your inventory is done. Now make it hold up.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Home Furnishings example, a new chat read the plan back in order, starting with close-ups of the four biggest low-confidence items.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Your inventory is done. Now make it hold up.
 🗺️ Think it through. Save the final. Then start.
 In our Home Furnishings example, a new chat read back the plan.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -48,4 +48,4 @@ The plan to strengthen the inventory was saved as one record, and only after the
 
 In a new chat, step 1 came back first: close-up photos and paperwork for the closet cabinetry, wine racking, office cabinetry and shoe collection. Wine, the car and jewelry aren't part of it.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

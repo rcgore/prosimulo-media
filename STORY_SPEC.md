@@ -81,7 +81,7 @@ The last slide is always the standard close (slide 5; slide 4 in Map it out). Th
 
 | # | Structure | What it shows | Habit line |
 |---|---|---|---|
-| 1 | **Remember it** | Save something, forget it, and the AI brings it back when it matters. | `💬 Chat it. Confirm it. Forget it.` (or 📸/📎) |
+| 1 | **Remember it** | Save something, forget it, and the AI brings it back when it matters. | `AI forgets. Don't let it.` (founder, December 13, 2026; replaces "Chat it. Confirm it. Forget it.") |
 | 2 | **Map it out** | Think it through in chat (often 20–30 rounds), save only the final version: a master record, a roadmap record and one record per part. Nothing starts until the whole thing is mapped. | `🗺️ Think it through. Save the final. Then start.` |
 | 3 | **Stay on course** | A long chat drifts to the latest shiny thing. The saved plan pulls it back to the intent. | `🧭 Save the plan. Ask if you're still on it.` |
 | 4 | **Change it once** | One thing changes. The AI finds every record it touches and drafts the updates, so the whole plan stays consistent. | `🔁 Change it once. Update it everywhere.` |
@@ -204,18 +204,16 @@ Approved December 13, 2026 for the next rebuild of the stories. Where it conflic
 
 ## 4. Post text (founder-approved format, BIZ-001 style)
 
-Every post ends with the same two lines:
+Every post ends with the same two lines (founder, December 13, 2026):
 ```
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/<landing>
 ```
 - Use plain links only: no tracking codes, no shorteners.
 - Use the Item's own landing link in the post text; slide 5 points to the Showcase.
 
-**Habit line, with emoji:**
-- `💬 Chat it. Confirm it. Forget it.`
-- `📸 Take a picture. Confirm it. Forget it.`
-- `📎 Attach it. Confirm it. Forget it.`
+**Habit line:**
+- Remember it: `AI forgets. Don't let it.` (founder, December 13, 2026: "Forget it" clashed with the campaign hook; the old "Chat it / Snap it / Attach it. Confirm it. Forget it." lines are retired). Say "take a picture", never "snap".
 - For the other five structures, use the structure's habit line in section 2a.
 
 **Hook and forward line (every format):**
@@ -245,7 +243,7 @@ prosimulo.ai/<landing>
 
 **Reddit (r/ProSimulo only; Postpone account 72328; publishing DRAFT):**
 - Title: "[Time] after [moment]: "[question]?""
-- Body: two short paragraphs (the save, then the recall) and "ProSimulo gives your AI a memory you control. Example: prosimulo.ai/<landing>".
+- Body: two short paragraphs (the save, then the recall) and "ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/<landing>".
 - Attach the 5 slides.
 - Write no "Disclosure:" label.
 - Posts in topic subreddits are optional and teach a method in plain words: "I'm building ProSimulo… made-up … we use for demos."

@@ -17,7 +17,7 @@ The accountant's words came back as the accountant's words.
 
 Send this to your accountant.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -26,7 +26,7 @@ The accountant sends a January estimate.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Harbor Lane Studio example, when the estimate letter arrived, a new chat brought back the accountant's saved guidance on the January 15 estimate.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ The accountant sends a January estimate.
 ✅ Save the decision. Check the work against it.
 In our Harbor Lane Studio example, the accountant's earlier guidance came back.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -46,4 +46,4 @@ The accountant's guidance was saved November 12: because startup equipment may b
 
 When the estimate letter arrived, a new chat brought that guidance back as the accountant's words, with the January 15 date.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

@@ -20,7 +20,7 @@ The records kept track of who did what.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -29,7 +29,7 @@ Four assistants, one project. Who did what?
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Fernwood Studio example, a new chat mapped who did what across Claude, ChatGPT, Cursor and Grok, and found that where they conflicted, the record won.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Four assistants, one project. Who did what?
 🔍 Save it all. Ask what you're missing.
 In our Fernwood Studio example, a new chat mapped who did what, and where the record won.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -49,4 +49,4 @@ An assistant activity log, the copy checks, Grok's checkout review and Cursor's 
 
 In a new chat, the answer: "Where they conflicted, the record won: Claude caught ChatGPT's old prices and gift card line, Grok caught Cursor's gift card field and $65 price, and Cursor kept the 10-minute hold over Grok's suggestion."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

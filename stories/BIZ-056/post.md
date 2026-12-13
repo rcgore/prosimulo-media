@@ -16,7 +16,7 @@ The approved page on record is the Waypoint 38 landing page: specs, warranty and
 
 Send this to your web team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -25,7 +25,7 @@ The page is live. Does it have what WTR-06 required?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Northline Travel example, a new chat checked the product page against WTR-06.
 Send this to your web team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -34,7 +34,7 @@ The page is live. Does it have what WTR-06 required?
 ✅ Save the decision. Check the work against it.
 In our Northline Travel example, the product page was checked against WTR-06.
 Send this to your web team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -45,4 +45,4 @@ The product-page requirement was already saved. WTR-06 sets the headline "Design
 
 Checked against WTR-06, that is the list. The approved page on record is the Waypoint 38 landing page: specs, warranty and serviceability.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

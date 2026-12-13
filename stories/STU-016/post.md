@@ -18,7 +18,7 @@ The timeline outlived the chat it was made in.
 
 Send this to your study group.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -27,7 +27,7 @@ prosimulo.ai/history-paper
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our History 210 example, a new chat read the events from 1935 to 1939 in order.
 Send this to your study group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ prosimulo.ai/history-paper
 🗺️ Think it through. Save the final. Then start.
 In our History 210 example, a new chat read the 1935–1939 timeline.
 Send this to your study group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -47,4 +47,4 @@ The timeline was saved only after the planning chat was finished: one record, fr
 
 Spring 1935: dust storms. 1936: the demonstration farm opens, and in April the Gazette editorial opposes federal programs. March 1937: the conservation district vote. 1938: many tenant farms adopt. 1939: the extension report shows 72% adoption.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

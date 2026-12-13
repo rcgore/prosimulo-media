@@ -19,7 +19,7 @@ The commissioning record outlived the teak debate.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ Oil the teak or let it go gray? An hour.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Cool Change example, a new chat said teak care is already part of spring commissioning: done each spring, and on the 2027 plan.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Oil the teak or let it go gray? An hour.
 🧭 Save the plan. Ask if you're still on it.
 In our Cool Change example, a new chat said teak is already in spring commissioning.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ Cool Change, a made-up 2023 Sabre 45, has its 2026 spring commissioning saved: M
 
 In a new chat, that question brought back that teak care is already part of spring commissioning. It was done each spring (2024, 2025 and 2026), and it's on the 2027 spring plan as "exterior detail and teak."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

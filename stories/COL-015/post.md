@@ -20,7 +20,7 @@ The list outlived the chat it was made in.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -29,7 +29,7 @@ If you ever needed to prove what you had.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Wine Collection example, a new chat listed every location with bottle counts and estimated values: 1,005 bottles, about $333,375. These are estimates, not appraisals.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ If you ever needed to prove what you had.
 🗺️ Think it through. Save the final. Then start.
 In our Wine Collection example, a new chat listed values and locations.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -49,4 +49,4 @@ The bottle counts, values and locations were saved as one record, and only after
 
 In a new chat, the list came back: 1,005 bottles, about $333,375 estimated, with 847 at home on racks A–D, 34 in the upper cabinet and 124 in two lockers. These are estimates, not appraisals.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

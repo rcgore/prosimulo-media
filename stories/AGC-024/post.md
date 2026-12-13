@@ -19,7 +19,7 @@ Ruled out once. Still ruled out when the chat asked.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ Live chat would be nice. It was ruled out.
 🧭 Save the plan. Ask if you're still on it. Save the plan once; when a chat wanders, the answer comes from the plan, not the last ten messages.
 In our Fernwood Studio example, one question brought back the saved decision: no live chat at launch, a contact form instead.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Live chat would be nice. It was ruled out.
 🧭 Save the plan. Ask if you're still on it.
 In our Fernwood Studio example, the plan said no live chat at launch.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The decision was saved on November 18: no live-chat widget, because nobody can s
 
 When the chat started on a widget, that question brought back the answer: yes, it was decided. No live chat at launch, a contact form instead.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

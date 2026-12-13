@@ -20,7 +20,7 @@ The spring order outlived the chat it was made in.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -29,7 +29,7 @@ Pickup, service, batteries, shakedown. In what order?
 🗺️ Think it through. Save the final. Then start. You don't hand your travel partner the first draft. You think it through, then save only the final version. Nothing is saved until you confirm.
 In our Airstream example, a made-up 2021 Flying Cloud 25, a new chat read the spring order back from the January storage check to the May shakedown.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Pickup, service, batteries, shakedown. In what order?
 🗺️ Think it through. Save the final. Then start.
 In our Airstream example, a new chat read the spring order.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -49,4 +49,4 @@ The spring order was saved only after the planning chat was finished: one record
 
 In a new chat, the order came back: a January visit to the storage lot, the March 18 insurance renewal and the agreed-value review, the April service against the mid-April pickup, registration, batteries, de-winterizing and the latch by April 30, then the mid-May shakedown and the 300-mile days before Acadia.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

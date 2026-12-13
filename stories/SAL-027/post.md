@@ -20,7 +20,7 @@ The stages outlived the CRM comparison.
 
 Send this to your sales manager.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -29,7 +29,7 @@ Comparing CRMs for a list of 15.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Mid-Atlantic Coffee Roasters example, a new chat sorted the list from the saved stages. Tidewater, meeting December 3, is the hottest.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Comparing CRMs for a list of 15.
 🧭 Save the plan. Ask if you're still on it.
 In our Mid-Atlantic Coffee Roasters example, Tidewater meets December 3.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -49,4 +49,4 @@ The same stages were already saved for every prospect, from not contacted to cus
 
 In a new chat, customers are Capitol Hill and Old Line. Warm: Tidewater (meeting set), Ironworks and Ridgeback (samples sent). Contacted: Cobblestone, Brandywine and Pine Barrens. Declined: Rivertown and Second Street. Cold: Shenandoah Valley, Blue Heron, Laurel Highlands, Delaware Valley and Chesapeake Grind.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

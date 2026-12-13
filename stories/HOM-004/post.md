@@ -4,7 +4,7 @@
 
 Every Wednesday at noon, something in your yard starts up.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention the generator's weekly test, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The generator's schedule outlived the chat it came up in.
 
 Send this to a house-sitter.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
 
 Every Wednesday at noon, something in your yard starts up.
-💬 Chat it. Confirm it. Forget it. Mention it in any chat, and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention it in any chat, and your AI drafts the record; nothing is saved until you confirm.
 In our 72 Bellwether Farm Road example, a new chat brought back the Wednesday noon self-test and the November 6 service.
 Send this to a house-sitter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
 
 Every Wednesday at noon, something in your yard starts up.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our 72 Bellwether Farm Road example, a new chat brought back both answers.
 Send this to a house-sitter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up 72 Bellwether Farm Road example (a 1938 farmhouse), the standby g
 
 In a new chat, the answer came back from the saved records: "It runs a 12-minute self-test every Wednesday at noon. NorthStar Generator Service did the annual service on November 6, 2026: oil and oil filter, air filter, spark plugs, a battery load test (passed) and a transfer switch test, $340."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

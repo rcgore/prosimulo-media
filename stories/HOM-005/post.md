@@ -4,7 +4,7 @@
 
 In April, you'll turn on the hose and wonder what you did in November.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention winterizing the outdoor water, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ November's winterizing outlived the chat it was mentioned in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
 
 In April, you'll turn on the hose and wonder what you did in November.
-💬 Chat it. Confirm it. Forget it. Mention it in any chat, and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention it in any chat, and your AI drafts the record; nothing is saved until you confirm.
 In our 72 Bellwether Farm Road example, a new chat in April brought back which lines were shut and drained, and that the outside spigots were left open.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
 
 In April, you'll turn on the hose and wonder what you did in November.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our 72 Bellwether Farm Road example, a new chat had the answer.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up 72 Bellwether Farm Road example (a 1938 farmhouse), winterizing c
 
 In a new chat, the answer came back from the saved records: "On November 15, 2026: shut the interior valves for the two outdoor spigots and the barn water line, drained them, and left the outside spigots open. The calendar has outdoor water going back on in April."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

@@ -19,7 +19,7 @@ The list outlived the chat it was made in; the tax and retirement answers stay w
 
 Send this to your accountant.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -28,7 +28,7 @@ Your first December in business has a checklist.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Harbor Lane Studio example, a new chat on December 10 read back the year-end list, from closing November's books to totaling the year's mileage.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Your first December in business has a checklist.
 🗺️ Think it through. Save the final. Then start.
 In our Harbor Lane Studio example, a new chat read back the year-end list.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -48,4 +48,4 @@ The year-end list was saved only after the planning chat was finished: one recor
 
 In a new chat, the list came back: close November's and December's books, ask Marsh & Pell about a retirement plan before December 31, gather what the accountant needs for the January 15 estimate, send the brand kit price notice and total the year's mileage and home office share.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

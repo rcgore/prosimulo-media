@@ -18,7 +18,7 @@ The price plan outlived the chat it was made in.
 
 Send this to a friend starting a business.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -27,7 +27,7 @@ Raising prices is easier with a plan.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Harbor Lane Studio example, a new chat read back the change: brand kits from $1,800 to $2,400 for new clients on January 1, with proposals already out at the old price.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Raising prices is easier with a plan.
 🗺️ Think it through. Save the final. Then start.
 In our Harbor Lane Studio example, a new chat read back the price change.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -47,4 +47,4 @@ The price change was saved only after the planning chat was finished: one record
 
 In a new chat, the change came back: logo and brand kits go from $1,800 to $2,400 for new clients on January 1, proposals already out keep the old price, and the reason is the Dockside kit, about 34 hours at about $53 an hour against a $75 target.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

@@ -17,7 +17,7 @@ An hour of load math. One question brought back what already happened.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -26,7 +26,7 @@ Calculating generator loads for an hour. The generator already carried the house
 🧭 Save the plan. Ask if you're still on it. Save the plan once; when a chat wanders, the answer comes from the plan, not the last ten messages.
 In our 72 Bellwether Farm Road example, an hour of wattage math ended with one question: in the August 18 storm, the generator carried the whole house for about 14 hours.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Calculating generator loads for an hour. The generator already carried the house
 🧭 Save the plan. Ask if you're still on it.
 In our 72 Bellwether Farm Road example: about 14 hours.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -46,4 +46,4 @@ The standby generator was saved: 22 kW, propane-fired, installed 2019 with an au
 
 An hour into a chat adding up the well pump, the oven and the whole panel, that question brought back what already happened: in the August 18 storm, it started within 15 seconds and carried the whole house for about 14 hours, using roughly 30 gallons of propane.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

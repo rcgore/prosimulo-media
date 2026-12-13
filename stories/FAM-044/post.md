@@ -18,7 +18,7 @@ Check the folder before the shredder.
 
 Send this to whoever does the shredding.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -27,7 +27,7 @@ The seven-year shredding rule is great until it gets applied to the wrong folder
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Family Records example, a made-up household, a new chat found the improvement receipts and the 1994 closing binder outlast the 7-year returns.
 Send this to whoever does the shredding.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The seven-year shredding rule is great until it gets applied to the wrong folder
 🔍 Save it all. Ask what you're missing.
 In our Family Records example, papers stay.
 Send this to whoever does the shredding.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ A made-up household in Glastonbury, Connecticut saved its 7-year tax return rule
 
 In a new chat, the answer: "Yes. Tax returns go after 7 years, shredded each spring (the 2018 return in April 2026). Kept longer: the improvement receipts back to 2009 (kitchen, roof, windows, furnace and AC), useful for the cost basis if the house is sold; the 1994 closing binder with the title insurance policy; and the mortgage payoff letter and release."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

@@ -4,7 +4,7 @@
 
 Every drive to a client shoot is a deduction you'll forget.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't add up the miles yourself. When you mention the month's miles in a casual chat, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -16,25 +16,25 @@ The miles outlived the chats they came up in.
 
 Send this to your accountant.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
 
 Every drive to a client shoot is a deduction you'll forget.
-💬 Chat it. Confirm it. Forget it. Mention the month's miles in a casual chat, and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention the month's miles in a casual chat, and your AI drafts the record; nothing is saved until you confirm.
 In our Harbor Lane Studio example, a new chat brought back 230 business miles so far.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
 
 Every drive to a client shoot is a deduction you'll forget.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Harbor Lane Studio example, a new chat brought back 230 miles so far.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -45,4 +45,4 @@ In our made-up Harbor Lane Studio example (a home-based photography studio in My
 
 In a new chat, that question brought back 230 miles: 142 in October and 88 from November 1 to 20.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

@@ -4,7 +4,7 @@
 
 Friday deploy, holiday sale running. What could go wrong?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The freeze outlived the chat it was set in.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
 
 Friday deploy, holiday sale running. What could go wrong?
-💬 Chat it. Confirm it. Forget it. When dates are set, send them to your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. When dates are set, send them to your AI and say save it. Nothing is saved until you confirm.
 In our Fernwood Studio example, a new chat brought back the sale freeze and the earliest day to deploy.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
 
 Friday deploy, holiday sale running. What could go wrong?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Fernwood Studio example, a new chat brought back why December 10 is a no.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -47,4 +47,4 @@ The holiday sale dates (December 5–14, no site changes go live) and the deploy
 
 In a new chat, that question brought back a no, the December 12 winter walk, and Tuesday, December 15 as the earliest deploy, once the checklist passes.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

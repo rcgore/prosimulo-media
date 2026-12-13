@@ -4,7 +4,7 @@
 
 Laying up a dozer wrong costs you in March.
 
-Save it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The layup checklist outlived the chat it was saved in.
 
 Send this to your operator.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
 
 Laying up a dozer wrong costs you in March.
-Save it. Confirm it. Forget it. Tell your AI what was done and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. Tell your AI what was done and say save it; nothing is saved until you confirm.
 In our Heavy Machinery - D5 Dozer example, a new chat brought back every layup step from 2025 and what it cost in 2025 and 2024.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
 
 Laying up a dozer wrong costs you in March.
-Save it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Heavy Machinery - D5 Dozer example, a new chat brought back the winter layup, step by step.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Heavy Machinery - D5 Dozer example (a 2024 Caterpillar D5 grading
 
 In a new chat, that question brought back the 2025 steps (steam-clean the undercarriage and belly guards, full grease service, top off the fuel tank, use the battery disconnect, verify coolant protection, inspect exposed cylinder rods, clean the cab), storage under cover until the preseason inspection, and the cost: $325 in 2025 and $285 in 2024.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

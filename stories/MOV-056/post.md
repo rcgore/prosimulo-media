@@ -18,7 +18,7 @@ The saved checklist caught the install date.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ The flooring store confirmed install. Before or after the photos?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Family Move example, the carpet install was set for February 25, three days after the February 22 photo deadline.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The flooring store confirmed install. Before or after the photos?
 ✅ Save the decision. Check the work against it.
 In our Family Move example, it was after the photo deadline.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ The showing prep checklist was saved: declutter, paint touch-ups, new hall carpe
 
 When the carpet order said "Install February 25," the check said: "February 25 is three days late, and the listing is March 1."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

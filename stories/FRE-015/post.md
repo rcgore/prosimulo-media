@@ -18,7 +18,7 @@ The guidelines plan outlived the chat it was mapped in.
 
 Send this to your client.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
@@ -27,7 +27,7 @@ The guidelines are what the client keeps after you're gone.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Cedar & Pine example, a new chat brought back the guidelines and the December 6 draft.
 Send this to your client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The guidelines are what the client keeps after you're gone.
 🗺️ Think it through. Save the final. Then start.
 In our Cedar & Pine example, a new chat listed the pages.
 Send this to your client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -47,4 +47,4 @@ The guidelines plan was saved only after the planning chat was finished: one rec
 
 About 6 pages: logo use and clear space, palette codes, typography, label template notes and sign specs. It's part of handing over the logo. The draft is due to the owners December 6.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

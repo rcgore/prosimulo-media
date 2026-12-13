@@ -19,7 +19,7 @@ The launch list was still there when the chat drifted.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ Chasing a perfect score instead of the launch list.
 🧭 Save the plan. Ask if you're still on it. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not the last ten messages.
 In our Fernwood Studio example, a chat asked if perfect performance scores were part of the sprint: no, none of the six scripts is about them.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Chasing a perfect score instead of the launch list.
 🧭 Save the plan. Ask if you're still on it.
 In our Fernwood Studio example, perfect performance scores weren't in the sprint.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The sprint roadmap was saved before the work started: Script 1 (one price source
 
 In a Cursor chat that had drifted into performance tuning, that question brought back the answer: no, none of the scripts is about performance scores, and the phone work in the sprint is Script 4, the Pay button below the fold on small phones.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

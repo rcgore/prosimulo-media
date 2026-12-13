@@ -19,7 +19,7 @@ The gaps showed up before the surveyor found them.
 
 Send this to your broker.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ A surveyor asks for records. Do you have them?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Cool Change example, the survey request was checked against the records, and nothing on file covers warranty transfer.
 Send this to your broker.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ A surveyor asks for records. Do you have them?
 ✅ Save the decision. Check the work against it.
 In our Cool Change example, nothing on record covers warranty transfer.
 Send this to your broker.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ The delivery specs, every system's equipment and schedule, each service and repa
 
 When a buyer's surveyor asked for records, the check listed what's on file and what isn't: nothing on whether the warranties transfer, and no dates for the AC issue or its strainer repair.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

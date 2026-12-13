@@ -18,7 +18,7 @@ The sketch gets checked against the outlet we saved.
 
 Send this to your contractor.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
@@ -27,7 +27,7 @@ The electrician has a plan. Does it match yours?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Upstairs Bathroom Remodel example, the sketch put the outlet on the left at 40 inches. The plan says the right side, about 42 inches, GFCI.
 Send this to your contractor.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The electrician has a plan. Does it match yours?
 ✅ Save the decision. Check the work against it.
 In our example, the sketch said left at 40. The plan says the right, about 42.
 Send this to your contractor.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -47,4 +47,4 @@ The saved plan moves the vanity outlet to the right side of the mirror at about 
 
 The sketch showed the outlet on the left at 40 inches. That is confirmed at rough-in, December 8–11, with Brookside's electrician.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

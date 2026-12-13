@@ -20,7 +20,7 @@ The plan, not memory, showed what's still open.
 
 Send this to your accountant.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -29,7 +29,7 @@ First year-end: did everything get done?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Harbor Lane Studio example, a new chat compared the year-end list with the saved six-item plan: none is marked done on record.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ First year-end: did everything get done?
 ✅ Save the decision. Check the work against it.
 In our Harbor Lane Studio example, none of the six items was marked done.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -49,4 +49,4 @@ The plan for the first year-end close was saved December 3 with six items: close
 
 When the year-end list arrived, the check found none of the six marked done on record, with November's books due to the accountant December 5.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

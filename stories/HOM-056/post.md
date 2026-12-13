@@ -22,7 +22,7 @@ Last year's checklist, ready when this year's ticket came in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -31,7 +31,7 @@ Annual service done. Was everything done?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our 72 Bellwether Farm Road example, this year's ticket showed oil and plugs only; the saved 2026 service also had the air filter, a battery load test and a transfer switch test.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -40,7 +40,7 @@ Annual service done. Was everything done?
 ✅ Save the decision. Check the work against it.
 In our farmhouse example, the ticket showed oil and plugs only, less than last year's.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -51,4 +51,4 @@ In our made-up farmhouse example, the November 6, 2026 generator service by Nort
 
 When this year's ticket said "Oil and plugs," the check flagged what wasn't on it: the air filter, the battery load test and the transfer switch test. Those are the questions for NorthStar.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

@@ -19,7 +19,7 @@ Two weeks away. One record to review.
 
 Send this to whoever watches the garden.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -28,7 +28,7 @@ Two weeks away at peak season.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Vegetable Garden Log example, being away July 10–24 touched one record: Plan — 2027 season roadmap, with who's watching the garden.
 Send this to whoever watches the garden.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Two weeks away at peak season.
 🔁 Change it once. Update it everywhere.
 In our Vegetable Garden Log example, being away July 10–24 touched one record.
 Send this to whoever watches the garden.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Vegetable Garden Log example, a made-up six-bed garden in West Chester, P
 
 The answer, from last year: the vine borers hit the zucchini July 14–16, the heat wave was July 12–17, the first Celebrity, Cherokee Purple and Brandywine ripened July 14–29, and the drip runs 30 minutes a day in July. The AI drafted an update to one record: Plan — 2027 season roadmap, with who's watching the garden.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

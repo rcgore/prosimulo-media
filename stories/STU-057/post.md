@@ -17,7 +17,7 @@ The word count has a target to be checked against.
 
 Send this to a classmate.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -26,7 +26,7 @@ Is it 8 pages or 11?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our History 210 Research Paper example, a new chat checked the word count against the saved target: 8–10 pages, about 2,410 drafted, about 600 words left.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Is it 8 pages or 11?
 ✅ Save the decision. Check the work against it.
 In our History 210 example, the target is 8–10 pages. About 2,410 are drafted.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -46,4 +46,4 @@ The length target was saved: at double spacing, 8–10 pages is roughly 2,400–
 
 Asked for the target, the check gives that range and the drafted count. About 600 words remain for section 4 and the conclusion.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

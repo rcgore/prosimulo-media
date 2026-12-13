@@ -4,7 +4,7 @@
 
 The agent built a three-step checkout. The owner said no. Why?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The reason outlived the chat it was given in.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
 
 The agent built a three-step checkout. The owner said no. Why?
-💬 Chat it. Confirm it. Forget it. When a decision is made, send it to your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. When a decision is made, send it to your AI and say save it. Nothing is saved until you confirm.
 In our Fernwood Studio example, a new chat brought back why checkout is one page: 62% of visits are on phones.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
 
 The agent built a three-step checkout. The owner said no. Why?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Fernwood Studio example, a new chat brought back why checkout is one page.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -47,4 +47,4 @@ The owner's checkout decision was saved on purpose: one page (items, contact det
 
 In a new chat, that question brought back the November 26 decision and the why: phone visits, and class pages that already take about 4.8 seconds to load on a phone.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

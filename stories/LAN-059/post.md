@@ -19,7 +19,7 @@ The count was on record before the move-out notes.
 
 Send this to a first-time landlord.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -28,7 +28,7 @@ Count the dishes before the deposit.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Maple Street House example, the move-out notes said dishes for six; the saved kitchen inventory says eight, counted at every move-in and move-out.
 Send this to a first-time landlord.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Count the dishes before the deposit.
 ✅ Save the decision. Check the work against it.
 In our Maple Street House example, the notes said six. The record says eight.
 Send this to a first-time landlord.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -48,4 +48,4 @@ The kitchen inventory was saved: dishes, bowls, glasses and flatware for eight, 
 
 When the move-out notes said "Dishes for six.", the check found the kitchen should have dishes, bowls, glasses and flatware for eight, not six, plus the 10-piece cookware set, baking sheets and utensils, and the microwave, toaster and coffee maker.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

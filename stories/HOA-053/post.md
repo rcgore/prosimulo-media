@@ -19,7 +19,7 @@ The contract says when the balance is due.
 
 Send this to the incoming treasurer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -28,7 +28,7 @@ The paver wants $158,850. Is it time?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Oak Hollow example, a new chat checked the $158,850 invoice against the contract: it is due only after completion and the final walk-through.
 Send this to the incoming treasurer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The paver wants $158,850. Is it time?
 ✅ Save the decision. Check the work against it.
 In our Oak Hollow example, $158,850 waits on the walk-through.
 Send this to the incoming treasurer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -48,4 +48,4 @@ The Valley Paving contract was saved: $17,650 deposit paid October 22, and $158,
 
 The invoice for $158,850 is not due yet. Before paying: the walk-through with Valley Paving and two signatures, since checks over $5,000 need two. The warranty is filed in the shared drive.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

@@ -18,7 +18,7 @@ The chapter timelines outlived the chat they were made in.
 
 Send this to your critique partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -27,7 +27,7 @@ One timeline per chapter. That's the bible.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Series Bible example, a new chat summarized chapters 8 through 14, from the Courier's credit to Walter Grange named keeper.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ One timeline per chapter. That's the bible.
 🗺️ Think it through. Save the final. Then start.
 In our Series Bible example, a new chat summarized chapters 8 through 14.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -47,4 +47,4 @@ The timelines for chapters 8–14 were saved only after the planning chat was fi
 
 In a new chat, they came back in order, from the Courier crediting Thomas for the wreck in autumn 1903 to Thomas retiring in 1909 and the Board naming Walter Grange keeper.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

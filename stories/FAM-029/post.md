@@ -18,7 +18,7 @@ The plan outlived the flight searches.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -27,7 +27,7 @@ The review turned into planning a 2027 trip.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Family Records example, a new chat said travel plans are out of scope for this review, and the passport renewals are planned for 2027.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The review turned into planning a 2027 trip.
 🧭 Save the plan. Ask if you're still on it.
 In our Family Records example, travel plans weren't part of the review.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ The year-end review was saved as a plan, done by December 20, with a line for wh
 
 Forty messages into destinations and flights, a new chat answered with a no. The passports expire in 2028, and the records plan the renewals in 2027, before any trip abroad. What's left is the six-step review, due December 20.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

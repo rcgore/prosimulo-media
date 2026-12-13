@@ -20,7 +20,7 @@ The topic outlived the chat that wanted to switch.
 
 Send this to a classmate.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -29,7 +29,7 @@ Suddenly the WPA murals look more interesting.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a chat wanders, the answer comes from the plan, not the last ten messages.
 In our History 210 Research Paper example, a new chat brought back why the Dust Bowl won: the library has the county extension archive, and the professor had already narrowed it to one county.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Suddenly the WPA murals look more interesting.
 🧭 Save the plan. Ask if you're still on it.
 In our History 210 Research Paper example, the Dust Bowl won on the library's archive.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -49,4 +49,4 @@ The approved topic was saved on a made-up History 210 paper: Professor Alvarez a
 
 In a new chat, "Why did I pick the Dust Bowl?" brought that reason back. The other ideas were WPA post office murals and the 1937 Ohio River flood.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

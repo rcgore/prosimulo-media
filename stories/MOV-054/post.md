@@ -18,7 +18,7 @@ The saved plan caught the conflict before the house went cold.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ The utility company confirmed your shutoff. Was that what you wanted?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Family Move example, the May 15 shutoff conflicted with the saved plan to keep the Columbus utilities on until closing for showings.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The utility company confirmed your shutoff. Was that what you wanted?
 ✅ Save the decision. Check the work against it.
 In our Family Move example, it conflicted with the plan.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ The thermostat plan for the empty Columbus house was saved: 55°F for heat, 82°
 
 When the gas company confirmed "Gas and electric off May 15," the check said: "The May 15 shutoff is from the utilities transfer list, which conflicts with that."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

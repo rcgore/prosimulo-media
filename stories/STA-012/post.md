@@ -19,7 +19,7 @@ The order outlived the chat it was made in.
 
 Send this to a friend starting a business.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -28,7 +28,7 @@ LLC, EIN, bank, licenses. In what order?
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Harbor Lane Studio example, a new chat walked back through the setup in order, from the LLC decision to the sales tax registration on September 26.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ LLC, EIN, bank, licenses. In what order?
 🗺️ Think it through. Save the final. Then start.
 In our Harbor Lane Studio example, a new chat read back the steps in order.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -48,4 +48,4 @@ The setup was saved only after the planning chat was finished: one record, in or
 
 In a new chat, the order came back: the single-member LLC, the name search on September 3, the Certificate of Formation on September 8, the EIN on September 10, the operating agreement, the business checking on September 17, the city license and home occupation approval on September 24 and sales tax registration on September 26.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

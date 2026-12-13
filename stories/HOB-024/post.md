@@ -21,7 +21,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to anyone who grows squash.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -30,7 +30,7 @@ Shopping for a high-tech pest trap.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Vegetable Garden Log example, a new chat brought back the vine borer plan: row cover until flowering, about $25 with hoops, not bought yet.
 Send this to anyone who grows squash.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -39,7 +39,7 @@ Shopping for a high-tech pest trap.
 🧭 Save the plan. Ask if you're still on it.
 In our Vegetable Garden Log example, the plan is a row cover, about $25, not bought yet.
 Send this to anyone who grows squash.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -50,4 +50,4 @@ Vegetable Garden Log is a made-up six-bed garden in West Chester, PA. Vine borer
 
 After a long chat about pest traps, a new chat brought back the plan: row cover over the zucchini until flowering, and a second planting in early July for a fall harvest. Asked whether anything had been bought: "Not yet."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

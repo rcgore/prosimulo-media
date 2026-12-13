@@ -20,7 +20,7 @@ The to-do list outlived the chat it was made in.
 
 Send this to your garden partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -29,7 +29,7 @@ A garden in December still has a to-do list.
 🗺️ Think it through. Save the final. Then start. You think it through, then save only the final version.
 In our Vegetable Garden Log example, a new chat listed what is left before spring, starting with the seed order by February 1, and what is already done.
 Send this to your garden partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ A garden in December still has a to-do list.
 🗺️ Think it through. Save the final. Then start.
 In our Vegetable Garden Log example, a new chat listed what's left before spring.
 Send this to your garden partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -49,4 +49,4 @@ The winter to-do list was saved only after the planning chat was finished: one r
 
 In a new chat, the list came back: decide on Brandywine and place the seed order by February 1, clean the trays, check the grow lights and finalize the 2027 bed map. The garlic, cover crop and soil test are already done.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

@@ -18,7 +18,7 @@ No single record shows which rule wins.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -27,7 +27,7 @@ Two records say different things.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Northline Travel example, a made-up luggage brand, a new chat put applicable law and platform requirements on top.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Two records say different things.
 🔍 Save it all. Ask what you're missing.
 In our Northline Travel example, a new chat put law and platform rules on top.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -47,4 +47,4 @@ Voice, trend, claim and precedence records for Northline Travel, a made-up lugga
 
 In a new chat, that question put applicable law and platform requirements first, then verified product facts, then mandatory standards, then practices, preferences and outside advice. Claim boundaries won over the sensational version's attention.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

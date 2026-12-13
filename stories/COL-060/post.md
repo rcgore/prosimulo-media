@@ -18,7 +18,7 @@ The plan was still on record at year's end, long after the chat that saved it.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -27,7 +27,7 @@ End of year: does the list match the cellar?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Wine Collection example, the year-end summary was checked against the saved plan: five bottles consumed, and all five plan steps still to do.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ End of year: does the list match the cellar?
 ✅ Save the decision. Check the work against it.
 In our Wine Collection example, all five plan steps were still to do.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -47,4 +47,4 @@ The 2027 cellar housekeeping plan was saved December 3, 2026 with five steps, fr
 
 When the year-end summary arrived, the check listed what changed (five bottles consumed in October, one tasting note, the 2020 Il Poggione value updated) and found none of the five steps done on record.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

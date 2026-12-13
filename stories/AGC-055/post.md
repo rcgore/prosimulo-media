@@ -20,7 +20,7 @@ The records did the remembering.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -29,7 +29,7 @@ Check every page against the records, not your memory.
 ✅ Save the decision. Check the work against it. When the work arrives, ask your AI to check it against the decision.
 In our Fernwood Studio example, a new chat brought back the three things from the November 30 check that still don't match: the privacy sentence, a $40 vs. $42 mug and old footer links.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Check every page against the records, not your memory.
 ✅ Save the decision. Check the work against it.
 In our Fernwood Studio example, a new chat found three things still off.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -49,4 +49,4 @@ Claude's November 30 check of the staging pages against the records was saved, w
 
 Three things still don't match: the privacy page is missing the sentence about counting visits without cookies, one shop mug shows $40 on staging but $42 in the spreadsheet, and the homepage footer still links to the old class-type pages. Everything else matches: the 8 session pages and calendar, sold-out booking, the cancellation line and no gift card mentions.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

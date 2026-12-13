@@ -19,7 +19,7 @@ The list of papers outlived the chat it was made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -28,7 +28,7 @@ Selling a house you've owned for 30 years means finding papers from 1994.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Family Records example, a new chat knew where each paper is: the closing binder and payoff letter in the file cabinet's top drawer, and the original deed in the fireproof box.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Selling a house you've owned for 30 years means finding papers from 1994.
 🗺️ Think it through. Save the final. Then start.
 In our Family Records example, a new chat knew the papers.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -48,4 +48,4 @@ The list of papers for a sale was saved only after the chat was finished: one re
 
 In a new chat, it came back: the closing binder (settlement statement, title insurance policy, survey) and the mortgage payoff letter and recorded release are in the file cabinet's top drawer. The improvement receipts are in an accordion folder in the file cabinet, useful for the cost basis. The original deed is in the fireproof box.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

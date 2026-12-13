@@ -20,7 +20,7 @@ The checklist outlived the chat about website platforms.
 
 Send this to the incoming secretary.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -29,7 +29,7 @@ The new secretary wants to redo the website.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Oak Hollow example, a new chat brought back the handoff: bank signature cards, website access, vendor contacts, open items and the 2027 calendar.
 Send this to the incoming secretary.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ The new secretary wants to redo the website.
 🧭 Save the plan. Ask if you're still on it.
 In our Oak Hollow example, a new chat brought back the secretary's handoff.
 Send this to the incoming secretary.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -49,4 +49,4 @@ Oak Hollow, a made-up 86-home association in Frederick, Maryland, has a saved dr
 
 In a new chat, that question brought back the checklist: update bank signature cards; transfer shared drive and website access; the vendor contact list; the open items list; the 2027 calendar of deadlines; and a walk-through of the reserve study and budget.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

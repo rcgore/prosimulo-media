@@ -20,7 +20,7 @@ The first-week plan outlived the chat it was made in.
 
 Send this to your kids.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -29,7 +29,7 @@ No one plans for the first week after a parent dies. That's the week everyone ne
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Family Records example, a new chat knew who to call first, where the papers are and what isn't ready yet: the kids haven't been walked through this Item or shown the box.
 Send this to your kids.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ No one plans for the first week after a parent dies. That's the week everyone ne
 🗺️ Think it through. Save the final. Then start.
 In our Family Records example, it's saved.
 Send this to your kids.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -49,4 +49,4 @@ The first-week plan was saved only after the chat was finished: one record on wh
 
 In a new chat, it came back: call the older son first, then Henley & Ross. The fireproof box in the home office closet holds the deed, titles, certificates and will copies; the original wills are with the attorney. Not ready yet: the kids haven't been walked through this Item or shown the box; 6 of 15 photo albums are scanned; the beneficiary review is set for January 21.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

@@ -18,7 +18,7 @@ No single weather note shows that.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -27,7 +27,7 @@ Heat and rain picked the winners.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Vegetable Garden Log example, a new chat found the cherry types kept setting fruit through six days over 95°F and barely cracked in the August storm, while Brandywine and Cherokee Purple dropped blossoms.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Heat and rain picked the winners.
 🔍 Save it all. Ask what you're missing.
 In our Vegetable Garden Log example, a new chat found the cherry types kept setting fruit.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -47,4 +47,4 @@ The 2026 tomato plantings, a July heat wave, an August storm and each year's les
 
 In a new chat, that question brought back that in the July heat (six days over 95°F), Brandywine and Cherokee Purple dropped blossoms while the cherry types kept setting fruit. In the August storm (3.1 inches), Cherokee Purple and Brandywine showed some cracking; Celebrity and the cherry types barely cracked. Brandywine also cracked badly after heavy August rain in 2025.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

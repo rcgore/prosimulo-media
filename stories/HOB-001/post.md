@@ -4,7 +4,7 @@
 
 Every January you order the same tomatoes, because you can't remember which ones did well.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a garden log. When you mention what a plant gave at the kitchen scale, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -19,25 +19,25 @@ The harvest numbers outlived the chat they came from.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
 
 Every January you order the same tomatoes, because you can't remember which ones did well.
-💬 Chat it. Confirm it. Forget it. Mention what each plant gave at the kitchen scale, and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention what each plant gave at the kitchen scale, and your AI drafts the record; nothing is saved until you confirm.
 In our Vegetable Garden Log example, a new chat the next January brought back the winner: Celebrity, 17 lb from one plant.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
 
 Every January you order the same tomatoes, because you can't remember which ones did well.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our garden example, a new chat had the answer.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -48,4 +48,4 @@ In our made-up Vegetable Garden Log example (a six-bed garden in West Chester, P
 
 Next January, in a new chat, that question brought back Celebrity first at 17 lb from one disease-free plant, then Sungold at 15.5 lb a plant, Juliet 13 and Cherokee Purple 9, with Brandywine last again at 6 lb (5.5 in 2025). All 8 plants gave 98 lb, up from 80.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

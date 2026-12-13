@@ -18,7 +18,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -27,7 +27,7 @@ A trend is blowing up. Do you jump?
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our made-up Northline Travel example, a new chat brought back: only if Northline can take part naturally and say something meaningful about travel or the product.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ A trend is blowing up. Do you jump?
 🧭 Save the plan. Ask if you're still on it.
 In our made-up Northline Travel example, a new chat said: only if Northline can take part naturally.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -47,4 +47,4 @@ Northline Travel, a made-up luggage brand, has its Work Trip Ready investment de
 
 In a new chat, that question brought back: "Only if Northline can take part naturally and say something meaningful about travel or the product. That's still a candidate practice, not approved." Asked whether that's an approved rule: "No. It's a candidate practice."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

@@ -18,7 +18,7 @@ The total comes from the saved terms, not from whichever assistant answered.
 
 Send this to your accountant.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
@@ -27,7 +27,7 @@ Two assistants, one invoice.
 ✅ Save the decision. Check the work against it. When the work arrives, ask your AI to check it against the decision.
 In our Cedar & Pine example, a new chat worked out the final total from the saved terms and changes: $4,400, due December 26.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Two assistants, one invoice.
 ✅ Save the decision. Check the work against it.
 In our Cedar & Pine example, the saved terms and changes put the final total at $4,400.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -47,4 +47,4 @@ The payment terms were saved (remaining 50% plus any approved change requests du
 
 When another AI's summary of the invoice came in, a new chat gave the total from the records: $4,400: the $3,400 balance plus $350 for the seventh label and $650 for the menu board. Due net 15 from December 11, so December 26.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

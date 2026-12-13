@@ -18,7 +18,7 @@ The plan outlived the color-coding.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -27,7 +27,7 @@ Relabeling the folders feels productive. Is it the point?
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Family Records example, a new chat said relabeling isn't one of the review's steps; every paper on the checklist is already located.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Relabeling the folders feels productive. Is it the point?
 🧭 Save the plan. Ask if you're still on it.
 In our Family Records example, relabeling isn't one of the steps.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ The year-end review was saved as a plan in six steps, done by December 20: check
 
 Forty messages into color-coding drawers and relabeling folders, a new chat answered with those six steps and one more line: relabeling isn't one of them, and every paper on the checklist is already located.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

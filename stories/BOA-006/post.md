@@ -4,7 +4,7 @@
 
 One small zinc keeps a gyro running.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention a zinc change in passing, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ A small part with a dated history.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
 
 One small zinc keeps a gyro running.
-💬 Chat it. Confirm it. Forget it. Mention the zinc change in a chat, and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention the zinc change in a chat, and your AI drafts the record; nothing is saved until you confirm.
 In our Cool Change example, a new chat brought back the last Seakeeper zinc date, the schedule and every date before it.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
 
 One small zinc keeps a gyro running.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Cool Change example, a new chat brought back when the Seakeeper zinc was last done.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Cool Change example (a 2023 Sabre 45), the midseason Seakeeper zi
 
 In a new chat, that question brought back July 16, 2026, the schedule, and the earlier dates: July 15, 2025, July 18, 2024 and September 5, 2023.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

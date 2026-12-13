@@ -17,7 +17,7 @@ A value from October is a value from October.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -26,7 +26,7 @@ A value from October isn't a value forever.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Home Furnishings example, a new chat found the values as of October 3, 2026, with three dated exceptions.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ A value from October isn't a value forever.
 🔍 Save it all. Ask what you're missing.
 In our Home Furnishings example, values are dated October 3.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -46,4 +46,4 @@ Each furnishing in a made-up Wellesley household was saved with the date its val
 
 In a new chat: the values are as of October 3, 2026, estimated from photos, except the appraisal (September 2026), the rug receipt (August 2026) and the new chair (November 2026). The biggest estimates are the closet cabinetry, wine racking, office cabinetry and shoe collection.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

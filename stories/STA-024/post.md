@@ -19,7 +19,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to your attorney.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -28,7 +28,7 @@ An hour on trademark law.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Harbor Lane Studio example, a new chat left the trademark undecided, due by March 2027.
 Send this to your attorney.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ An hour on trademark law.
 🧭 Save the plan. Ask if you're still on it.
 In our Harbor Lane Studio example, the trademark is still undecided.
 Send this to your attorney.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -48,4 +48,4 @@ Harbor Lane Studio, a made-up photography studio, had the trademark question sav
 
 In a new chat, that question brought the open item back. The September name search found no conflicts in photography or design.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

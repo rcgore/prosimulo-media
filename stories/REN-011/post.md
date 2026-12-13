@@ -18,7 +18,7 @@ The goals outlived the chat they were made in.
 
 Send this to anyone starting a remodel.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
@@ -27,7 +27,7 @@ Most remodels go wrong in the first phone call to a contractor, because nobody w
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Upstairs Bathroom Remodel example, a new chat brought back the goals and the $28,000 budget.
 Send this to anyone starting a remodel.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ prosimulo.ai/bathroom-remodel
 Most remodels go wrong in the first phone call to a contractor, because nobody wrote down what they wanted.
 🗺️ Think it through. Save the final. Then start.
 Send this to anyone starting a remodel.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -46,4 +46,4 @@ The remodel goals were saved only after the planning chat was finished: one reco
 
 In a new chat, both came back: a gut remodel of the 5 x 8 upstairs hall bath with a 60 x 30 walk-in shower, a recessed niche, a properly vented fan, more storage and brushed nickel throughout, done before mid-January 2027, and a budget of up to $24,000 for contractor labor and rough materials, $3,000 for owner fixtures and $1,000 contingency.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

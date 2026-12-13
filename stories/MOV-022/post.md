@@ -18,7 +18,7 @@ An hour of listings. The rule was still 30 minutes.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ You ruled out a neighborhood. Then you spent an hour looking at its houses.
 🧭 Save the plan. Ask if you're still on it. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Family Move example, after an hour of Cary listings, a new chat said why it was ruled out: commute and price.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ You ruled out a neighborhood. Then you spent an hour looking at its houses.
 🧭 Save the plan. Ask if you're still on it.
 In our Family Move example, Cary was ruled out for now.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ Our Family Move example, a made-up move from Hilliard, Ohio to Raleigh, has a sa
 
 After an hour browsing Cary listings, that question brought back the reason: Cary is about 35 minutes to the office in traffic, over the 30-minute rule, and its 4-bedroom homes run $480,000–$550,000. North Raleigh (about 15 minutes) and Wake Forest (about 30 minutes) both meet the rule.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

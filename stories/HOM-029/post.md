@@ -17,7 +17,7 @@ An hour on setback schedules. One question brought back the open item.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -26,7 +26,7 @@ Debating thermostat schedules while the flame sensor's still open.
 🧭 Save the plan. Ask if you're still on it. Save the plan once; when a chat wanders, the answer comes from the plan, not the last ten messages.
 In our 72 Bellwether Farm Road example, an hour of setback schedules ended with one question: the flame sensor read low at the October 14 tune-up, quoted $95, not yet scheduled.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Debating thermostat schedules while the flame sensor's still open.
 🧭 Save the plan. Ask if you're still on it.
 In our 72 Bellwether Farm Road example: $95 quote, not yet scheduled.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -46,4 +46,4 @@ An open item from the October 14, 2026 furnace tune-up was saved: the flame sens
 
 An hour into a chat comparing setback temperatures and weekend schedules, that question brought back the open item: the flame sensor, quoted $95 to replace and not yet scheduled. The fix goes in at the spring visit, booked by March 20, or sooner if the furnace starts shutting off.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

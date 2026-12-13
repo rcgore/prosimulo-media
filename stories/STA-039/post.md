@@ -18,7 +18,7 @@ One new camera. Three records, one review.
 
 Send this to a photographer friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -27,7 +27,7 @@ More gear, more coverage.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Harbor Lane Studio example, a second camera touched three records: Equipment insurance, Equipment total vs budget and Equipment serial photos.
 Send this to a photographer friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ More gear, more coverage.
 🔁 Change it once. Update it everywhere.
 In our Harbor Lane Studio example, a second camera touched three records.
 Send this to a photographer friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Harbor Lane Studio example, a made-up one-person product photography stud
 
 Asked about the coverage limit, the answer found an equipment policy covering up to $8,000 with a $250 deductible, and gear on record totaling $5,723: camera $2,199, lenses $899 and $1,099, lighting $1,240 and tabletop $286. The AI drafted updates to three records: Equipment insurance, Equipment total vs budget and Equipment serial photos.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

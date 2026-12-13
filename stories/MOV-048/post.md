@@ -19,7 +19,7 @@ The dates sit in different records. The clocks start on moving day.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -28,7 +28,7 @@ Some moving deadlines are dates. Some are '60 days after you arrive.'
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Family Move example, a made-up move from Hilliard to Raleigh, a new chat listed the dates from the January 9 declutter through the May 24 start, then NC licenses within 60 days.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Some moving deadlines are dates. Some are '60 days after you arrive.'
 🔍 Save it all. Ask what you're missing.
 In our Family Move example, a new chat found January 9, then 60 days.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -48,4 +48,4 @@ Key dates, the pre-approval, the internet lead time and the North Carolina licen
 
 In a new chat, that question brought back the run from decluttering on January 9 through the May 24 start, and, from moving day, NC licenses and then car titles and registration within 60 days.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

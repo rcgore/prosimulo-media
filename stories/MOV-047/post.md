@@ -18,7 +18,7 @@ One address is sitting in front of the rest.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ One missing thing is blocking five others.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Family Move example, a made-up move from Hilliard to Raleigh, a new chat found school registration, mail forwarding and the NC licenses all waiting on the rental address.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ One missing thing is blocking five others.
 🔍 Save it all. Ask what you're missing.
 In our Family Move example, a new chat found school, mail and licenses waiting on an address.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ The rental search, school registration, mail forwarding, the utilities list and 
 
 In a new chat, that question brought back the rental itself, due by April 1, then school registration, mail forwarding from May 14, Raleigh utilities on May 13, the NC licenses and the renters insurance.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

@@ -4,7 +4,7 @@
 
 A prospect asks for a price. You need it in ten seconds.
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The price list outlived the PDF it came in.
 
 Send this to a new hire.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
 
 A prospect asks for a price. You need it in ten seconds.
-📎 Attach it. Confirm it. Forget it. Attach the price list and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. Attach the price list and say save it. Nothing is saved until you confirm.
 In our made-up Mid-Atlantic Coffee Roasters example, a new chat brought back the price for 5,000 bags with two colors: $3,110, plates included.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
 
 A prospect asks for a price. You need it in ten seconds.
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our made-up Mid-Atlantic Coffee Roasters example, a new chat had the two-color price.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Mid-Atlantic Coffee Roasters example (a Fieldstone Packaging pros
 
 In a new chat, that question brought back $2,750 for the bags plus $360 in plates: $3,110 in total.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

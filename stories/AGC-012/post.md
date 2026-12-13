@@ -19,7 +19,7 @@ The blocked scripts showed up before anyone started building.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ Starting the agent before the plan is done costs more than the plan.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Fernwood Studio example, a new chat read the saved sprint: four of six scripts are ready, and two are blocked.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Starting the agent before the plan is done costs more than the plan.
 🗺️ Think it through. Save the final. Then start.
 In our Fernwood Studio example, two scripts are blocked.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The sprint was saved only after the planning chat was finished: a roadmap and on
 
 In a new chat, four of six are ready: Scripts 1–4 each have a goal and acceptance checks, and Script 1 goes first. Script 5 (Etsy overlap) waits on Maya, and Script 6 (pickup tax) waits on the accountant.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

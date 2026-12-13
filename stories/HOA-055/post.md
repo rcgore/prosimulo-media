@@ -17,7 +17,7 @@ The minutes already say how the vote went.
 
 Send this to the incoming secretary.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -26,7 +26,7 @@ Minutes are the record. Read them before approving.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Oak Hollow example, a new chat checked a draft line, "Voted 4–1," against the September 15 minutes: the vote was 5–0.
 Send this to the incoming secretary.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Minutes are the record. Read them before approving.
 ✅ Save the decision. Check the work against it.
 In our Oak Hollow example, the draft says 4–1. The minutes say 5–0.
 Send this to the incoming secretary.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -46,4 +46,4 @@ The September 15 minutes were saved: after 30-day notice to owners, the board vo
 
 A draft line said the board voted 4–1. It doesn't match. Notice was given: 30 days to owners before the vote.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

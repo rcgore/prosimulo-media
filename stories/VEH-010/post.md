@@ -4,7 +4,7 @@
 
 The fridge is the one appliance that ruins a trip.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep an appliance note. When you mention how the fridge runs, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The fridge note outlived the campsite chat.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
 
 The fridge is the one appliance that ruins a trip.
-💬 Chat it. Confirm it. Forget it. Mention how the fridge runs, and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention how the fridge runs, and your AI drafts the record; nothing is saved until you confirm.
 In our Flying Cloud example, a new chat brought back propane while towing, electric at the campsite, and a 6-hour pre-cool at home.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
 
 The fridge is the one appliance that ruins a trip.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Flying Cloud example, a new chat had the note.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Flying Cloud example (a 2021 Airstream), how the fridge runs came
 
 In a new chat, that question brought back that it runs on propane while towing and switches to electric at the campsite. Pre-cool it about 6 hours on electric at home before a trip.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

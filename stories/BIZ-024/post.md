@@ -17,7 +17,7 @@ The approval record outlived the logo chat.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -26,7 +26,7 @@ Mid-campaign, someone wants a new logo.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our made-up Northline Travel example, a new chat brought back what's blocking final approval: the corrected assets, reviewed against the requirements.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Mid-campaign, someone wants a new logo.
 🧭 Save the plan. Ask if you're still on it.
 In our made-up Northline Travel example, the blocker came back: the corrected assets.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -46,4 +46,4 @@ Northline Travel, a made-up luggage brand, has its Work Trip Ready creative revi
 
 In a new chat, that question brought back: "The corrected assets. The direction and revised specifications are approved, but final production approval waits on reviewing the corrected assets against the requirements." Asked who approves: "Final approval must be attributable to the responsible role."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

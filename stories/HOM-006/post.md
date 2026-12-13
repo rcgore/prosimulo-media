@@ -4,7 +4,7 @@
 
 You find out if the sump pump works the night it has to.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention the sump pump test, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The test outlived the chat it was mentioned in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
 
 You find out if the sump pump works the night it has to.
-💬 Chat it. Confirm it. Forget it. Mention it in any chat, and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention it in any chat, and your AI drafts the record; nothing is saved until you confirm.
 In our 72 Bellwether Farm Road example, a new chat brought back the November 2 test and a dry basement after 1.8 inches of rain.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
 
 You find out if the sump pump works the night it has to.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our 72 Bellwether Farm Road example, a new chat brought back both answers.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up 72 Bellwether Farm Road example (a 1938 farmhouse), the sump pump
 
 In a new chat, the answer came back from the saved records: "November 2: you filled the pit with a bucket, and the pump switched on and emptied normally. After 1.8 inches of rain on November 12, the basement was dry, with the rear downspout extension still connected and draining away from the house."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

@@ -19,7 +19,7 @@ Chapters 10–22 are still the plan.
 
 Send this to your writing group.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -28,7 +28,7 @@ Revision done. Did the plan get done?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Lighthouse Keeper's Daughter example, a new chat matched the plan to chapter 9 finished and chapters 10–22 still ahead.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Revision done. Did the plan get done?
 ✅ Save the decision. Check the work against it.
 In our Series Bible example, chapters 1–9 are revised. Chapters 10–22 are still the plan.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -48,4 +48,4 @@ The plan is chapters 10–22 at about 3 a week, finishing the second draft by Ja
 
 Four continuity slips are fixed. Seven items are still open, from chapter 7's fog signal to Ballast.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

@@ -17,7 +17,7 @@ The view count, on its own, doesn't show the trust problem.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -26,7 +26,7 @@ More views, less trust.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Northline Travel example, a made-up luggage brand, a new chat found more engagement and weaker trust, and the louder version was not scaled.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ More views, less trust.
 🔍 Save it all. Ask what you're missing.
 In our Northline Travel example, a new chat found more views and weaker trust.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -46,4 +46,4 @@ A sensational creator test for Northline Travel, a made-up luggage brand, was sa
 
 In a new chat, that question brought back much more initial engagement, more questioning and weaker trust. The records that held were Durable, Not Indestructible and Evidence Before Amplification.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

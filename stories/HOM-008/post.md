@@ -4,7 +4,7 @@
 
 The propane bill is the one utility you have to remember to order.
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -16,25 +16,25 @@ The delivery ticket outlived the chat it was saved in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
 
 The propane bill is the one utility you have to remember to order.
-📎 Attach it. Confirm it. Forget it. Send the delivery ticket to your AI and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. Send the delivery ticket to your AI and say save it; nothing is saved until you confirm.
 In our 72 Bellwether Farm Road example, a new chat brought back the date, the gallons, the price and the total.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
 
 The propane bill is the one utility you have to remember to order.
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our 72 Bellwether Farm Road example, a new chat brought back the numbers.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -45,4 +45,4 @@ In our made-up 72 Bellwether Farm Road example (a 1938 farmhouse), the October d
 
 In a new chat, the answer came back from the saved records: "October 21, 2026: 380 gallons at $2.79 a gallon, $1,060.20, leaving the leased 500-gallon tank at 80%."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

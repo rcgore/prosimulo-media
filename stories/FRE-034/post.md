@@ -18,7 +18,7 @@ One date moved. One record drafted.
 
 Send this to the client.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
@@ -27,7 +27,7 @@ The grocer moves the launch. Your files move too.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Your AI finds every record and drafts the updates together. Nothing is saved until you confirm.
 In our Cedar & Pine example, print files went out November 6, so a December 12 launch doesn't move your work. One record changes: Grocer launch date.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The grocer moves the launch. Your files move too.
 🔁 Change it once. Update it everywhere.
 In our Cedar & Pine example, the launch move doesn't touch your files.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -47,4 +47,4 @@ The grocer launch moved to December 12. The products with new labels were set fo
 
 Print files went out November 6 and the first printed labels came back November 18, so nothing of yours depends on it. The AI drafted an update to one record: Grocer launch date.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

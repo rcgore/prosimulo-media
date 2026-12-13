@@ -19,7 +19,7 @@ One new price. Two records, one review.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -28,7 +28,7 @@ January 1: the new price is live.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Harbor Lane Studio example, the new brand kit price touched two records: Pricing and Lead pipeline.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ January 1: the new price is live.
 🔁 Change it once. Update it everywhere.
 In our Harbor Lane Studio example, the new brand kit price touched two records.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Harbor Lane Studio example, a made-up one-person product photography stud
 
 Asked which open proposals keep the old price, the answer found that neither is a brand kit: Seaside Grill is $1,150 for menu photos and Harbor Wine Cellars $650 for bottle shots. The only brand kit on record, Dockside, is already sold at $1,800. The AI drafted updates to two records: Pricing and Lead pipeline.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

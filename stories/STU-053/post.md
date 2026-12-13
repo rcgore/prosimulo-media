@@ -17,7 +17,7 @@ The saved quote still has to be checked against the book.
 
 Send this to a classmate.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -26,7 +26,7 @@ The quote in your draft vs. the book.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our History 210 Research Paper example, a new chat put the draft quote next to the saved Hale line. It's still marked to check against the original, on December 8.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ The quote in your draft vs. the book.
 ✅ Save the decision. Check the work against it.
 In our History 210 example, the Hale quote is saved and still unchecked.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -46,4 +46,4 @@ The Hale source was saved: "Contour plowing spread by demonstration, not decree,
 
 Asked whether the draft quote matches that, the check repeats the saved line and says it is still marked to check. The plan puts that check on December 8.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

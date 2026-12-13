@@ -18,7 +18,7 @@ The reason for the last choice is still on record.
 
 Send this to the pool committee.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -27,7 +27,7 @@ The renewal quote is in. What changed?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Oak Hollow example, a new chat checked BlueWave's quote against the 2025 decision: chemicals billed separately is a change from why AquaCare was passed over.
 Send this to the pool committee.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The renewal quote is in. What changed?
 ✅ Save the decision. Check the work against it.
 In our Oak Hollow example, chemicals billed separately is a change.
 Send this to the pool committee.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -47,4 +47,4 @@ The 2025 decision was saved: BlueWave at $28,400 a season, after the board passe
 
 The renewal quote bills chemicals separately. That's a change from what the board chose. The decision is due by February 15, 2027.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

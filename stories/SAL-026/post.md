@@ -18,7 +18,7 @@ The regional table outlived the national-show tabs.
 
 Send this to your sales manager.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -27,7 +27,7 @@ Pricing booths at national shows.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Mid-Atlantic Coffee Roasters example, a new chat put the regional table at $250. Old Line, met there, ordered $1,420.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Pricing booths at national shows.
 🧭 Save the plan. Ask if you're still on it.
 In our Mid-Atlantic Coffee Roasters example, the table was $250. Old Line ordered $1,420.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -47,4 +47,4 @@ A table at a regional coffee event in September was already saved at $250. That 
 
 In a new chat, the table was $250, and Old Line Coffee Works ordered $1,420. The records lay out those two numbers and don't say whether to buy another booth.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

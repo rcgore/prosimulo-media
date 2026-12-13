@@ -19,7 +19,7 @@ One new bank. Three records, one review.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -28,7 +28,7 @@ New bank, new autopay, new card.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Harbor Lane Studio example, switching banks touched three records: Business bank account opened, Business credit card and Bookkeeping setup.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ New bank, new autopay, new card.
 🔁 Change it once. Update it everywhere.
 In our Harbor Lane Studio example, switching banks touched three records.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Harbor Lane Studio example, a made-up one-person product photography stud
 
 Asked what's tied to the business bank account, the answer found the owner's $10,000 contribution; the bookkeeping software, linked to the account and to the business card; the card, paid in full monthly from the account; and two subscriptions on the card: design software $59.99 and bookkeeping $30 a month. The AI drafted updates to three records: Business bank account opened, Business credit card and Bookkeeping setup.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

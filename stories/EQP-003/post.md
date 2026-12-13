@@ -4,7 +4,7 @@
 
 Undercarriage is the most expensive wear item on a dozer.
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The wear trend outlived the chats it came from.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
 
 Undercarriage is the most expensive wear item on a dozer.
-📎 Attach it. Confirm it. Forget it. When the track report arrives, send it to your AI and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. When the track report arrives, send it to your AI and say save it; nothing is saved until you confirm.
 In our Heavy Machinery - D5 Dozer example, a new chat brought back 42% wear at 1,900 hours, balanced side to side, and every measurement before it.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
 
 Undercarriage is the most expensive wear item on a dozer.
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Heavy Machinery - D5 Dozer example, a new chat had every measurement.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Heavy Machinery - D5 Dozer example (a 2024 Caterpillar D5 grading
 
 In a new chat, that question brought back 42% at 1,900 hours in August 2026, with no cracked links, leaking rollers or loose shoes, and 9%, 20% and 31% at 500, 1,000 and 1,500 hours before that.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

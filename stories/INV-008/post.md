@@ -4,7 +4,7 @@
 
 You've had one claim. Do you remember how it went?
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -19,25 +19,25 @@ The claim history outlived the chats it came from.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
 
 You've had one claim. Do you remember how it went?
-📎 Attach it. Confirm it. Forget it. Send the claim to your AI and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. Send the claim to your AI and say save it; nothing is saved until you confirm.
 In our Home Furnishings example, a made-up house, a new chat brought back the 2025 Game Room leak: $3,200 claimed, a $2,500 deductible, $700 paid.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
 
 You've had one claim. Do you remember how it went?
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our made-up Home Furnishings example, a new chat had the whole claim.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -50,4 +50,4 @@ In a new chat, that question brought back the whole story: one claim, the lower-
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

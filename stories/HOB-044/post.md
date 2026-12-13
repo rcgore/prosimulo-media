@@ -19,7 +19,7 @@ The call is due with the seed order, by February 1.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -28,7 +28,7 @@ Some plants earn their space. Some don't.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Vegetable Garden Log example, a new chat found Brandywine had the lowest yield both years, plus cracking, early blight, heat blossom drop and the latest first ripe, July 29.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Some plants earn their space. Some don't.
 🔍 Save it all. Ask what you're missing.
 In our Vegetable Garden Log example, a new chat found Brandywine: lowest yield both years.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -48,4 +48,4 @@ Everything about Brandywine in Vegetable Garden Log, a made-up garden in West Ch
 
 In a new chat, that question brought back the lowest yield both years: 5.5 lb a plant in 2025, 6 lb in 2026. Problems: cracking after rain (2025), early blight on the lower leaves and heat blossom drop (2026), and the latest first ripe, July 29. It was cut to one plant in 2026 with Celebrity added, and it's still the best-flavored slicer when it produces.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

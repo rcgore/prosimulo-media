@@ -16,7 +16,7 @@ The note said $5,000 and no receipt. The inventory says $7,500, and the receipt 
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -25,7 +25,7 @@ Ask your partner where the rug receipt is.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Home Furnishings example, the rug is on the inventory at $7,500, and the receipt is saved.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -34,7 +34,7 @@ Ask your partner where the rug receipt is.
 ✅ Save the decision. Check the work against it.
 In our Home Furnishings example, the receipt is saved.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -45,4 +45,4 @@ The large neutral Great Room rug is on the October 3 inventory. The receipt save
 
 A note said "Rug was $5,000, no receipt." The records say yes, it is on the inventory at $7,500, and the receipt is Rug-Receipt.jpg, with the rug's record.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

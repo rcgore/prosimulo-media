@@ -18,7 +18,7 @@ The renewal list outlived the chat it was made in.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -27,7 +27,7 @@ Three bills land every June 1.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Cool Change example, a new chat brought back everything that renews in June from one saved record.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Three bills land every June 1.
 🗺️ Think it through. Save the final. Then start.
 In our Cool Change example, a new chat listed the June renewals.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -47,4 +47,4 @@ The June renewals were saved as one record, and only after the planning chat was
 
 In a new chat, the answer came back by date: insurance, the home slip, registration and Starlink on June 1, then navigation data and marine subscriptions in early June, $23,050 in all for 2026.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

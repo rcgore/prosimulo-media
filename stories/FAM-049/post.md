@@ -20,7 +20,7 @@ No single record shows where all the originals are.
 
 Send this to your kids.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -29,7 +29,7 @@ A copy in the drawer is reassuring until someone needs the original.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Family Records example, a new chat found the originals in three places: the fireproof box, Henley & Ross (wills, powers of attorney) and the safe deposit box (marriage certificate).
 Send this to your kids.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ A copy in the drawer is reassuring until someone needs the original.
 🔍 Save it all. Ask what you're missing.
 In our Family Records example, a new chat found originals in three places.
 Send this to your kids.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -49,4 +49,4 @@ Each important paper for a made-up household in Glastonbury was saved with where
 
 In a new chat, that question matched each original to its copy: wills and powers of attorney at Henley & Ross with copies in the fireproof box; the deed and discharge papers in the box with copies at the attorney; the marriage certificate in the safe deposit box with a certified copy in the fireproof box. The originals turned out to be in three places.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

@@ -18,7 +18,7 @@ The approved headline is "Pack smarter for a five-day work trip."
 
 Send this to your copywriter.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -27,7 +27,7 @@ prosimulo.ai/northline
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Northline Travel example, a new chat checked the headline against the saved packing rule.
 Send this to your copywriter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ prosimulo.ai/northline
 ✅ Save the decision. Check the work against it.
 In our Northline example, the headline was checked against the saved rule.
 Send this to your copywriter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -47,4 +47,4 @@ The packing rules were already saved. The original brief says not to imply every
 
 Checked against those records, "Five days in one carry-on" can promise something the records don't support if it reads as universal. Packing needs vary.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

@@ -4,7 +4,7 @@
 
 The dealer asks when the last PM was.
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The service history outlived the chat it was saved in.
 
 Send this to your operator.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
 
 The dealer asks when the last PM was.
-📎 Attach it. Confirm it. Forget it. When the work order arrives, send it to your AI and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. When the work order arrives, send it to your AI and say save it; nothing is saved until you confirm.
 In our Heavy Machinery - D5 Dozer example, a new chat brought back the October 4 PM4 at 2,004 hours and that PM1 is next at 2,250.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
 
 The dealer asks when the last PM was.
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Heavy Machinery - D5 Dozer example, a new chat brought back the last PM and what's next.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Heavy Machinery - D5 Dozer example (a 2024 Caterpillar D5 grading
 
 In a new chat, that question brought back the October 4 PM4 at 2,004 hours, $4,860 with no problems reported, and PM1 next at 2,250 hours.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

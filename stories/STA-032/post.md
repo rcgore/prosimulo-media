@@ -19,7 +19,7 @@ One hire. Two records, one review.
 
 Send this to your accountant.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -28,7 +28,7 @@ First employee: a dozen new obligations.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Harbor Lane Studio example, hiring a part-time assistant touched two records: Decision — no employees in year one and Home occupation permit.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ First employee: a dozen new obligations.
 🔁 Change it once. Update it everywhere.
 In our Harbor Lane Studio example, hiring a part-time assistant touched two records.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Harbor Lane Studio example, a made-up one-person product photography stud
 
 Asked what was decided about employees, the answer found no employees in year one; freelance help at $25 an hour, with a 1099 at $600 or more; a part-time employee ruled out for payroll and workers' comp setup; and a home permit that allows no employees on site. The AI drafted updates to two records: Decision — no employees in year one and Home occupation permit.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

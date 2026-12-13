@@ -19,7 +19,7 @@ One name. Three records drafted together.
 
 Send this to your copywriter.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ A name fills in three blanks.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Your AI finds every record and drafts the updates together. Nothing is saved until you confirm.
 In our Fernwood Studio example, choosing Kiln Notes touched three records, including the welcome email left as [NAME].
 Send this to your copywriter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ A name fills in three blanks.
 🔁 Change it once. Update it everywhere.
 In our Fernwood Studio example, choosing Kiln Notes touched three records, one with the name left as [NAME].
 Send this to your copywriter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The newsletter name is decided: Kiln Notes, from a shortlist of Kiln Notes or Fe
 
 Asked where the name needs to go, the AI named three places: the open item on the newsletter name, ChatGPT's welcome email, where the name is left as [NAME], and the announcement email.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

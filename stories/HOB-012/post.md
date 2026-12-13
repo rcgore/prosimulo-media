@@ -19,7 +19,7 @@ The tomato plan outlived the chat it was made in.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -28,7 +28,7 @@ Plan your tomatoes on results, not catalog photos.
 🗺️ Think it through. Save the final. Then start. You think it through, then save only the final version.
 In our Vegetable Garden Log example, a new chat kept Celebrity, Sungold, Juliet and Cherokee Purple on their yields and named Brandywine the weak spot.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Plan your tomatoes on results, not catalog photos.
 🗺️ Think it through. Save the final. Then start.
 In our Vegetable Garden Log example, a new chat planned the 2027 tomatoes.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -48,4 +48,4 @@ The tomato plan was saved only after the planning chat was finished: one record 
 
 In a new chat, the plan came back with the numbers: Celebrity 17 lb with no disease, Sungold 15.5 lb a plant, Juliet 13 and Cherokee Purple 9. Brandywine had the lowest yield both years, and its replacement and the seed order are due February 1.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

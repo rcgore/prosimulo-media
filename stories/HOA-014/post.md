@@ -19,7 +19,7 @@ The pool decision plan outlived the chat it was planned in.
 
 Send this to the pool committee.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -28,7 +28,7 @@ Renew or rebid? Decide how you'll decide first.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Oak Hollow example, a new chat brought back the pool options: renew BlueWave or rebid by February 15.
 Send this to the pool committee.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Renew or rebid? Decide how you'll decide first.
 🗺️ Think it through. Save the final. Then start.
 In our Oak Hollow example, a new chat read the pool options.
 Send this to the pool committee.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -48,4 +48,4 @@ The pool options were saved only after the planning chat was finished: one recor
 
 In a new chat, the options came back: renew BlueWave, quote due December 15, or rebid with AquaCare and one new vendor, and decide by February 15, 2027. BlueWave covered lifeguards, opened early and kept chemistry logs; the gate latch was slow and outside its contract.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

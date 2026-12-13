@@ -18,7 +18,7 @@ The upgrade list outlived the chat that wandered off it.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -27,7 +27,7 @@ A tire pressure monitor? A backup camera?
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Flying Cloud example, a new chat brought back the upgrades already done: batteries, solar and a regulator.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ A tire pressure monitor? A backup camera?
 🧭 Save the plan. Ask if you're still on it.
 In our Flying Cloud example, a new chat listed the three upgrades already done.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -47,4 +47,4 @@ The Flying Cloud, a made-up 2021 Airstream Flying Cloud 25, has three saved upgr
 
 In a new chat, that question brought back all three with their dates and costs. A follow-up, "What did they cost together?", came back as $1,842.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

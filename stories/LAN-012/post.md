@@ -18,7 +18,7 @@ The checklist outlived the chat it was made in.
 
 Send this to a first-time landlord.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -27,7 +27,7 @@ Every tenant turnover costs a month. A checklist saves some of it.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Maple Street House example, a new chat read the eight turnover steps back, from the move-out walkthrough to the signed move-in notes.
 Send this to a first-time landlord.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Every tenant turnover costs a month. A checklist saves some of it.
 🗺️ Think it through. Save the final. Then start.
 In our Maple Street House example, a new chat read it.
 Send this to a first-time landlord.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -47,4 +47,4 @@ The turnover checklist was saved only after the planning chat was finished: one 
 
 In a new chat, the order came back: the move-out walkthrough with photos, the itemized deposit within 30 days, a new lock code, repaint and cleaning, housewares and linens, detector batteries, the furnished listing, and a move-in walkthrough with signed condition notes.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

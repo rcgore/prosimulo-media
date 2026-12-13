@@ -4,7 +4,7 @@
 
 Moving day is the wrong day to find out the movers won't take the paint.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a moving binder. When you mention it, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -19,25 +19,25 @@ The movers' no-list outlived the chat it was made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
 
 Moving day is the wrong day to find out the movers won't take the paint.
-💬 Chat it. Confirm it. Forget it. Mention what the movers won't take, and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention what the movers won't take, and your AI drafts the record; nothing is saved until you confirm.
 In our Family Move example, a new chat brought back the movers' no-list and the plan: use up or give away the paint, empty the mower, carry two plants in the car.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
 
 Moving day is the wrong day to find out the movers won't take the paint.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Family Move example, a new chat had the no-list and the plan.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -48,4 +48,4 @@ In our made-up Family Move example (a move from Columbus to Raleigh), a casual m
 
 In a new chat, that question brought back the full no-list and the plan for each: the paint used up or given away, the mower emptied and two plants carried in the car.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

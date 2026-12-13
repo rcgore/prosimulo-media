@@ -19,7 +19,7 @@ The timeline outlived the chat it was made in.
 
 Send this to your critique partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -28,7 +28,7 @@ Fourteen years of story. One page.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Series Bible example, a new chat read back the saved timeline, from Nora's birth in 1885 to the 1912 inquiry.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Fourteen years of story. One page.
 🗺️ Think it through. Save the final. Then start.
 In our Series Bible example, a new chat read the timeline.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -48,4 +48,4 @@ The timeline was saved only after the planning chat was finished: one record, ye
 
 In a new chat, the years came back: Nora born in 1885, the storm in 1898, the wreck in 1903, Walter arriving in 1909, and Nora acting keeper at 27 after the 1912 inquiry.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

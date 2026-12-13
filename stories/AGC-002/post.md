@@ -4,7 +4,7 @@
 
 The agent added a feature the owner said no to.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a decision log. When you mention a decision in passing, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -19,25 +19,25 @@ The decision outlived the chat it was made in.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
 
 The agent added a feature the owner said no to.
-💬 Chat it. Confirm it. Forget it. Mention a decision in passing and your AI offers to save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. Mention a decision in passing and your AI offers to save it. Nothing is saved until you confirm.
 In our Fernwood Studio example, a new chat brought back the gift card decision and the two times gift cards crept back in.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
 
 The agent added a feature the owner said no to.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Fernwood Studio example, a new chat brought back why gift cards wait until March.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The owner's decision came up in a casual chat and was saved: no gift cards at th
 
 In a new chat, that question brought back the November 9 decision, the two times gift cards crept back in (the homepage draft and a checkout field), and the November 30 check that found none left.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

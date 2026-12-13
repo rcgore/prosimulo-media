@@ -19,7 +19,7 @@ No single season's summary shows that comparison.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ prosimulo.ai/sabre-45
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Cool Change example, a made-up 2023 Sabre 45, a new chat found 2026 had 20 fewer hours, 290 fewer miles and 5 fewer nights than 2025, the busiest season.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ prosimulo.ai/sabre-45
 🔍 Save it all. Ask what you're missing.
 In our Cool Change example, a new chat found 20 fewer hours and 290 fewer miles.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ At the end of each season, a usage summary and the engine hours for Cool Change,
 
 In a new chat, that question laid out all four seasons. 2025 was the busiest, at 165 hours, 2,220 miles and 31 nights. 2026 came in at 145 hours, 1,930 miles and 26 nights: 20 fewer hours, 290 fewer miles and 5 fewer nights.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

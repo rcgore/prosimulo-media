@@ -18,7 +18,7 @@ No single call note shows that.
 
 Send this to your sales manager.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -27,7 +27,7 @@ One deal took 14 days. Another is still stuck. Why?
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Mid-Atlantic Coffee Roasters example, a made-up wholesale prospect list, a new chat brought back Capitol Hill at 14 days, with Ironworks and Cobblestone both waiting on owners.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ One deal took 14 days. Another is still stuck. Why?
 🔍 Save it all. Ask what you're missing.
 In our Mid-Atlantic Coffee Roasters example, a new chat found the stalls: owners.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -47,4 +47,4 @@ Capitol Hill Roasting's first call and order, an Ironworks follow-up, a Cobblest
 
 In a new chat, that question brought back: "Fastest: Capitol Hill, first call September 10 to prepaid order September 24, 14 days. Stalled: Ironworks and Cobblestone, both waiting on owners; and Cobblestone's quote slipped six weeks waiting for details."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

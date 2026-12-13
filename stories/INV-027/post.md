@@ -19,7 +19,7 @@ The swatches weren't the weak spot.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -28,7 +28,7 @@ An hour on outdoor fabric swatches.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Home Furnishings example, a new chat named six low-confidence patio entries totaling $3,550, with counts missing for the pillows, lights and lanterns.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ An hour on outdoor fabric swatches.
 🧭 Save the plan. Ask if you're still on it.
 In our Home Furnishings example, a new chat named six low-confidence patio entries totaling $3,550.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -48,4 +48,4 @@ Title: An hour after ordering fabric swatches: "What's weak in the patio documen
 
 In a new chat, the answer added them up: $3,550, with counts missing for the pillows, lights and lanterns, and the centerpiece not confirmed as a table or fire pit. The fix: counts for those three and confirming what the centerpiece is.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

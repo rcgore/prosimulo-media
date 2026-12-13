@@ -18,7 +18,7 @@ No single repair record shows when the coverage ends.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -27,7 +27,7 @@ Four repairs, zero dollars. And the clock is running.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Cool Change example, a made-up 2023 Sabre 45, a new chat found four warranty repairs at $0, with the Volvo IPS and hull warranties running through June 2028 and others already ended.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Four repairs, zero dollars. And the clock is running.
 🔍 Save it all. Ask what you're missing.
 In our Cool Change example, a new chat found Volvo and hull coverage to June 2028.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -47,4 +47,4 @@ Each warranty repair on Cool Change, a made-up 2023 Sabre 45, was saved as its o
 
 In a new chat, that question brought back four repairs at $0, from the SureShade limit switch in July 2023 to the starboard IPS steering sensor in July 2025. The Volvo IPS and hull warranties run through June 2028; the Seakeeper and watermaker warranties ended June 1, 2025, and the FLIR camera's on June 1, 2026.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

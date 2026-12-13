@@ -19,7 +19,7 @@ One date. Five records drafted together.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -28,7 +28,7 @@ One date moves, and suddenly ten other things are wrong.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches.
 In our Family Move example, a two-week slip touched five records, including the load date and mail forwarding.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ One date moves, and suddenly ten other things are wrong.
 🔁 Change it once. Update it everywhere.
 In our Family Move example, a two-week slip touched five records.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Family Move example, a made-up move from Hilliard, Ohio to Raleigh, the c
 
 A two-week slip moves loading from May 14 to about May 28, four days after the job starts May 24. Buckeye is booked May 12–14, storage past two weeks is $285 a month plus redelivery, and the utilities, mail forwarding and the neighbor's checks shift too. Five records were drafted together: Key dates, Buckeye schedule, Moving-day plan, Open — utilities transfer list and Mail forwarding.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

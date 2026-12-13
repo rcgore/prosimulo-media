@@ -21,7 +21,7 @@ Last year's numbers, ready the day the new ones came in.
 
 Send this to anyone on a well.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -30,7 +30,7 @@ New lab results. Better or worse than last year?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our 72 Bellwether Farm Road example, the new results were checked line by line against the saved 2025 test: coliform absent, nitrate 3.1 mg/L, hardness 14 grains per gallon, iron 0.4 mg/L.
 Send this to anyone on a well.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -39,7 +39,7 @@ New lab results. Better or worse than last year?
 ✅ Save the decision. Check the work against it.
 In our farmhouse example, the new results were checked against the 2025 test.
 Send this to anyone on a well.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -50,4 +50,4 @@ In our made-up farmhouse example, the August 2025 well water test was saved: tot
 
 When the 2026 results came in, the check laid out last year's numbers as benchmarks to compare line by line, especially iron and coliform, and noted that the well is tested every August, so this test was overdue.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

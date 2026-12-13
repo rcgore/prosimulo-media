@@ -19,7 +19,7 @@ The project plan outlived the chat it was mapped in.
 
 Send this to another freelancer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
@@ -28,7 +28,7 @@ Every scope fight starts with a project nobody mapped.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Cedar & Pine example, a new chat walked the saved plan: scope, rounds, timeline and how changes work.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Every scope fight starts with a project nobody mapped.
 🗺️ Think it through. Save the final. Then start.
 In our Cedar & Pine example, a new chat walked the plan.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -48,4 +48,4 @@ The kickoff plan was saved only after the planning chat was finished: one record
 
 Scope: new logo, color palette, labels for 6 packaged products and storefront sign artwork, with two revision rounds each, for $6,800. Excluded: website, social templates, photography and printing. Timeline: kickoff August 21, logo September 23, palette September 30, labels November 4, sign artwork December 4, final files December 11. Changes: anything out of scope gets a written quote, work starts only after email approval, and approved changes are billed with the final balance.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

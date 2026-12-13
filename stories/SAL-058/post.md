@@ -16,7 +16,7 @@ The count came from the records, not from the slide.
 
 Send this to your sales manager.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -25,7 +25,7 @@ Your manager's slide says three customers.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Mid-Atlantic Coffee Roasters example, a new chat checked the slide against goal tracking: two customers, Capitol Hill Roasting and Old Line Coffee Works.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -34,7 +34,7 @@ Your manager's slide says three customers.
 ✅ Save the decision. Check the work against it.
 In our Mid-Atlantic Coffee Roasters example, the records say two.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -45,4 +45,4 @@ Goal tracking was saved November 20, 2026: 5 new wholesale accounts by March 202
 
 In a new chat, the answer was two: Capitol Hill Roasting and Old Line Coffee Works. The goal came back as five by March 2027.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

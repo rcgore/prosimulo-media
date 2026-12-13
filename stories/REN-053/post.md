@@ -19,7 +19,7 @@ The last invoice gets checked against the contract and the conditions.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
@@ -28,7 +28,7 @@ The last invoice is the one to read most carefully.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Upstairs Bathroom Remodel example, the final 30% is $7,380, due after the inspection and the punch list, with lien waivers.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The last invoice is the one to read most carefully.
 ✅ Save the decision. Check the work against it.
 In our example, the final 30% is $7,380, after inspection.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -48,4 +48,4 @@ The contract was saved at $24,600, plus two change orders, $785, for $25,385. Th
 
 The final payment is due only after the final inspection passes and the punch list is complete, and lien waivers from Brookside come with it.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

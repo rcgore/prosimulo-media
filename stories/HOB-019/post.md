@@ -19,7 +19,7 @@ The fall-to-spring plan outlived the chat it was made in.
 
 Send this to your garden partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -28,7 +28,7 @@ The best spring starts in September.
 🗺️ Think it through. Save the final. Then start. You think it through, then save only the final version.
 In our Vegetable Garden Log example, a new chat laid out the fall work from September 28 to the October 24 garlic, and the rye cut in April.
 Send this to your garden partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The best spring starts in September.
 🗺️ Think it through. Save the final. Then start.
 In our Vegetable Garden Log example, a new chat laid out fall work and the April rye cut.
 Send this to your garden partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -48,4 +48,4 @@ The fall work was saved only after the planning chat was finished: one record fr
 
 In a new chat, it came back in order: tomatoes pulled and blighted Brandywine leaves bagged on September 28, winter rye in beds 1–5 on October 5, garlic in bed 6 on October 24, and the rye cut in April before planting.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

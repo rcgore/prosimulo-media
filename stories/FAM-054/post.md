@@ -19,7 +19,7 @@ The quote's facts got corrected before anyone relied on them.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -28,7 +28,7 @@ An insurance quote is only as good as the facts the agent typed in.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Family Records example, the quote was checked against the saved house details: the roof, the panel and the year built were all wrong.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ An insurance quote is only as good as the facts the agent typed in.
 ✅ Save the decision. Check the work against it.
 In our Family Records example, three house details were wrong.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -48,4 +48,4 @@ The house details were saved for insurance and resale: roof replaced 2012, elect
 
 The quote listed "Roof 2005, 100-amp panel, built 1985." The check found all three wrong and listed what else the agent may ask: windows, furnace and AC, water heater, construction and fire protection.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

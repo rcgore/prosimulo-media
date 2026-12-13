@@ -18,7 +18,7 @@ Autopay can't remember this one for you.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -27,7 +27,7 @@ Everything's on autopay except the biggest bill of the year.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Family Records example, a made-up household, a new chat found the property taxes and the car tax are paid by hand, and the January installment comes with no bill in the mail.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Everything's on autopay except the biggest bill of the year.
 🔍 Save it all. Ask what you're missing.
 In our Family Records example, a new chat found no January tax bill is mailed.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ A made-up household in Glastonbury, Connecticut saved which bills pay automatica
 
 In a new chat, the answer: "The property taxes and the car tax, paid by hand to the Town of Glastonbury; everything else is on autopay. The January installment, about $6,570, comes with no bill in the mail and is late after the first business day of February."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

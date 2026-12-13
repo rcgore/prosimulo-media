@@ -18,7 +18,7 @@ The report outlived the coding session that wrote it.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -27,7 +27,7 @@ Your coding agent's report becomes everyone's memory.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Fernwood Studio example, a new chat brought back what Cursor built on staging, and what's left.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Your coding agent's report becomes everyone's memory.
 🗺️ Think it through. Save the final. Then start.
 In our Fernwood Studio example, a new chat brought back what Cursor built.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -47,4 +47,4 @@ Cursor's build report was pasted into Claude and saved. Cursor itself saves noth
 
 In a new chat: the /classes calendar and 8 session pages, prices from one data file, 7 checks passing. Since then the Stripe test checkout passed (November 30). Still left: the privacy sentence, the $40 vs. $42 mug and the footer links to the old class pages.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

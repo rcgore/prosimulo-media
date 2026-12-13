@@ -20,7 +20,7 @@ One fix. Two records, one review.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -29,7 +29,7 @@ One fix should close one open item.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Cool Change example, the one open issue, the port cabin AC, has a fix on record. Two records change: the AC issue and the warranty plan's AC step.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ One fix should close one open item.
 🔁 Change it once. Update it everywhere.
 In our Cool Change example, the one open issue has a fix on record.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -49,4 +49,4 @@ In our Cool Change example, a made-up 2023 Sabre 45 Salon Express, the change ca
 
 The records showed one open issue, the port cabin AC, and a fix on record: a cleaned seawater strainer, $285, with normal cooling confirmed. The AI drafted updates to two records: the AC issue and the warranty plan's "close or confirm the AC" step.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

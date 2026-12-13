@@ -18,7 +18,7 @@ Both limits are on the plan record.
 
 Send this to your business partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -27,7 +27,7 @@ The protection plan ends by date or hours. Which comes first?
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our D5 Dozer example, a made-up 2024 Caterpillar D5, a new chat found about 1,988 hours left from October 4, and about 790 hours in 2025, so February 28, 2029 would come first.
 Send this to your business partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The protection plan ends by date or hours. Which comes first?
 🔍 Save it all. Ask what you're missing.
 In our D5 Dozer example, a new chat found it probably ends by date.
 Send this to your business partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -47,4 +47,4 @@ The protection plan and the hour records were saved separately on the D5 Dozer, 
 
 In a new chat, that question brought back: Probably by date. About 1,988 hours remain from 2,012 on October 4. The machine ran about 790 hours in 2025, so by February 28, 2029 you'd be near, but under, 4,000.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

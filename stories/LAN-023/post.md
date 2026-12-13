@@ -21,7 +21,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -30,7 +30,7 @@ An evening on smart cameras.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Maple Street House example, a new chat named the keypad lock and the thermostat. The code is changed at every turnover and never stored.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -39,7 +39,7 @@ An evening on smart cameras.
 🧭 Save the plan. Ask if you're still on it.
 In our Maple Street example, a new chat named the lock and the thermostat.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -50,4 +50,4 @@ Maple Street House, a made-up furnished rental in Lititz, has two smart devices 
 
 In a new chat, that question brought those two devices back. Asked what happens to the code at turnover: it's changed every time, step 3 of the turnover checklist.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

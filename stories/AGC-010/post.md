@@ -4,7 +4,7 @@
 
 The data behind a design decision.
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The evidence outlived the export it came from.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
 
 The data behind a design decision.
-📎 Attach it. Confirm it. Forget it. When the numbers arrive, attach them and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. When the numbers arrive, attach them and say save it. Nothing is saved until you confirm.
 In our Fernwood Studio example, a new chat brought back the booking numbers behind one page per session: 71% of questions asked about a date.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
 
 The data behind a design decision.
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Fernwood Studio example, a new chat brought back why each class session gets its own page.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -47,4 +47,4 @@ The September and October booking questions were attached and saved on purpose: 
 
 In a new chat, that question brought back the numbers and the November 12 decision that replaced the three class-type pages.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

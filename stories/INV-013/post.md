@@ -19,7 +19,7 @@ The questions outlived the chat they were made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -28,7 +28,7 @@ Renewal is a once-a-year chance to ask your agent the right questions.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Home Furnishings example, a new chat brought back the four questions for the insurer before the January 1 renewal.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Renewal is a once-a-year chance to ask your agent the right questions.
 🗺️ Think it through. Save the final. Then start.
 In our Home Furnishings example, a new chat had the questions.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -48,4 +48,4 @@ The questions for the insurer were saved as one record before the January 1 rene
 
 In a new chat, all four came back: contents versus house, starting with the 'verify' item; whether the appraised artwork needs more than the appraisal; what records they'd want for the unscheduled wine; and what the contents limit and deductible mean for a claim like the 2025 Game Room leak.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

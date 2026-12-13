@@ -18,7 +18,7 @@ The budget outlived the chat it was planned in.
 
 Send this to your neighbors.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -27,7 +27,7 @@ The budget is a hundred numbers and one decision about dues.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Oak Hollow example, a new chat brought back the 2027 budget and why dues stay at $1,560.
 Send this to your neighbors.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The budget is a hundred numbers and one decision about dues.
 🗺️ Think it through. Save the final. Then start.
 In our Oak Hollow example, a new chat read why dues stay flat.
 Send this to your neighbors.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -47,4 +47,4 @@ The budget was saved only after the planning chat was finished: one record with 
 
 In a new chat, the budget came back: dues stay at $1,560, expenses about $135,900, $24,000 to reserves, $41,000 for Greenline landscaping, and pool management at $29,000 until the contract decision. A 2% increase was ruled out; revisit in 2028.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

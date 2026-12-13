@@ -18,7 +18,7 @@ The case study plan outlived the chat it was mapped in.
 
 Send this to another freelancer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
@@ -27,7 +27,7 @@ Plan the portfolio piece before the project ends.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Cedar & Pine example, a new chat said when the case study can be posted.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Plan the portfolio piece before the project ends.
 🗺️ Think it through. Save the final. Then start.
 In our Cedar & Pine example, a new chat read when to post.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -47,4 +47,4 @@ The case study plan was saved only after the planning chat was finished: one rec
 
 After the storefront sign is installed, planned for January, and after the owners see it first. The contract lets you show the work in a portfolio; unused concepts stay yours. Marta said of the labels: "It finally looks like us."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

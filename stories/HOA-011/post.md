@@ -20,7 +20,7 @@ The handoff outlived the chat it was planned in.
 
 Send this to the incoming officers.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -29,7 +29,7 @@ Every year, half the board's memory walks out the door.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Oak Hollow example, a new chat brought back the handoff for the incoming treasurer and secretary.
 Send this to the incoming officers.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Every year, half the board's memory walks out the door.
 🗺️ Think it through. Save the final. Then start.
 In our Oak Hollow example, a new chat read the handoff.
 Send this to the incoming officers.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -49,4 +49,4 @@ The handoff was saved only after the planning chat was finished: one record cove
 
 In a new chat, the handoff came back: take office in January; latch bids were due December 1 and BlueWave's quote is due December 15; decide by February 15; dues stay at $1,560 with $24,000 to reserves; overdue dues were $3,900; checks over $5,000 need two signatures; use the $218,350 reserve estimate; and put the two parking complaints on the January 12 agenda.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

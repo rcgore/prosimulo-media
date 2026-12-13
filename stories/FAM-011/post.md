@@ -19,7 +19,7 @@ The plan outlived the chat it was made in.
 
 Send this to your siblings, to start your parents' version.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -28,7 +28,7 @@ Getting your papers in order feels endless until you decide what 'done' means.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Family Records example, a new chat read back what's still open: the beneficiary review, walking the kids through, and 9 of 15 photo albums.
 Send this to your siblings, to start your parents' version.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Getting your papers in order feels endless until you decide what 'done' means.
 🗺️ Think it through. Save the final. Then start.
 In our Family Records example, the plan came back.
 Send this to your siblings.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -48,4 +48,4 @@ The plan was saved only after the planning chat was finished: one record on wher
 
 In a new chat, it came back: every paper on the checklist is located, from the wills and powers of attorney to the cemetery deed and tax returns. Still open: the beneficiary review, walking the kids through, and 9 of 15 photo albums.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

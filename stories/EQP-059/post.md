@@ -18,7 +18,7 @@ The bill gets matched to a move on record.
 
 Send this to your business partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -27,7 +27,7 @@ A lowboy bill for a move you don't remember.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our D5 Dozer example, a lowboy invoice was checked against the record: six round trips through September 2026, $9,450 in total.
 Send this to your business partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ A lowboy bill for a move you don't remember.
 ✅ Save the decision. Check the work against it.
 In our D5 Dozer example, the record shows six round trips this year, $9,450.
 Send this to your business partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -47,4 +47,4 @@ The lowboy moves were saved: eight round trips in 2025, including two longer mob
 
 When a lowboy invoice came in, the check listed what's on record this year, six round trips through September 2026, $9,450 in total, so the bill can be matched to a move on file.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

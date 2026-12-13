@@ -20,7 +20,7 @@ The checklist outlived the chat it was made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
@@ -29,7 +29,7 @@ Some decisions can only be made once the walls are open. Plan them before.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Upstairs Bathroom Remodel example, a new chat brought back all six checks, from the subfloor at the toilet to blocking for the towel bar.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Some decisions can only be made once the walls are open. Plan them before.
 🗺️ Think it through. Save the final. Then start.
 In our bathroom remodel example, a new chat read the plan.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -49,4 +49,4 @@ The demolition-day checklist was saved only after the planning chat was finished
 
 In a new chat, asked on December 7, all six came back: the subfloor at the toilet, whether the shower back wall is exterior, an empty stud bay for a medicine cabinet, the drain location, the new GFCI outlet and blocking for the towel bar, ring, paper holder and robe hook.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

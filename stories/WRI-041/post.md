@@ -19,7 +19,7 @@ No single slip record shows that.
 
 Send this to your writing group.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -28,7 +28,7 @@ Every slip you've fixed is a slip you'll make again.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Lighthouse Keeper's Daughter example, a new chat found four resolved slips, each against a bible rule: a character detail, the mail days, the era's technology and the age table.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Every slip you've fixed is a slip you'll make again.
 🔍 Save it all. Ask what you're missing.
 In our Lighthouse Keeper's Daughter example, each fixed slip broke a bible rule.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -48,4 +48,4 @@ Each fixed continuity slip in The Lighthouse Keeper's Daughter, a made-up novel,
 
 In a new chat, that question brought back "Four slips, all resolved" and "Each contradicted a bible rule: a character detail, the mail days, the era's technology and the age table."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

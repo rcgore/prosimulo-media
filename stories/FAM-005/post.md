@@ -4,7 +4,7 @@
 
 One property tax bill a year never shows up in the mail. Do you know which one?
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The bill nobody mails outlived the chat it was saved in.
 
 Send this to whoever pays the bills with you.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
 
 One property tax bill a year never shows up in the mail. Do you know which one?
-📎 Attach it. Confirm it. Forget it. When the July tax bill arrives, send it to your AI and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. When the July tax bill arrives, send it to your AI and say save it; nothing is saved until you confirm.
 In our Family Records example, a new chat in December brought back the January installment, about $6,570, with no bill mailed and no autopay.
 Send this to whoever pays the bills with you.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
 
 One property tax bill a year never shows up in the mail. Do you know which one?
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Family Records example, it's January.
 Send this to whoever pays the bills with you.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Family Records example (a household's "where things are" records)
 
 In a new chat, that question brought back the second installment, about $6,570, due January 1, with no bill mailed, paid by hand to the Town of Glastonbury rather than on autopay, and late after the first business day of February.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

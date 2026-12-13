@@ -4,7 +4,7 @@
 
 Winter storage creeps up every year.
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ Four winters of storage, one question.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
 
 Winter storage creeps up every year.
-📎 Attach it. Confirm it. Forget it. When the storage contract arrives, send it to your AI and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. When the storage contract arrives, send it to your AI and say save it; nothing is saved until you confirm.
 In our Cool Change example, a new chat brought back this winter's storage cost and every winter before it.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
 
 Winter storage creeps up every year.
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Cool Change example, a new chat brought back how winter storage has changed.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Cool Change example (a 2023 Sabre 45), the 2026/27 storage contra
 
 In a new chat, that question brought back $10,850 for 2026/27, $450 more than last winter's $10,400, and four winters in a row: $9,600, $10,000, $10,400, $10,850.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

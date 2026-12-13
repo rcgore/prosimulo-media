@@ -19,7 +19,7 @@ The plan caught what the notice got wrong.
 
 Send this to the rest of the board.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -28,7 +28,7 @@ The owner notice is drafted. Does it say what the contract says?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Oak Hollow example, a new chat checked the owner notice against the paving plan: about three weeks, one section at a time, with access kept.
 Send this to the rest of the board.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The owner notice is drafted. Does it say what the contract says?
 ✅ Save the decision. Check the work against it.
 In our Oak Hollow example, the notice doesn't match.
 Send this to the rest of the board.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -48,4 +48,4 @@ The paving plan was saved: about three weeks, one of four sections at a time, wi
 
 The draft notice said a two-week project with the whole road closed one day. Checked against the plan, it doesn't match. Nothing on record closes the whole road.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

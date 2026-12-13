@@ -4,7 +4,7 @@
 
 The grade's off by a tenth. When was it calibrated?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention a calibration in a casual chat, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -19,25 +19,25 @@ The calibration history outlived the chat it came up in.
 
 Send this to your operator.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
 
 The grade's off by a tenth. When was it calibrated?
-💬 Chat it. Confirm it. Forget it. Mention a calibration and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention a calibration and your AI drafts the record; nothing is saved until you confirm.
 In our Heavy Machinery - D5 Dozer example, a new chat brought back when to recalibrate, the last recalibration, the later checks, and the one change with no check on record.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
 
 The grade's off by a tenth. When was it calibrated?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Heavy Machinery - D5 Dozer example, a new chat had the last calibration.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -48,4 +48,4 @@ In our made-up Heavy Machinery - D5 Dozer example (a 2024 Caterpillar D5 grading
 
 In a new chat, that question brought back the rule (after cutting-edge changes, blade work, GNSS receiver disturbance or a major undercarriage geometry change), the August 2024 recalibration, the checks after the February 2026 radio update and at the 1,750-hour PM1, and that nothing on record shows a check after the August 2025 cutting-edge change.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

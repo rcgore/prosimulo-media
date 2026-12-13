@@ -4,7 +4,7 @@
 
 A happy customer willing to talk is worth ten emails.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a list of references. When you mention one in passing, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -16,25 +16,25 @@ The reference outlived the chat it was mentioned in.
 
 Send this to a new hire.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
 
 A happy customer willing to talk is worth ten emails.
-💬 Chat it. Confirm it. Forget it. Mention a reference in passing and your AI offers to save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. Mention a reference in passing and your AI offers to save it. Nothing is saved until you confirm.
 In our made-up Mid-Atlantic Coffee Roasters example, a new chat brought back the customer who agreed to take reference calls, and how many.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
 
 A happy customer willing to talk is worth ten emails.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our made-up Mid-Atlantic Coffee Roasters example, a new chat named the reference.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -45,4 +45,4 @@ In our made-up Mid-Atlantic Coffee Roasters example (a Fieldstone Packaging pros
 
 In a new chat, that question brought back Capitol Hill Roasting, the November 8 agreement and the limit: one or two calls.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

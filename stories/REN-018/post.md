@@ -18,7 +18,7 @@ The window decision outlived the chat it was made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
@@ -27,7 +27,7 @@ A window inside a shower needs three things most people don't know about.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Upstairs Bathroom Remodel example, a new chat brought back why the window stayed and what it cost: change order 1, $460.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ A window inside a shower needs three things most people don't know about.
 🗺️ Think it through. Save the final. Then start.
 In our bathroom remodel example, a new chat read the plan.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -47,4 +47,4 @@ The window decision was saved only after the planning chat was finished: one rec
 
 In a new chat, the decision and the cost came back: keep it for light and ventilation, replace it with a 30 x 36 tempered, obscure-glass vinyl window, WN-3036-V, tile the return with a sloped sill, and change order 1, $460, approved November 8.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

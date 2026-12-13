@@ -21,7 +21,7 @@ Send this to your lender.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -31,7 +31,7 @@ Your loan plan doesn't pass the lender's test.
 In our Elm Street example, a made-up 12-unit garden apartment deal, a new chat found base coverage of 0.98x, against the lender's 1.25x sizing.
 Send this to your lender.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -41,7 +41,7 @@ Your loan plan doesn't pass the lender's test.
 In our Elm Street example, coverage is 0.98x.
 Send this to your lender.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -54,4 +54,4 @@ In a new chat, that question brought back: No. The plan is 70% loan-to-value at 
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

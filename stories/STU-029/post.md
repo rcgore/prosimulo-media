@@ -20,7 +20,7 @@ The bibliography list outlived the app comparison.
 
 Send this to a classmate.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -29,7 +29,7 @@ Comparing citation apps with 11 sources.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a chat wanders, the answer comes from the plan, not the last ten messages.
 In our History 210 Research Paper example, a new chat brought the bibliography back: 11 entries, alphabetical, newspapers optional. Reyes is not in it. Dropped.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Comparing citation apps with 11 sources.
 🧭 Save the plan. Ask if you're still on it.
 In our History 210 Research Paper example, eleven entries, and Reyes is dropped.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -49,4 +49,4 @@ A made-up History 210 paper has the bibliography saved as an open item: 11 Chica
 
 In a new chat, that question brought the list back, alphabetical by author, with newspapers optional in the bibliography per the instructor. Asked whether Reyes is in it, the answer was no. Dropped.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

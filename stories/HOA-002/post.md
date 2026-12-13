@@ -4,7 +4,7 @@
 
 How much can the board spend without asking the neighborhood?
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The spending limit outlived the chat it was saved in.
 
 Send this to a new board member.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
 
 How much can the board spend without asking the neighborhood?
-📎 Attach it. Confirm it. Forget it. When the bylaws arrive, send them to your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. When the bylaws arrive, send them to your AI and say save it. Nothing is saved until you confirm.
 In our Oak Hollow example, a new chat brought back the $25,000 limit and what needs an owner vote.
 Send this to a new board member.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
 
 How much can the board spend without asking the neighborhood?
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Oak Hollow example, a made-up HOA, a new chat brought the answer back.
 Send this to a new board member.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Oak Hollow example, the spending section of the bylaws was attach
 
 In a new chat, that question brought back any single expense up to $25,000, 30 days' notice and an open vote for larger projects, and reserve-study projects as pre-authorized.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

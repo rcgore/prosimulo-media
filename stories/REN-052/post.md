@@ -18,7 +18,7 @@ The second payment waits on both inspections.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
@@ -27,7 +27,7 @@ An invoice arrives. Has the condition been met?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Upstairs Bathroom Remodel example, the $9,840 payment waits until both rough-in inspections pass on December 14.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ An invoice arrives. Has the condition been met?
 ✅ Save the decision. Check the work against it.
 In our example, the $9,840 payment waits on both inspections.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -47,4 +47,4 @@ The signed contract sets the second payment at 40%, $9,840, after the rough-in i
 
 When the invoice arrived, the check said it is due only after both rough-in inspections pass. After that come the membrane on December 15–16 and tile on December 17–23.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

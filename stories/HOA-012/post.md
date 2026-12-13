@@ -19,7 +19,7 @@ The paving plan outlived the chat it was planned in.
 
 Send this to the rest of the board.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -28,7 +28,7 @@ A $176,500 project has a dozen steps. Map them before the first truck.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Oak Hollow example, a new chat brought back the paving plan, from January signers to the final walk-through.
 Send this to the rest of the board.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ A $176,500 project has a dozen steps. Map them before the first truck.
 🗺️ Think it through. Save the final. Then start.
 In our Oak Hollow example, a new chat read the plan.
 Send this to the rest of the board.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -48,4 +48,4 @@ The paving plan was saved only after the planning chat was finished: one record 
 
 In a new chat, the order came back: signature cards in January 2027, the owner map by early March, four sections in April with access kept, a walk-through before the $158,850 balance, then the 5-year warranty in the shared drive.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

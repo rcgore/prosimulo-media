@@ -18,7 +18,7 @@ The chair has a purchase price and a delivery photo. The rest are photo estimate
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -27,7 +27,7 @@ Filling out a claim form from memory is how things get left off.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Home Furnishings example, Bedroom 3 is 11 items, and only the new chair has a receipt.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Filling out a claim form from memory is how things get left off.
 ✅ Save the decision. Check the work against it.
 In our Home Furnishings example, only the chair has proof.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -47,4 +47,4 @@ Bedroom 3 was saved from the October 3 photos, then a light gray reading chair w
 
 Filled in, the room is 11 items, $7,760. Proof is the chair's price and delivery photo. The rest are photo estimates, and receipts are missing for everything but the chair.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

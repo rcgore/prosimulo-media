@@ -19,7 +19,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to a friend starting a business.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -28,7 +28,7 @@ A content calendar for a business with five clients.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Harbor Lane Studio example, a new chat traced five clients to the chamber, referrals and the website.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ A content calendar for a business with five clients.
 🧭 Save the plan. Ask if you're still on it.
 In our Harbor Lane Studio example, five clients came three ways.
 Send this to a friend starting a business.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -48,4 +48,4 @@ Harbor Lane Studio, a made-up photography studio, had its client sources saved: 
 
 In a new chat, that question named Saltmarsh and Dockside from the mixer, Pier 9 and Harborview from referrals, and Cove Candle Works from the website. Whether the ads brought anyone is not on record.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

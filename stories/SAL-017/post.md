@@ -18,7 +18,7 @@ The answers outlived the chat they were made in.
 
 Send this to a new hire.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -27,7 +27,7 @@ The same three objections, every week.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Mid-Atlantic Coffee Roasters example, a new chat read the answers on contracts, valves and the 2,000-bag minimum.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The same three objections, every week.
 🗺️ Think it through. Save the final. Then start.
 In our prospect-list example, a new chat read the three answers.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -47,4 +47,4 @@ The answers were saved only after the planning chat was finished: one record for
 
 In a new chat, they came back: a 2,000-bag test when a contract allows it, a valve spec card and 50 free bags for a machine test, and unprinted stock bags at a 500 minimum until custom print.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

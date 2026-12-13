@@ -18,7 +18,7 @@ The saved comps put the draft's number next to the facts.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ The realtor suggests a price. Does it match the comps you saved?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Family Move example, the listing draft's $425,000 was checked against the saved comps: it's above the realtor's $395,000–$410,000 range.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The realtor suggests a price. Does it match the comps you saved?
 ✅ Save the decision. Check the work against it.
 In our Family Move example, it was above the realtor's range.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ The realtor's market analysis was saved ($395,000 to $410,000), along with three
 
 When the listing draft said List at $425,000, the check said: "It's above the realtor's range. The market analysis suggests $395,000–$410,000."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

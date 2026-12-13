@@ -20,7 +20,7 @@ The round count outlived the chat it was mapped in.
 
 Send this to another freelancer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
@@ -29,7 +29,7 @@ How many revisions are left? Know before the client asks for one more.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Cedar & Pine example, a new chat counted the revision rounds left on each piece.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ How many revisions are left? Know before the client asks for one more.
 🗺️ Think it through. Save the final. Then start.
 In our Cedar & Pine example, a new chat counted rounds.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -49,4 +49,4 @@ The revision rounds were saved only after the planning chat was finished: one re
 
 Logo: none left (2 of 2). Palette: one left (1 of 2). Labels: none left (2 of 2). Storefront sign: one left (1 of 2 so far). More rounds on finished pieces are billed at $85 an hour.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

@@ -19,7 +19,7 @@ An earlier closing. Four records drafted together.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -28,7 +28,7 @@ Good news: the house sold in a week. Now everything's early.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches.
 In our Family Move example, an early April closing touched four records, and the load date stays May 14.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Good news: the house sold in a week. Now everything's early.
 🔁 Change it once. Update it everywhere.
 In our Family Move example, an early closing touched four records.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Family Move example, a made-up move from Hilliard, Ohio to Raleigh, the c
 
 Cancel the homeowners policy effective the closing date and ask for the prorated refund. The thermostat plan and the neighbor's weekly checks end at closing; the utilities stay on until then. Buckeye's load date is still May 14. Four records were drafted together.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

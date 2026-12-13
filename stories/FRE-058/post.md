@@ -18,7 +18,7 @@ The scope caught what the testimonial added.
 
 Send this to the client.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
@@ -27,7 +27,7 @@ The testimonial draft says something you didn't do.
 ✅ Save the decision. Check the work against it. When the work arrives, ask your AI to check it against the decision.
 In our Cedar & Pine example, a new chat checked the testimonial against the saved scope: the website was referred to a web developer, not built.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The testimonial draft says something you didn't do.
 ✅ Save the decision. Check the work against it.
 In our Cedar & Pine example, the website was referred out, not built.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -47,4 +47,4 @@ The agreed scope was saved (new logo, color palette, labels for 6 packaged produ
 
 When the testimonial draft said "and built our website," a new chat answered: No. You didn't build their website: it was out of scope and referred to a web developer. You delivered a logo, palette, seven labels, a menu board and, still in progress, the sign artwork.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

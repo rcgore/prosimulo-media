@@ -17,7 +17,7 @@ The trip plan outlived the chat it was made in.
 
 Send this to your sales manager.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -26,7 +26,7 @@ Two days on the road. Plan every stop.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Mid-Atlantic Coffee Roasters example, a new chat read the December 8–9 stops: Blue Heron, and Cobblestone's quote.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Two days on the road. Plan every stop.
 🗺️ Think it through. Save the final. Then start.
 In our prospect-list example, a new chat read the December stops.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -46,4 +46,4 @@ The trip was saved only after the planning chat was finished: one record for Dec
 
 In a new chat, the stops came back: visit Blue Heron Coffee, and deliver Cobblestone's 10,000-bag quote in person. Ask Cobblestone for print colors and the logo file first; the quote goes out by December 9 at the latest.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

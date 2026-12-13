@@ -20,7 +20,7 @@ Each asset's rules outlived the chat they were set in.
 
 Send this to your creative producer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -29,7 +29,7 @@ Seven assets, seven sets of rules. Keep them apart.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Northline Travel example, a made-up luggage brand, a new chat listed what each of the six Work Trip Ready assets needs before approval, WTR-02 through WTR-07.
 Send this to your creative producer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Seven assets, seven sets of rules. Keep them apart.
 🗺️ Think it through. Save the final. Then start.
 In our Northline Travel example, a new chat listed each asset's rules.
 Send this to your creative producer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -49,4 +49,4 @@ The requirements were saved only after the planning chat was finished: one recor
 
 In a new chat, each asset came back with its own rules: a square business-travel image for ChatGPT Ads, five-day packing as an example rather than a promise for Google AI, no lifetime language and a demonstration-first 9:16 cut for the two Reels, controlled durability terms for product detail, and exact dimensions plus a check-your-airline note for carry-on size.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

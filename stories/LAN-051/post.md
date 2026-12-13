@@ -17,7 +17,7 @@ The quote was on record before the invoice arrived.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -26,7 +26,7 @@ The phone quote was $240. The invoice says something else.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Maple Street House example, the garage door repair was saved with a $240 phone quote, and the invoice came in at $385.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ The phone quote was $240. The invoice says something else.
 ✅ Save the decision. Check the work against it.
 In our Maple Street House example, the invoice was $385.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -46,4 +46,4 @@ The garage door spring repair was saved in October 2026: the tenant reported a b
 
 When the invoice arrived, the check found it doesn't match: Overhead Door Pros quoted $240 on the phone, the invoice is $385, and there was no invoice on file before this.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

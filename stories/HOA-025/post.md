@@ -18,7 +18,7 @@ The decision outlived the email thread.
 
 Send this to your neighbors.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -27,7 +27,7 @@ The dues decision was made. The email thread continues.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Oak Hollow example, a new chat brought back why dues stay at $1,560: reserve contributions are on schedule and spending is near budget.
 Send this to your neighbors.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The dues decision was made. The email thread continues.
 🧭 Save the plan. Ask if you're still on it.
 In our Oak Hollow example, a new chat brought back why 2027 dues stay flat.
 Send this to your neighbors.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -47,4 +47,4 @@ Oak Hollow, a made-up 86-home association in Frederick, Maryland, saved its deci
 
 In a new chat, that question brought back the same reasons and what was ruled out: a 2% increase for a larger pool reserve, to revisit in 2028. Dues last went up for 2026: 4% to $1,560, for the road reserve shortfall in the 2024 reserve study.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

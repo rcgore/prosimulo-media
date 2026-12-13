@@ -19,7 +19,7 @@ The warranty plan outlived the chat it was made in.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ Your warranty ends in June 2028. Use the last season wisely.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Cool Change example, a new chat read back the warranty plan: log faults, a full dealer inspection at the 2027 fall service, the repeats checked, the AC issue closed.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Your warranty ends in June 2028. Use the last season wisely.
 🗺️ Think it through. Save the final. Then start.
 In our Cool Change example, a new chat read back the warranty plan.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ The plan was saved only after the planning chat was finished: one record for 202
 
 In a new chat, the plan came back: log any intermittent fault the day it happens, ask the Volvo dealer for a full inspection at the 2027 fall service, have the 2025 IPS steering fault and the 2024 Seakeeper alarm checked, and close or confirm the port cabin AC issue.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

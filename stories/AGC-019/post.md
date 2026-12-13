@@ -20,7 +20,7 @@ The open email date showed up before launch week, not during it.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -29,7 +29,7 @@ January 11 to 18: what happens when.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Fernwood Studio example, a new chat laid out launch week day by day, including an email date still waiting on the owner.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ January 11 to 18: what happens when.
 🗺️ Think it through. Save the final. Then start.
 In our Fernwood Studio example, a new chat laid out launch week.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -49,4 +49,4 @@ Launch week was planned in chat and saved as four records: the announcement emai
 
 In a new chat: four sessions January 9–16, the announcement email on January 11 (ChatGPT suggested January 18, waiting on Maya), the Instagram teaser the week before, launch and the launch-day post on January 18, and a shop piece the first week.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

@@ -4,7 +4,7 @@
 
 A brand color is a number, not a feeling.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -19,25 +19,25 @@ The palette outlived the chat it was saved in.
 
 Send this to the client.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
 
 A brand color is a number, not a feeling.
-💬 Chat it. Confirm it. Forget it. When the palette is set, send it to your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. When the palette is set, send it to your AI and say save it. Nothing is saved until you confirm.
 In our Client — Cedar & Pine Bakery Rebrand example, a new chat brought back the four brand colors and where each one goes.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
 
 A brand color is a number, not a feeling.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Cedar & Pine example, a new chat had the answer.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -48,4 +48,4 @@ In our made-up Cedar & Pine bakery rebrand, the four brand colors and the usage 
 
 In a new chat, that question brought back the saved answer: Cedar red #9C3D2E for product names and accents. Pine green #2F4A3A for backgrounds and the sign. Flour cream #F4EDE1 as the paper color. Charcoal #2B2B2B for all body text, for contrast.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

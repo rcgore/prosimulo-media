@@ -19,7 +19,7 @@ An hour decoding old file names. One question brought back the plan.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -28,7 +28,7 @@ Trying to decode the previous owner's records, one by one.
 🧭 Save the plan. Ask if you're still on it. Save the plan once; when a chat wanders, the answer comes from the plan, not the last ten messages.
 In our 72 Bellwether Farm Road example, one question brought back the plan: one system at a time, open issues first. The owner's records win; nothing imported counts as verified until it's checked.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Trying to decode the previous owner's records, one by one.
 🧭 Save the plan. Ask if you're still on it.
 In our 72 Bellwether Farm Road example, nothing imported counts as verified.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -48,4 +48,4 @@ The plan for the roughly 100 records imported in September 2026 was saved: go on
 
 An hour into a chat puzzling over the previous owner's file names one at a time, that question brought back the plan, and the fact that no system is marked done yet. The start is the open issues, beginning with HVAC.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

@@ -18,7 +18,7 @@ The checklist outlived the swatches.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ You're choosing paint colors for a house you're leaving.
 🧭 Save the plan. Ask if you're still on it. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Family Move example, after a chat about paint swatches, a new chat brought back the checklist: declutter, touch-ups, hall carpet, deep clean, photos by February 22.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ You're choosing paint colors for a house you're leaving.
 🧭 Save the plan. Ask if you're still on it.
 In our Family Move example, the plan said: listing photos by February 22.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ Our Family Move example, a made-up move from Hilliard, Ohio to Raleigh, has a sa
 
 After a long chat comparing paint colors, that question brought back the list: the declutter, paint touch-ups in the hallway, stairwell and two kids' bedrooms ($900; painter available in February), new hall carpet, a deep clean, then photos by February 22. Nothing for the prep is booked yet.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

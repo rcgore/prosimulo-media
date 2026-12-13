@@ -17,7 +17,7 @@ No single invoice is the year's total.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -26,7 +26,7 @@ Owning an old house: where did the money go?
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our 72 Bellwether Farm Road example, a made-up 1938 farmhouse, a new chat added the owner's own 2026 bills to $1,758.20 and left the imported costs out.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Owning an old house: where did the money go?
 🔍 Save it all. Ask what you're missing.
 In our 72 Bellwether Farm Road example, owner records total $1,758.20.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -46,4 +46,4 @@ The spring AC service, the fall tune-up, the October propane delivery and the No
 
 In a new chat, that question brought back $169, $189, $1,060.20 and $340, $1,758.20 in all, from the owner's own 2026 records. Imported costs aren't counted; they're unverified.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

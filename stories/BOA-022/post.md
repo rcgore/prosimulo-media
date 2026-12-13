@@ -18,7 +18,7 @@ The spring list outlived the radar reviews.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -27,7 +27,7 @@ New radar or the coolant service?
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Cool Change example, a new chat said new radar isn't on the spring list: it's coolant, commissioning, watermaker, safety, spares and the June renewals.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ New radar or the coolant service?
 🧭 Save the plan. Ask if you're still on it.
 In our Cool Change example, a new chat said new radar isn't on the spring list.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -47,4 +47,4 @@ Cool Change, a made-up 2023 Sabre 45, has a saved spring 2027 plan with six step
 
 In a new chat, that question brought back no. The spring list is coolant, commissioning, watermaker, safety, spares and the June renewals, and the radar aboard gets a yearly inspection of the radar, antennas and cabling.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

@@ -18,7 +18,7 @@ The next step outlived the hour of debate.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -27,7 +27,7 @@ An hour debating who gets the mantel clock, again.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Family Records example, a new chat brought back the next step: ask Henley & Ross on January 14 whether to add a signed memorandum.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ An hour debating who gets the mantel clock, again.
 🧭 Save the plan. Ask if you're still on it.
 In our Family Records example, the next step was already set.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ A note was saved in July: the heirloom wishes are not written into the 2024 will
 
 After an hour reopening who gets the mantel clock, a new chat brought back the next step: ask Henley & Ross on January 14 whether to add a signed memorandum. The wishes are already written down.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

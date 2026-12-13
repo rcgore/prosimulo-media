@@ -4,7 +4,7 @@
 
 Tenant pays this, owner pays that. Write it down once.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention who pays which utility, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The split outlived the chat it was mentioned in.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
 
 Tenant pays this, owner pays that. Write it down once.
-💬 Chat it. Confirm it. Forget it. When you mention who pays which bill, your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. When you mention who pays which bill, your AI drafts the record; nothing is saved until you confirm.
 In our Maple Street House example, a new chat brought back water, sewer and trash at about $85, and internet at about $70.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
 
 Tenant pays this, owner pays that. Write it down once.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Maple Street House example, a new chat had who pays which bill.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Maple Street House example, a furnished rental in Lititz, who pay
 
 In a new chat, that question brought back water, sewer and trash at about $85 a month, and internet at about $70 a month, included with the furnished rental.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

@@ -18,7 +18,7 @@ The exact codes were one question away.
 
 Send this to the printer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
@@ -27,7 +27,7 @@ The printer's proof looks off.
 ✅ Save the decision. Check the work against it. When the work arrives, ask your AI to check it against the decision.
 In our Cedar & Pine example, a new chat brought back the exact brand colors from the saved palette, plus a note: the first printed labels on cream stock came out slightly warmer than on screen.
 Send this to the printer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The printer's proof looks off.
 ✅ Save the decision. Check the work against it.
 In our Cedar & Pine example, a new chat brought back the exact brand colors from the saved palette.
 Send this to the printer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -47,4 +47,4 @@ The approved palette was saved: cedar red #9C3D2E, pine green #2F4A3A, flour cre
 
 When the printer's proof looked off, a new chat brought back the exact codes and noted that the first printed labels on cream stock came out slightly warmer than on screen, which the owners liked.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

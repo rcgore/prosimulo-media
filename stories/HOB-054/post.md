@@ -18,7 +18,7 @@ The records gave the comparison, not a fix.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -27,7 +27,7 @@ New test, compare it with the old one.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Vegetable Garden Log example, the new pH 6.0 test was lower than both saved tests: 6.5 in fall 2026 and 6.4 in fall 2025.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ New test, compare it with the old one.
 ✅ Save the decision. Check the work against it.
 In our Vegetable Garden Log example, pH 6.0 is lower than both saved tests.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -47,4 +47,4 @@ The last two soil tests were saved: pH 6.4 in fall 2025, after 2 inches of compo
 
 The new card read pH 6.0. The check said it's lower than both, and that the records don't say what to do at 6.0.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

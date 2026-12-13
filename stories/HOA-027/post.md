@@ -18,7 +18,7 @@ The repair record outlived the furniture chat.
 
 Send this to the rest of the board.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -27,7 +27,7 @@ New clubhouse furniture, while its AC is 15 years old.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Oak Hollow example, a new chat brought back the AC: repaired in July 2026 for $1,140, about 15 years old, and not in the reserve study yet.
 Send this to the rest of the board.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ New clubhouse furniture, while its AC is 15 years old.
 🧭 Save the plan. Ask if you're still on it.
 In our Oak Hollow example, a new chat said it's not in the reserve study.
 Send this to the rest of the board.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -47,4 +47,4 @@ Oak Hollow, a made-up 86-home association in Frederick, Maryland, saved the club
 
 In a new chat, that question brought back the repair and one more thing: the unit isn't in the reserve study yet; that's an open item. Utilities ran 6% over through October because of the clubhouse HVAC.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

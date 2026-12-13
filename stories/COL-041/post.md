@@ -17,7 +17,7 @@ The value and the coverage were in different records.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -26,7 +26,7 @@ $333,000 of wine. How much is protected?
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Wine Collection example, a made-up home cellar, a new chat put the estimate at about $333,375, covered only under the homeowners general limit.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ $333,000 of wine. How much is protected?
 🔍 Save it all. Ask what you're missing.
 In our Wine Collection example, a new chat found about $333,375 estimated, and not scheduled.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -46,4 +46,4 @@ Bottle records for a made-up home cellar were saved one at a time, with a separa
 
 In a new chat, that question came back as about $333,375 estimated, $140,370 of it in two off-site lockers, and the Home Furnishings inventory excluding the wine.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

@@ -18,7 +18,7 @@ The change was caught before the notice was filed away.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -27,7 +27,7 @@ Renewal notices are easy to file without reading.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Family Records example, the March renewal was checked against the saved policy details: the deductible went from $1,000 to $2,500.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Renewal notices are easy to file without reading.
 ✅ Save the decision. Check the work against it.
 In our Family Records example, the deductible went from $1,000 to $2,500.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ The homeowners policy was saved: dwelling coverage $520,000, $1,000 deductible, 
 
 When the March 2027 renewal showed $520,000 with a $2,500 deductible, the check caught the change and pointed to the premium and the umbrella policy as the other things to look at.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

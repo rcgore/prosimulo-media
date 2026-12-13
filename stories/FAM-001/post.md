@@ -4,7 +4,7 @@
 
 If you were gone tomorrow, could anyone in your family find the deed to the house?
 
-📸 Snap it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The deed outlived the chat it was saved in.
 
 Send this to your siblings.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
 
 If you were gone tomorrow, could anyone in your family find the deed to the house?
-📸 Snap it. Confirm it. Forget it. Snap the fireproof box, send the photo to your AI and say save it; nothing is saved until you confirm.
+AI forgets. Don't let it. Take a picture of the fireproof box, send the photo to your AI and say save it; nothing is saved until you confirm.
 In our Family Records example, a new chat years later brought back where the deed is and where the original wills are.
 Send this to your siblings.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
 
 If you were gone tomorrow, could anyone in your family find the deed to the house?
-📸 Snap it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Family Records example, a new chat had the answer.
 Send this to your siblings.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Family Records example (a household's "where things are" records)
 
 Years later, in a new chat, one of the kids asked that question and got back the original deed in the fireproof box in the home office closet, top shelf, with a copy at Henley & Ross, and the signed original wills at Henley & Ross, with unsigned copies in the fireproof box.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

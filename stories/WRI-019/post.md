@@ -18,7 +18,7 @@ The research list outlived the chat it was made in.
 
 Send this to your editor.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -27,7 +27,7 @@ Every historical fact needs a source.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Series Bible example, a new chat read back which research is done and what's still open.
 Send this to your editor.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Every historical fact needs a source.
 🗺️ Think it through. Save the final. Then start.
 In our Series Bible example, a new chat read the research notes.
 Send this to your editor.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -47,4 +47,4 @@ The research notes were saved only after the planning chat was finished: one rec
 
 In a new chat, the status came back: general reading notes done on women as keepers, the keeper's daily routine, fog bell mechanics and 1910s electrification; still open, whether a station like Gull Rock had a fog bell or a steam whistle in 1903, and a specific source for the women-keepers note.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

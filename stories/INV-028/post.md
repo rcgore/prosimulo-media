@@ -18,7 +18,7 @@ The debate goes to the agent, as a question already on the list.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -27,7 +27,7 @@ You meant to update the list and ended up debating deductibles.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Home Furnishings example, a new chat said the deductible is already part of question 4 for the agent, to ask before the renewal.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ You meant to update the list and ended up debating deductibles.
 🧭 Save the plan. Ask if you're still on it.
 In our Home Furnishings example, a new chat said it's in question 4.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -47,4 +47,4 @@ Title: An evening after opening the list to update it: "What did we decide to as
 
 In a new chat, the answer read the list back: contents versus house, the artwork appraisal, records for the unscheduled wine, and what the limit and deductible mean for a claim like the 2025 leak. The deductible is part of question 4, and it stays at $2,500 at renewal.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

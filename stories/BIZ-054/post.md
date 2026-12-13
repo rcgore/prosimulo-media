@@ -17,7 +17,7 @@ The creator exception is a more conversational voice, with the same facts and li
 
 Send this to your editor.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -26,7 +26,7 @@ The edit is done. Does it meet the requirements?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Northline Travel example, a new chat checked the Reels cut against WTR-05.
 Send this to your editor.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ The edit is done. Does it meet the requirements?
 ✅ Save the decision. Check the work against it.
 In our Northline Travel example, the Reels cut was checked against WTR-05.
 Send this to your editor.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -46,4 +46,4 @@ The Reels requirement was already saved. WTR-05 opens on the packing problem, de
 
 Checked against WTR-05, that is the list the cut has to meet. The creator exception on record is a more conversational voice, with the same facts and limits.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

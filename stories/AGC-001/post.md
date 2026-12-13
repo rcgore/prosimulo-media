@@ -4,7 +4,7 @@
 
 Your coding agent just built from last month's brief.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -19,25 +19,25 @@ The brief outlived the chat it was written in.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
 
 Your coding agent just built from last month's brief.
-💬 Chat it. Confirm it. Forget it. When a brief changes, send it to your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. When a brief changes, send it to your AI and say save it. Nothing is saved until you confirm.
 In our Fernwood Studio example, a new session brought back which brief is current, and to ignore v1.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
 
 Your coding agent just built from last month's brief.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Fernwood Studio example, a new session brought back which brief is current.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The current site brief was saved on purpose, with a prompt that says to read v2 
 
 In a new Cursor session, that question brought back site brief v2 (November 13) as the current brief, and brief v1 plus the class-type pages as what to ignore.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

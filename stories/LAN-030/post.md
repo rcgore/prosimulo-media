@@ -22,7 +22,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to your accountant.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -31,7 +31,7 @@ Three years renting. Is it working?
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Maple Street House example, a new chat laid out rent by year, 2025 costs of $9,908, and repairs rising from $72 to $950.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -40,7 +40,7 @@ Three years renting. Is it working?
 🧭 Save the plan. Ask if you're still on it.
 In our Maple Street example, a new chat laid out rent, costs and repairs.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -51,4 +51,4 @@ Maple Street House, a made-up furnished rental in Lititz, has been rented furnis
 
 In a new chat, that question brought back rent of $21,450 in 2024, $24,225 in 2025 and $21,375 through November 2026, with February vacant; 2025 operating costs of $9,908; repairs of $72, then $430, then $950 so far. The repair trend is rising each year, with the furnace and AC from 2011.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

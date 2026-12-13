@@ -18,7 +18,7 @@ A few close-ups, not a whole new inventory.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -27,7 +27,7 @@ Starting the whole inventory over is not the plan.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Home Furnishings example, a new chat said the four biggest low-confidence items need better photos first, starting with the closet cabinetry.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Starting the whole inventory over is not the plan.
 🧭 Save the plan. Ask if you're still on it.
 In our Home Furnishings example, a new chat named the four items needing close-ups.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -47,4 +47,4 @@ Title: A day after deciding to reshoot every room: "Which records actually need 
 
 In a new chat, the answer started there, then added the records that ask for close-ups themselves, like the Bedroom 1 tabletop accessories and the Bedroom 3 bookcase contents. Step 2 is receipts, not photos.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

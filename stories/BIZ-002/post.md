@@ -4,7 +4,7 @@
 
 Every campaign hits the same question: who's allowed to say yes?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The sign-off outlived the chat it was saved in.
 
 Send this to a new hire.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
 
 Every campaign hits the same question: who's allowed to say yes?
-💬 Chat it. Confirm it. Forget it. When sign-off rules matter, send them to your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. When sign-off rules matter, send them to your AI and say save it. Nothing is saved until you confirm.
 In our Northline Travel example, a new chat brought back that the Brand Lead owns voice and Product Marketing verifies facts.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
 
 Every campaign hits the same question: who's allowed to say yes?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Northline Travel example, a new chat brought back who signs off.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -47,4 +47,4 @@ The Brand Lead role and the Product Marketing role were saved on purpose. One ow
 
 In a new chat, that question brought back both. The Brand Lead owns positioning, voice, brand standards and changes to approved creative principles. Product Marketing verifies product capabilities, dimensions, warranty language and other factual product statements.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

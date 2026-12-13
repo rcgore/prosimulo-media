@@ -4,7 +4,7 @@
 
 Four deadlines in one syllabus.
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The dates outlived the chat they were saved in.
 
 Send this to a classmate.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
 
 Four deadlines in one syllabus.
-📎 Attach it. Confirm it. Forget it. Send the syllabus and your AI drafts the dates; nothing is saved until you confirm.
+AI forgets. Don't let it. Send the syllabus and your AI drafts the dates; nothing is saved until you confirm.
 In our History 210 Research Paper example, a new chat brought back peer review, the writing center and the final paper.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
 
 Four deadlines in one syllabus.
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our History 210 example, a new chat had what is still due.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up History 210 Research Paper example, the syllabus dates were attac
 
 In a new chat that November, the remaining dates were peer review December 3, in class, with two printed copies; writing center December 5 at 11:00; and the final paper December 12.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

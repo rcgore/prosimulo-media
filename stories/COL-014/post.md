@@ -19,7 +19,7 @@ The calendar outlived the chat it was made in.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -28,7 +28,7 @@ Your cellar has a calendar.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Wine Collection example, a new chat sorted the cellar by window: 921 bottles ready now, 7 closing by 2028, 13 past their window and 64 too young.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Your cellar has a calendar.
 🗺️ Think it through. Save the final. Then start.
 In our Wine Collection example, a new chat sorted the windows.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -48,4 +48,4 @@ The drinking windows were laid out by year and saved only after the planning cha
 
 In a new chat, the cellar came back sorted: 921 bottles ready now, 7 closing by 2028 (the 2016 Ramey and Kistler Chardonnays), 13 past their window and 64 too young, 47 of them opening in 2027 and 17 in 2028.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

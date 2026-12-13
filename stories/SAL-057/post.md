@@ -17,7 +17,7 @@ The decision was already made. The request was checked against it.
 
 Send this to a new hire.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -26,7 +26,7 @@ A 100-lb-a-week roaster wants printed bags.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Mid-Atlantic Coffee Roasters example, a new chat checked the request against the saved stock-bag decision: under 300 lb a week, unprinted stock bags.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ A 100-lb-a-week roaster wants printed bags.
 ✅ Save the decision. Check the work against it.
 In our Mid-Atlantic Coffee Roasters example, under 300 lb a week gets stock bags.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -46,4 +46,4 @@ The decision was saved November 15, 2026: offer unprinted stock bags (500 minimu
 
 In a new chat, the check came back with the stock-bag offer for a roaster that size, and about 1 week of lead time.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

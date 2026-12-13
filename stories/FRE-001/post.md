@@ -4,7 +4,7 @@
 
 Every freelancer has been asked for 'one small thing' that wasn't in the contract.
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The scope outlived the chat it was saved in.
 
 Send this to another freelancer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
 
 Every freelancer has been asked for 'one small thing' that wasn't in the contract.
-📎 Attach it. Confirm it. Forget it. When the signed agreement arrives, send it to your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. When the signed agreement arrives, send it to your AI and say save it. Nothing is saved until you confirm.
 In our Client — Cedar & Pine Bakery Rebrand example, a new chat brought back that the website was out of scope.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
 
 Every freelancer has been asked for 'one small thing' that wasn't in the contract.
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Cedar & Pine example, a new chat had the answer.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Cedar & Pine bakery rebrand, the signed agreement was attached on
 
 In a new chat, that question brought back the saved answer: No. The agreement lists the website as out of scope, along with social templates, photography and printing. When Dev asked on October 5, you referred him to a web developer and offered to send them the brand files.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

@@ -20,7 +20,7 @@ The change process outlived the chat it was mapped in.
 
 Send this to another freelancer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
@@ -29,7 +29,7 @@ A change process is what keeps a $6,800 job from becoming $10,000 of work.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Cedar & Pine example, a new chat brought back the change process and what's been requested.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ A change process is what keeps a $6,800 job from becoming $10,000 of work.
 🗺️ Think it through. Save the final. Then start.
 In our Cedar & Pine example, a new chat read it.
 Send this to another freelancer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -49,4 +49,4 @@ The change process was saved only after the planning chat was finished: one reco
 
 Anything out of scope gets a written quote; work starts only after the client approves by email; approved changes are billed with the final balance. So far: the 7th label, $350, and the menu board, $650, approved. A logo tweak was absorbed. Website and photography were referred out. The $900 Instagram templates are pending.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

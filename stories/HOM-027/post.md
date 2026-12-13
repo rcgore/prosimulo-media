@@ -17,7 +17,7 @@ The garden plan was headed for the leach field. One question caught it.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -26,7 +26,7 @@ Planning a garden right where the leach field is.
 🧭 Save the plan. Ask if you're still on it. Save the plan once; when a chat wanders, the answer comes from the plan, not the last ten messages.
 In our 72 Bellwether Farm Road example, a chat planning raised beds behind the barn got one answer: that open area is the leach field, and the note says don't park vehicles on it.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Planning a garden right where the leach field is.
 🧭 Save the plan. Ask if you're still on it.
 In our 72 Bellwether Farm Road example, the leach field is behind the barn.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -46,4 +46,4 @@ The septic system was saved: a 1,000-gallon concrete tank with the access lid ab
 
 An hour into a chat about raised beds, fruit trees and a gravel path for the mulch truck, that question brought back the record: the leach field is in the open area behind the barn, and the note says don't park vehicles on it.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

@@ -4,7 +4,7 @@
 
 The one wine you didn't like. Will you remember?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention a tasting note, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The tasting note outlived the chat it was made in.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
 
 The one wine you didn't like. Will you remember?
-💬 Chat it. Confirm it. Forget it. Mention a tasting note, and your AI drafts it as a record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention a tasting note, and your AI drafts it as a record; nothing is saved until you confirm.
 In our Wine Collection example, a new chat brought back which wine we didn't enjoy, and that five bottles are left on rack A2.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
 
 The one wine you didn't like. Will you remember?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Wine Collection example, a new chat remembered it, and how many are left.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Wine Collection example (a home cellar), a tasting note on the 20
 
 In a new chat, that question brought back the 2012 E. Guigal Brune et Blonde Côte-Rôtie, the note that you really did not enjoy it, and five bottles left on rack A2.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

@@ -4,7 +4,7 @@
 
 A neighbor wants a shed. Is it allowed?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't memorize the architectural guidelines. When you mention a shed, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The shed rule outlived the chat it was saved in.
 
 Send this to a neighbor planning a shed.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
 
 A neighbor wants a shed. Is it allowed?
-💬 Chat it. Confirm it. Forget it. When a shed comes up, your AI drafts the rule as a record. Nothing is saved until you confirm.
+AI forgets. Don't let it. When a shed comes up, your AI drafts the rule as a record. Nothing is saved until you confirm.
 In our Oak Hollow example, a new chat brought back the size, the setback, and the siding rule.
 Send this to a neighbor planning a shed.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
 
 A neighbor wants a shed. Is it allowed?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Oak Hollow example, a made-up HOA, a new chat brought the answer back.
 Send this to a neighbor planning a shed.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Oak Hollow example, the shed rule was saved from a casual chat: u
 
 In a new chat, that question brought back the same rule: 120 square feet, behind the house, 5 feet from the lines, siding that matches or complements the house.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

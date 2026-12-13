@@ -20,7 +20,7 @@ Instructional only, not investment advice.
 
 Send this to your broker.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -30,7 +30,7 @@ A document dump arrives. What's still missing?
 In our Elm Street example, leases, 24 months of utility bills, laundry records and service contracts were still missing.
 Instructional only, not investment advice.
 Send this to your broker.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -40,7 +40,7 @@ A document dump arrives. What's still missing?
 In our Elm Street example, 4 items missing.
 Instructional only, not investment advice.
 Send this to your broker.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -53,4 +53,4 @@ Also already asked: open violations, and why 4A is vacant.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

@@ -19,7 +19,7 @@ No single record could answer that.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ Three years in, is the boat in great shape or just new?
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Cool Change example, a made-up 2023 Sabre 45, a new chat summed up 2026: 145 propulsion hours, 26 nights aboard and about $586 per propulsion hour.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Three years in, is the boat in great shape or just new?
 🔍 Save it all. Ask what you're missing.
 In our Cool Change example, a new chat found about $586 per propulsion hour.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ Hours, fuel, costs, issues and service for Cool Change, a made-up 2023 Sabre 45,
 
 In a new chat, that question brought back 145 propulsion hours, about 1,930 nautical miles and 26 nights aboard, $23,847.19 in diesel and $84,977.19 in dated 2026 costs, about $586 per propulsion hour. It also flagged the port cabin AC issue, still open despite a $285 repair.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

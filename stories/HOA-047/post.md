@@ -18,7 +18,7 @@ The deadlines outlast the chat, and the officers who saved them.
 
 Send this to the rest of the board.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -27,7 +27,7 @@ January to March is the board's busiest season.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Oak Hollow HOA Board example, a made-up homeowners association, a new chat brought back eight deadlines, from the January 10 handoff summary to the March pool rules vote.
 Send this to the rest of the board.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ January to March is the board's busiest season.
 🔍 Save it all. Ask what you're missing.
 In our Oak Hollow HOA Board example, a new chat found eight deadlines by March.
 Send this to the rest of the board.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -47,4 +47,4 @@ The 2027 calendar, contract end dates, the insurance reminder, the pool contract
 
 In a new chat, that request brought back eight items: the January 10 handoff summary, bank signature cards and the January 12 parking rule discussion; the February 1 insurance renewal quote and the February 15 pool contract decision; and in March, the insurance renewal, the owner paving notice and the pool rules vote. Right after: April road resurfacing and the annual financial review due April 15.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

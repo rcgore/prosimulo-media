@@ -4,7 +4,7 @@
 
 You planted garlic in October. In June you'll wonder what kind.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a garden log. When you mention what you just planted, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The garlic details outlived the chat they came from.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
 
 You planted garlic in October. In June you'll wonder what kind.
-💬 Chat it. Confirm it. Forget it. Mention what you planted in a casual chat, and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention what you planted in a casual chat, and your AI drafts the record; nothing is saved until you confirm.
 In our Vegetable Garden Log example, a new chat the next June brought back the variety, Music, in bed 6, and the early-July harvest.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
 
 You planted garlic in October. In June you'll wonder what kind.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our garden example, a new chat had the answer.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Vegetable Garden Log example (a six-bed garden in West Chester, P
 
 Next June, in a new chat, that question brought back 48 cloves of Music in bed 6, planted October 24 and mulched with straw, with scapes in June and harvest in early July 2027.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

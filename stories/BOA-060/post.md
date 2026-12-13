@@ -18,7 +18,7 @@ The season closed with a list, not a hunch.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -27,7 +27,7 @@ End of season: did everything get done?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Cool Change example, the season was checked against the schedules. Not closed: the port cabin AC issue.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ End of season: did everything get done?
 ✅ Save the decision. Check the work against it.
 In our Cool Change example, the season was checked. One issue is still open.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -47,4 +47,4 @@ Every system's service schedule was saved, and each 2026 service was saved as it
 
 With the season summary in, the check listed everything done in 2026 and the one thing not closed: the port cabin AC issue. The coolant wasn't due; it's May 2027.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

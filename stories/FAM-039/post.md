@@ -18,7 +18,7 @@ One new accountant. Three records, one review.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -27,7 +27,7 @@ Switching accountants in February is how a return gets filed late.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Your AI finds every record and drafts the updates together. Nothing is saved until you confirm.
 In our Family Records example, a made-up household, a new accountant touches three records, with documents due March 1.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Switching accountants in February is how a return gets filed late.
 🔁 Change it once. Update it everywhere.
 In our Family Records example, three records change.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Family Records example, a made-up household, the change came as one line:
 
 Lisbon & Marsh prepares the returns each March and keeps digital copies of the last seven years. Documents are due to them by March 1 for an April filing, gathered on the office desk from January. Records to update: Contact — accountant, Accountant timing and Tax returns.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

@@ -18,7 +18,7 @@ One town. Two records drafted together.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ You fell for a different town. What else just changed?
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches.
 In our Family Move example, leaning toward Wake Forest touched the home budget and the must-haves.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ You fell for a different town. What else just changed?
 🔁 Change it once. Update it everywhere.
 In our Family Move example, Wake Forest touched two records.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Family Move example, a made-up move from Hilliard, Ohio to Raleigh, the c
 
 Wake Forest is about 30 minutes to the office, within the 30-minute rule, with 4-bedroom homes at $420,000–$470,000, under the $480,000 pre-approval. The records to update are Raleigh home budget and Raleigh house must-haves, noting Wake Forest as the area.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

@@ -19,7 +19,7 @@ The calendar outlived the chat it was made in, with the tax dates as the account
 
 Send this to your accountant.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -28,7 +28,7 @@ Filings, renewals and taxes all come due on different dates.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Harbor Lane Studio example, a new chat read back the year's dates in order, from the January 15 estimated tax to the October 1, 2027 insurance renewals.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Filings, renewals and taxes all come due on different dates.
 🗺️ Think it through. Save the final. Then start.
 In our Harbor Lane Studio example, a new chat read back the dates.
 Send this to your accountant.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -48,4 +48,4 @@ The deadlines were saved only after the planning chat was finished: one record w
 
 In a new chat, the dates came back in order: estimated tax January 15, the first quarterly sales tax return January 20, the city license renewal January 31, the state annual report and website renewal in September 2027, the camera warranty ending September 25, 2027, and the insurance renewals October 1, 2027.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

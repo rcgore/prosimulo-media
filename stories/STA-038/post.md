@@ -18,7 +18,7 @@ One new host. Two records, one review.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -27,7 +27,7 @@ Your website lapses. Clients notice.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Harbor Lane Studio example, changing website hosts touched two records: Expense: website and domain and Compliance calendar.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Your website lapses. Clients notice.
 🔁 Change it once. Update it everywhere.
 In our Harbor Lane Studio example, changing website hosts touched two records.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Harbor Lane Studio example, a made-up one-person product photography stud
 
 Asked when the website renews, the answer found September 2027: the website builder plan at $276 a year and the domain at $22, $298 in total. The AI drafted updates to two records: Expense: website and domain and Compliance calendar.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

@@ -19,7 +19,7 @@ The PM program outlived the chat it was made in.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -28,7 +28,7 @@ prosimulo.ai/d5-dozer
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our D5 Dozer example, a new chat read back every PM from 250 to 2,004 hours, and the next one: PM1 at 2,250.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ prosimulo.ai/d5-dozer
 🗺️ Think it through. Save the final. Then start.
 In our D5 Dozer example, a new chat read back the PM history.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -48,4 +48,4 @@ The PM program was saved only after the planning chat was finished: one record w
 
 In a new chat, the history came back in order, from PM1 at 250 hours in June 2024 to the PM4 at 2,004 hours in October 2026 ($4,860), with PM1 at 2,250 next.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

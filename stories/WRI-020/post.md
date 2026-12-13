@@ -18,7 +18,7 @@ The facts outlived the chat they were gathered in.
 
 Send this to your writing group.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -27,7 +27,7 @@ A query letter is a map of your book in 300 words.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Series Bible example, a new chat read back the facts for the query: the pitch line, the genre and setting, and the length.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ A query letter is a map of your book in 300 words.
 🗺️ Think it through. Save the final. Then start.
 In our Series Bible example, a new chat read the query facts.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -47,4 +47,4 @@ The facts for the query letter were saved only after the planning chat was finis
 
 In a new chat, the facts came back: the pitch line, a historical novel set 1898–1912 at a fictional Maine light, three parts and 22 chapters narrated by Nora in first person, past tense, and 88,000–90,000 words after revision.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

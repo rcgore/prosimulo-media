@@ -18,7 +18,7 @@ The saved rule caught the draft's wording.
 
 Send this to your marketing person.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -27,7 +27,7 @@ The case study says 'biodegradable.'
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Mid-Atlantic Coffee Roasters example, a new chat checked the draft against the saved wording rule and noted it also needs Capitol Hill's approval.
 Send this to your marketing person.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The case study says 'biodegradable.'
 ✅ Save the decision. Check the work against it.
 In our Mid-Atlantic Coffee Roasters example, the draft was checked against the rule.
 Send this to your marketing person.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -47,4 +47,4 @@ The wording rule was saved September 10, 2026 for all materials: "certified comp
 
 In a new chat, the check returned the only allowed wording and added that the case study also needs Capitol Hill's approval.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

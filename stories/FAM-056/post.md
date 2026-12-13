@@ -18,7 +18,7 @@ The missing item was caught while the meeting was still fresh.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -27,7 +27,7 @@ The meeting summary arrives. Did they cover what you came in for?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Family Records example, the advisor's summary was checked against the saved agenda: the beneficiary review was missing.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The meeting summary arrives. Did they cover what you came in for?
 ✅ Save the decision. Check the work against it.
 In our Family Records example, one agenda item was missing.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ The January 21, 2027 advisor review was saved with its agenda: beneficiary desig
 
 On January 22 the summary arrived: "Reviewed required distributions and life insurance." The check found the beneficiary review missing, so the open item stays open until it is done.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

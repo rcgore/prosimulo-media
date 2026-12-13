@@ -17,7 +17,7 @@ One wording rule. Three records drafted together.
 
 Send this to a new hire.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -26,7 +26,7 @@ Legal updates the claim wording.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Mid-Atlantic Coffee Roasters example, a made-up prospect list, a new claim wording touched the wording rule, the collateral and the first-contact email.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Legal updates the claim wording.
 🔁 Change it once. Update it everywhere.
 In our coffee prospects example, new claim wording touched three records.
 Send this to a new hire.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -46,4 +46,4 @@ In our Mid-Atlantic Coffee Roasters example, a made-up prospect list, the change
 
 Asked where the compostable wording appears, the answer said the rule covers the spec sheet, the sample kit card, the Capitol Hill case study draft, and the email templates that describe the bag. The AI drafted updates to the wording rule, marketing collateral and the first-contact email.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

@@ -18,7 +18,7 @@ The summary outlived the chat it was made in.
 
 Send this to a friend who just started collecting.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -27,7 +27,7 @@ A thousand bottles, one spreadsheet, one afternoon.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Wine Collection example, a new chat described the whole cellar in one sentence: 1,005 bottles on hand, about $333,375 estimated, mostly France, the United States and Italy.
 Send this to a friend who just started collecting.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ A thousand bottles, one spreadsheet, one afternoon.
 🗺️ Think it through. Save the final. Then start.
 In our Wine Collection example, a new chat summed it up.
 Send this to a friend who just started collecting.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -47,4 +47,4 @@ The cellar was planned as one record per bottle, with rack, window and value. Th
 
 In a new chat, the cellar came back in a sentence: 1,005 bottles on hand, estimated at about $333,375 against $220,630 paid, mostly France (389), the United States (220) and Italy (204).
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

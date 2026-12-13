@@ -19,7 +19,7 @@ The plan outlived the folder redesign.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -28,7 +28,7 @@ You meant to show the kids where things are, and you're rebuilding the whole sys
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Family Records example, a new chat said the plan works as is: every paper on the checklist is located.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ You meant to show the kids where things are, and you're rebuilding the whole sys
 🧭 Save the plan. Ask if you're still on it.
 In our Family Records example, the plan holds.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -48,4 +48,4 @@ The walkthrough was saved as a plan: all three adult children, Sunday, December 
 
 Forty messages into a new drawer system, a new chat answered: the plan works as is. Every paper on the checklist is already located and recorded, and afterward the open item "tell the kids where this list is" gets closed.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

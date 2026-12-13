@@ -19,7 +19,7 @@ The gaps were found before the code, not after.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -28,7 +28,7 @@ Ask the agent to find the gaps before it writes a line.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Fernwood Studio example, a new chat brought back the three gaps Cursor flagged before coding, and what the owner decided.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Ask the agent to find the gaps before it writes a line.
 🗺️ Think it through. Save the final. Then start.
 In our Fernwood Studio example, a new chat listed Cursor's three gaps.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -48,4 +48,4 @@ The prompt told Cursor to read the brief and report gaps before writing code. Th
 
 In a new chat: three gaps (the inventory in a spreadsheet, no Stripe access, nothing on what happens to a session page after its date), and Maya's decision on each on November 16.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

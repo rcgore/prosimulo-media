@@ -19,7 +19,7 @@ One cancellation. Three records, one review.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Threads
@@ -28,7 +28,7 @@ Your only recurring client cancels.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Harbor Lane Studio example, Harborview canceling touched three records: Client — Harborview Dental Group, Revenue to date and Year-one goal tracking.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Your only recurring client cancels.
 🔁 Change it once. Update it everywhere.
 In our Harbor Lane Studio example, Harborview canceling touched three records.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/harbor-lane
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Harbor Lane Studio example, a made-up one-person product photography stud
 
 Asked what Harborview brings in, the answer found $400 a month for 12 posts, starting November, with a three-month minimum; November paid and December's $400 booked; and a referral from Dockside. The AI drafted updates to three records: Client — Harborview Dental Group, Revenue to date and Year-one goal tracking.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/harbor-lane
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/harbor-lane

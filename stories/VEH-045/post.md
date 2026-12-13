@@ -17,7 +17,7 @@ Each year's bill was saved. The rise shows up only together.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -26,7 +26,7 @@ The same service costs more every year.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Flying Cloud example, a made-up 2021 Airstream Flying Cloud 25, a new chat found dealer service went from $595 to $640 to $710.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ The same service costs more every year.
 🔍 Save it all. Ask what you're missing.
 In our Flying Cloud example, a new chat found $595, then $640, then $710.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -46,5 +46,5 @@ The dealer service for the Flying Cloud, a made-up 2021 Airstream, was saved onc
 
 In a new chat, that question brought back $595, then $640, then $710. The 2026 visit included resealing the roof in two spots. That's rising roughly 9% a year.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream
 

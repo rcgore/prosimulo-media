@@ -4,7 +4,7 @@
 
 Most people assume their wine is insured.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The insurance note outlived the chat it was saved in.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
 
 Most people assume their wine is insured.
-💬 Chat it. Confirm it. Forget it. When the insurance note arrives, send it to your AI and say save it. Nothing is saved until you confirm.
+AI forgets. Don't let it. When the insurance note arrives, send it to your AI and say save it. Nothing is saved until you confirm.
 In our Wine Collection example, a new chat brought back how the wine is covered: only under the homeowners policy's general personal property limit, not separately scheduled.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
 
 Most people assume their wine is insured.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Wine Collection example, a new chat brought back how the wine is actually covered.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Wine Collection example (a home cellar), the insurance note was s
 
 In a new chat, that question brought back: only under the homeowners policy's general personal property limit, and it isn't separately scheduled.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

@@ -4,7 +4,7 @@
 
 Four people, one bathroom, five weeks.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention how the household will manage, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The backup-bath plan outlived the chat it was made in.
 
 Send this to your family.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
 
 Four people, one bathroom, five weeks.
-💬 Chat it. Confirm it. Forget it. When you mention the backup bathroom, your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. When you mention the backup bathroom, your AI drafts the record; nothing is saved until you confirm.
 In our Upstairs Bathroom Remodel example, a new chat brought back the upstairs bath out from December 7 to about January 8, with everyone on the downstairs bath.
 Send this to your family.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
 
 Four people, one bathroom, five weeks.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our bathroom remodel example, a new chat had the answer.
 Send this to your family.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Upstairs Bathroom Remodel example, the backup bathroom came up in
 
 In a new chat, that question brought back December 7 to about January 8, after the finish work, with everyone on the downstairs full bathroom and a shower schedule for weekday mornings.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

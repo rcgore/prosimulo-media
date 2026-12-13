@@ -18,7 +18,7 @@ One approval. One record, one review.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -27,7 +27,7 @@ You said yes to the project. Now the records have to say so too.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our 72 Bellwether Farm Road example, approving the doors still starts with the verify list. The $9,750 is a planning budget, not a quote.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ You said yes to the project. Now the records have to say so too.
 🔁 Change it once. Update it everywhere.
 In our farmhouse example, approving the doors touched one record.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -47,4 +47,4 @@ In our 72 Bellwether Farm Road example, a made-up 1938 farmhouse, the change cam
 
 Asked what has to happen first, the answer said the verify list comes before estimates: electrical needs and wiring route, framing and headroom, the final door and opener specs, and permits. The $9,750 is a planning budget, not a quote. The AI drafted an update to one record: Planned improvement — garage doors.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

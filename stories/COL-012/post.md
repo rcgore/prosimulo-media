@@ -20,7 +20,7 @@ The plan outlived the chat it was made in.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -29,7 +29,7 @@ A cellar needs a yearly checkup, like a house.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Wine Collection example, a new chat read back the saved 2027 plan, from the 13 past-window Chardonnays to a tasting note for every bottle opened.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ A cellar needs a yearly checkup, like a house.
 🗺️ Think it through. Save the final. Then start.
 In our Wine Collection example, a new chat read the 2027 plan.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -49,4 +49,4 @@ The 2027 housekeeping plan was saved only after the planning chat was finished: 
 
 In a new chat, the plan came back in order: move the 13 past-window Chardonnays, move the 7 closing by 2028 to the upper cabinet, review both lockers, ask the insurer what records they'd want, and add a tasting note whenever a bottle is opened.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

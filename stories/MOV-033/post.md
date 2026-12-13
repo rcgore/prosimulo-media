@@ -20,7 +20,7 @@ One address. Four records drafted together.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -29,7 +29,7 @@ Three weeks before moving day, the rental cancels.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches.
 In our Family Move example, a rental falling through touched four records that use that address.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Three weeks before moving day, the rental cancels.
 🔁 Change it once. Update it everywhere.
 In our Family Move example, a lost rental touched four records.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -49,4 +49,4 @@ In our Family Move example, a made-up move from Hilliard, Ohio to Raleigh, the c
 
 School registration needs proof of residence (the lease). Mail forwarding goes to the rental from May 14. Raleigh utilities start May 13, Buckeye's essentials delivery goes to the rental, and the renters insurance quote ($18 a month) is for it. Four records were drafted together.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

@@ -19,7 +19,7 @@ The declutter plan outlived the chat it was made in.
 
 Send this to your kids, if they're old enough to help.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -28,7 +28,7 @@ Decluttering a whole house sounds impossible. One room a weekend doesn't.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Family Move — Spring 2027 example, a new chat named this weekend's room, the basement, and read back the sell list, about $900 in all.
 Send this to your kids, if they're old enough to help.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Decluttering a whole house sounds impossible. One room a weekend doesn't.
 🗺️ Think it through. Save the final. Then start.
 In our Family Move — Spring 2027 example, the room came back.
 Send this to your kids.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -48,4 +48,4 @@ The declutter roadmap was saved only after the planning chat was finished: four 
 
 In a new chat, asked as of January 12, the basement came back for January 16–17, after the garage on January 9–10, then one room a weekend through February 20, with the snowblower, bunk beds, patio set and old sofa to sell for about $900.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

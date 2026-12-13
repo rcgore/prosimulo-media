@@ -19,7 +19,7 @@ The target was still on record when the subplot showed up.
 
 Send this to your critique partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -28,7 +28,7 @@ A shiny new subplot for Margaret.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Lighthouse Keeper's Daughter example, a new chat after a subplot brainstorm brought back the direction: cut, to 88,000–90,000 words, down from 94,000.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ A shiny new subplot for Margaret.
 🧭 Save the plan. Ask if you're still on it.
 In our Lighthouse Keeper's Daughter example, a new chat had a one-word answer: cut.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -48,4 +48,4 @@ The Lighthouse Keeper's Daughter, a made-up novel, has a series bible with a sav
 
 Mid-brainstorm on a romance for Margaret, that question in a new chat brought back one word, cut, and the numbers behind it. Asked how much is left to cut: about 4,000 from chapters 10–13.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

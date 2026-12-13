@@ -4,7 +4,7 @@
 
 The font is free for you. Is it for your client?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention the font licenses, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The license outlived the chat it was saved in.
 
 Send this to the client.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Threads
 
 The font is free for you. Is it for your client?
-💬 Chat it. Confirm it. Forget it. When you mention the font licenses, your AI drafts the record. Nothing is saved until you confirm.
+AI forgets. Don't let it. When you mention the font licenses, your AI drafts the record. Nothing is saved until you confirm.
 In our Client — Cedar & Pine Bakery Rebrand example, a new chat brought back the fonts and that both are licensed for commercial use.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## X and Bluesky
 
 The font is free for you. Is it for your client?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Cedar & Pine example, a new chat had the answer.
 Send this to the client.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/cedar-pine
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Cedar & Pine bakery rebrand, a font-license note came up in a cas
 
 In a new chat, that question brought back the saved answer: A sturdy slab serif for headings and product names, and a clean humanist sans for body text and ingredient panels, with no script fonts. Both are licensed for free commercial use, including signage and packaging.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/cedar-pine
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/cedar-pine

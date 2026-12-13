@@ -18,7 +18,7 @@ One more Sungold. Two records drafted together.
 
 Send this to a gardening friend.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -27,7 +27,7 @@ The cherries beat the heat. Plant more?
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Vegetable Garden Log example, a third Sungold touched two records: Open — 2027 seed order and Plan — 2027 season roadmap.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The cherries beat the heat. Plant more?
 🔁 Change it once. Update it everywhere.
 In our Vegetable Garden Log example, a third Sungold touched two records.
 Send this to a gardening friend.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Vegetable Garden Log example, a made-up six-bed garden in West Chester, P
 
 The answer: the cherry types kept setting fruit through the July heat wave, when Brandywine and Cherokee Purple dropped blossoms, and they barely cracked after the August storm. Sungold gave 15.5 lb a plant. The AI drafted updates to two records: Open — 2027 seed order and Plan — 2027 season roadmap.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

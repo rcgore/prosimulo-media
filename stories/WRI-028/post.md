@@ -19,7 +19,7 @@ One scene, not a rebuild.
 
 Send this to your critique partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -28,7 +28,7 @@ Two beta readers said Walter is cardboard. Don't rebuild the whole book.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Lighthouse Keeper's Daughter example, a new chat brought back the note: one scene in chapter 15 or 17, not a rebuild.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Two beta readers said Walter is cardboard. Don't rebuild the whole book.
 🧭 Save the plan. Ask if you're still on it.
 In our example: one scene, chapter 15 or 17.
 Send this to your critique partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -48,4 +48,4 @@ The Lighthouse Keeper's Daughter, a made-up novel, has a series bible with a sav
 
 Partway into reworking every chapter around him, that question in a new chat brought back the note and his record: born 1872 in Boston, a former Navy signalman, proud, with a watch chain he checks constantly. One scene, chapter 15 or 17.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

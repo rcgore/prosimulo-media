@@ -4,7 +4,7 @@
 
 Signed leases, checklists, photos. Where?
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention where the paperwork is, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The binder's place outlived the chat it was saved in.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
 
 Signed leases, checklists, photos. Where?
-💬 Chat it. Confirm it. Forget it. When you mention where the paperwork is, your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. When you mention where the paperwork is, your AI drafts the record; nothing is saved until you confirm.
 In our Maple Street House example, a new chat brought back the rental binder at home, with scans in the cloud folder.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
 
 Signed leases, checklists, photos. Where?
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Maple Street House example, a new chat had the rental binder.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up Maple Street House example, a furnished rental in Lititz, where t
 
 In a new chat, that question brought back the rental binder at home and the cloud folder: signed leases, move-in and move-out checklists with photos, and receipts.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

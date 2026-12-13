@@ -17,7 +17,7 @@ Know the count first. Then update each bottle given away.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -26,7 +26,7 @@ Giving away a vintage means knowing how many you have.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Your AI finds every record and drafts the updates together. Nothing is saved until you confirm.
 In our Wine Collection example, giving some 2005s as gifts started with the count, 62 bottles of 2005, and an update for each bottle given away.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Giving away a vintage means knowing how many you have.
 🔁 Change it once. Update it everywhere.
 In our Wine Collection example, the records counted 62 bottles of 2005.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -46,4 +46,4 @@ In our Wine Collection example, a made-up cellar, the change came as one line: "
 
 The records showed 62 bottles of 2005: 17 on rack A2, 17 on C2, 12 on B2 and 16 in Locker 1. The AI drafted an update for each bottle given away.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

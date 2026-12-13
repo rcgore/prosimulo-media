@@ -18,7 +18,7 @@ No single record shows what exists only once.
 
 Send this to your siblings.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -27,7 +27,7 @@ If the house burned tonight, the insurance covers the house. What covers Grandma
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Family Records example, a new chat found the papers backed up, but not 9 of 15 albums or the genealogy binder, which sit together in the hall closet.
 Send this to your siblings.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ If the house burned tonight, the insurance covers the house. What covers Grandma
 🔍 Save it all. Ask what you're missing.
 In our Family Records example, not much yet.
 Send this to your siblings.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ The photo albums, the genealogy binder, the recipe box and the scanned-papers ba
 
 In a new chat, that question found the papers backed up on a USB drive and in the family cloud, but not 9 of 15 photo albums, the genealogy binder (back to the 1880s) or most of grandmother's recipes (30 are typed). The albums and the genealogy binder sit together in the hall closet.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

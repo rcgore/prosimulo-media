@@ -19,7 +19,7 @@ The plan outlived a sprawling chat.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -28,7 +28,7 @@ Halfway through, still on plan?
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our made-up Northline Travel example, a new chat said it's been 61 days since the October 4 approvals, and no launch is recorded.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Halfway through, still on plan?
 🧭 Save the plan. Ask if you're still on it.
 In our made-up Northline Travel example: 61 days since approval, and no launch is recorded.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -48,4 +48,4 @@ Northline Travel, a made-up luggage brand, has its Work Trip Ready investment de
 
 In a new chat, that question brought back: "61 days since the October 4 approvals. Still open: final approval of the corrected assets, which must be attributable to the responsible role. No launch is recorded. The AI product-data strategy is still under review." Asked for the budget: "$60,000: Meta $36,000, ChatGPT $15,000, Google AI $9,000."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

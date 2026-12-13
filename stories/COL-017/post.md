@@ -18,7 +18,7 @@ The 2030 list outlived the chat it was made in.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -27,7 +27,7 @@ A bottle saved for a birthday in 2030.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Wine Collection example, a new chat found 985 of the 1,005 bottles in their window in 2030, including the 2020 Il Poggione and the 2019 Solaia.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ A bottle saved for a birthday in 2030.
 🗺️ Think it through. Save the final. Then start.
 In our Wine Collection example, a new chat looked ahead to 2030.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -47,4 +47,4 @@ What will be ready in 2030 was mapped and saved only after the planning chat was
 
 In a new chat, the answer came back: 985 of the 1,005 bottles, everything except the 13 past their window and the 7 Chardonnays that close in 2028, including the 2020 Il Poggione and the 2019 Solaia.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

@@ -18,7 +18,7 @@ The room list outlived the chat it was made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -27,7 +27,7 @@ After a loss, the adjuster asks for one room at a time.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Home Furnishings example, a new chat brought back the dining room: one photo, 12 items, $19,400.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ After a loss, the adjuster asks for one room at a time.
 🗺️ Think it through. Save the final. Then start.
 In our Home Furnishings example, a new chat brought back the dining room.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -47,4 +47,4 @@ Each room was mapped with its items, values and source photo, and the dining roo
 
 In a new chat: one photo, Dining Room1.png, with 12 items, $19,400, led by the mauve upholstered chairs ($4,500) and the table ($3,500). The circular chandelier ($3,000) is likely part of the house.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

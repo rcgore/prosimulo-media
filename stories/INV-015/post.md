@@ -18,7 +18,7 @@ The proof outlived the chat it was mapped in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -27,7 +27,7 @@ An inventory is a list. Proof is what makes it a claim.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Home Furnishings example, a new chat named the five values that come from real prices or an appraisal, not estimates.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ An inventory is a list. Proof is what makes it a claim.
 🗺️ Think it through. Save the final. Then start.
 In our Home Furnishings example, a new chat named five values with proof.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -47,4 +47,4 @@ The values with proof behind them were saved as one record, only after the plann
 
 In a new chat, five came back: the Great Room artwork (appraisal), the rug (receipt), the sofa and armchair pair (owner prices) and the new Bedroom 3 chair (purchase price). The washer and dryer have a purchase record. Everything else is estimated from photos.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

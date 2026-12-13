@@ -17,7 +17,7 @@ What's on the December 10 list? The shower head set, the faucet, the vanity ligh
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
@@ -26,7 +26,7 @@ Choosing a paint color while the finish order deadline passes.
 🧭 Save the plan. Ask if you're still on it. Save the plan once; when a chat wanders, the answer comes from the plan, not the last ten messages.
 In our Upstairs Bathroom Remodel example, after hours on whites, one question brought back what's due: the remaining finishes, by December 10; the paint color is confirmed at finish.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Choosing a paint color while the finish order deadline passes.
 🧭 Save the plan. Ask if you're still on it.
 In our Upstairs Bathroom Remodel example, the plan: finishes are due.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Upstairs Bathroom Remodel example, the remaining finishes were sa
 
 After a long chat comparing whites, that question brought back the answer: no. Brookside supplies the paint, a soft warm white satin with a flat white ceiling, and the color code is confirmed at finish. What's due is the remaining finishes, ordered by December 10.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

@@ -18,7 +18,7 @@ The record remembers what the log left out.
 
 Send this to your operator.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -27,7 +27,7 @@ The operator's log says no issues.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our D5 Dozer example, the daily log said "No leaks." The record showed the left blade-angle seep, found October 4, still open.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The operator's log says no issues.
 ✅ Save the decision. Check the work against it.
 In our D5 Dozer example, the log said "No leaks." The seep found October 4 was still open.
 Send this to your operator.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -47,4 +47,4 @@ A light hydraulic oil seep at the left blade-angle hose connection was saved on 
 
 When the daily log came in reading "No leaks.", the check found the seep still open, last seen October 8. The next step: photograph the connection at each walkaround and note any change.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

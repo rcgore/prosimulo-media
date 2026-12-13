@@ -17,7 +17,7 @@ Your partner's list was checked against the one on file.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -26,7 +26,7 @@ Two packing lists. Which one is right?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Travel Trailer example, your partner's list was checked against the saved one: what stays in the trailer, and what gets packed per trip.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ Two packing lists. Which one is right?
 ✅ Save the decision. Check the work against it.
 In our Travel Trailer example, the saved list sorts what stays from what's packed.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -46,4 +46,4 @@ The packing list was saved in two parts: what's kept in the trailer year-round, 
 
 When a second list showed up, the check returned the saved one: bedding, kitchen basics, tools, hookup and safety gear stay in the trailer; food, clothes, chairs, bikes and firewood, bought locally, are packed per trip.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

@@ -4,7 +4,7 @@
 
 Three sales nearby. Which one is closest?
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -21,27 +21,27 @@ Send this to your broker.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
 
 Three sales nearby. Which one is closest?
-📎 Attach it. Confirm it. Forget it. Attach the comps and say save it; your AI pulls out what matters and drafts the record, and nothing is saved until you confirm.
+AI forgets. Don't let it. Attach the comps and say save it; your AI pulls out what matters and drafts the record, and nothing is saved until you confirm.
 In our made-up Elm Street example, a new chat brought back all three sales and the closest: Birch Hollow, built 1970, with a similar unit mix.
 Send this to your broker.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
 
 Three sales nearby. Which one is closest?
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Elm Street example, a new chat had the answer.
 Send this to your broker.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -54,4 +54,4 @@ In a new chat, that question brought back Birch Hollow (16 units, $2,720,000, ab
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

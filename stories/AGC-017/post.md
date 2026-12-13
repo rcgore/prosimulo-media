@@ -20,7 +20,7 @@ The checklist outlived the chat it was agreed in.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -29,7 +29,7 @@ Launch day is a checklist, not a vibe.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Fernwood Studio example, a new chat brought back the seven things that have to pass before anything goes live.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Launch day is a checklist, not a vibe.
 🗺️ Think it through. Save the final. Then start.
 In our Fernwood Studio example, a new chat listed what has to pass first.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -49,4 +49,4 @@ The deploy steps were worked out in chat and saved once, as one checklist approv
 
 In a new chat: not during the December 5–14 sale, all automated checks pass, every price matches the November 1 price list, a test checkout works on a phone, the current site is backed up first, Maya approves, and the deploy is on a weekday morning, not a Friday.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

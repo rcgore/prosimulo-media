@@ -21,7 +21,7 @@ The plan outlived the chat that wandered off it.
 
 Send this to your garden partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Threads
@@ -30,7 +30,7 @@ January: are you ready for spring, or still dreaming?
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Vegetable Garden Log example, a new chat brought back the seed order by February 1, with the Brandywine decision.
 Send this to your garden partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## X and Bluesky
@@ -39,7 +39,7 @@ January: are you ready for spring, or still dreaming?
 🧭 Save the plan. Ask if you're still on it.
 In our Vegetable Garden Log example, the seed order is due February 1.
 Send this to your garden partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/vegetable-garden
 
 ## Reddit
@@ -50,4 +50,4 @@ Vegetable Garden Log is a made-up six-bed garden in West Chester, PA. Its status
 
 After a sprawling chat about next summer, a new chat listed what's left: the seed order by February 1, with the Brandywine decision, after checking the leftover seed; cleaning the trays; checking the grow lights; and finalizing the bed map. Seeds start about March 6.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/vegetable-garden
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/vegetable-garden

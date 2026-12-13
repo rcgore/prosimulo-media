@@ -20,7 +20,7 @@ The history a new dealer would need. One record to review.
 
 Send this to your new dealer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -29,7 +29,7 @@ New dealer, same machine, different paperwork.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our D5 Dozer example, a dealer change touched the planned maintenance program.
 Send this to your new dealer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ New dealer, same machine, different paperwork.
 🔁 Change it once. Update it everywhere.
 In our D5 Dozer example, a dealer change touched the maintenance program.
 Send this to your new dealer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -49,4 +49,4 @@ In our D5 Dozer example, a made-up 2024 Caterpillar D5 grading dozer, the change
 
 Asked what a new dealer should get, the answer listed every PM from 250 to 2,004 hours, the warranty repairs, the paid repairs, the open left blade-angle seep and the next PM1 at 2,250. The AI drafted an update to the Planned Maintenance Program.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

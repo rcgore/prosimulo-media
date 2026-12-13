@@ -18,7 +18,7 @@ Most of the travel money is already spent.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ The scouting trip was worth it. It also used most of the travel budget.
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Family Move example, a made-up move from Hilliard to Raleigh, a new chat found $343 left of the $1,200 travel budget after the $857 scouting trip.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The scouting trip was worth it. It also used most of the travel budget.
 🔍 Save it all. Ask what you're missing.
 In our Family Move example, a new chat found $343 left for the drive.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ The travel budget, the scouting-trip cost and the driving plan for a made-up fam
 
 In a new chat, that question brought back $343 left after an $857 scouting trip, then a Columbus hotel on May 14 and about 460 miles in two cars on May 15.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

@@ -4,7 +4,7 @@
 
 A binding estimate is only binding if nothing gets added.
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -19,25 +19,25 @@ The estimate's fine print outlived the chat it was saved in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
 
 A binding estimate is only binding if nothing gets added.
-📎 Attach it. Confirm it. Forget it. Send the estimate PDF and say save it; your AI drafts the record, and nothing is saved until you confirm.
+AI forgets. Don't let it. Send the estimate PDF and say save it; your AI drafts the record, and nothing is saved until you confirm.
 In our Family Move example, a new chat brought back the $8,950 binding price, that the patio set needs a written addendum before moving day, and that the price can change.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
 
 A binding estimate is only binding if nothing gets added.
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Family Move example, a new chat knew the patio set needs a written addendum.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -48,4 +48,4 @@ In our made-up Family Move example (a move from Columbus to Raleigh), the mover'
 
 In a new chat, that question brought back that the $8,950 binding price covers only the walkthrough inventory, that adding the patio set needs a written addendum before moving day and the price can change, and that the patio set was on the sell list, about $200, so it isn't in that inventory.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

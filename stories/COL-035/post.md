@@ -20,7 +20,7 @@ Four places. One cellar record, plus each bottle that moves.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -29,7 +29,7 @@ Wine is the hardest thing to move.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Your AI finds every record and drafts the updates together. Nothing is saved until you confirm.
 In our Wine Collection example, a move next year touched Cellar location and insurance and the storage location on each bottle that moves.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Wine is the hardest thing to move.
 🔁 Change it once. Update it everywhere.
 In our Wine Collection example, a move touched the cellar record and each bottle that moves.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -49,4 +49,4 @@ In our Wine Collection example, a made-up cellar, the change came as one line: "
 
 The records showed 847 bottles in the home cellar on racks A–D (about $185,185), 34 in the upper cabinet (about $7,820), 60 in Locker 1 (about $74,725) and 64 in Locker 2 (about $65,645). The AI drafted updates to Cellar location and insurance and the storage location on each bottle that moves.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

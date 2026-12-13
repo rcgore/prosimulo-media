@@ -18,7 +18,7 @@ The lease terms were on record before the listing was written.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Threads
@@ -27,7 +27,7 @@ The new listing should say what the lease says.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Maple Street House example, the check found two mismatches in the draft listing: the lease says no pets, and the tenant pays only electric and gas.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The new listing should say what the lease says.
 ✅ Save the decision. Check the work against it.
 In our Maple Street House example, the check found two mismatches.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/maple-street
 
 ## Reddit
@@ -47,4 +47,4 @@ The standard lease terms were saved (12-month term, no smoking, no pets), along 
 
 When the draft listing said "Pets welcome. Tenant pays all utilities.", the check found two mismatches: the lease says no pets, and the tenant pays only electric and gas.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/maple-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/maple-street

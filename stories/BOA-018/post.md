@@ -19,7 +19,7 @@ The tender's plan outlived the chat it was made in.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ The tender has its own engine, service and fuel bill.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Cool Change example, a new chat brought back the tender's service history and gas, season by season.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The tender has its own engine, service and fuel bill.
 🗺️ Think it through. Save the final. Then start.
 In our Cool Change example, a new chat recalled the tender's history.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ The tender, its outboard, lift and gas were saved as one record, and only after 
 
 In a new chat, the answer came back season by season: a 20-hour service in July 2023, annual services each September since, and gasoline from $310 to $410 a season.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

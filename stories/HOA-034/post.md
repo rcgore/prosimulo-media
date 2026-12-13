@@ -19,7 +19,7 @@ One question before renewal. Three records to review.
 
 Send this to the incoming treasurer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -28,7 +28,7 @@ One insurance change at renewal touches the budget.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Your AI finds every record and drafts the updates together. Nothing is saved until you confirm.
 In our Oak Hollow example, the current policy carries general liability at $2,000,000 and renews March 1.
 Send this to the incoming treasurer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ One insurance change at renewal touches the budget.
 🔁 Change it once. Update it everywhere.
 In our Oak Hollow example, the policy renews March 1.
 Send this to the incoming treasurer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Oak Hollow example, a made-up homeowners association, the change came as 
 
 The records showed the current Keystone Mutual policy covers common-area property, general liability at $2,000,000, and directors and officers, with a $9,800 premium renewing March 1. The board suggested pricing a higher liability limit because of the pool; request the renewal quote by February 1. The AI drafted updates to three records: Insurance renewal reminder, Insurance — association policy and Vendor list.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

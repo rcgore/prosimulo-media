@@ -19,7 +19,7 @@ One color change. Two records drafted together.
 
 Send this to your sales manager.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Threads
@@ -28,7 +28,7 @@ Three colors to two. New quote.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Mid-Atlantic Coffee Roasters example, a made-up prospect list, Cobblestone moving to two colors touched the unsent quote and the print-colors item.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ Three colors to two. New quote.
 🔁 Change it once. Update it everywhere.
 In our coffee prospects example, a color change touched two records.
 Send this to your sales manager.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/coffee-prospects
 
 ## Reddit
@@ -48,4 +48,4 @@ In our Mid-Atlantic Coffee Roasters example, a made-up prospect list, the change
 
 Asked about the Cobblestone quote, the answer said it was drafted at $0.48 × 10,000 = $4,800, plus plates at $180 per color. Two colors would be $360 in plates. The quote is waiting on their colors, and it is due by December 9 at the latest. The AI drafted updates to the unsent pricing note and the print-colors item.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/coffee-prospects
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/coffee-prospects

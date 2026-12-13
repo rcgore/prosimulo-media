@@ -19,7 +19,7 @@ The mail day was already fixed.
 
 Send this to your writing group.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -28,7 +28,7 @@ A reader says the mail came on Monday.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Lighthouse Keeper's Daughter example, a new chat confirmed the mail boat is Tuesday and Friday, and chapter 5 was moved.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ A reader says the mail came on Monday.
 ✅ Save the decision. Check the work against it.
 In our Series Bible example, mail is Tuesday and Friday. Chapter 5 was already moved.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -48,4 +48,4 @@ The mail boat runs Tuesdays and Fridays only, and chapter 5's Monday letter had 
 
 Yes. The mail day is consistent now. The slip was in chapter 5.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

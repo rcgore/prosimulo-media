@@ -22,7 +22,7 @@ Send this to your partner.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
@@ -32,7 +32,7 @@ Roof, boilers, parking. Plan the big ones.
 In our Elm Street example, a new chat read the capital list: parking, roof, boilers and water heaters, about $116,500 before the renovation.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
@@ -42,7 +42,7 @@ Roof, boilers, parking. Plan the big ones.
 In our Elm Street example, a new chat read it.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -55,4 +55,4 @@ In a new chat, parking is about $6,500 within two years, the roof about $68,000 
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

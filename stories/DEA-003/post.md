@@ -4,7 +4,7 @@
 
 Owner-paid heat changes the whole deal.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention who pays which utilities, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -19,27 +19,27 @@ Send this to your partner.
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Threads
 
 Owner-paid heat changes the whole deal.
-💬 Chat it. Confirm it. Forget it. Mention who pays what in passing and your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. Mention who pays what in passing and your AI drafts the record; nothing is saved until you confirm.
 In our made-up Elm Street example, a new chat brought back that the owner pays heat, hot water, water and sewer, and trash, and the $16,800 underwritten for it.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## X and Bluesky
 
 Owner-paid heat changes the whole deal.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our Elm Street example, a new chat knew who pays what.
 Send this to your partner.
 Instructional only, not investment advice.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/elm-street
 
 ## Reddit
@@ -52,4 +52,4 @@ In a new chat, that question brought back that the owner pays heat from the cent
 
 Instructional only, not investment advice.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/elm-street
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/elm-street

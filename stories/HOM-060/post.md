@@ -22,7 +22,7 @@ The sitter's notes, checked against the house's own records.
 
 Send this to your house-sitter.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Threads
@@ -31,7 +31,7 @@ Your house-sitter wrote down what you told them. Is it right?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our 72 Bellwether Farm Road example, the check caught two mismatches: the generator tests Wednesdays at noon, not Mondays, and the septic lid is off the house's northeast corner.
 Send this to your house-sitter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## X and Bluesky
@@ -40,7 +40,7 @@ Your house-sitter wrote down what you told them. Is it right?
 ✅ Save the decision. Check the work against it.
 In our farmhouse example, the check caught two mismatches.
 Send this to your house-sitter.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/farmhouse
 
 ## Reddit
@@ -51,4 +51,4 @@ In our made-up farmhouse example, the standby generator was saved (a 12-minute s
 
 The sitter's notes said "Generator tests Mondays. Septic lid by the barn." The check caught both, and added what else the sitter should know: the sump pump in the basement's northwest corner, the leased propane tank, and NorthStar (fictional) for the generator.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/farmhouse
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/farmhouse

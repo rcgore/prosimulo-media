@@ -17,7 +17,7 @@ The decision was already made. The chat only had to ask.
 
 Send this to your developer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Threads
@@ -26,7 +26,7 @@ The chat is designing gift cards. The owner said March.
 🧭 Save the plan. Ask if you're still on it. Save the plan once; when a chat wanders, the answer comes from the plan, not the last ten messages.
 In our Fernwood Studio example, one question brought back the saved decision: gift cards wait until March 2027.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## X and Bluesky
@@ -35,7 +35,7 @@ The chat is designing gift cards. The owner said March.
 🧭 Save the plan. Ask if you're still on it.
 In our Fernwood Studio example, gift cards wait until March 2027.
 Send this to your developer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/website-relaunch
 
 ## Reddit
@@ -46,4 +46,4 @@ The decision was saved on November 9: gift cards are not part of the January lau
 
 Mid-design, that question brought back the answer: no. Gift cards wait until March 2027, and the sprint lists them as out of scope.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/website-relaunch
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/website-relaunch

@@ -19,7 +19,7 @@ One page number. Two records, one review.
 
 Send this to a classmate.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -28,7 +28,7 @@ One page number, three footnotes.
 🔁 Change it once. Update it everywhere. When one thing changes, your AI finds every record it touches and drafts the updates; nothing is saved until you confirm.
 In our History 210 Research Paper example, a question about Ochoa's page touched two records: the Ochoa quote and the open item to confirm its page.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ One page number, three footnotes.
 🔁 Change it once. Update it everywhere.
 In our History 210 Research Paper example, one page number touched two records.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -48,4 +48,4 @@ In our History 210 Research Paper example, a made-up student's history paper, th
 
 The answer: in section 4, as a paraphrase, not a quote: the wheat price rise after 1937 explains most farm recovery. The page number is still to confirm, and section 4 isn't drafted yet, so no Ochoa footnote is counted. The AI drafted updates to two records: the Ochoa quote record and the open item to confirm its page.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

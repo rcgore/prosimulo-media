@@ -18,7 +18,7 @@ The review list outlived the chat it was made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -27,7 +27,7 @@ A once-a-year review only works if you know what you're reviewing.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Family Records example, a new chat had step 1, checking every paper against the document checklist, and what's not part of this review, from insurance shopping to travel plans.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ A once-a-year review only works if you know what you're reviewing.
 🗺️ Think it through. Save the final. Then start.
 In our Family Records example, a new chat knew step 1.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ The December review was saved only after the planning chat was finished: one rec
 
 In a new chat, it came back: step 1 is to check every paper against the document checklist, and the review is done by December 20. Not this time: insurance shopping (it renews in March), photo scanning, genealogy and travel plans.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

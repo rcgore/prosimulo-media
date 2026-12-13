@@ -4,7 +4,7 @@
 
 Tile from two different lots can be two different colors.
 
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 You don't keep a log. When you mention what to check on delivery, your AI drafts it as a record. You add what matters in your own words. Nothing is saved until you confirm.
 
@@ -17,25 +17,25 @@ The tile check outlived the chat it was mentioned in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
 
 Tile from two different lots can be two different colors.
-💬 Chat it. Confirm it. Forget it. When you mention the delivery check, your AI drafts the record; nothing is saved until you confirm.
+AI forgets. Don't let it. When you mention the delivery check, your AI drafts the record; nothing is saved until you confirm.
 In our Upstairs Bathroom Remodel example, a new chat brought back count the boxes, open one box per lot, and check color before the tile is set.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
 
 Tile from two different lots can be two different colors.
-💬 Chat it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our bathroom remodel example, a new chat had the answer.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -46,4 +46,4 @@ In our made-up Upstairs Bathroom Remodel example, the tile check came up in a ca
 
 In a new chat on December 2, that question brought back counting the boxes against the order, opening one box per lot, and checking for color variation and damage before Brookside sets tile. The order is 110 sq ft of 3 x 12 glossy white wall tile, 48 sq ft of 12 x 24 matte gray floor tile and 3 sheets of hexagon marble mosaic.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

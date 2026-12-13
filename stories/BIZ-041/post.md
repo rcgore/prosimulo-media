@@ -18,7 +18,7 @@ No single campaign result shows that ranking.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -27,7 +27,7 @@ Eleven campaigns. Which ones actually worked?
 🔍 Save it all. Ask what you're missing. Save things as they happen. Then ask your AI to look across all of it for what no single record shows.
 In our Northline Travel example, a made-up luggage brand, a new chat ranked 30-Second Pack first, at 8.88 ROAS, and Engineered Details last, at 3.03.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Eleven campaigns. Which ones actually worked?
 🔍 Save it all. Ask what you're missing.
 In our Northline Travel example, a new chat ranked 30-Second Pack first.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -47,4 +47,4 @@ Each campaign result for Northline Travel, a made-up luggage brand, was saved as
 
 In a new chat, that question ranked them by ROAS: 30-Second Pack 8.88, Five Days 8.30, then Repair, Don't Replace 6.14, down to Engineered Details at 3.03. The lowest CAC was 30-Second Pack, at $46.15.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

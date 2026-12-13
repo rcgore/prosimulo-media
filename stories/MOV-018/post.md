@@ -18,7 +18,7 @@ The address list outlived the chat it was made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Threads
@@ -27,7 +27,7 @@ Everyone who has your address needs the new one. Do you know who that is?
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Family Move — Spring 2027 example, a new chat listed who needs the new address and the two deadlines: mail forwarding May 14, NC licenses and registration within 60 days.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Everyone who has your address needs the new one. Do you know who that is?
 🗺️ Think it through. Save the final. Then start.
 In our Family Move — Spring 2027 example, it came back.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-move
 
 ## Reddit
@@ -47,4 +47,4 @@ The change of address was saved only after the planning chat was finished: three
 
 In a new chat, the list came back (post office, employer, banks, insurance, car registration and licenses, subscriptions and schools) with the deadlines: mail forwarding starts May 14, and NC licenses, then titles and registration, within 60 days of moving.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-move
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-move

@@ -19,7 +19,7 @@ The changes outlived the chats they were made in.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Threads
@@ -28,7 +28,7 @@ An inventory is accurate the day you make it.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Home Furnishings example, a new chat listed the four changes since October, from a new reading chair to a bunk bed sold.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ An inventory is accurate the day you make it.
 🗺️ Think it through. Save the final. Then start.
 In our Home Furnishings example, a new chat listed four changes since October.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/home-inventory
 
 ## Reddit
@@ -48,4 +48,4 @@ The rule: every purchase, sale or move gets saved. The changes since the October
 
 In a new chat, four changes came back: a new $1,100 reading chair in Bedroom 3, the king mattress recorded separately at $2,400, the leather lounge chair moved to the Office, and the Bedroom 4 bunk bed sold for $450.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/home-inventory
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/home-inventory

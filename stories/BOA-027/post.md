@@ -18,7 +18,7 @@ The slip record outlived the marina browsing.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -27,7 +27,7 @@ Researching new marinas for a slip you already have.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Cool Change example, a new chat said no marina change is planned: the spring plan renews the slip on June 1.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Researching new marinas for a slip you already have.
 🧭 Save the plan. Ask if you're still on it.
 In our Cool Change example, a new chat said no marina change is planned.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -47,4 +47,4 @@ Cool Change, a made-up 2023 Sabre 45, has four seasons of its home slip saved: s
 
 In a new chat, that question brought back no: Cool Change is kept at Cap Sante Marina in Anacortes, and the spring plan renews the slip on June 1.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

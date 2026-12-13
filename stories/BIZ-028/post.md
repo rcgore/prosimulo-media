@@ -18,7 +18,7 @@ The record kept the test a test.
 
 Send this to your team.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Threads
@@ -27,7 +27,7 @@ One good test isn't a rule.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our made-up Northline Travel example, a new chat sorted approved practices from candidates: candidates don't govern work until formally approved.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ One good test isn't a rule.
 🧭 Save the plan. Ask if you're still on it.
 In our made-up Northline Travel example: candidates don't govern work until formally approved.
 Send this to your team.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/northline
 
 ## Reddit
@@ -47,4 +47,4 @@ Northline Travel, a made-up luggage brand, has a candidate practice saved from J
 
 In a new chat, that question brought back: "Approved: match the destination to intent, retire the logo-first opening, and core meaning must survive without sound. Candidates: demonstration-first openings, demonstrate before explaining, use specs when they resolve a real decision, and selective trend participation. Candidates don't govern work until formally approved." Asked who approves a candidate: "It has to be deliberately accepted into the strategy."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/northline
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/northline

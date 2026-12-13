@@ -19,7 +19,7 @@ Four years of premiums, laid out before June 1.
 
 Send this to your cruising partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Threads
@@ -28,7 +28,7 @@ June 1 renewal. Same coverage?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Cool Change example, the renewal was checked against four saved premiums, from $10,900 to last year's $12,100.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ June 1 renewal. Same coverage?
 ✅ Save the decision. Check the work against it.
 In our Cool Change example, the renewal was checked against last year's $12,100.
 Send this to your cruising partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/sabre-45
 
 ## Reddit
@@ -48,4 +48,4 @@ Each year's marine insurance premium was saved: $10,900 for agreed-value coverag
 
 When the renewal arrived, the check laid out last year's $12,100 and the earlier increases of $350 to $450 a year, and flagged two things to look at: the new premium against $12,100, and whether it's still agreed-value coverage.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/sabre-45
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/sabre-45

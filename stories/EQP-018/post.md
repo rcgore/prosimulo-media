@@ -20,7 +20,7 @@ The summary outlived the chat it was made in.
 
 Send this to your mechanic.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Threads
@@ -29,7 +29,7 @@ Oil samples catch problems before they're expensive.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our D5 Dozer example, a new chat read back the fluid analysis from one saved plan: normal throughout, with no abnormal wear or fluid contamination at 250 hours.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ Oil samples catch problems before they're expensive.
 🗺️ Think it through. Save the final. Then start.
 In our D5 Dozer example, a new chat read back the fluid analysis.
 Send this to your mechanic.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/d5-dozer
 
 ## Reddit
@@ -49,4 +49,4 @@ The fluid-analysis results from the PMs were saved as one record, and only after
 
 In a new chat, the answer was normal throughout: no abnormal wear or fluid contamination at 250 hours, all fluid analyses in the normal monitoring range at 1,500, and no problems reported at the PM4 at 2,004.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/d5-dozer
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/d5-dozer

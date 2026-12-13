@@ -4,7 +4,7 @@
 
 Where are the points? Know before you write.
 
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -18,25 +18,25 @@ The rubric outlived the chat it was saved in.
 
 Send this to your study group.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
 
 Where are the points? Know before you write.
-📎 Attach it. Confirm it. Forget it. Send the rubric and your AI drafts the weights; nothing is saved until you confirm.
+AI forgets. Don't let it. Send the rubric and your AI drafts the weights; nothing is saved until you confirm.
 In our History 210 Research Paper example, a new chat brought back evidence at 30% and analysis at 25%.
 Send this to your study group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
 
 Where are the points? Know before you write.
-📎 Attach it. Confirm it. Forget it.
+AI forgets. Don't let it.
 In our History 210 example, a new chat had where the points are.
 Send this to your study group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -47,4 +47,4 @@ In our made-up History 210 Research Paper example, the rubric was attached and s
 
 In a new chat, most of the points were use of evidence 30% and analysis 25%. Full evidence credit needs at least two primary sources.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

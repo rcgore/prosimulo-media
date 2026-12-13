@@ -18,7 +18,7 @@ One window changed. Six records drafted together.
 
 Send this to your spouse.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Threads
@@ -27,7 +27,7 @@ A critic moves a window. What else moves?
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Your AI finds every record and drafts the updates together. Nothing is saved until you confirm.
 In our Wine Collection example, updating the Il Poggione window touched the six 2020 Il Poggione bottle records.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ A critic moves a window. What else moves?
 🔁 Change it once. Update it everywhere.
 In our Wine Collection example, updating the Il Poggione window touched six records.
 Send this to your spouse.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/wine-cellar
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Wine Collection example, a made-up cellar, the change came as one line: "
 
 The records showed the 2020 Il Poggione window, 2028–2045, came from the producer's page, and every other window from the cellar spreadsheet. The AI drafted updates to the six 2020 Il Poggione bottle records.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/wine-cellar
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/wine-cellar

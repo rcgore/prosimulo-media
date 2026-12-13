@@ -18,7 +18,7 @@ The policy is what the quote has to match.
 
 Send this to the incoming treasurer.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Threads
@@ -27,7 +27,7 @@ Renewal quote arrives. Same coverage?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Oak Hollow example, a new chat checked the renewal quote against the Keystone Mutual policy: directors and officers coverage is missing.
 Send this to the incoming treasurer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Renewal quote arrives. Same coverage?
 ✅ Save the decision. Check the work against it.
 In our Oak Hollow example, the quote leaves out D&O.
 Send this to the incoming treasurer.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/oak-hollow
 
 ## Reddit
@@ -47,4 +47,4 @@ The association policy was saved: Keystone Mutual, with common-area property, ge
 
 The renewal quote leaves out directors and officers. The quote should be requested by February 1.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/oak-hollow
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/oak-hollow

@@ -19,7 +19,7 @@ Every item on the list already had a place.
 
 Send this to your partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -28,7 +28,7 @@ The accountant sent a checklist. Do you know where each thing is?
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Family Records example, each item on the accountant's checklist was matched to where it's kept, and everything goes in by March 1.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -37,7 +37,7 @@ The accountant sent a checklist. Do you know where each thing is?
 ✅ Save the decision. Check the work against it.
 In our Family Records example, every item had a place.
 Send this to your partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -48,4 +48,4 @@ The records already said where the tax papers live: charitable receipts in the t
 
 When the checklist asked for charitable receipts, last year's return and property tax bills, the check named the place for each and the March 1 date for an April filing.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records

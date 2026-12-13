@@ -18,7 +18,7 @@ The book is 22 chapters, in three parts.
 
 Send this to your writing group.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Threads
@@ -27,7 +27,7 @@ Your synopsis says 23 chapters.
 ✅ Save the decision. Check the work against it. Save what you decided. When the work arrives, ask your AI to check it against the decision.
 In our Lighthouse Keeper's Daughter example, a new chat put the book at 22 chapters in three parts. Part 2 starts at chapter 8.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Your synopsis says 23 chapters.
 ✅ Save the decision. Check the work against it.
 In our Series Bible example, the book is 22 chapters in three parts.
 Send this to your writing group.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/series-bible
 
 ## Reddit
@@ -47,4 +47,4 @@ The structure was saved: three parts, chapters 1–7 (1898–1903), 8–14 (1903
 
 The book is 22 chapters in those three parts. Part 2 starts at chapter 8, autumn 1903.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/series-bible
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/series-bible

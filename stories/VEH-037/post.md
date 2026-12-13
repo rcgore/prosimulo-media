@@ -18,7 +18,7 @@ One more trip. Two records, one review.
 
 Send this to your travel partner.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Threads
@@ -27,7 +27,7 @@ Camping into November changes winterizing.
 🔁 Change it once. Update it everywhere. When one thing changes, ask what it touches. Nothing is saved until you confirm.
 In our Airstream example, adding a November trip touched Plan — 2027 season roadmap and 2027 trip ideas.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Camping into November changes winterizing.
 🔁 Change it once. Update it everywhere.
 In our Airstream example, adding a November trip touched two records.
 Send this to your travel partner.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/airstream
 
 ## Reddit
@@ -47,4 +47,4 @@ In our Airstream example, a made-up 2021 Airstream Flying Cloud 25, the change c
 
 The answer from the records: "Storage runs November to April, so a November trip pushes the move to storage. Winterizing would come after the trip, and the batteries come out then too. Records to update: Plan — 2027 season roadmap and 2027 trip ideas."
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/airstream
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/airstream

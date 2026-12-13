@@ -20,7 +20,7 @@ The feedback outlived the rewrite.
 
 Send this to a classmate.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Threads
@@ -29,7 +29,7 @@ The thesis was graded 14/15. You're rewriting it.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a chat wanders, the answer comes from the plan, not the last ten messages.
 In our History 210 Research Paper example, the 14/15 note is to define faster and put tenants in section 4, which is not drafted yet.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## X and Bluesky
@@ -38,7 +38,7 @@ The thesis was graded 14/15. You're rewriting it.
 🧭 Save the plan. Ask if you're still on it.
 In our History 210 Research Paper example, define faster and address the tenants.
 Send this to a classmate.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/history-paper
 
 ## Reddit
@@ -49,4 +49,4 @@ A made-up History 210 paper has the thesis saved, submitted a day early: federal
 
 In a new chat, the feedback came back: define "faster" with the adoption numbers in the introduction, and address tenant farms directly instead of in a footnote. Grade: 14/15. The decision is that tenants move into section 4. That part is not drafted yet.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/history-paper
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/history-paper

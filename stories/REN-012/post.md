@@ -18,7 +18,7 @@ The comparison outlived the chat it was made in.
 
 Send this to a friend getting bids.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Threads
@@ -27,7 +27,7 @@ The lowest bid isn't the cheapest if it leaves things out.
 🗺️ Think it through. Save the final. Then start. Think it through, then save only the final version. Nothing is saved until you confirm.
 In our Upstairs Bathroom Remodel example, a new chat brought back why Brookside was picked over the $21,400 bid that excluded the permit, membrane and electrical.
 Send this to a friend getting bids.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ The lowest bid isn't the cheapest if it leaves things out.
 🗺️ Think it through. Save the final. Then start.
 In our bathroom remodel example, a new chat read back the bids.
 Send this to a friend getting bids.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/bathroom-remodel
 
 ## Reddit
@@ -47,4 +47,4 @@ The bid comparison was saved only after the planning chat was finished: one reco
 
 In a new chat, the reason came back: Brookside, at $24,600, covered the permit, waterproofing membrane and electrical and could start in December; Ace was $21,400 but excluded those, an estimated $3,500 or more to add; Hartwell was the highest, $27,900, with the earliest start in February.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/bathroom-remodel
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/bathroom-remodel

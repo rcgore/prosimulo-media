@@ -18,7 +18,7 @@ The plan outlived a night in the census records.
 
 Send this to your family historian.
 
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Threads
@@ -27,7 +27,7 @@ Tracing the family tree back to 1880 is fun. It isn't what's due in January.
 🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
 In our Family Records example, a new chat said no: the genealogy binder comes after the albums.
 Send this to your family historian.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## X and Bluesky
@@ -36,7 +36,7 @@ Tracing the family tree back to 1880 is fun. It isn't what's due in January.
 🧭 Save the plan. Ask if you're still on it.
 In our Family Records example: after the albums.
 Send this to your family historian.
-ProSimulo gives your AI a memory you control.
+ProSimulo: Your AI. Your data. Your way.
 prosimulo.ai/family-records
 
 ## Reddit
@@ -47,4 +47,4 @@ The household's status summary was saved in November: all key papers are located
 
 Forty messages into census records, a new chat answered with a plain no. The genealogy binder comes after the albums. Before January 14 comes the December review, done by December 20, and then the kids' walkthrough on December 27.
 
-ProSimulo gives your AI a memory you control. Example: prosimulo.ai/family-records
+ProSimulo: Your AI. Your data. Your way. Example: prosimulo.ai/family-records
