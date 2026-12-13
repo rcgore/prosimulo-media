@@ -1,0 +1,192 @@
+{
+  "id": "HOM-007",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "What the well test said",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Your well water was tested last year.",
+      "h2": "Which number was high?",
+      "body": [
+        "Snap the lab report and confirm the iron."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "WELL TEST",
+            [
+              "August 2025",
+              "Coliform absent",
+              "Nitrate 3.1 mg/L",
+              "Iron 0.4 mg/L"
+            ]
+          ],
+          [
+            "user",
+            "Save the 2025 well test to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "August 2025: coliform absent, nitrate 3.1 mg/L, hardness 14 grains per gallon.",
+              "Iron 0.4 mg/L, above the 0.3 guideline. The softener handles hardness and some iron."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Over a year later · new chat"
+          ],
+          [
+            "user",
+            "What did last year's well test show?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "August 2025: total coliform absent; nitrate 3.1 mg/L (the limit is 10); hardness 14 grains per gallon; iron 0.4 mg/L, above the 0.3 guideline for staining."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "The report is in hand.",
+      "h2": "The photo is the save.",
+      "body": [
+        "Coliform absent. Iron is the one over the line."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The report"
+          ],
+          [
+            "user",
+            "August 2025 well test: total coliform absent, nitrate 3.1 mg/L, hardness 14 grains per gallon."
+          ],
+          [
+            "user",
+            "Iron 0.4 mg/L, above the 0.3 staining guideline."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Take a picture of the lab report.",
+      "h2": "Iron 0.4, guideline 0.3.",
+      "body": [
+        "Confirm the 2025 results."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "WELL TEST",
+            [
+              "August 2025",
+              "Coliform absent",
+              "Nitrate 3.1 mg/L",
+              "Iron 0.4 mg/L"
+            ]
+          ],
+          [
+            "user",
+            "Save the 2025 well test to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "August 2025: coliform absent, nitrate 3.1 mg/L, hardness 14 grains per gallon.",
+              "Iron 0.4 mg/L, above the 0.3 guideline. The softener handles hardness and some iron."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Over a year later",
+      "h1": "Over a year later, at the desk.",
+      "h2": "What did the test show?",
+      "body": [
+        "Last year's numbers, looked up in a new chat."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Over a year later · new chat"
+          ],
+          [
+            "user",
+            "What did last year's well test show?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "August 2025: total coliform absent; nitrate 3.1 mg/L (the limit is 10); hardness 14 grains per gallon; iron 0.4 mg/L, above the 0.3 guideline for staining.\nThe softener handles the hardness and some of the iron.\nNo 2026 test is on file."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The numbers stay in the chat.",
+      "h2": "Iron was the high one.",
+      "body": [
+        "Saved from the report. Recalled when the well comes up."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Over a year later · new chat"
+          ],
+          [
+            "user",
+            "What did last year's well test show?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "August 2025: total coliform absent; nitrate 3.1 mg/L (the limit is 10); hardness 14 grains per gallon; iron 0.4 mg/L, above the 0.3 guideline for staining.\nThe softener handles the hardness and some of the iron.\nNo 2026 test is on file."
+          ]
+        ]
+      ]
+    }
+  ]
+}

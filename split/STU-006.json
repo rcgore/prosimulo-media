@@ -1,0 +1,172 @@
+{
+  "id": "STU-006",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "Office hours",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "You have a question.",
+      "h2": "When can you ask it?",
+      "body": [
+        "Save office hours before you need them."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save office hours to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Tuesdays 2:00 to 3:30 p.m., Humanities Room 214.",
+              "Or by appointment through the course page."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "When are office hours?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Tuesdays 2:00–3:30 p.m., Humanities Room 214, or by appointment through the course page."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "Tuesdays, 2:00 to 3:30.",
+      "h2": "Humanities Room 214.",
+      "body": [
+        "Or by appointment, through the course page."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Office hours"
+          ],
+          [
+            "user",
+            "Tuesdays 2:00 to 3:30 p.m., Humanities Room 214."
+          ],
+          [
+            "user",
+            "Or by appointment through the course page."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the office hours.",
+      "h2": "Room 214, or by appointment.",
+      "body": [
+        "One record, confirmed before you go."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save office hours to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Tuesdays 2:00 to 3:30 p.m., Humanities Room 214.",
+              "Or by appointment through the course page."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "The question can wait for Tuesday.",
+      "h2": "When are office hours?",
+      "body": [
+        "Tuesday afternoon is still on the record."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "When are office hours?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Tuesdays 2:00–3:30 p.m., Humanities Room 214, or by appointment through the course page."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The hours didn't move.",
+      "h2": "Tuesdays, Humanities 214.",
+      "body": [
+        "Saved once. Recalled when the question comes up."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "When are office hours?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Tuesdays 2:00–3:30 p.m., Humanities Room 214, or by appointment through the course page."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "BOA-003",
+  "item": "Cool Change",
+  "link": "prosimulo.ai/sabre-45",
+  "title": "Before haul-out",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "In May, you'll wonder",
+      "h2": "what the yard did in September.",
+      "body": [
+        "Save the haul-out service before the season starts again."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the pre-haul-out service to Cool Change."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "September 2026: Volvo IPS annual service and 600-hour inspection at 611 hours.",
+              "Seakeeper, HVAC, generator at 102.9 hours, tender, watermaker pickled. $12,515 in all."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What service was done before haul-out?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "September 2026, before layup: the Volvo IPS annual service and 600-hour inspection at 611 hours (oil and filters, IPS drive oil, impellers and anodes renewed, turbochargers, shafts and steering inspected); the Seakeeper annual inspection; HVAC and diesel-heat service; the generator 100-hour service at 102.9 hours; the tender's annual service; the watermaker pickled; and the end-of-season underwater inspection."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The invoices are files.",
+      "h2": "Open them at the desk.",
+      "body": [
+        "Volvo at 611 hours, plus the rest of the fall work."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The invoices"
+          ],
+          [
+            "user",
+            "September 2026, before layup: Volvo IPS annual and 600-hour service at 611 hours."
+          ],
+          [
+            "user",
+            "Also Seakeeper, HVAC and diesel heat, generator at 102.9 hours, the tender, the watermaker pickled, and the underwater inspection."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Attach the service invoices.",
+      "h2": "September, before layup.",
+      "body": [
+        "Confirm the yard's list while the files are open."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the pre-haul-out service to Cool Change."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "September 2026: Volvo IPS annual service and 600-hour inspection at 611 hours.",
+              "Seakeeper, HVAC, generator at 102.9 hours, tender, watermaker pickled. $12,515 in all."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "May is asking about September.",
+      "h2": "What did the yard do?",
+      "body": [
+        "The September list is still in Cool Change."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What service was done before haul-out?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "September 2026, before layup: the Volvo IPS annual service and 600-hour inspection at 611 hours (oil and filters, IPS drive oil, impellers and anodes renewed, turbochargers, shafts and steering inspected); the Seakeeper annual inspection; HVAC and diesel-heat service; the generator 100-hour service at 102.9 hours; the tender's annual service; the watermaker pickled; and the end-of-season underwater inspection.\n$12,515 in all."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The yard's list survived.",
+      "h2": "$12,515, before layup.",
+      "body": [
+        "Saved from the invoices. Recalled when the season comes back."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What service was done before haul-out?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "September 2026, before layup: the Volvo IPS annual service and 600-hour inspection at 611 hours (oil and filters, IPS drive oil, impellers and anodes renewed, turbochargers, shafts and steering inspected); the Seakeeper annual inspection; HVAC and diesel-heat service; the generator 100-hour service at 102.9 hours; the tender's annual service; the watermaker pickled; and the end-of-season underwater inspection.\n$12,515 in all."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "STU-007",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The writing center",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "You booked the writing center.",
+      "h2": "What are you bringing?",
+      "body": [
+        "Save the time and the pages before the day."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the writing center appointment to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "December 5 at 11:00 a.m.",
+              "Bring section 4 and the conclusion, after peer review."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "The day before · new chat"
+          ],
+          [
+            "user",
+            "When is my writing center appointment, and what should I bring?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "December 5 at 11:00 a.m."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "December 5 at 11:00 a.m.",
+      "h2": "Section 4 and the conclusion.",
+      "body": [
+        "After peer review. That's the appointment."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The booking"
+          ],
+          [
+            "user",
+            "Writing center, December 5 at 11:00 a.m."
+          ],
+          [
+            "user",
+            "Bring section 4 and the conclusion, after peer review."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the writing center visit.",
+      "h2": "11:00, with those pages.",
+      "body": [
+        "Confirm it the day you book it."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the writing center appointment to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "December 5 at 11:00 a.m.",
+              "Bring section 4 and the conclusion, after peer review."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The day before",
+      "h1": "The day before.",
+      "h2": "What should I bring?",
+      "body": [
+        "December 5 at 11:00 is still the time."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The day before · new chat"
+          ],
+          [
+            "user",
+            "When is my writing center appointment, and what should I bring?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "December 5 at 11:00 a.m.\nBring section 4 and the conclusion, after peer review."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "Bring section 4.",
+      "h2": "And the conclusion.",
+      "body": [
+        "Saved with the booking. Recalled the day before."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The day before · new chat"
+          ],
+          [
+            "user",
+            "When is my writing center appointment, and what should I bring?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "December 5 at 11:00 a.m.\nBring section 4 and the conclusion, after peer review."
+          ]
+        ]
+      ]
+    }
+  ]
+}

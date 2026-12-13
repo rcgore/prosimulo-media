@@ -1,0 +1,172 @@
+{
+  "id": "LAN-003",
+  "item": "Maple Street House",
+  "link": "prosimulo.ai/maple-street",
+  "title": "Who pays which utility",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Tenant pays this, owner pays that.",
+      "h2": "Write it down once.",
+      "body": [
+        "Save which utilities sit with the house."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the utility split to Maple Street House."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "Tenant pays electric and gas.",
+              "You pay water, sewer and trash, about $85 a month, and include internet, about $70."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Which utilities do we pay, and about how much?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "The tenant pays electric and gas."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "Electric and gas with the tenant.",
+      "h2": "Water, sewer and trash with you.",
+      "body": [
+        "Internet is included, about $70 a month."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The split"
+          ],
+          [
+            "user",
+            "The tenant pays electric and gas."
+          ],
+          [
+            "user",
+            "You pay water, sewer and trash, about $85 a month, and include internet, about $70 a month."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the utility split.",
+      "h2": "About $85, and the internet.",
+      "body": [
+        "One record for Maple Street, once you confirm."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the utility split to Maple Street House."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "Tenant pays electric and gas.",
+              "You pay water, sewer and trash, about $85 a month, and include internet, about $70."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "A utility bill just arrived.",
+      "h2": "Which bills do we pay?",
+      "body": [
+        "The split is still a few lines."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Which utilities do we pay, and about how much?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "The tenant pays electric and gas.\nYou pay water, sewer and trash, about $85 a month, and include internet, about $70 a month, as part of the furnished rental."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The split didn't drift.",
+      "h2": "Tenant: electric and gas.",
+      "body": [
+        "Saved once. Recalled when a bill shows up."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Which utilities do we pay, and about how much?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "The tenant pays electric and gas.\nYou pay water, sewer and trash, about $85 a month, and include internet, about $70 a month, as part of the furnished rental."
+          ]
+        ]
+      ]
+    }
+  ]
+}

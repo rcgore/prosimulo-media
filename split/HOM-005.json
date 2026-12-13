@@ -1,0 +1,172 @@
+{
+  "id": "HOM-005",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "Winterized",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "In April, you'll turn on the hose",
+      "h2": "and wonder what you did in November.",
+      "body": [
+        "Save the shutoff before spring has to guess."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the outdoor winterizing to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "November 15, 2026: valves shut for two outdoor spigots and the barn line, then drained.",
+              "Outside spigots left open. Outdoor water goes back on in April."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "It's April. What did we do to winterize the outdoor water?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "On November 15, 2026: shut the interior valves for the two outdoor spigots and the barn water line, drained them, and left the outside spigots open."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "Two spigots and the barn line.",
+      "h2": "The outside spigots stay open.",
+      "body": [
+        "November 15: valves shut and the lines drained."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "November 15"
+          ],
+          [
+            "user",
+            "Shut the interior valves for the two outdoor spigots and the barn line, and drained them."
+          ],
+          [
+            "user",
+            "Left the outside spigots open."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the November 15 shutoff.",
+      "h2": "Open spigots are part of it.",
+      "body": [
+        "One record for the outdoor water."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the outdoor winterizing to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "November 15, 2026: valves shut for two outdoor spigots and the barn line, then drained.",
+              "Outside spigots left open. Outdoor water goes back on in April."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "It's April.",
+      "h2": "What did November do?",
+      "body": [
+        "The shutoff is still written down."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "It's April. What did we do to winterize the outdoor water?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "On November 15, 2026: shut the interior valves for the two outdoor spigots and the barn water line, drained them, and left the outside spigots open.\nThe calendar has outdoor water going back on in April."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "Spring starts from the record.",
+      "h2": "Valves shut, spigots left open.",
+      "body": [
+        "Saved in November. Recalled when the hose comes back."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "It's April. What did we do to winterize the outdoor water?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "On November 15, 2026: shut the interior valves for the two outdoor spigots and the barn water line, drained them, and left the outside spigots open.\nThe calendar has outdoor water going back on in April."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": "BIZ-005",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "Which market can we make claims for?",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "A claim that's fine in one country",
+      "h2": "isn't in another.",
+      "body": [
+        "Save the market the claims are written for."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Save the primary market to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Primary commercial market is the United States.",
+              "International orders are not the basis for general advertising claims."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "A year later · new chat"
+          ],
+          [
+            "user",
+            "Which market can we make claims for?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The United States."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "The United States is the market.",
+      "h2": "International orders are secondary.",
+      "body": [
+        "Claims follow that market, not every order."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The market"
+          ],
+          [
+            "user",
+            "Primary market is the United States."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The claims rule"
+          ],
+          [
+            "user",
+            "International orders are secondary, not the basis for general advertising claims."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Save which market claims use.",
+      "h2": "International stays secondary.",
+      "body": [
+        "Confirm the rule before a general advertising claim."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Primary market is the United States."
+          ],
+          [
+            "user",
+            "International orders are secondary, not the basis for general advertising claims."
+          ],
+          [
+            "user",
+            "Save the primary market to Northline Travel."
+          ]
+        ],
+        [
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Primary commercial market is the United States.",
+              "International orders are not the basis for general advertising claims."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A year later",
+      "h1": "A year later.",
+      "h2": "Which market can claims use?",
+      "body": [
+        "The saved rule names the United States."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "Primary market is the United States."
+          ],
+          [
+            "user",
+            "International orders are secondary, not the basis for general advertising claims."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which market can we make claims for?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The United States.\nInternational orders are secondary and aren't the basis for general advertising claims."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The market rule outlived the chat.",
+      "h2": "Claims stay on one market.",
+      "body": [
+        "Saved at the desk. Recalled a year later."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saved earlier"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Primary commercial market is the United States.",
+              "International orders are not the basis for general advertising claims."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Which market can we make claims for?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The United States.\nInternational orders are secondary and aren't the basis for general advertising claims."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "VEH-002",
+  "item": "Flying Cloud",
+  "link": "prosimulo.ai/airstream",
+  "title": "When is the dealer service?",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The service appointment is in April.",
+      "h2": "What's on the list?",
+      "body": [
+        "Save the April 6 visit, the window and the anode."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the April 6 dealer service to Flying Cloud."
+          ],
+          [
+            "review",
+            "Ready to save to Flying Cloud",
+            [
+              "Dealer service April 6, 2027, including the front window gasket.",
+              "Anode about 50% left in April 2026; replace at that visit, about $25."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Flying Cloud"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "When is the dealer service, and what are we asking them to check?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "April 6, 2027."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "April 6 is the dealer visit.",
+      "h2": "The window stain goes with it.",
+      "body": [
+        "Booked for April 6, with the gasket and the anode."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The appointment"
+          ],
+          [
+            "user",
+            "Dealer service is April 6, 2027, and they should inspect the front window gasket."
+          ],
+          [
+            "user",
+            "The stain could be the frame sealant. The anode, about 50% left in April 2026, gets replaced then, about $25."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the April 6 service.",
+      "h2": "Gasket, sealant and the anode.",
+      "body": [
+        "The visit waits until you confirm."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the April 6 dealer service to Flying Cloud."
+          ],
+          [
+            "review",
+            "Ready to save to Flying Cloud",
+            [
+              "Dealer service April 6, 2027, including the front window gasket.",
+              "Anode about 50% left in April 2026; replace at that visit, about $25."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Flying Cloud"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "The April visit is getting close.",
+      "h2": "What are we asking them to check?",
+      "body": [
+        "The date and the checks are still on the record."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "When is the dealer service, and what are we asking them to check?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "April 6, 2027.\nYou asked them to inspect the front window gasket; they said the stain could come from the frame sealant and will check both.\nThe water heater anode, about 50% left in April 2026, gets replaced at that service (about $25)."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The April list is still the list.",
+      "h2": "Window, sealant and anode.",
+      "body": [
+        "Saved with the appointment. Recalled before the visit."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "When is the dealer service, and what are we asking them to check?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "April 6, 2027.\nYou asked them to inspect the front window gasket; they said the stain could come from the frame sealant and will check both.\nThe water heater anode, about 50% left in April 2026, gets replaced at that service (about $25)."
+          ]
+        ]
+      ]
+    }
+  ]
+}

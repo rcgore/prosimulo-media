@@ -1,0 +1,234 @@
+{
+  "id": "BIZ-009",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "Is our category eligible for ChatGPT ads?",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "New ad channel.",
+      "h2": "Are we even allowed?",
+      "body": [
+        "Save whether the category is in the rollout."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Save the ChatGPT ads category note to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Travel and consumer goods are among the categories contemplated in the current rollout.",
+              "Eligibility is still subject to current policy and account approval."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Is our category even eligible for ChatGPT ads?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Travel and consumer goods are among the categories contemplated in the current rollout, but eligibility is still subject to current policy and account approval."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "Travel and consumer goods.",
+      "h2": "Eligibility is not a yes yet.",
+      "body": [
+        "It still depends on policy and account approval."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The rollout"
+          ],
+          [
+            "user",
+            "Travel and consumer goods are among the categories contemplated for ChatGPT ads."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Not yet a yes"
+          ],
+          [
+            "user",
+            "Eligibility is still subject to current policy and account approval."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Save the category note.",
+      "h2": "Contemplated, not approved.",
+      "body": [
+        "Confirm that before an ad is built."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Travel and consumer goods are among the categories contemplated for ChatGPT ads."
+          ],
+          [
+            "user",
+            "Eligibility is still subject to current policy and account approval."
+          ],
+          [
+            "user",
+            "Save the ChatGPT ads category note to Northline Travel."
+          ]
+        ],
+        [
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Travel and consumer goods are among the categories contemplated in the current rollout.",
+              "Eligibility is still subject to current policy and account approval."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Months later",
+      "h1": "The new channel comes up again.",
+      "h2": "Is the category eligible?",
+      "body": [
+        "The note still says contemplated, not approved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "Travel and consumer goods are among the categories contemplated for ChatGPT ads."
+          ],
+          [
+            "user",
+            "Eligibility is still subject to current policy and account approval."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is our category even eligible for ChatGPT ads?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Travel and consumer goods are among the categories contemplated in the current rollout, but eligibility is still subject to current policy and account approval."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "Not a yes. Not a no.",
+      "h2": "Policy and account approval.",
+      "body": [
+        "Saved at the desk. Recalled when the channel comes up again."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saved earlier"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Travel and consumer goods are among the categories contemplated in the current rollout.",
+              "Eligibility is still subject to current policy and account approval."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Is our category even eligible for ChatGPT ads?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Travel and consumer goods are among the categories contemplated in the current rollout, but eligibility is still subject to current policy and account approval."
+          ]
+        ]
+      ]
+    }
+  ]
+}

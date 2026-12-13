@@ -1,0 +1,190 @@
+{
+  "id": "COL-003",
+  "item": "Wine Collection",
+  "link": "prosimulo.ai/wine-cellar",
+  "title": "Snap a label",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "One label photo, one record.",
+      "h2": "The window goes with it.",
+      "body": [
+        "Snap the label and confirm when those bottles are ready."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "WINE LABEL",
+            [
+              "2020 Il Poggione Brunello",
+              "Six bottles, rack B3",
+              "Ready 2028 through 2045"
+            ]
+          ],
+          [
+            "user",
+            "Save the Il Poggione label to Wine Collection."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "Six bottles of the 2020 on rack B3.",
+              "Drinking window 2028 through 2045."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ],
+          [
+            "tag",
+            "Two months later · new chat"
+          ],
+          [
+            "user",
+            "What do we have of Il Poggione, and when is it ready?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "Six bottles of the 2020 on rack B3, ready from 2028 through 2045."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "Phone in hand, by the rack.",
+      "h2": "The window is the note to add.",
+      "body": [
+        "Six of the 2020 on B3, ready from 2028 through 2045."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The window"
+          ],
+          [
+            "user",
+            "Six bottles of the 2020 Il Poggione on rack B3."
+          ],
+          [
+            "user",
+            "Drinking window: ready from 2028 through 2045."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Take a picture of the label.",
+      "h2": "Six bottles, rack B3.",
+      "body": [
+        "Confirm the 2020 and the drinking window."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "WINE LABEL",
+            [
+              "2020 Il Poggione Brunello",
+              "Six bottles, rack B3",
+              "Ready 2028 through 2045"
+            ]
+          ],
+          [
+            "user",
+            "Save the Il Poggione label to Wine Collection."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "Six bottles of the 2020 on rack B3.",
+              "Drinking window 2028 through 2045."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Two months later",
+      "h1": "Which of these are ready?",
+      "h2": "The 2020 is still early.",
+      "body": [
+        "The rack and the window are in a new chat."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Two months later · new chat"
+          ],
+          [
+            "user",
+            "What do we have of Il Poggione, and when is it ready?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "Six bottles of the 2020 on rack B3, ready from 2028 through 2045.\nAlso: three 2019s on B1 (from 2027), three 2013s on A3, two 2010s on A2 and two 2016s on A4, all ready now."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The 2020 waits until 2028.",
+      "h2": "Six bottles, rack B3.",
+      "body": [
+        "Saved from the label. Recalled when you ask what's ready."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Two months later · new chat"
+          ],
+          [
+            "user",
+            "What do we have of Il Poggione, and when is it ready?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "Six bottles of the 2020 on rack B3, ready from 2028 through 2045.\nAlso: three 2019s on B1 (from 2027), three 2013s on A3, two 2010s on A2 and two 2016s on A4, all ready now."
+          ]
+        ]
+      ]
+    }
+  ]
+}

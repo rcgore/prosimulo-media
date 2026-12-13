@@ -1,0 +1,172 @@
+{
+  "id": "STA-009",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Mileage",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Every drive to a client shoot",
+      "h2": "is miles you'll want later.",
+      "body": [
+        "Save October's 142 and November's 88."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the mileage log to Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "142 business miles in October, with dates and purposes.",
+              "88 miles from November 1 to 20. 230 in all."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "Days later · new chat"
+          ],
+          [
+            "user",
+            "How many business miles so far?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "230 miles: 142 in October and 88 from November 1 to 20, logged with dates and purposes in the mileage app."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "October was 142 miles.",
+      "h2": "November 1 to 20 was 88.",
+      "body": [
+        "Dates and purposes, in the mileage app."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The log"
+          ],
+          [
+            "user",
+            "October: 142 business miles to client locations and chamber events, with dates and purposes."
+          ],
+          [
+            "user",
+            "November 1 to 20: 88 business miles. 230 so far."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the mileage log.",
+      "h2": "230 miles so far.",
+      "body": [
+        "Confirm October and the November slice."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the mileage log to Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "142 business miles in October, with dates and purposes.",
+              "88 miles from November 1 to 20. 230 in all."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Days later",
+      "h1": "Days later.",
+      "h2": "How many business miles?",
+      "body": [
+        "The total on the record is 230."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Days later · new chat"
+          ],
+          [
+            "user",
+            "How many business miles so far?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "230 miles: 142 in October and 88 from November 1 to 20, logged with dates and purposes in the mileage app."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "230 miles, with purposes.",
+      "h2": "142, then 88.",
+      "body": [
+        "Saved from the trips. Recalled when the total is the question."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Days later · new chat"
+          ],
+          [
+            "user",
+            "How many business miles so far?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "230 miles: 142 in October and 88 from November 1 to 20, logged with dates and purposes in the mileage app."
+          ]
+        ]
+      ]
+    }
+  ]
+}

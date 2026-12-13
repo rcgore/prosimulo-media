@@ -1,0 +1,192 @@
+{
+  "id": "REN-006",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Has the permit been issued?",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "No permit, no inspection.",
+      "h2": "No inspection, no second payment.",
+      "body": [
+        "Snap the card and confirm the inspection date."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "PERMIT CARD",
+            [
+              "Township bathroom permit",
+              "Issued November 18",
+              "Visible from the street",
+              "Rough inspections December 14"
+            ]
+          ],
+          [
+            "user",
+            "Save the permit card to Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Township permit issued November 18. Post the card visible from the street.",
+              "Rough plumbing and electrical inspections requested for December 14."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Before inspection day · new chat"
+          ],
+          [
+            "user",
+            "Has the permit been issued, and when are the inspections?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Yes, the township permit was issued November 18; the card has to be posted where it's visible from the street."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "The card is in hand.",
+      "h2": "The photo is the save.",
+      "body": [
+        "Issued November 18. Inspections are December 14."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The permit"
+          ],
+          [
+            "user",
+            "The township permit was issued November 18. The card has to be posted visible from the street."
+          ],
+          [
+            "user",
+            "Rough plumbing and electrical inspections are requested for December 14."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Take a picture of the permit.",
+      "h2": "Post it toward the street.",
+      "body": [
+        "Confirm the card and the December 14 inspections."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "PERMIT CARD",
+            [
+              "Township bathroom permit",
+              "Issued November 18",
+              "Visible from the street",
+              "Rough inspections December 14"
+            ]
+          ],
+          [
+            "user",
+            "Save the permit card to Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Township permit issued November 18. Post the card visible from the street.",
+              "Rough plumbing and electrical inspections requested for December 14."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Before inspection day",
+      "h1": "Before inspection day.",
+      "h2": "Has the permit been issued?",
+      "body": [
+        "A new chat has the date and where the card goes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before inspection day · new chat"
+          ],
+          [
+            "user",
+            "Has the permit been issued, and when are the inspections?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Yes, the township permit was issued November 18; the card has to be posted where it's visible from the street.\nThe rough plumbing and electrical inspections are requested for December 14."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The permit is issued.",
+      "h2": "Inspections are December 14.",
+      "body": [
+        "Saved from the card. Recalled before inspection day."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before inspection day · new chat"
+          ],
+          [
+            "user",
+            "Has the permit been issued, and when are the inspections?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Yes, the township permit was issued November 18; the card has to be posted where it's visible from the street.\nThe rough plumbing and electrical inspections are requested for December 14."
+          ]
+        ]
+      ]
+    }
+  ]
+}

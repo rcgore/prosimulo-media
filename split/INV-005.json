@@ -1,0 +1,192 @@
+{
+  "id": "INV-005",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "The dryer's not heating",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "The dryer quits.",
+      "h2": "Is it still under warranty?",
+      "body": [
+        "Snap the labels and confirm the store plan."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "LAUNDRY LABELS",
+            [
+              "LG washer and dryer",
+              "Bought March 2024, $2,300",
+              "Store plan through March 2029",
+              "1-year warranty ended March 2025"
+            ]
+          ],
+          [
+            "user",
+            "Save the washer and dryer labels to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "LG washer and dryer, March 2024, $2,300 for the pair.",
+              "5-year store plan covers both through March 2029."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "The dryer's not heating. Is it still covered?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Yes, by the store plan."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "Standing at the dryer.",
+      "h2": "The labels are still on it.",
+      "body": [
+        "March 2024, $2,300 for the pair."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "With the dryer"
+          ],
+          [
+            "user",
+            "The LG pair was bought in March 2024 for $2,300."
+          ],
+          [
+            "user",
+            "The 1-year manufacturer warranty ended March 2025. The store plan runs through March 2029."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Take a picture of the labels.",
+      "h2": "The store plan runs to 2029.",
+      "body": [
+        "Confirm the pair and the 5-year plan."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "LAUNDRY LABELS",
+            [
+              "LG washer and dryer",
+              "Bought March 2024, $2,300",
+              "Store plan through March 2029",
+              "1-year warranty ended March 2025"
+            ]
+          ],
+          [
+            "user",
+            "Save the washer and dryer labels to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "LG washer and dryer, March 2024, $2,300 for the pair.",
+              "5-year store plan covers both through March 2029."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "The dryer isn't heating.",
+      "h2": "Is the store plan still on?",
+      "body": [
+        "Months later, a new chat still has the dates."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "The dryer's not heating. Is it still covered?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Yes, by the store plan.\nThe LG washer and dryer were bought together in March 2024 for $2,300.\nThe 1-year manufacturer warranty ended March 2025, but a 5-year store protection plan bought with the pair covers both machines through March 2029."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "Covered by the store plan.",
+      "h2": "Through March 2029.",
+      "body": [
+        "Saved from the labels. Recalled when the dryer quit."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "The dryer's not heating. Is it still covered?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Yes, by the store plan.\nThe LG washer and dryer were bought together in March 2024 for $2,300.\nThe 1-year manufacturer warranty ended March 2025, but a 5-year store protection plan bought with the pair covers both machines through March 2029."
+          ]
+        ]
+      ]
+    }
+  ]
+}

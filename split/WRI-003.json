@@ -1,0 +1,172 @@
+{
+  "id": "WRI-003",
+  "item": "The Lighthouse Keeper's Daughter — Series Bible",
+  "link": "prosimulo.ai/series-bible",
+  "title": "How old is Nora in 1909?",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Every time jump is an age",
+      "h2": "to recalculate.",
+      "body": [
+        "Save Nora's age in each year before the next chapter."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save Nora's ages to the series bible."
+          ],
+          [
+            "review",
+            "Ready to save to The Lighthouse Keeper's Daughter — Series Bible",
+            [
+              "Nora, born 1885: 13 in November 1898 and 24 in 1909.",
+              "27 in 1912."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "How old is Nora in 1909?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "24. She was born in 1885: 13 in November 1898 and 27 in 1912."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Born in 1885.",
+      "h2": "13 in 1898, 24 in 1909.",
+      "body": [
+        "27 in 1912. The laptop holds the rule."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Ages by year"
+          ],
+          [
+            "user",
+            "Nora was born in 1885. She is 13 in November 1898 and 24 in 1909."
+          ],
+          [
+            "user",
+            "She is 27 in 1912."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the ages by year.",
+      "h2": "In 1909 she is 24.",
+      "body": [
+        "Confirm the rule before the next time jump."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save Nora's ages to the series bible."
+          ],
+          [
+            "review",
+            "Ready to save to The Lighthouse Keeper's Daughter — Series Bible",
+            [
+              "Nora, born 1885: 13 in November 1898 and 24 in 1909.",
+              "27 in 1912."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to The Lighthouse Keeper's Daughter — Series Bible"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "A chapter jumps to 1909.",
+      "h2": "How old is Nora?",
+      "body": [
+        "The series bible still has the year."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "How old is Nora in 1909?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "24. She was born in 1885: 13 in November 1898 and 27 in 1912.\nWalter Grange arrives in October 1909, in chapter 15."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Nora is 24 in 1909.",
+      "h2": "Walter arrives in chapter 15.",
+      "body": [
+        "Saved with the ages. Recalled when the year changes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "How old is Nora in 1909?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "24. She was born in 1885: 13 in November 1898 and 27 in 1912.\nWalter Grange arrives in October 1909, in chapter 15."
+          ]
+        ]
+      ]
+    }
+  ]
+}

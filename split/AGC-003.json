@@ -1,0 +1,200 @@
+{
+  "id": "AGC-003",
+  "item": "Fernwood Studio",
+  "link": "prosimulo.ai/website-relaunch",
+  "title": "Where must the refund policy appear?",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "One sentence that has to be",
+      "h2": "on every page that sells.",
+      "body": [
+        "Save where the cancellation policy has to appear."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the cancellation policy to Fernwood Studio."
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Full refund up to 48 hours before class. After that, studio credit, no refund.",
+              "It must appear on every session page and on the checkout screen."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ],
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "Where must the cancellation policy appear?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "On every session page and on the checkout screen (decision, November 8)."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "Full refund up to 48 hours.",
+      "h2": "After that, studio credit.",
+      "body": [
+        "The words and the pages are both the rule."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The policy"
+          ],
+          [
+            "user",
+            "A student can cancel for a full refund up to 48 hours before the session."
+          ],
+          [
+            "user",
+            "Inside 48 hours, they get studio credit for a future class, no refund."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Where it appears"
+          ],
+          [
+            "user",
+            "The policy must appear on every session page and on the checkout screen."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Save where the policy appears.",
+      "h2": "Every session page, and checkout.",
+      "body": [
+        "Confirm the November 8 decision."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "A student can cancel for a full refund up to 48 hours before the session."
+          ],
+          [
+            "user",
+            "Inside 48 hours, they get studio credit for a future class, no refund."
+          ],
+          [
+            "user",
+            "The policy must appear on every session page and on the checkout screen."
+          ],
+          [
+            "user",
+            "Save the cancellation policy to Fernwood Studio."
+          ]
+        ],
+        [
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Full refund up to 48 hours before class. After that, studio credit, no refund.",
+              "It must appear on every session page and on the checkout screen."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Weeks later",
+      "h1": "Where does that sentence go?",
+      "h2": "Session pages and checkout.",
+      "body": [
+        "The approved wording is still with the decision."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "Where must the cancellation policy appear?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "On every session page and on the checkout screen (decision, November 8).\nThe approved wording: \"Need to cancel? Cancel up to 48 hours before class for a full refund. After that, we'll give you studio credit for another class.\"\nClaude's November 30 check found it on all session pages and at checkout."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The sentence has a home.",
+      "h2": "November 8 still holds.",
+      "body": [
+        "Saved in November. Recalled when someone asks where it goes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "Where must the cancellation policy appear?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "On every session page and on the checkout screen (decision, November 8).\nThe approved wording: \"Need to cancel? Cancel up to 48 hours before class for a full refund. After that, we'll give you studio credit for another class.\"\nClaude's November 30 check found it on all session pages and at checkout."
+          ]
+        ]
+      ]
+    }
+  ]
+}

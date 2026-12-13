@@ -1,0 +1,190 @@
+{
+  "id": "FAM-003",
+  "item": "Family Records",
+  "link": "prosimulo.ai/family-records",
+  "title": "Water through the ceiling",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Water's coming through the ceiling",
+      "h2": "and you're not home.",
+      "body": [
+        "Snap the shutoff so someone else can find it."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "MAIN SHUTOFF",
+            [
+              "Basement, front wall",
+              "Behind the water heater",
+              "Turn clockwise to close"
+            ]
+          ],
+          [
+            "user",
+            "Save the main water shutoff to Family Records."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records",
+            [
+              "Main shutoff: basement, front wall, behind the water heater. Turn clockwise to close.",
+              "Gas shutoff is at the meter on the east side, with a wrench on the hook."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records"
+          ],
+          [
+            "tag",
+            "While you're away, · new chat"
+          ],
+          [
+            "user",
+            "Water's leaking upstairs. Where's the main shutoff, and who's our plumber?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "The main shutoff is in the basement on the front wall, behind the water heater; turn it clockwise to close."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "At the valve, phone in hand.",
+      "h2": "The photo comes next.",
+      "body": [
+        "Basement, front wall, behind the water heater."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the shutoff"
+          ],
+          [
+            "user",
+            "Main shutoff is in the basement on the front wall, behind the water heater. Clockwise to close."
+          ],
+          [
+            "user",
+            "Gas shutoff is at the meter on the east side, with a wrench on the hook."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Take a picture of the shutoff.",
+      "h2": "Clockwise closes it.",
+      "body": [
+        "Confirm the valve, and the wrench by the gas meter."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "MAIN SHUTOFF",
+            [
+              "Basement, front wall",
+              "Behind the water heater",
+              "Turn clockwise to close"
+            ]
+          ],
+          [
+            "user",
+            "Save the main water shutoff to Family Records."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records",
+            [
+              "Main shutoff: basement, front wall, behind the water heater. Turn clockwise to close.",
+              "Gas shutoff is at the meter on the east side, with a wrench on the hook."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "While you're away,",
+      "h1": "While you're away.",
+      "h2": "Where is the main shutoff?",
+      "body": [
+        "A new chat has the valve and the plumber."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "While you're away, · new chat"
+          ],
+          [
+            "user",
+            "Water's leaking upstairs. Where's the main shutoff, and who's our plumber?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "The main shutoff is in the basement on the front wall, behind the water heater; turn it clockwise to close.\nYour plumber is Hollis Plumbing, used since 2010; they replaced the water heater in 2023."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The house-sitter doesn't have to guess.",
+      "h2": "Basement, front wall, clockwise.",
+      "body": [
+        "Saved from a photo. Recalled when water comes through."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "While you're away, · new chat"
+          ],
+          [
+            "user",
+            "Water's leaking upstairs. Where's the main shutoff, and who's our plumber?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "The main shutoff is in the basement on the front wall, behind the water heater; turn it clockwise to close.\nYour plumber is Hollis Plumbing, used since 2010; they replaced the water heater in 2023."
+          ]
+        ]
+      ]
+    }
+  ]
+}

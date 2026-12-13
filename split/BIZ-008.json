@@ -1,0 +1,172 @@
+{
+  "id": "BIZ-008",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "Are packing cubes required?",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Does the bundle have to",
+      "h2": "include the cubes?",
+      "body": [
+        "Save whether the cubes are required or only made to fit."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the packing-cube rule to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Waypoint carry-on, Transit weekender and Grid Packing Cubes work together but are sold separately.",
+              "Bundles can be offered without implying the cubes are required."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ],
+          [
+            "tag",
+            "A year later · new chat"
+          ],
+          [
+            "user",
+            "Are packing cubes required?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "No. The Waypoint carry-on, Transit weekender and Grid Packing Cubes are designed to work together but are sold separately."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "Three products, one system.",
+      "h2": "Each one can be bought alone.",
+      "body": [
+        "Carry-on, weekender and the Grid cubes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The system"
+          ],
+          [
+            "user",
+            "The Waypoint carry-on, Transit weekender and Grid Packing Cubes are designed to work together."
+          ],
+          [
+            "user",
+            "They are sold separately. A bundle does not mean the cubes are required."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the cubes rule.",
+      "h2": "Sold separately.",
+      "body": [
+        "A bundle does not make the cubes required."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the packing-cube rule to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Waypoint carry-on, Transit weekender and Grid Packing Cubes work together but are sold separately.",
+              "Bundles can be offered without implying the cubes are required."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "A year later",
+      "h1": "A bundle is being written.",
+      "h2": "Are packing cubes required?",
+      "body": [
+        "The answer is still no."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A year later · new chat"
+          ],
+          [
+            "user",
+            "Are packing cubes required?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "No. The Waypoint carry-on, Transit weekender and Grid Packing Cubes are designed to work together but are sold separately.\nBundles can be offered without implying accessories are required."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The cubes stay optional.",
+      "h2": "Designed together, sold apart.",
+      "body": [
+        "Saved once. Recalled when a bundle is written."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A year later · new chat"
+          ],
+          [
+            "user",
+            "Are packing cubes required?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "No. The Waypoint carry-on, Transit weekender and Grid Packing Cubes are designed to work together but are sold separately.\nBundles can be offered without implying accessories are required."
+          ]
+        ]
+      ]
+    }
+  ]
+}

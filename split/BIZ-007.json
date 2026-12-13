@@ -1,0 +1,246 @@
+{
+  "id": "BIZ-007",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "Verified product facts",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Every ad starts with facts",
+      "h2": "someone verified.",
+      "body": [
+        "Save the Waypoint 38 numbers before anyone writes the line."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Save the Waypoint 38 facts to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "MSRP $375; 38 liters; 21.7 by 14.0 by 9.0 inches including wheels and handles; 7.4 lb.",
+              "Polycarbonate shell, TSA-compatible lock, compression system, replaceable wheels and handle parts."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "A year later · new chat"
+          ],
+          [
+            "user",
+            "What are the verified product facts for the Waypoint 38?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "MSRP $375; 38 liters; 21.7 × 14.0 × 9.0 inches including wheels and handles; 7.4 lb."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "38 liters, 7.4 lb, $375.",
+      "h2": "The shell and the parts.",
+      "body": [
+        "Dimensions include the wheels and the handles."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The numbers"
+          ],
+          [
+            "user",
+            "MSRP $375. 38 liters. 21.7 by 14.0 by 9.0 inches, including wheels and handles. 7.4 lb."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The build"
+          ],
+          [
+            "user",
+            "Impact-resistant polycarbonate shell, integrated TSA-compatible lock, interior compression system."
+          ],
+          [
+            "user",
+            "Replaceable wheel assemblies and serviceable handle parts."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Save the verified facts.",
+      "h2": "Size, weight and materials.",
+      "body": [
+        "Confirm both records before the copy."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "MSRP $375. 38 liters. 21.7 by 14.0 by 9.0 inches, including wheels and handles. 7.4 lb."
+          ],
+          [
+            "user",
+            "Impact-resistant polycarbonate shell, integrated TSA-compatible lock, interior compression system."
+          ],
+          [
+            "user",
+            "Replaceable wheel assemblies and serviceable handle parts."
+          ],
+          [
+            "user",
+            "Save the Waypoint 38 facts to Northline Travel."
+          ]
+        ],
+        [
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "MSRP $375; 38 liters; 21.7 by 14.0 by 9.0 inches including wheels and handles; 7.4 lb.",
+              "Polycarbonate shell, TSA-compatible lock, compression system, replaceable wheels and handle parts."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A year later",
+      "h1": "The ad is being written again.",
+      "h2": "What are the verified facts?",
+      "body": [
+        "The Waypoint 38 numbers are still the numbers."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "MSRP $375. 38 liters. 21.7 by 14.0 by 9.0 inches, including wheels and handles. 7.4 lb."
+          ],
+          [
+            "user",
+            "Impact-resistant polycarbonate shell, integrated TSA-compatible lock, interior compression system."
+          ],
+          [
+            "user",
+            "Replaceable wheel assemblies and serviceable handle parts."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What are the verified product facts for the Waypoint 38?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "MSRP $375; 38 liters; 21.7 × 14.0 × 9.0 inches including wheels and handles; 7.4 lb.\nImpact-resistant polycarbonate shell, integrated TSA-compatible lock, interior compression system, replaceable wheel assemblies and selected serviceable handle and hardware parts."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The facts outlived the ad.",
+      "h2": "38 liters, 7.4 lb, $375.",
+      "body": [
+        "Saved once. Recalled before the next line is written."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saved earlier"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "MSRP $375; 38 liters; 21.7 by 14.0 by 9.0 inches including wheels and handles; 7.4 lb.",
+              "Polycarbonate shell, TSA-compatible lock, compression system, replaceable wheels and handle parts."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What are the verified product facts for the Waypoint 38?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "MSRP $375; 38 liters; 21.7 × 14.0 × 9.0 inches including wheels and handles; 7.4 lb.\nImpact-resistant polycarbonate shell, integrated TSA-compatible lock, interior compression system, replaceable wheel assemblies and selected serviceable handle and hardware parts."
+          ]
+        ]
+      ]
+    }
+  ]
+}

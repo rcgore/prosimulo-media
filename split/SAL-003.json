@@ -1,0 +1,192 @@
+{
+  "id": "SAL-003",
+  "item": "Coffee prospects",
+  "link": "prosimulo.ai/coffee-prospects",
+  "title": "Say it right",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "One wrong word on packaging",
+      "h2": "claims can cost the account.",
+      "body": [
+        "Save the sentence the bags are allowed to use."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the compostability wording to Coffee prospects."
+          ],
+          [
+            "review",
+            "Ready to save to Coffee prospects",
+            [
+              "Wording: certified compostable in industrial composting facilities.",
+              "Never home compostable, and never biodegradable without qualification."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Coffee prospects"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How do we describe the bags?"
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "\"Certified compostable in industrial composting facilities.\""
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "The allowed sentence is short.",
+      "h2": "Two phrases are off limits.",
+      "body": [
+        "Industrial composting facilities. Not home. Not biodegradable."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The sentence"
+          ],
+          [
+            "user",
+            "Certified compostable in industrial composting facilities."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The ban"
+          ],
+          [
+            "user",
+            "Never say home compostable, and never say biodegradable without qualification."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Save the wording rule.",
+      "h2": "Industrial facilities only.",
+      "body": [
+        "Confirm it before the next bag is printed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Certified compostable in industrial composting facilities."
+          ],
+          [
+            "user",
+            "Never say home compostable, and never say biodegradable without qualification."
+          ],
+          [
+            "user",
+            "Save the compostability wording to Coffee prospects."
+          ]
+        ],
+        [
+          [
+            "review",
+            "Ready to save to Coffee prospects",
+            [
+              "Wording: certified compostable in industrial composting facilities.",
+              "Never home compostable, and never biodegradable without qualification."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Coffee prospects"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "A new chat",
+      "h1": "A proof is about to be printed.",
+      "h2": "How do we describe the bags?",
+      "body": [
+        "The sentence and the two bans are still there."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How do we describe the bags?"
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "\"Certified compostable in industrial composting facilities.\"\nNever \"home compostable,\" and never \"biodegradable\" without qualification."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "Say it the saved way.",
+      "h2": "Industrial composting facilities.",
+      "body": [
+        "Saved once. Recalled before the next claim goes out."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How do we describe the bags?"
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "\"Certified compostable in industrial composting facilities.\"\nNever \"home compostable,\" and never \"biodegradable\" without qualification."
+          ]
+        ]
+      ]
+    }
+  ]
+}

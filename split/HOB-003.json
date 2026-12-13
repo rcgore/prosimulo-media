@@ -1,0 +1,192 @@
+{
+  "id": "HOB-003",
+  "item": "Vegetable Garden Log",
+  "link": "prosimulo.ai/vegetable-garden",
+  "title": "The vine borer date",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Your zucchini dies the same week",
+      "h2": "every summer.",
+      "body": [
+        "Snap the wilt and confirm it was the vine borer."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "WILTED ZUCCHINI",
+            [
+              "July 16, 2026",
+              "Frass at the stem base",
+              "Removed July 18",
+              "22 lb harvested"
+            ]
+          ],
+          [
+            "user",
+            "Save the vine borer dates to Vegetable Garden Log."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "2026: wilted July 16, removed July 18, after 22 lb.",
+              "2025: wilted July 14, frass at the stem, removed July 16, after 18 lb."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ],
+          [
+            "tag",
+            "Next summer · new chat"
+          ],
+          [
+            "user",
+            "When did the vine borers hit, both years?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "Mid-July both years."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "In the garden, mid-July.",
+      "h2": "Same week as last year.",
+      "body": [
+        "The photo of the wilt comes next."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the garden"
+          ],
+          [
+            "user",
+            "2026 zucchini wilted July 16, with frass at the stem base. Removed July 18 after 22 lb."
+          ],
+          [
+            "user",
+            "2025 wilted July 14, same signs, and was removed July 16 after 18 lb."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Take a picture of the wilt.",
+      "h2": "Frass at the stem base.",
+      "body": [
+        "Confirm 2026, and that 2025 did the same."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "WILTED ZUCCHINI",
+            [
+              "July 16, 2026",
+              "Frass at the stem base",
+              "Removed July 18",
+              "22 lb harvested"
+            ]
+          ],
+          [
+            "user",
+            "Save the vine borer dates to Vegetable Garden Log."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "2026: wilted July 16, removed July 18, after 22 lb.",
+              "2025: wilted July 14, frass at the stem, removed July 16, after 18 lb."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Next summer",
+      "h1": "Next summer.",
+      "h2": "When did the borers hit?",
+      "body": [
+        "Both years are still mid-July."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Next summer · new chat"
+          ],
+          [
+            "user",
+            "When did the vine borers hit, both years?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "Mid-July both years.\n2025: the zucchini wilted July 14, with frass and holes at the stem base, and was removed July 16 after 18 lb.\n2026: wilted July 16, same signs, removed July 18 after 22 lb."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "Mid-July, both years.",
+      "h2": "2025 on the 14th, 2026 on the 16th.",
+      "body": [
+        "Saved from the plant. Recalled the next July."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Next summer · new chat"
+          ],
+          [
+            "user",
+            "When did the vine borers hit, both years?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "Mid-July both years.\n2025: the zucchini wilted July 14, with frass and holes at the stem base, and was removed July 16 after 18 lb.\n2026: wilted July 16, same signs, removed July 18 after 22 lb."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "STU-009",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "Where's that table?",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Back at the archive,",
+      "h2": "which box was it?",
+      "body": [
+        "Snap the table page and confirm the box before you leave."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "TABLE PAGE",
+            [
+              "1939 county report",
+              "Special Collections, Box 4",
+              "Pages 9 to 15",
+              "Same tables as 1936"
+            ]
+          ],
+          [
+            "user",
+            "Save the 1939 table location to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Special Collections, Box 4, pages 9 to 15, the 1939 county report.",
+              "Same township tables as the 1936 report."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "At the archive · new chat"
+          ],
+          [
+            "user",
+            "Which box and pages is the 1939 table on?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Special Collections, Box 4, pages 9–15."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "Phone in hand, in the stacks.",
+      "h2": "The box note comes first.",
+      "body": [
+        "Box 4, pages 9 to 15. The photo of the page is next."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The box note"
+          ],
+          [
+            "user",
+            "1939 report, Special Collections, Box 4, pages 9 to 15."
+          ],
+          [
+            "user",
+            "It has the same township tables as the 1936 report."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Take a picture of the table.",
+      "h2": "Box 4, pages 9 to 15.",
+      "body": [
+        "Confirm it matches the 1936 tables."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "TABLE PAGE",
+            [
+              "1939 county report",
+              "Special Collections, Box 4",
+              "Pages 9 to 15",
+              "Same tables as 1936"
+            ]
+          ],
+          [
+            "user",
+            "Save the 1939 table location to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Special Collections, Box 4, pages 9 to 15, the 1939 county report.",
+              "Same township tables as the 1936 report."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "At the archive",
+      "h1": "Back in the archive.",
+      "h2": "Which box is the 1939 table?",
+      "body": [
+        "A new chat has the box and the pages."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the archive · new chat"
+          ],
+          [
+            "user",
+            "Which box and pages is the 1939 table on?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Special Collections, Box 4, pages 9–15.\nIt has the same township tables as the 1936 report, which is in Box 3, pages 12–18."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "Box 4, pages 9 to 15.",
+      "h2": "1936 is in Box 3.",
+      "body": [
+        "Saved from the page. Recalled at the archive."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the archive · new chat"
+          ],
+          [
+            "user",
+            "Which box and pages is the 1939 table on?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Special Collections, Box 4, pages 9–15.\nIt has the same township tables as the 1936 report, which is in Box 3, pages 12–18."
+          ]
+        ]
+      ]
+    }
+  ]
+}

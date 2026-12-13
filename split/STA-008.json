@@ -1,0 +1,190 @@
+{
+  "id": "STA-008",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "The Friday receipt habit",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Bookkeeping is a habit,",
+      "h2": "not a weekend.",
+      "body": [
+        "Snap Friday's receipts and confirm the monthly reconcile."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FRIDAY RECEIPTS",
+            [
+              "Photograph every Friday",
+              "Reconcile monthly",
+              "Categories match the chart"
+            ]
+          ],
+          [
+            "user",
+            "Save the bookkeeping habit to Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Cloud bookkeeping linked to the business checking and card.",
+              "Categories match the chart of accounts. Photograph receipts every Friday and reconcile monthly."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "How do we keep the books?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Cloud bookkeeping software linked to the business checking and card, with categories matching the accountant's chart of accounts."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The setup lives on the laptop.",
+      "h2": "The receipt photo is Friday.",
+      "body": [
+        "Software linked to the checking account and the card."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The setup"
+          ],
+          [
+            "user",
+            "Cloud bookkeeping software linked to the business checking and card."
+          ],
+          [
+            "user",
+            "Categories match the accountant's chart of accounts. Photograph receipts every Friday and reconcile monthly."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Take a picture of the receipts.",
+      "h2": "Every Friday, then reconcile.",
+      "body": [
+        "Confirm the Friday photo and the monthly reconcile."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FRIDAY RECEIPTS",
+            [
+              "Photograph every Friday",
+              "Reconcile monthly",
+              "Categories match the chart"
+            ]
+          ],
+          [
+            "user",
+            "Save the bookkeeping habit to Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Cloud bookkeeping linked to the business checking and card.",
+              "Categories match the chart of accounts. Photograph receipts every Friday and reconcile monthly."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "The books come up again.",
+      "h2": "How do we keep them?",
+      "body": [
+        "The Friday habit is still the habit."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "How do we keep the books?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Cloud bookkeeping software linked to the business checking and card, with categories matching the accountant's chart of accounts.\nPhotograph receipts every Friday and reconcile monthly."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Friday photos, monthly reconcile.",
+      "h2": "Categories match the chart.",
+      "body": [
+        "Saved as a habit. Recalled when the books come up."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "How do we keep the books?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Cloud bookkeeping software linked to the business checking and card, with categories matching the accountant's chart of accounts.\nPhotograph receipts every Friday and reconcile monthly."
+          ]
+        ]
+      ]
+    }
+  ]
+}

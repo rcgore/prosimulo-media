@@ -1,0 +1,172 @@
+{
+  "id": "STU-005",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The rubric",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Where are the points?",
+      "h2": "Know before you write.",
+      "body": [
+        "Attach the rubric and confirm which rows carry the grade."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the grading rubric to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Evidence 30%, analysis 25%, thesis 15%, organization 15%.",
+              "Chicago citations 10%, grammar 5%. Two primary sources for full evidence credit."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Before you write · new chat"
+          ],
+          [
+            "user",
+            "Where are most of the points on the rubric?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Use of evidence 30% and analysis 25%."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The rubric is a file on the laptop.",
+      "h2": "Evidence and analysis lead.",
+      "body": [
+        "The weights are in the attached rubric."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The rubric"
+          ],
+          [
+            "user",
+            "Evidence 30%, analysis 25%, thesis 15%, organization 15%, Chicago citations 10%, grammar 5%."
+          ],
+          [
+            "user",
+            "Full evidence credit needs at least two primary sources."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the rubric weights.",
+      "h2": "Two primary sources for full credit.",
+      "body": [
+        "Confirm it before the draft starts."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the grading rubric to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Evidence 30%, analysis 25%, thesis 15%, organization 15%.",
+              "Chicago citations 10%, grammar 5%. Two primary sources for full evidence credit."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Before you write",
+      "h1": "Before the draft starts.",
+      "h2": "Most of the points are here.",
+      "body": [
+        "Evidence 30% and analysis 25%, then the rest."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before you write · new chat"
+          ],
+          [
+            "user",
+            "Where are most of the points on the rubric?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Use of evidence 30% and analysis 25%.\nThen thesis 15%, organization 15%, Chicago citations 10%, and grammar and mechanics 5%.\nFull evidence credit needs at least two primary sources."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The heavy rows are evidence.",
+      "h2": "Then analysis, then the thesis.",
+      "body": [
+        "The rubric outlived the file it came in."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before you write · new chat"
+          ],
+          [
+            "user",
+            "Where are most of the points on the rubric?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Use of evidence 30% and analysis 25%.\nThen thesis 15%, organization 15%, Chicago citations 10%, and grammar and mechanics 5%.\nFull evidence credit needs at least two primary sources."
+          ]
+        ]
+      ]
+    }
+  ]
+}

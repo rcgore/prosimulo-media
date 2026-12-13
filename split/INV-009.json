@@ -1,0 +1,172 @@
+{
+  "id": "INV-009",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "The renewal notice",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Renewal notices change things quietly.",
+      "h2": "What moved on January 1?",
+      "body": [
+        "Read the notice. Confirm what changed and what did not."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the renewal notice to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "From January 1, 2027: dwelling $2,200,000 to $2,300,000. Premium $5,400 to $5,750.",
+              "Contents stays $1,100,000. Deductible stays $2,500. The wine is still not scheduled."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "A few weeks later · new chat"
+          ],
+          [
+            "user",
+            "Did anything change at renewal?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Yes, starting January 1, 2027: dwelling coverage rises from $2,200,000 to $2,300,000, and the premium from $5,400 to $5,750."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "The notice, on the phone.",
+      "h2": "Effective January 1, 2027.",
+      "body": [
+        "Dwelling and premium moved. Contents, deductible and wine did not."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The notice"
+          ],
+          [
+            "user",
+            "Starting January 1, 2027, dwelling coverage goes from $2,200,000 to $2,300,000."
+          ],
+          [
+            "user",
+            "Premium goes from $5,400 to $5,750. Contents and the $2,500 deductible stay. The wine is still not scheduled."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the renewal changes.",
+      "h2": "Dwelling up, premium up.",
+      "body": [
+        "Contents and the deductible stay. The wine stays unscheduled."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the renewal notice to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "From January 1, 2027: dwelling $2,200,000 to $2,300,000. Premium $5,400 to $5,750.",
+              "Contents stays $1,100,000. Deductible stays $2,500. The wine is still not scheduled."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "A few weeks later",
+      "h1": "Did the renewal change anything?",
+      "h2": "January 1, 2027.",
+      "body": [
+        "Dwelling and premium moved. The rest did not."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A few weeks later · new chat"
+          ],
+          [
+            "user",
+            "Did anything change at renewal?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Yes, starting January 1, 2027: dwelling coverage rises from $2,200,000 to $2,300,000, and the premium from $5,400 to $5,750.\nContents stays at $1,100,000 and the deductible at $2,500.\nThe wine is still not scheduled."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "Two numbers moved.",
+      "h2": "Dwelling and the premium.",
+      "body": [
+        "Contents, the deductible and the wine did not."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A few weeks later · new chat"
+          ],
+          [
+            "user",
+            "Did anything change at renewal?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Yes, starting January 1, 2027: dwelling coverage rises from $2,200,000 to $2,300,000, and the premium from $5,400 to $5,750.\nContents stays at $1,100,000 and the deductible at $2,500.\nThe wine is still not scheduled."
+          ]
+        ]
+      ]
+    }
+  ]
+}

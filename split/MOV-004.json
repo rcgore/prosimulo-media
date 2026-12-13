@@ -1,0 +1,172 @@
+{
+  "id": "MOV-004",
+  "item": "Family Move — Spring 2027",
+  "link": "prosimulo.ai/family-move",
+  "title": "The price that stays the price",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A binding estimate is only binding",
+      "h2": "if nothing gets added.",
+      "body": [
+        "Save what the $8,950 actually covers."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the binding estimate conditions to Family Move — Spring 2027."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Buckeye's binding price stays at $8,950 only for the walkthrough inventory.",
+              "The patio set needs a written addendum before moving day. It was on the sell list, about $200."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "We want to bring the patio set after all. What does that do to the mover price?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Buckeye's binding price stays at $8,950 only for the walkthrough inventory."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The estimate is on the laptop.",
+      "h2": "$8,950, if nothing is added.",
+      "body": [
+        "Binding only for the walkthrough inventory."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The estimate"
+          ],
+          [
+            "user",
+            "Buckeye's binding estimate stays at $8,950 unless items are added beyond the walkthrough."
+          ],
+          [
+            "user",
+            "Anything added needs a written addendum before moving day."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the binding conditions.",
+      "h2": "Added items need an addendum.",
+      "body": [
+        "Confirm that before moving day."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the binding estimate conditions to Family Move — Spring 2027."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Buckeye's binding price stays at $8,950 only for the walkthrough inventory.",
+              "The patio set needs a written addendum before moving day. It was on the sell list, about $200."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "The patio set is back in the plan.",
+      "h2": "What does that do to the price?",
+      "body": [
+        "The price holds only for the inventory as walked."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "We want to bring the patio set after all. What does that do to the mover price?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Buckeye's binding price stays at $8,950 only for the walkthrough inventory.\nAdding the patio set needs a written addendum before moving day, and the price can change.\nThe patio set was on the sell list, about $200, so it isn't in that inventory."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The patio set isn't in it.",
+      "h2": "It was on the sell list.",
+      "body": [
+        "A written addendum would come before moving day."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "We want to bring the patio set after all. What does that do to the mover price?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Buckeye's binding price stays at $8,950 only for the walkthrough inventory.\nAdding the patio set needs a written addendum before moving day, and the price can change.\nThe patio set was on the sell list, about $200, so it isn't in that inventory."
+          ]
+        ]
+      ]
+    }
+  ]
+}

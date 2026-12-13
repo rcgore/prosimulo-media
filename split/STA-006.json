@@ -1,0 +1,172 @@
+{
+  "id": "STA-006",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Who owes me?",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Freelancers spend too much time",
+      "h2": "remembering who hasn't paid.",
+      "body": [
+        "Save who owes what, and when it is due."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the open balances to Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Cove Candle Works, $475, due November 25.",
+              "Dockside $900 on December 4, Pier 9 $650, Harborview $400. $2,425 in all."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "Days later · new chat"
+          ],
+          [
+            "user",
+            "Who owes me?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Cove Candle Works, $475, due November 25."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "Cove's balance is $475.",
+      "h2": "Due November 25.",
+      "body": [
+        "Dockside, Pier 9 and Harborview are still out too."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Who owes"
+          ],
+          [
+            "user",
+            "Cove Candle Works owes $475, due November 25."
+          ],
+          [
+            "user",
+            "Still to come: Dockside $900 on delivery December 4, Pier 9 $650, and Harborview's December $400."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save who owes what.",
+      "h2": "Due dates go with the names.",
+      "body": [
+        "Confirm the open balances before you chase one."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the open balances to Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Cove Candle Works, $475, due November 25.",
+              "Dockside $900 on December 4, Pier 9 $650, Harborview $400. $2,425 in all."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Days later",
+      "h1": "Who hasn't paid yet?",
+      "h2": "The list is a few days old.",
+      "body": [
+        "Cove, Dockside, Pier 9 and Harborview are still on it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Days later · new chat"
+          ],
+          [
+            "user",
+            "Who owes me?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Cove Candle Works, $475, due November 25.\nBooked but not yet received: Dockside's $900 balance on delivery December 4, Pier 9's second shoot $650, and Harborview's December $400.\n$2,425 in all."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "$2,425, still in the record.",
+      "h2": "Cove is the one already due.",
+      "body": [
+        "Saved from the chat. Recalled when you ask who owes you."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Days later · new chat"
+          ],
+          [
+            "user",
+            "Who owes me?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Cove Candle Works, $475, due November 25.\nBooked but not yet received: Dockside's $900 balance on delivery December 4, Pier 9's second shoot $650, and Harborview's December $400.\n$2,425 in all."
+          ]
+        ]
+      ]
+    }
+  ]
+}

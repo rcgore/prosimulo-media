@@ -1,0 +1,172 @@
+{
+  "id": "HOM-006",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "The sump pump test",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "You find out if the sump pump works",
+      "h2": "the night it has to.",
+      "body": [
+        "Save the test, and how the basement did in the rain."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the sump pump test to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "November 2: filled the pit with a bucket; the pump switched on and emptied.",
+              "After 1.8 inches on November 12, the basement was dry."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "Big storm coming. When did we last test the sump pump, and how did the basement do last time?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "November 2: you filled the pit with a bucket, and the pump switched on and emptied normally."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "A bucket in the pit.",
+      "h2": "The pump kicked on.",
+      "body": [
+        "November 2, before anyone asks about the next storm."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The test"
+          ],
+          [
+            "user",
+            "November 2: filled the pit with a bucket. The pump switched on and emptied normally."
+          ],
+          [
+            "user",
+            "After 1.8 inches of rain on November 12, the basement was dry and the rear downspout was still draining away."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the November 2 test.",
+      "h2": "And the November 12 rain.",
+      "body": [
+        "The basement was dry. Confirm both."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the sump pump test to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "November 2: filled the pit with a bucket; the pump switched on and emptied.",
+              "After 1.8 inches on November 12, the basement was dry."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Weeks later",
+      "h1": "A storm is on the way.",
+      "h2": "When was the last test?",
+      "body": [
+        "The bucket test and the dry basement are still there."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "Big storm coming. When did we last test the sump pump, and how did the basement do last time?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "November 2: you filled the pit with a bucket, and the pump switched on and emptied normally.\nAfter 1.8 inches of rain on November 12, the basement was dry, with the rear downspout extension still connected and draining away from the house."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The test is on the record.",
+      "h2": "November 2, then a dry basement.",
+      "body": [
+        "Saved the day you tested. Recalled before the storm."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "Big storm coming. When did we last test the sump pump, and how did the basement do last time?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "November 2: you filled the pit with a bucket, and the pump switched on and emptied normally.\nAfter 1.8 inches of rain on November 12, the basement was dry, with the rear downspout extension still connected and draining away from the house."
+          ]
+        ]
+      ]
+    }
+  ]
+}

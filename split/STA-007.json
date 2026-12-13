@@ -1,0 +1,192 @@
+{
+  "id": "STA-007",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Serial numbers for insurance",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "If your camera bag is stolen,",
+      "h2": "can you prove what was in it?",
+      "body": [
+        "Snap the serial plates and confirm where the photos live."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SERIAL PLATES",
+            [
+              "Camera body",
+              "Both lenses",
+              "Both strobes",
+              "With the receipts"
+            ]
+          ],
+          [
+            "user",
+            "Save the serial photos to Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Serial plates for the body, both lenses and both strobes, saved with the receipts.",
+              "Covered on and off premises up to $8,000. $250 deductible, $230 a year."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Where are the serial photos, and what's the equipment coverage?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Serial plates for the camera body, both lenses and both strobes are photographed and saved with the receipts in the cloud folder “HLS Equipment.”"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The coverage is a desk note.",
+      "h2": "$8,000, on and off premises.",
+      "body": [
+        "$250 deductible, $230 a year."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The policy"
+          ],
+          [
+            "user",
+            "The equipment policy covers the gear on and off premises up to $8,000."
+          ],
+          [
+            "user",
+            "$250 deductible, $230 a year."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Take a picture of the plates.",
+      "h2": "Body, lenses and strobes.",
+      "body": [
+        "Confirm the photos are with the receipts."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SERIAL PLATES",
+            [
+              "Camera body",
+              "Both lenses",
+              "Both strobes",
+              "With the receipts"
+            ]
+          ],
+          [
+            "user",
+            "Save the serial photos to Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Serial plates for the body, both lenses and both strobes, saved with the receipts.",
+              "Covered on and off premises up to $8,000. $250 deductible, $230 a year."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "The bag is gone.",
+      "h2": "Where are the serial photos?",
+      "body": [
+        "A new chat still has the plates and the policy."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Where are the serial photos, and what's the equipment coverage?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Serial plates for the camera body, both lenses and both strobes are photographed and saved with the receipts in the cloud folder “HLS Equipment.”\nThe equipment policy covers the gear on and off premises up to $8,000, with a $250 deductible, $230 a year."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The photos are in the folder.",
+      "h2": "The policy is $8,000.",
+      "body": [
+        "Saved from the plates. Recalled when the bag is gone."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Where are the serial photos, and what's the equipment coverage?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Serial plates for the camera body, both lenses and both strobes are photographed and saved with the receipts in the cloud folder “HLS Equipment.”\nThe equipment policy covers the gear on and off premises up to $8,000, with a $250 deductible, $230 a year."
+          ]
+        ]
+      ]
+    }
+  ]
+}
