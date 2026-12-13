@@ -1,0 +1,180 @@
+{
+  "id": "MOV-011",
+  "item": "Family Move — Spring 2027",
+  "link": "prosimulo.ai/family-move",
+  "title": "The whole move on one page",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The whole move, on one page.",
+      "h2": "List, load, drive, first day.",
+      "body": [
+        "March 1 to list. May 14 to load. May 24 to start work."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Final: list March 1, load May 14, drive May 15, start May 24."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "List March 1, load May 14, drive May 15, work May 24",
+              "Budget $14,000; $1,757 spent; Buckeye booked"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Walk me through the move from now to the first day of work."
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Budget: $14,000, with $1,757 spent and Buckeye booked."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The dates",
+      "h1": "Columbus to Raleigh.",
+      "h2": "After spring break.",
+      "body": [
+        "A family of four, target moving day May 14, 2027."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The dates"
+          ],
+          [
+            "user",
+            "Final: list March 1, load May 14, drive May 15, start May 24."
+          ],
+          [
+            "user",
+            "Listing photos are due by February 22."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the page",
+      "h1": "Save the move on one page.",
+      "h2": "Dates, and the budget.",
+      "body": [
+        "$14,000 planned. Buckeye is already booked."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the page"
+          ],
+          [
+            "user",
+            "Final: list March 1, load May 14, drive May 15, start May 24."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "List March 1, load May 14, drive May 15, work May 24",
+              "Budget $14,000; $1,757 spent; Buckeye booked"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "From today to the first day of work.",
+      "h2": "A new chat walks the dates.",
+      "body": [
+        "Declutter, list, school, rental, utilities, then the drive."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "Walk me through the move from now to the first day of work."
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Declutter January 9 to February 20; listing photos by February 22; list the house March 1; school registration in March; rental secured by April 1; utilities set by May 1; packing May 12–13; load May 14; drive May 15; first day of work May 24.\nBudget: $14,000, with $1,757 spent and Buckeye booked."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What's spent",
+      "h1": "$1,757 spent so far.",
+      "h2": "Buckeye is booked.",
+      "body": [
+        "The budget and the dates come back as one walk-through."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What's spent"
+          ],
+          [
+            "user",
+            "Walk me through the move from now to the first day of work."
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Declutter January 9 to February 20; listing photos by February 22; list the house March 1; school registration in March; rental secured by April 1; utilities set by May 1; packing May 12–13; load May 14; drive May 15; first day of work May 24.\nBudget: $14,000, with $1,757 spent and Buckeye booked."
+          ]
+        ]
+      ]
+    }
+  ]
+}

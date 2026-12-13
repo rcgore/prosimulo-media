@@ -1,0 +1,172 @@
+{
+  "id": "STA-036",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Losing a monthly client",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Your only recurring client cancels.",
+      "h2": "December is still on the books.",
+      "body": [
+        "Three records have to change with the cancellation."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Harborview is canceling."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Client — Harborview Dental Group",
+              "Revenue to date and year-one goal tracking"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What does Harborview bring in, and since when?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "$400 a month for 12 posts, starting November, with a three-month minimum.\nNovember is paid; December's $400 is booked.\nHarborview came as a referral from Dockside."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What they bring in",
+      "h1": "Twelve posts a month, since November.",
+      "h2": "A three-month minimum.",
+      "body": [
+        "November is paid, and December's $400 is already booked."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What they bring in"
+          ],
+          [
+            "user",
+            "$400 a month for 12 posts, starting November."
+          ],
+          [
+            "user",
+            "November is paid. December's $400 is booked."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The cancellation",
+      "h1": "Harborview is canceling.",
+      "h2": "The news, away from the desk.",
+      "body": [
+        "One sentence changes the client, the revenue, and the goal."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The cancellation"
+          ],
+          [
+            "user",
+            "Harborview is canceling."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What does this client bring in?",
+      "h2": "And since when?",
+      "body": [
+        "The monthly posts, the minimum, and the Dockside referral."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "What does Harborview bring in, and since when?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "$400 a month for 12 posts, starting November, with a three-month minimum.\nNovember is paid; December's $400 is booked.\nHarborview came as a referral from Dockside.\nRecords to update: Client — Harborview Dental Group, Revenue to date and Year-one goal tracking."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Updated together",
+      "h1": "Three records, updated together.",
+      "h2": "Client, revenue, and the goal.",
+      "body": [
+        "The cancellation is written through all three."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Updated together"
+          ],
+          [
+            "user",
+            "Harborview is canceling."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Client — Harborview Dental Group",
+              "Revenue to date and year-one goal tracking"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    }
+  ]
+}

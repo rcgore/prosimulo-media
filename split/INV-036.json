@@ -1,0 +1,180 @@
+{
+  "id": "INV-036",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "Replacing the washer",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "New washer, new warranty, old records.",
+      "h2": "The pair was bought in March 2024.",
+      "body": [
+        "Replacing one machine touches the purchase and the store plan."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "We're replacing the washer."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Washer and dryer purchased as a pair, March 2024",
+              "New washer added on its own; store plan runs through March 2029"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we replace the washer, what happens to the warranty and the inventory?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The washer and dryer were bought as a pair, $2,300, March 2024.\nThe store plan covers both machines through March 2029.\nRecords to update: Laundry Room — washer and dryer purchase and its warranty record, with the new washer added on its own."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Replacing it",
+      "h1": "We're replacing the washer.",
+      "h2": "Away from the desk.",
+      "body": [
+        "It was bought with the dryer as a pair in March 2024."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Replacing it"
+          ],
+          [
+            "user",
+            "We're replacing the washer."
+          ],
+          [
+            "user",
+            "Bought with the dryer as a pair, $2,300, in March 2024."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Which records",
+      "h1": "Which records name the washer?",
+      "h2": "Sorted out at the desk.",
+      "body": [
+        "The purchase and its warranty both have to mention the new machine."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Which records"
+          ],
+          [
+            "user",
+            "We're replacing the washer."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Washer and dryer purchased as a pair, March 2024",
+              "New washer added on its own; store plan runs through March 2029"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What happens to the warranty?",
+      "h2": "And to the inventory?",
+      "body": [
+        "The store plan covers both machines through March 2029."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "If we replace the washer, what happens to the warranty and the inventory?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The washer and dryer were bought as a pair, $2,300, March 2024.\nThe store plan covers both machines through March 2029.\nRecords to update: Laundry Room — washer and dryer purchase and its warranty record, with the new washer added on its own."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Both records",
+      "h1": "The new washer stands on its own.",
+      "h2": "The pair record stays honest.",
+      "body": [
+        "One replacement, written into the purchase and the warranty."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Both records"
+          ],
+          [
+            "user",
+            "If we replace the washer, what happens to the warranty and the inventory?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The store plan covers both machines through March 2029.\nRecords to update: Laundry Room — washer and dryer purchase and its warranty record, with the new washer added on its own."
+          ]
+        ]
+      ]
+    }
+  ]
+}

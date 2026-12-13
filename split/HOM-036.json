@@ -1,0 +1,180 @@
+{
+  "id": "HOM-036",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "Selling the house",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A buyer will ask for everything.",
+      "h2": "Some of the history isn't verified.",
+      "body": [
+        "About 100 imported records still don't match."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "We may sell in a few years."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Systems and their ages, plus the maintenance records",
+              "Plan — reconcile the imported history"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we sell, which records would a buyer care about, and which aren't verified?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "A buyer would look at the property features, the systems and their ages (HVAC 2021 with parts warranty to 2031, generator 2019, softener 2020, sump pump 2021), insurance details, and the maintenance records."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A few years out",
+      "h1": "We may sell in a few years.",
+      "h2": "A buyer asks for the systems.",
+      "body": [
+        "HVAC 2021, generator 2019, softener 2020, sump pump 2021."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A few years out"
+          ],
+          [
+            "user",
+            "We may sell in a few years."
+          ],
+          [
+            "user",
+            "About 100 imported records have vendor and file names that don't match."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Which record",
+      "h1": "Which record isn't verified?",
+      "h2": "Sorted out at the desk.",
+      "body": [
+        "The plan to reconcile the imported history is the one that changes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Which record"
+          ],
+          [
+            "user",
+            "We may sell in a few years."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Systems and their ages, plus the maintenance records",
+              "Plan — reconcile the imported history"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What would a buyer look at?",
+      "h2": "And what isn't verified?",
+      "body": [
+        "Features, system ages, and the imported records that don't match."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "If we sell, which records would a buyer care about, and which aren't verified?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "A buyer would look at the property features, the systems and their ages (HVAC 2021 with parts warranty to 2031, generator 2019, softener 2020, sump pump 2021), insurance details, and the maintenance records.\nNot verified: about 100 imported records, with vendor and file names that don't match, the 2016 roof date and the open issues that came with them.\nRecords to update: Plan — reconcile the imported history."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Not verified",
+      "h1": "The 2016 roof date isn't verified.",
+      "h2": "Neither are the old open issues.",
+      "body": [
+        "One plan record is what gets updated."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Not verified"
+          ],
+          [
+            "user",
+            "If we sell, which records would a buyer care about, and which aren't verified?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Not verified: about 100 imported records, with vendor and file names that don't match, the 2016 roof date and the open issues that came with them.\nRecords to update: Plan — reconcile the imported history."
+          ]
+        ]
+      ]
+    }
+  ]
+}

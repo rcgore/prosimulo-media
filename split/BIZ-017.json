@@ -1,0 +1,246 @@
+{
+  "id": "BIZ-017",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "Budget rules, mapped",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "When does a channel get more money?",
+      "h2": "The rule is saved first.",
+      "body": [
+        "Both guideposts, one, or neither: the record already says."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Rules for moving budget."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Both guideposts met: continue",
+              "One missed: investigate. Both missed: reduce or stop."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "When do we move budget between channels?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Both guideposts met: continue, and consider shifting incremental budget to the strongest channel if it holds as volume grows.\nCAC well under $85 with strong ROAS: a candidate for more.\nOne guidepost missed: investigate before adding spend."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Before the results",
+      "h1": "Rules for moving budget.",
+      "h2": "Written before the results.",
+      "body": [
+        "Met, missed once, or missed twice, each with a next step."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before the results"
+          ],
+          [
+            "user",
+            "Rules for moving budget."
+          ],
+          [
+            "user",
+            "Both guideposts met means continue."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The tests"
+          ],
+          [
+            "user",
+            "A CAC well under $85 with strong ROAS is a candidate for more."
+          ],
+          [
+            "user",
+            "AI channels stay in test until there's enough evidence."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving the rules",
+      "h1": "Save the budget rules.",
+      "h2": "One record, before the numbers.",
+      "body": [
+        "AI channels stay in test until there's enough evidence."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The final"
+          ],
+          [
+            "user",
+            "Both guideposts met means continue."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Saving the rules"
+          ],
+          [
+            "user",
+            "Rules for moving budget."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Both guideposts met: continue",
+              "One missed: investigate. Both missed: reduce or stop."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "When do we move budget?",
+      "h2": "A new chat reads the rules.",
+      "body": [
+        "The answer is the guideposts, not whichever channel looked good last."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "Rules for moving budget."
+          ],
+          [
+            "user",
+            "Both guideposts met means continue."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "When do we move budget between channels?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Both guideposts met: continue, and consider shifting incremental budget to the strongest channel if it holds as volume grows.\nCAC well under $85 with strong ROAS: a candidate for more.\nOne guidepost missed: investigate before adding spend.\nBoth missed: reduce or stop that execution or channel.\nAI channels: keep testing; no major reallocation without enough evidence."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "If one is missed",
+      "h1": "One missed: investigate first.",
+      "h2": "Both missed: reduce or stop.",
+      "body": [
+        "The same rules, still the record, still at the desk."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saved"
+          ],
+          [
+            "user",
+            "Rules for moving budget."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Both guideposts met: continue",
+              "One missed: investigate. Both missed: reduce or stop."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "If one is missed"
+          ],
+          [
+            "user",
+            "When do we move budget between channels?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Both missed: reduce or stop that execution or channel.\nAI channels: keep testing; no major reallocation without enough evidence."
+          ]
+        ]
+      ]
+    }
+  ]
+}

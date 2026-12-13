@@ -1,0 +1,172 @@
+{
+  "id": "STU-036",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "No figure after all",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "No permission, no photo.",
+      "h2": "The figure comes out.",
+      "body": [
+        "Length doesn't change. Figures don't count toward the pages."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Couldn't get the photo credit."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Figure 1, its caption, and its credit line",
+              "6 primary sources, 10 entries, and the length unchanged"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What depends on the figure?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Figure 1, its caption and credit line, and the photo file as a source.\nYou'd have 6 primary sources and 10 entries.\nFigures don't count toward the page limit, so length doesn't change."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The figure",
+      "h1": "Figure 1 still has a caption and a file.",
+      "h2": "The credit was the open piece.",
+      "body": [
+        "Six primary sources and ten bibliography entries hang on it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The figure"
+          ],
+          [
+            "user",
+            "Figure 1 still needs its caption, credit line, and photo file."
+          ],
+          [
+            "user",
+            "Figures don't count toward the page limit."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "No credit",
+      "h1": "Couldn't get the photo credit.",
+      "h2": "The news, away from the desk.",
+      "body": [
+        "The figure, the caption, and the credit line all depend on it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "No credit"
+          ],
+          [
+            "user",
+            "Couldn't get the photo credit."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What depends on the figure?",
+      "h2": "Asked after the no.",
+      "body": [
+        "Sources drop to six primary, and the bibliography to ten entries."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "What depends on the figure?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Figure 1, its caption and credit line, and the photo file as a source.\nYou'd have 6 primary sources and 10 entries.\nFigures don't count toward the page limit, so length doesn't change.\nRecords to update: Decision — one figure, Open: figure permission and credit, Sources by type and Open: bibliography."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Updated together",
+      "h1": "Four records updated.",
+      "h2": "Length stays the same.",
+      "body": [
+        "The figure decision, the credit, the sources, and the bibliography."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Updated together"
+          ],
+          [
+            "user",
+            "Couldn't get the photo credit."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Figure 1, its caption, and its credit line",
+              "6 primary sources, 10 entries, and the length unchanged"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    }
+  ]
+}

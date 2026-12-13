@@ -1,0 +1,180 @@
+{
+  "id": "BOA-032",
+  "item": "Cool Change",
+  "link": "prosimulo.ai/sabre-45",
+  "title": "A longer season",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Extending the season by a month.",
+      "h2": "Every service date moves with it.",
+      "body": [
+        "The slip, the October service, and the fall layup all shift."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Season through October 31 next year."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "Spring 2027 plan",
+              "Warranty plan, with the dealer inspection at the fall service"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we cruise through October, what changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "The slip covers June 1–October 1, so October needs more slip time.\nThe propulsion service is due by October 1, 2027 or 811 hours, now inside the season."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The season now",
+      "h1": "October 31 next year.",
+      "h2": "The slip ends October 1.",
+      "body": [
+        "Extending the season lands on dates that were already saved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The season now"
+          ],
+          [
+            "user",
+            "Season through October 31 next year."
+          ],
+          [
+            "user",
+            "The slip covers June 1 through October 1."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the change",
+      "h1": "Decided at the desk.",
+      "h2": "Two plans have to move.",
+      "body": [
+        "The spring plan and the warranty plan, saved together."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the change"
+          ],
+          [
+            "user",
+            "Season through October 31 next year."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "Spring 2027 plan",
+              "Warranty plan, with the dealer inspection at the fall service"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "If we cruise through October.",
+      "h2": "What else has a date?",
+      "body": [
+        "Ask once, and both plans come back."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "If we cruise through October, what changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "The slip covers June 1–October 1, so October needs more slip time.\nThe propulsion service is due by October 1, 2027 or 811 hours, now inside the season.\nRecords to update: the spring 2027 plan and the warranty plan, whose dealer inspection is set for the fall service."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What moves",
+      "h1": "Service falls inside the season.",
+      "h2": "The dealer visit moves with it.",
+      "body": [
+        "The warranty inspection was set for that fall service."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What moves"
+          ],
+          [
+            "user",
+            "If we cruise through October, what changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "The propulsion service is due by October 1, 2027 or 811 hours, now inside the season.\nRecords to update: the spring 2027 plan and the warranty plan, whose dealer inspection is set for the fall service."
+          ]
+        ]
+      ]
+    }
+  ]
+}

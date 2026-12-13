@@ -1,0 +1,180 @@
+{
+  "id": "INV-037",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "Moving house",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Half the inventory stays with the house.",
+      "h2": "Contents move. Built-ins don't.",
+      "body": [
+        "About $222,000 would move. About $107,800 is recorded with the house."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "We're selling the house."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Contents would move: furniture, rugs, art, electronics",
+              "Built-ins, racking, lights, and blinds stay with the house"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we move, which items come with us and which stay with the house?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Contents (about $222,000) would move: the furniture, rugs, art, electronics and collections.\nAbout $107,800 is recorded as likely part of the house: built-in cabinetry, wine racking and cooling, the closet island, light fixtures and blinds."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The sale",
+      "h1": "We're selling the house.",
+      "h2": "The rooms have to be sorted.",
+      "body": [
+        "Furniture, rugs, art, electronics, and collections are contents."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The sale"
+          ],
+          [
+            "user",
+            "We're selling the house."
+          ],
+          [
+            "user",
+            "About $107,800 is recorded as likely part of the house."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Every room",
+      "h1": "Which rooms change address?",
+      "h2": "Sorted out at the desk.",
+      "body": [
+        "Every room's location is the record that updates."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Every room"
+          ],
+          [
+            "user",
+            "We're selling the house."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Contents would move: furniture, rugs, art, electronics",
+              "Built-ins, racking, lights, and blinds stay with the house"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What comes with us?",
+      "h2": "What stays with the house?",
+      "body": [
+        "Racking, the closet island, lights, and blinds are on the house side."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "If we move, which items come with us and which stay with the house?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Contents (about $222,000) would move: the furniture, rugs, art, electronics and collections.\nAbout $107,800 is recorded as likely part of the house: built-in cabinetry, wine racking and cooling, the closet island, light fixtures and blinds.\nRecords to update: every room's location.\nClassification to verify with your insurer."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What stays",
+      "h1": "Eighteen room records.",
+      "h2": "One classification still to check.",
+      "body": [
+        "What counts as contents is still a question for the insurer."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What stays"
+          ],
+          [
+            "user",
+            "If we move, which items come with us and which stay with the house?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Records to update: every room's location.\nClassification to verify with your insurer."
+          ]
+        ]
+      ]
+    }
+  ]
+}

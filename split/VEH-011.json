@@ -1,0 +1,180 @@
+{
+  "id": "VEH-011",
+  "item": "Travel Trailer — 2021 Airstream Flying Cloud 25",
+  "link": "prosimulo.ai/airstream",
+  "title": "The 2027 season, start to finish",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A camping year is planned in December.",
+      "h2": "Service first, then the trips.",
+      "body": [
+        "Storage, a shakedown, Acadia, the Finger Lakes, and the Smokies."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Final: service, shakedown, Acadia, Finger Lakes, Smokies."
+          ],
+          [
+            "review",
+            "Ready to save to Travel Trailer — 2021 Airstream Flying Cloud 25",
+            [
+              "Resolve April 6 service against the mid-April pickup",
+              "Shakedown in mid-May, then Acadia, the Finger Lakes, and the Smokies"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Travel Trailer — 2021 Airstream Flying Cloud 25"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Walk me through the 2027 season, from storage to the last trip."
+          ],
+          [
+            "got",
+            "Retrieved from Travel Trailer — 2021 Airstream Flying Cloud 25"
+          ],
+          [
+            "ai",
+            "Mid-April: pick up from storage, but first resolve the conflict with the April 6 dealer service."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The order",
+      "h1": "Service, shakedown, then the trips.",
+      "h2": "The order is the plan.",
+      "body": [
+        "April service, a May shakedown, then three trips and storage."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The order"
+          ],
+          [
+            "user",
+            "Final: service, shakedown, Acadia, Finger Lakes, Smokies."
+          ],
+          [
+            "user",
+            "April 6 service conflicts with the mid-April storage pickup."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the roadmap",
+      "h1": "Save only the final order.",
+      "h2": "One season roadmap.",
+      "body": [
+        "April 6 service conflicts with the mid-April pickup."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the roadmap"
+          ],
+          [
+            "user",
+            "Final: service, shakedown, Acadia, Finger Lakes, Smokies."
+          ],
+          [
+            "review",
+            "Ready to save to Travel Trailer — 2021 Airstream Flying Cloud 25",
+            [
+              "Resolve April 6 service against the mid-April pickup",
+              "Shakedown in mid-May, then Acadia, the Finger Lakes, and the Smokies"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Travel Trailer — 2021 Airstream Flying Cloud 25"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "From storage to the last trip.",
+      "h2": "A new chat walks the year.",
+      "body": [
+        "The dates come back in order, without the planning thread."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "Walk me through the 2027 season, from storage to the last trip."
+          ],
+          [
+            "got",
+            "Retrieved from Travel Trailer — 2021 Airstream Flying Cloud 25"
+          ],
+          [
+            "ai",
+            "Mid-April: pick up from storage, but first resolve the conflict with the April 6 dealer service.\nAt the service, the dealer checks the front window leak (gasket or frame sealant) and replaces the water heater anode. Order the $24 drawer latch part. Reinstall the lithium batteries and de-winterize.\nMid-May: a three-night shakedown close to home. June 14–21: Acadia, booked, with the drive planned by your 300-mile-a-day rule.\nAugust: the Finger Lakes. October: the Smokies. November: back to storage."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The trips",
+      "h1": "Acadia, then the Finger Lakes.",
+      "h2": "The Smokies, then storage.",
+      "body": [
+        "The back half of the year stays attached to the spring service."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The trips"
+          ],
+          [
+            "user",
+            "Walk me through the 2027 season, from storage to the last trip."
+          ],
+          [
+            "got",
+            "Retrieved from Travel Trailer — 2021 Airstream Flying Cloud 25"
+          ],
+          [
+            "ai",
+            "Mid-May: a three-night shakedown close to home. June 14–21: Acadia, booked, with the drive planned by your 300-mile-a-day rule.\nAugust: the Finger Lakes. October: the Smokies. November: back to storage."
+          ]
+        ]
+      ]
+    }
+  ]
+}

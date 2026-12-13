@@ -1,0 +1,180 @@
+{
+  "id": "VEH-012",
+  "item": "Travel Trailer — 2021 Airstream Flying Cloud 25",
+  "link": "prosimulo.ai/airstream",
+  "title": "Plan my spring",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Pickup, service, then shakedown.",
+      "h2": "Work back from June 14.",
+      "body": [
+        "Acadia is June 14–21. January is the storage lot."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Spring order of things."
+          ],
+          [
+            "review",
+            "Ready to save to Travel Trailer — 2021 Airstream Flying Cloud 25",
+            [
+              "Acadia is June 14–21; work backward from that departure",
+              "April 6 service conflicts with the mid-April pickup"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Travel Trailer — 2021 Airstream Flying Cloud 25"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Plan my spring."
+          ],
+          [
+            "got",
+            "Retrieved from Travel Trailer — 2021 Airstream Flying Cloud 25"
+          ],
+          [
+            "ai",
+            "Your Acadia reservation is June 14–21, 2027. Work backward from that departure.\nJanuary: visit the storage lot; check covers, tire pressure, rodents and water."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Working backward",
+      "h1": "Spring order of things.",
+      "h2": "Insurance before the pickup.",
+      "body": [
+        "March 18 renews the insurance and reviews the agreed value."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Working backward"
+          ],
+          [
+            "user",
+            "Spring order of things."
+          ],
+          [
+            "user",
+            "January is a storage-lot visit: covers, tire pressure, rodents, and water."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the order",
+      "h1": "Save the spring order.",
+      "h2": "Working backward from Acadia.",
+      "body": [
+        "April 6 service conflicts with the mid-April storage pickup."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the order"
+          ],
+          [
+            "user",
+            "Spring order of things."
+          ],
+          [
+            "review",
+            "Ready to save to Travel Trailer — 2021 Airstream Flying Cloud 25",
+            [
+              "Acadia is June 14–21; work backward from that departure",
+              "April 6 service conflicts with the mid-April pickup"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Travel Trailer — 2021 Airstream Flying Cloud 25"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Plan my spring.",
+      "h2": "A new chat, in order.",
+      "body": [
+        "Storage lot, March 18, then the April conflict."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "Plan my spring."
+          ],
+          [
+            "got",
+            "Retrieved from Travel Trailer — 2021 Airstream Flying Cloud 25"
+          ],
+          [
+            "ai",
+            "Your Acadia reservation is June 14–21, 2027. Work backward from that departure.\nJanuary: visit the storage lot; check covers, tire pressure, rodents and water.\nMarch 18: renew insurance and review the $72,000 agreed value against comparable listings of $64,000–$70,000.\nEarly April: resolve a scheduling conflict. Storage pickup is planned for mid-April, but dealer service is booked for April 6.\nAt service: check both the front window gasket and frame sealant, replace the $25 water heater anode and look at the unlogged awning squeak."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "At the service",
+      "h1": "At service: the window and the anode.",
+      "h2": "And the awning squeak.",
+      "body": [
+        "Gasket or frame sealant, a $25 anode, and a squeak never logged."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the service"
+          ],
+          [
+            "user",
+            "Plan my spring."
+          ],
+          [
+            "got",
+            "Retrieved from Travel Trailer — 2021 Airstream Flying Cloud 25"
+          ],
+          [
+            "ai",
+            "Early April: resolve a scheduling conflict. Storage pickup is planned for mid-April, but dealer service is booked for April 6.\nAt service: check both the front window gasket and frame sealant, replace the $25 water heater anode and look at the unlogged awning squeak."
+          ]
+        ]
+      ]
+    }
+  ]
+}

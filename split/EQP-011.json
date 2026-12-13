@@ -1,0 +1,180 @@
+{
+  "id": "EQP-011",
+  "item": "D5 Dozer",
+  "link": "prosimulo.ai/d5-dozer",
+  "title": "The PM program, all of it",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Know every service before it's due.",
+      "h2": "From 250 hours to 2,000.",
+      "body": [
+        "PM1, PM2, PM3, and PM4. Next is PM1 at 2,250."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Final: PM1 every 250, PM2 500, PM3 1,000, PM4 2,000."
+          ],
+          [
+            "review",
+            "Ready to save to D5 Dozer",
+            [
+              "PM1 every 250, PM2 at 500, PM3 at 1,000, PM4 at 2,000",
+              "Next: PM1 at 2,250. Last done: PM4 at 2,004, October 2026"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to D5 Dozer"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Show the full PM history and what's next."
+          ],
+          [
+            "got",
+            "Retrieved from D5 Dozer"
+          ],
+          [
+            "ai",
+            "The program: PM1 every 250 hours, PM2 at 500-hour multiples, PM3 at 1,000 and PM4 at 2,000.\nNext: PM1 at 2,250."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The intervals",
+      "h1": "Every 250, 500, 1,000, 2,000.",
+      "h2": "The program, then the history.",
+      "body": [
+        "Eight services done, from June 2024 through October 2026."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The intervals"
+          ],
+          [
+            "user",
+            "Final: PM1 every 250, PM2 500, PM3 1,000, PM4 2,000."
+          ],
+          [
+            "user",
+            "The next service is PM1 at 2,250 hours."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the program",
+      "h1": "Save the PM program.",
+      "h2": "The intervals and the history.",
+      "body": [
+        "The last one done was PM4 at 2,004 hours."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the program"
+          ],
+          [
+            "user",
+            "Final: PM1 every 250, PM2 500, PM3 1,000, PM4 2,000."
+          ],
+          [
+            "review",
+            "Ready to save to D5 Dozer",
+            [
+              "PM1 every 250, PM2 at 500, PM3 at 1,000, PM4 at 2,000",
+              "Next: PM1 at 2,250. Last done: PM4 at 2,004, October 2026"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to D5 Dozer"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "At the desk",
+      "h1": "The full history, and what's next.",
+      "h2": "Asked at the desk.",
+      "body": [
+        "The intervals, every service done, and PM1 at 2,250."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Show the full PM history and what's next."
+          ],
+          [
+            "got",
+            "Retrieved from D5 Dozer"
+          ],
+          [
+            "ai",
+            "The program: PM1 every 250 hours, PM2 at 500-hour multiples, PM3 at 1,000 and PM4 at 2,000.\nDone: PM1 at 250 (June 2024, $875); PM2 at 500 (October 2024, $1,650); PM1 at 750 (April 2025, $925); PM3 at 1,000 (July 2025, $2,850); PM1 at 1,250 (October 2025, $980); PM2 at 1,500 (April 2026, $1,975); PM1 at 1,750 (July 2026, $1,050); PM4 at 2,004 (October 2026, $4,860).\nNext: PM1 at 2,250."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What's next",
+      "h1": "Next is PM1 at 2,250.",
+      "h2": "The history stays with it.",
+      "body": [
+        "Same desk. The program, and the record of what was done."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What's next"
+          ],
+          [
+            "user",
+            "Show the full PM history and what's next."
+          ],
+          [
+            "got",
+            "Retrieved from D5 Dozer"
+          ],
+          [
+            "ai",
+            "Done: PM1 at 250 (June 2024, $875); PM2 at 500 (October 2024, $1,650); PM1 at 750 (April 2025, $925); PM3 at 1,000 (July 2025, $2,850); PM1 at 1,250 (October 2025, $980); PM2 at 1,500 (April 2026, $1,975); PM1 at 1,750 (July 2026, $1,050); PM4 at 2,004 (October 2026, $4,860).\nNext: PM1 at 2,250."
+          ]
+        ]
+      ]
+    }
+  ]
+}

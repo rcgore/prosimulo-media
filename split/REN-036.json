@@ -1,0 +1,182 @@
+{
+  "id": "REN-036",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Tile delayed a week",
+  "slides": [
+    {
+      "template": "Phone + laptop",
+      "h1": "The tile is backordered.",
+      "h2": "The glass door slides with it.",
+      "body": [
+        "A week of delay moves the template date and the finish work."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Floor tile is delayed a week."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Schedule — waterproofing and tile",
+              "Open: glass door templating date"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the floor tile arrives a week late, what's affected?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Tile was set for December 17–23.\nThe glass door is templated after the tile and grout cure (target December 28), with about 2 weeks to fabricate.\nFinish work is January 4–8."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The delay",
+      "h1": "Floor tile is delayed a week.",
+      "h2": "The news arrives off the desk.",
+      "body": [
+        "Tile had been set for December 17–23."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The delay"
+          ],
+          [
+            "user",
+            "Floor tile is delayed a week."
+          ],
+          [
+            "user",
+            "Tile was set for December 17 through 23."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Which dates",
+      "h1": "What else has that date?",
+      "h2": "Sorted out at the desk.",
+      "body": [
+        "The schedule and the glass-door template date update together."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Which dates"
+          ],
+          [
+            "user",
+            "Floor tile is delayed a week."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Schedule — waterproofing and tile",
+              "Open: glass door templating date"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "If the tile is a week late.",
+      "h2": "What else moves?",
+      "body": [
+        "The glass door is templated after the grout cures."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "If the floor tile arrives a week late, what's affected?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Tile was set for December 17–23.\nThe glass door is templated after the tile and grout cure (target December 28), with about 2 weeks to fabricate.\nFinish work is January 4–8.\nRecords to update: Schedule — waterproofing and tile, and Open: glass door templating date."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What slides",
+      "h1": "Finish work was January 4–8.",
+      "h2": "It waits on the tile.",
+      "body": [
+        "The door template and the finish dates stay tied to the delay."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What slides"
+          ],
+          [
+            "user",
+            "If the floor tile arrives a week late, what's affected?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Finish work is January 4–8.\nRecords to update: Schedule — waterproofing and tile, and Open: glass door templating date."
+          ]
+        ]
+      ]
+    }
+  ]
+}

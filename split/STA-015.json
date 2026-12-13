@@ -1,0 +1,180 @@
+{
+  "id": "STA-015",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "The client process",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Inquiry to invoice, the same way.",
+      "h2": "Deposit, shoot, then the balance.",
+      "body": [
+        "A 50% deposit books the date. The balance is due on delivery."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Intake, proposal, deposit, shoot, balance."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "A 50% deposit books the date",
+              "Balance due on delivery, net 15"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's our process from inquiry to final payment?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Inquiry, then a proposal. A 50% deposit books the date.\nThe contract sets scope, delivery dates, two rounds of revisions and the image license.\nShoot and deliver; the balance is due on delivery, net 15."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The steps",
+      "h1": "Intake, proposal, deposit, shoot.",
+      "h2": "Then the balance.",
+      "body": [
+        "The contract sets scope, dates, two revision rounds, and the license."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The steps"
+          ],
+          [
+            "user",
+            "Intake, proposal, deposit, shoot, balance."
+          ],
+          [
+            "user",
+            "A 50% deposit books the date."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the process",
+      "h1": "Save the client process.",
+      "h2": "One record, inquiry to invoice.",
+      "body": [
+        "An intake form for product shoots is still an open item."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the process"
+          ],
+          [
+            "user",
+            "Intake, proposal, deposit, shoot, balance."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "A 50% deposit books the date",
+              "Balance due on delivery, net 15"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "From inquiry to final payment.",
+      "h2": "A new chat, the same steps.",
+      "body": [
+        "Proposal, deposit, contract, delivery, net 15."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "What's our process from inquiry to final payment?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Inquiry, then a proposal. A 50% deposit books the date.\nThe contract sets scope, delivery dates, two rounds of revisions and the image license.\nShoot and deliver; the balance is due on delivery, net 15.\nAn intake form for product shoots is still an open item."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Still open",
+      "h1": "Net 15, due on delivery.",
+      "h2": "The intake form is still open.",
+      "body": [
+        "The process is saved. The product-shoot form is the piece still missing."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Still open"
+          ],
+          [
+            "user",
+            "What's our process from inquiry to final payment?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Shoot and deliver; the balance is due on delivery, net 15.\nAn intake form for product shoots is still an open item."
+          ]
+        ]
+      ]
+    }
+  ]
+}

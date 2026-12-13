@@ -1,0 +1,180 @@
+{
+  "id": "STA-037",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "A new accountant",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Changing accountants mid-year.",
+      "h2": "What they handle, and what they hold.",
+      "body": [
+        "Bookkeeping, the estimates, the return, and two documents."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Switching accountants."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Bookkeeping review, quarterly estimates, and the year-end return",
+              "Accountant engaged, and where documents are kept"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What does our accountant handle and hold?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Marsh & Pell: bookkeeping review, quarterly estimated taxes and the year-end return, $1,800 a year billed $450 quarterly.\nThey hold the EIN letter scan and the assistant's W-9."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The handoff",
+      "h1": "Switching accountants.",
+      "h2": "Decided at the laptop.",
+      "body": [
+        "The current firm bills $1,800 a year, $450 a quarter."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The handoff"
+          ],
+          [
+            "user",
+            "Switching accountants."
+          ],
+          [
+            "user",
+            "They hold the EIN letter scan and the assistant's W-9."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What moves",
+      "h1": "What has to move with them?",
+      "h2": "The decision, at the desk.",
+      "body": [
+        "Who is engaged, and where the documents are kept."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What moves"
+          ],
+          [
+            "user",
+            "Switching accountants."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Bookkeeping review, quarterly estimates, and the year-end return",
+              "Accountant engaged, and where documents are kept"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What do they handle and hold?",
+      "h2": "A new chat, the engagement.",
+      "body": [
+        "The EIN letter scan and the assistant's W-9 stay on the list."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "What does our accountant handle and hold?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Marsh & Pell: bookkeeping review, quarterly estimated taxes and the year-end return, $1,800 a year billed $450 quarterly.\nThey hold the EIN letter scan and the assistant's W-9.\nThe November check-in covered the card, the mileage log, equipment deductions and the S corp.\nRecords to update: Accountant engaged and Where documents are kept."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Updated together",
+      "h1": "Two records updated.",
+      "h2": "The engagement and the file locations.",
+      "body": [
+        "The November check-in topics stay with the handoff."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Updated together"
+          ],
+          [
+            "user",
+            "What does our accountant handle and hold?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "The November check-in covered the card, the mileage log, equipment deductions and the S corp.\nRecords to update: Accountant engaged and Where documents are kept."
+          ]
+        ]
+      ]
+    }
+  ]
+}

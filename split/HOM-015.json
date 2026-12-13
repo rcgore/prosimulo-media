@@ -1,0 +1,180 @@
+{
+  "id": "HOM-015",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "Ready for winter",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "What's done before the first freeze?",
+      "h2": "Five done, three still open.",
+      "body": [
+        "Generator, sump, propane, and the outdoor water are handled."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Generator, sump, propane, outdoor water."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Generator, sump, propane, and outdoor water are done",
+              "Water test, septic pumping, and imported history are not"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Are we ready for winter? What's done and what isn't?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Done: the generator serviced and outage-tested, the sump pump tested, the basement dry after the November 12 storm, propane filled to 80% and the outdoor water winterized."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Two piles",
+      "h1": "Generator, sump, propane, water.",
+      "h2": "The winter list, in two piles.",
+      "body": [
+        "The basement was dry after the November 12 storm."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Two piles"
+          ],
+          [
+            "user",
+            "Generator, sump, propane, outdoor water."
+          ],
+          [
+            "user",
+            "Propane is filled to 80%, and the outdoor water is winterized."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the plan",
+      "h1": "Save the winter plan.",
+      "h2": "Done on one side, open on the other.",
+      "body": [
+        "The water test, the septic pumping, and the imported history are open."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the plan"
+          ],
+          [
+            "user",
+            "Generator, sump, propane, outdoor water."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Generator, sump, propane, and outdoor water are done",
+              "Water test, septic pumping, and imported history are not"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Are we ready for winter?",
+      "h2": "A new chat splits the list.",
+      "body": [
+        "What's finished, and what is still open before the freeze."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "Are we ready for winter? What's done and what isn't?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Done: the generator serviced and outage-tested, the sump pump tested, the basement dry after the November 12 storm, propane filled to 80% and the outdoor water winterized.\nNot done: the 2026 water test, the septic pumping, and reconciling the imported history and its older open issues."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Still open",
+      "h1": "Three things still open.",
+      "h2": "Water test, septic, old history.",
+      "body": [
+        "The rest of the winter list is already done and saved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Still open"
+          ],
+          [
+            "user",
+            "Are we ready for winter? What's done and what isn't?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Done: the generator serviced and outage-tested, the sump pump tested, the basement dry after the November 12 storm, propane filled to 80% and the outdoor water winterized.\nNot done: the 2026 water test, the septic pumping, and reconciling the imported history and its older open issues."
+          ]
+        ]
+      ]
+    }
+  ]
+}

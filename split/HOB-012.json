@@ -1,0 +1,180 @@
+{
+  "id": "HOB-012",
+  "item": "Vegetable Garden Log",
+  "link": "prosimulo.ai/vegetable-garden",
+  "title": "The tomato plan",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Plan tomatoes from what grew.",
+      "h2": "Not from the catalog.",
+      "body": [
+        "Celebrity, Sungold, Juliet, and Cherokee Purple earned the row."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Keep what earned its place."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "Keep Celebrity, Sungold, Juliet, and Cherokee Purple",
+              "Brandywine was weakest both years; seed order due February 1"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Plan my 2027 tomatoes based on what actually worked."
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "Keep what earned its place: Celebrity (17 lb, no disease), Sungold (15.5 lb a plant), Juliet (13) and Cherokee Purple (9).\nThe cherry types handled the July heat and August storm best."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What earned it",
+      "h1": "Keep what earned its place.",
+      "h2": "The weak spot is Brandywine.",
+      "body": [
+        "Lowest yield both years, and the latest to ripen."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What earned it"
+          ],
+          [
+            "user",
+            "Keep what earned its place."
+          ],
+          [
+            "user",
+            "Celebrity was 17 lb with no disease. Sungold was 15.5 lb a plant."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the plan",
+      "h1": "Save the 2027 tomato plan.",
+      "h2": "The keepers and the one to replace.",
+      "body": [
+        "The seed order is due February 1."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the plan"
+          ],
+          [
+            "user",
+            "Keep what earned its place."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "Keep Celebrity, Sungold, Juliet, and Cherokee Purple",
+              "Brandywine was weakest both years; seed order due February 1"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Plan next year on the results.",
+      "h2": "A new chat, the bed list.",
+      "body": [
+        "The cherry types handled the July heat and the August storm."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "Plan my 2027 tomatoes based on what actually worked."
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "Keep what earned its place: Celebrity (17 lb, no disease), Sungold (15.5 lb a plant), Juliet (13) and Cherokee Purple (9).\nThe cherry types handled the July heat and August storm best.\nBrandywine is the weak spot: lowest yield both years, cracking, blight, heat blossom drop and the latest to ripen.\nIts replacement and the seed order are due February 1."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "February 1",
+      "h1": "Brandywine's replacement.",
+      "h2": "Due with the seed order.",
+      "body": [
+        "February 1. The four that produced stay."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "February 1"
+          ],
+          [
+            "user",
+            "Plan my 2027 tomatoes based on what actually worked."
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "Brandywine is the weak spot: lowest yield both years, cracking, blight, heat blossom drop and the latest to ripen.\nIts replacement and the seed order are due February 1."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "HOA-032",
+  "item": "Oak Hollow HOA Board",
+  "link": "prosimulo.ai/oak-hollow",
+  "title": "Switching pool vendors",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A new pool company changes the year.",
+      "h2": "Budget, vendor, and the opening.",
+      "body": [
+        "The gate latch stays outside the contract either way."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "We're going with AquaCare."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "2027 budget holds pool management at $29,000",
+              "Pool options, vendor list, contract end dates, and the budget"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we switch to AquaCare, what changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "In 2025 AquaCare was $2,100 cheaper but excluded chemicals, and BlueWave included lifeguard scheduling.\nThe 2027 budget holds pool management at $29,000 as a placeholder.\nBlueWave was reliable on lifeguards and opened early both seasons."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The placeholder",
+      "h1": "Pool management is $29,000 so far.",
+      "h2": "A placeholder, not a contract.",
+      "body": [
+        "In 2025 the cheaper bid excluded chemicals."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The placeholder"
+          ],
+          [
+            "user",
+            "The 2027 budget holds pool management at $29,000, as a placeholder."
+          ],
+          [
+            "user",
+            "The gate latch is outside the pool contract either way."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "AquaCare",
+      "h1": "We're going with AquaCare.",
+      "h2": "The decision, away from the desk.",
+      "body": [
+        "BlueWave had the lifeguards and opened early both seasons."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "AquaCare"
+          ],
+          [
+            "user",
+            "We're going with AquaCare."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "If we switch, what changes?",
+      "h2": "The records, not the latch.",
+      "body": [
+        "Options, the vendor list, the end dates, and the budget."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "If we switch to AquaCare, what changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "In 2025 AquaCare was $2,100 cheaper but excluded chemicals, and BlueWave included lifeguard scheduling.\nThe 2027 budget holds pool management at $29,000 as a placeholder.\nBlueWave was reliable on lifeguards and opened early both seasons.\nThe gate latch is outside the pool contract either way.\nRecords to update: Pool contract options for 2027, Vendor list, Contract end dates and 2027 budget — summary."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Updated together",
+      "h1": "Four records updated together.",
+      "h2": "The latch is still separate.",
+      "body": [
+        "Contract options, vendors, end dates, and the 2027 budget."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Updated together"
+          ],
+          [
+            "user",
+            "We're going with AquaCare."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "2027 budget holds pool management at $29,000",
+              "Pool options, vendor list, contract end dates, and the budget"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ]
+        ]
+      ]
+    }
+  ]
+}

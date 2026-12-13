@@ -1,0 +1,180 @@
+{
+  "id": "WRI-012",
+  "item": "The Lighthouse Keeper's Daughter — Series Bible",
+  "link": "prosimulo.ai/series-bible",
+  "title": "The revision plan",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "94,000 words, with a plan to cut.",
+      "h2": "Through chapter 9. Thirteen left.",
+      "body": [
+        "The pace on the plan is about three chapters a week."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Final revision plan."
+          ],
+          [
+            "review",
+            "Ready to save to The Lighthouse Keeper's Daughter — Series Bible",
+            [
+              "Revised through chapter 9, 41,500 words, as of November 16",
+              "Chapters 10–22 by January 31, 2027, then a February read-aloud"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How far along is the revision, and what's next?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "The second draft is revised through chapter 9, 41,500 words, as of November 16.\nNext: chapters 10–22, 13 chapters, at about 3 a week, to finish by January 31, 2027."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Where it stands",
+      "h1": "The final revision plan.",
+      "h2": "Where the draft actually is.",
+      "body": [
+        "41,500 words revised, as of November 16."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Where it stands"
+          ],
+          [
+            "user",
+            "Final revision plan."
+          ],
+          [
+            "user",
+            "The target is 88,000 to 90,000 words, down from 94,000."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the plan",
+      "h1": "Save the revision plan.",
+      "h2": "Chapters done, chapters left.",
+      "body": [
+        "Chapters 10 through 22, finished by January 31, 2027."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the plan"
+          ],
+          [
+            "user",
+            "Final revision plan."
+          ],
+          [
+            "review",
+            "Ready to save to The Lighthouse Keeper's Daughter — Series Bible",
+            [
+              "Revised through chapter 9, 41,500 words, as of November 16",
+              "Chapters 10–22 by January 31, 2027, then a February read-aloud"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to The Lighthouse Keeper's Daughter — Series Bible"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "How far along, and what's next?",
+      "h2": "A new chat, the same plan.",
+      "body": [
+        "Chapter 9 is the line. February is the read-aloud."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "How far along is the revision, and what's next?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "The second draft is revised through chapter 9, 41,500 words, as of November 16.\nNext: chapters 10–22, 13 chapters, at about 3 a week, to finish by January 31, 2027.\nThen a read-aloud pass in February. Target length 88,000–90,000 words, down from 94,000."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The next chapters",
+      "h1": "Chapters 10 to 22, at the desk.",
+      "h2": "Still the revision plan.",
+      "body": [
+        "About three a week, then a read-aloud pass in February."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The next chapters"
+          ],
+          [
+            "user",
+            "How far along is the revision, and what's next?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "Next: chapters 10–22, 13 chapters, at about 3 a week, to finish by January 31, 2027.\nThen a read-aloud pass in February. Target length 88,000–90,000 words, down from 94,000."
+          ]
+        ]
+      ]
+    }
+  ]
+}

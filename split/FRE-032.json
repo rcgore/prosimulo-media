@@ -1,0 +1,172 @@
+{
+  "id": "FRE-032",
+  "item": "Cedar & Pine",
+  "link": "prosimulo.ai/cedar-pine",
+  "title": "Instagram templates approved",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The client says yes to the add-on.",
+      "h2": "Now it's a project of its own.",
+      "body": [
+        "Templates were excluded from this job, so approval starts a new one."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "They approved the Instagram templates."
+          ],
+          [
+            "review",
+            "Ready to save to Cedar & Pine",
+            [
+              "Instagram templates — quote sent",
+              "Open — Instagram decision, and the change request log"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cedar & Pine"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If they approve the templates, how does it fit the scope and the change process?"
+          ],
+          [
+            "got",
+            "Retrieved from Cedar & Pine"
+          ],
+          [
+            "ai",
+            "It's a separate project, not a change to this one: social templates are excluded.\nThe quote was nine editable templates for $900 with a two-week turnaround. Dev approves cost, by email."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Outside the scope",
+      "h1": "Templates were quoted, not included.",
+      "h2": "Nine of them, at $900.",
+      "body": [
+        "Dev approves the cost by email before any of that work starts."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Outside the scope"
+          ],
+          [
+            "user",
+            "Social templates are excluded from this project."
+          ],
+          [
+            "user",
+            "The quote was nine editable templates for $900."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "They said yes",
+      "h1": "They approved the templates.",
+      "h2": "The yes arrived off the desk.",
+      "body": [
+        "Social templates were a separate quote, and now it's accepted."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "They said yes"
+          ],
+          [
+            "user",
+            "They approved the Instagram templates."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Does it fit the change process?",
+      "h2": "Or is it a new project?",
+      "body": [
+        "The scope excludes social templates, so this is not a change to this job."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "If they approve the templates, how does it fit the scope and the change process?"
+          ],
+          [
+            "got",
+            "Retrieved from Cedar & Pine"
+          ],
+          [
+            "ai",
+            "It's a separate project, not a change to this one: social templates are excluded.\nThe quote was nine editable templates for $900 with a two-week turnaround. Dev approves cost, by email.\nRecords to update: Instagram templates — quote sent, Open — Instagram decision and Change request log."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Updated together",
+      "h1": "Three records updated together.",
+      "h2": "The quote, the decision, the log.",
+      "body": [
+        "The approval is saved once, across the records it touches."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Updated together"
+          ],
+          [
+            "user",
+            "They approved the Instagram templates."
+          ],
+          [
+            "review",
+            "Ready to save to Cedar & Pine",
+            [
+              "Instagram templates — quote sent",
+              "Open — Instagram decision, and the change request log"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cedar & Pine"
+          ]
+        ]
+      ]
+    }
+  ]
+}

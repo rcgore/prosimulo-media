@@ -1,0 +1,180 @@
+{
+  "id": "INV-015",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "The proof we have",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Five values have paper behind them.",
+      "h2": "The rest are estimates.",
+      "body": [
+        "An appraisal, a receipt, and prices that were actually paid."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Which values are backed by paper?"
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Artwork $35,000 appraisal; rug $7,500 receipt",
+              "Sofa, armchairs, and the Bedroom 3 chair, from prices paid"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which values come from real prices or appraisals, not estimates?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Five: the Great Room artwork ($35,000, appraisal), the rug ($7,500, receipt), the sofa ($6,000) and armchair pair ($4,000), from owner prices, and the new Bedroom 3 chair ($1,100, purchase price)."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Backed by paper",
+      "h1": "Which values are backed by paper?",
+      "h2": "The question the list has to answer.",
+      "body": [
+        "Everything else was estimated from photos."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Backed by paper"
+          ],
+          [
+            "user",
+            "Which values are backed by paper?"
+          ],
+          [
+            "user",
+            "Everything else on the list is estimated from photos."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the proof",
+      "h1": "Save which values have proof.",
+      "h2": "One record for the backed ones.",
+      "body": [
+        "The washer and dryer have a purchase record too, $2,300 for the pair."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the proof"
+          ],
+          [
+            "user",
+            "Which values are backed by paper?"
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Artwork $35,000 appraisal; rug $7,500 receipt",
+              "Sofa, armchairs, and the Bedroom 3 chair, from prices paid"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Prices and appraisals, not estimates.",
+      "h2": "A new chat separates them.",
+      "body": [
+        "Five backed values, plus the washer and dryer purchase."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "Which values come from real prices or appraisals, not estimates?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Five: the Great Room artwork ($35,000, appraisal), the rug ($7,500, receipt), the sofa ($6,000) and armchair pair ($4,000), from owner prices, and the new Bedroom 3 chair ($1,100, purchase price).\nThe washer and dryer have a purchase record ($2,300 for the pair).\nEverything else is estimated from photos."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Which paper",
+      "h1": "The artwork is an appraisal.",
+      "h2": "The rug is a receipt.",
+      "body": [
+        "The sofa, the armchairs, and the new chair come from prices paid."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Which paper"
+          ],
+          [
+            "user",
+            "Which values come from real prices or appraisals, not estimates?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The washer and dryer have a purchase record ($2,300 for the pair).\nEverything else is estimated from photos."
+          ]
+        ]
+      ]
+    }
+  ]
+}

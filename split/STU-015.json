@@ -1,0 +1,180 @@
+{
+  "id": "STU-015",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The final checklist",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Submission day is a checklist.",
+      "h2": "Not a scramble on December 12.",
+      "body": [
+        "Section 4, the quotes, the bibliography, and the filename."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Quotes, footnotes, length, AI note, credit, bibliography, filename."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Section 4, the conclusion, and the 3,000-word trim",
+              "Chicago footnotes, 8–10 pages, the filename, due December 12"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's left before I submit?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Section 4 and the conclusion, then trimming to the 3,000-word guide. The committee minutes for the missing primary source.\nChecking the Hale quote and Ochoa's page. The bibliography, the photo credit line and the AI-use note."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What's left",
+      "h1": "Quotes, footnotes, length, filename.",
+      "h2": "What's left, named.",
+      "body": [
+        "The committee minutes are the missing primary source."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What's left"
+          ],
+          [
+            "user",
+            "Quotes, footnotes, length, AI note, credit, bibliography, filename."
+          ],
+          [
+            "user",
+            "The committee minutes are still the missing primary source."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the checklist",
+      "h1": "Save what's left.",
+      "h2": "One checklist before submission.",
+      "body": [
+        "Chicago footnotes, 8 to 10 pages, due December 12."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the checklist"
+          ],
+          [
+            "user",
+            "Quotes, footnotes, length, AI note, credit, bibliography, filename."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Section 4, the conclusion, and the 3,000-word trim",
+              "Chicago footnotes, 8–10 pages, the filename, due December 12"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What's left before I submit?",
+      "h2": "A new chat, the same list.",
+      "body": [
+        "Section 4 and the conclusion, then the trim to 3,000 words."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "What's left before I submit?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Section 4 and the conclusion, then trimming to the 3,000-word guide. The committee minutes for the missing primary source.\nChecking the Hale quote and Ochoa's page. The bibliography, the photo credit line and the AI-use note.\nThen the final checklist: Chicago footnotes, 8–10 pages and the filename. Due December 12."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The last checks",
+      "h1": "Hale's quote and Ochoa's page.",
+      "h2": "Then the filename.",
+      "body": [
+        "The bibliography, the photo credit, and the AI-use note are on the list."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The last checks"
+          ],
+          [
+            "user",
+            "What's left before I submit?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Checking the Hale quote and Ochoa's page. The bibliography, the photo credit line and the AI-use note.\nThen the final checklist: Chicago footnotes, 8–10 pages and the filename. Due December 12."
+          ]
+        ]
+      ]
+    }
+  ]
+}
