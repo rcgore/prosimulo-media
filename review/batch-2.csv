@@ -1,0 +1,401 @@
+order,story,silo,structure,title,slide1
+401,AGC-042,Agentic Coding,Connect the dots,What isn't in the budget,Two monitors
+402,COL-022,Collections,Stay on course,A new cellar build,Phone in hand
+403,WRI-042,Book Writing,Connect the dots,"What's open, by chapter",Laptop
+404,DEA-022,Deals,Stay on course,Renovation finishes,Phone in hand
+405,BOA-042,Boats,Connect the dots,Cost per hour,Laptop
+406,HOB-022,Gardening,Stay on course,"A greenhouse, maybe",Phone in hand
+407,FRE-042,Client Projects,Connect the dots,Was the job worth it?,Laptop
+408,EQP-022,Heavy Equipment,Stay on course,Aftermarket attachments,Phone in hand
+409,STU-018,Students,Map it out,Terms to define,Laptop
+410,VEH-022,RVs,Stay on course,Solar upgrades,Phone in hand
+411,HOM-018,Home Ownership,Map it out,"Septic, start to finish",Laptop
+412,SAL-022,Sales,Stay on course,Redesigning the sample kit,Phone in hand
+413,INV-018,Home Inventory,Map it out,The patio before storm season,Take a picture
+414,MOV-022,Moving,Stay on course,"Cary, again",Phone in hand
+415,BIZ-018,Business Process,Map it out,AI search readiness,Two monitors
+416,LAN-022,Rental Property,Stay on course,Researching a second rental,Laptop
+417,REN-018,Renovations,Map it out,The window in the shower,Phone in hand
+418,FAM-022,Estate Records,Stay on course,Genealogy before the meetings,Laptop
+419,AGC-052,Agentic Coding,Check the work,A diff with a hard-coded price,Two monitors
+420,STA-018,Business Startup,Map it out,Marketing plan,Laptop
+421,DEA-033,Deals,Change it once,We meet in the middle,Two monitors
+422,BOA-052,Boats,Check the work,The storage contract,Laptop
+423,COL-013,Collections,Map it out,Dinner for six,Phone in hand
+424,FRE-052,Client Projects,Check the work,The sign artwork,Laptop
+425,DEA-013,Deals,Map it out,The financing plan,Two monitors
+426,WRI-052,Book Writing,Check the work,The copyeditor's questions,Laptop
+427,EQP-013,Heavy Equipment,Map it out,"Preseason, start to finish",Phone in hand
+428,COL-033,Collections,Change it once,Scheduling the wine on the policy,Laptop
+429,VEH-013,RVs,Map it out,De-winterizing,Phone in hand
+430,HOA-022,HOA & Boards,Stay on course,Redesigning the website,Laptop
+431,SAL-013,Sales,Map it out,Offers by size,Two monitors
+432,HOB-033,Gardening,Change it once,Moving tomatoes to different beds,Laptop
+433,AGC-013,Agentic Coding,Map it out,"One script, one record",Two monitors
+434,EQP-033,Heavy Equipment,Change it once,More rental days,Laptop
+435,BOA-013,Boats,Map it out,The fall layup routine,Phone in hand
+436,LAN-033,Rental Property,Change it once,Changing HVAC companies,Laptop
+437,AGC-022,Agentic Coding,Stay on course,Animations,Two monitors
+438,FRE-013,Client Projects,Map it out,"The sign, start to finish",Laptop
+439,HOA-033,HOA & Boards,Change it once,The treasurer can't start in January,Phone in hand
+440,LAN-013,Rental Property,Map it out,The landlord's year,Laptop
+441,VEH-033,RVs,Change it once,A new tow vehicle,Phone in hand
+442,MOV-013,Moving,Map it out,Getting the house ready to list,Laptop
+443,SAL-033,Sales,Change it once,A customer churns,Phone + laptop
+444,FAM-013,Estate Records,Map it out,The December review,Laptop
+445,MOV-033,Moving,Change it once,The rental falls through,Phone + laptop
+446,HOB-013,Gardening,Map it out,The bed map,Laptop
+447,BOA-022,Boats,Stay on course,Electronics shopping,Phone in hand
+448,HOA-013,HOA & Boards,Map it out,The 2027 calendar,Laptop
+449,DEA-042,Deals,Connect the dots,Coverage vs. the plan,Two monitors
+450,FAM-033,Estate Records,Change it once,Switching banks,Laptop
+451,SAL-042,Sales,Connect the dots,Samples to customers,Two monitors
+452,FRE-022,Client Projects,Stay on course,Logo tinkering,Laptop
+453,AGC-033,Agentic Coding,Change it once,Launch moves a week,Phone + laptop
+454,WRI-013,Book Writing,Map it out,The read-aloud pass,Laptop
+455,HOM-026,Home Ownership,Stay on course,Generator wattage math,Phone in hand
+456,EQP-042,Heavy Equipment,Connect the dots,"""Active"" — which warranty?",Laptop
+457,INV-026,Home Inventory,Stay on course,Shopping for a new TV,Phone in hand
+458,LAN-042,Rental Property,Connect the dots,Repairs are rising,Laptop
+459,BIZ-026,Business Process,Stay on course,Specs vs. story,Two monitors
+460,FAM-042,Estate Records,Connect the dots,The box no one else can open,Laptop
+461,STA-026,Business Startup,Stay on course,Social media strategy,Phone in hand
+462,MOV-042,Moving,Connect the dots,"Utilities off, house still for sale",Laptop
+463,DEA-052,Deals,Check the work,The term sheet,Two monitors
+464,HOB-042,Gardening,Connect the dots,The rotation mistake,Laptop
+465,EQP-052,Heavy Equipment,Check the work,The PM1 quote,Phone in hand
+466,REN-026,Renovations,Stay on course,Re-reading the bids,Laptop
+467,HOB-052,Gardening,Check the work,The bed map draft,Take a picture
+468,WRI-022,Book Writing,Stay on course,Cover designs,Laptop
+469,SAL-052,Sales,Check the work,The case study draft,Two monitors
+470,BOA-033,Boats,Change it once,Selling the boat,Laptop
+471,FAM-052,Estate Records,Check the work,The son's emergency note,Phone in hand
+472,FRE-033,Client Projects,Change it once,An eighth label,Laptop
+473,AGC-005,Agentic Coding,Remember it,Can we deploy on December 10?,Phone in hand
+474,STU-026,Students,Stay on course,Making a chart,Laptop
+475,BOA-005,Boats,Remember it,Winter storage,Phone in hand
+476,HOA-042,HOA & Boards,Connect the dots,The signer gap,Laptop
+477,COL-005,Collections,Remember it,How the cellar is kept,Phone in hand
+478,LAN-052,Rental Property,Check the work,The renewal letter,Laptop
+479,DEA-005,Deals,Remember it,The comps,Two monitors
+480,COL-042,Collections,Connect the dots,"Past window, still in the good rack",Laptop
+481,HOB-005,Gardening,Remember it,The drip timer,Phone in hand
+482,MOV-052,Moving,Check the work,The rental lease,Laptop
+483,EQP-005,Heavy Equipment,Remember it,The DEF warning,Take a picture
+484,VEH-042,RVs,Connect the dots,The date conflict,Laptop
+485,HOA-005,HOA & Boards,Remember it,Sheds,Phone in hand
+486,VEH-052,RVs,Check the work,The service invoice,Laptop
+487,LAN-005,Rental Property,Remember it,The late fee,Phone in hand
+488,WRI-033,Book Writing,Change it once,Cutting Samuel earlier,Laptop
+489,VEH-005,RVs,Remember it,Winterizing,Phone in hand
+490,COL-052,Collections,Check the work,A merchant's invoice,Laptop
+491,SAL-005,Sales,Remember it,Terms and lead time,Phone in hand
+492,HOA-052,HOA & Boards,Check the work,BlueWave's renewal quote,Laptop
+493,FAM-006,Estate Records,Remember it,The safe deposit box,Phone in hand
+494,STU-038,Students,Change it once,A second peer reviewer,Laptop
+495,MOV-006,Moving,Remember it,Who's watching the house,Phone in hand
+496,INV-038,Home Inventory,Change it once,A new appraisal,Laptop
+497,AGC-043,Agentic Coding,Connect the dots,The question that's already answered,Two monitors
+498,HOM-038,Home Ownership,Change it once,A new well pump,Phone in hand
+499,FRE-005,Client Projects,Remember it,The palette,Laptop
+500,BIZ-038,Business Process,Change it once,Approving a candidate practice,Two monitors
+501,WRI-005,Book Writing,Remember it,Lighthouse Board or Bureau?,Laptop
+502,STA-038,Business Startup,Change it once,Website domain renewal,Phone in hand
+503,WRI-043,Book Writing,Connect the dots,Who knew Nora kept the light?,Laptop
+504,COL-023,Collections,Stay on course,Vintage charts,Phone in hand
+505,REN-038,Renovations,Change it once,A different glass door,Laptop
+506,BOA-043,Boats,Connect the dots,The open issue that isn't,Phone in hand
+507,DEA-023,Deals,Stay on course,Rent-raising scenarios,Two monitors
+508,FRE-043,Client Projects,Connect the dots,The freebie and the precedent,Laptop
+509,HOB-023,Gardening,Stay on course,Pepper varieties,Phone in hand
+510,AGC-053,Agentic Coding,Check the work,Grok's review of checkout,Two monitors
+511,HOA-023,HOA & Boards,Stay on course,Pickleball courts,Phone in hand
+512,BOA-053,Boats,Check the work,A fuel receipt,Take a picture
+513,VEH-023,RVs,Stay on course,Campground reviews,Phone in hand
+514,WRI-053,Book Writing,Check the work,A beta reader's note,Laptop
+515,FAM-023,Estate Records,Stay on course,The recipe project,Phone in hand
+516,FRE-053,Client Projects,Check the work,The client's label text,Laptop
+517,EQP-023,Heavy Equipment,Stay on course,Fuel card shopping,Phone in hand
+518,COL-014,Collections,Map it out,"The drinking windows, by year",Laptop
+519,SAL-023,Sales,Stay on course,A new product idea,Two monitors
+520,HOB-014,Gardening,Map it out,"Seed starting, step by step",Phone in hand
+521,STU-046,Students,Connect the dots,Time spent vs. left,Laptop
+522,DEA-014,Deals,Map it out,The value-add plan,Two monitors
+523,MOV-023,Moving,Stay on course,Paint colors for a house you're selling,Phone in hand
+524,HOA-014,HOA & Boards,Map it out,The pool contract decision,Laptop
+525,LAN-023,Rental Property,Stay on course,Smart home upgrades,Phone in hand
+526,SAL-014,Sales,Map it out,The December trip,Two monitors
+527,HOM-046,Home Ownership,Connect the dots,"Fire protection, put together",Laptop
+528,LAN-014,Rental Property,Map it out,"Furnished, on purpose",Phone in hand
+529,INV-046,Home Inventory,Connect the dots,Counts never checked,Laptop
+530,AGC-014,Agentic Coding,Map it out,The original brief,Two monitors
+531,REN-046,Renovations,Connect the dots,"Fit, by the inch",Laptop
+532,EQP-014,Heavy Equipment,Map it out,The daily walkaround,Phone in hand
+533,BIZ-046,Business Process,Connect the dots,Claim support limits,Two monitors
+534,FRE-014,Client Projects,Map it out,"Labels, from text to print",Laptop
+535,DEA-034,Deals,Change it once,Vacancy rises,Two monitors
+536,VEH-014,RVs,Map it out,The pre-trip checklist,Phone in hand
+537,STA-046,Business Startup,Connect the dots,What year end needs,Laptop
+538,FAM-014,Estate Records,Map it out,The photo albums,Phone in hand
+539,COL-034,Collections,Change it once,Selling part of the cellar,Laptop
+540,AGC-023,Agentic Coding,Stay on course,"Gift cards, again",Two monitors
+541,WRI-014,Book Writing,Map it out,The submission plan,Laptop
+542,HOB-034,Gardening,Change it once,Skipping zucchini,Phone in hand
+543,BOA-014,Boats,Map it out,Every service schedule,Laptop
+544,EQP-034,Heavy Equipment,Change it once,New cutting edges,Phone in hand
+545,MOV-014,Moving,Map it out,"The house search, decided before the tour",Laptop
+546,LAN-034,Rental Property,Change it once,Replacing the sofa,Phone in hand
+547,WRI-023,Book Writing,Stay on course,Lighthouse lens research,Laptop
+548,SAL-034,Sales,Change it once,"Minimum drops to 1,000",Two monitors
+549,BOA-023,Boats,Stay on course,Fuel additive research,Phone in hand
+550,MOV-034,Moving,Change it once,Buying in Wake Forest instead,Laptop
+551,DEA-043,Deals,Connect the dots,Seller's T-12 vs. ours,Two monitors
+552,FAM-034,Estate Records,Change it once,A new credit card,Phone in hand
+553,FRE-023,Client Projects,Stay on course,Social templates before the quote is answered,Laptop
+554,VEH-034,RVs,Change it once,Changing storage,Phone in hand
+555,COL-043,Collections,Connect the dots,"One locker, a fifth of the cellar",Laptop
+556,AGC-034,Agentic Coding,Change it once,The email goes out on launch day,Two monitors
+557,HOB-043,Gardening,Connect the dots,What weather did to each variety,Laptop
+558,BOA-034,Boats,Change it once,A new mechanic,Phone + laptop
+559,HOA-043,HOA & Boards,Connect the dots,The gate latch and the season,Laptop
+560,FRE-034,Client Projects,Change it once,The launch date moves,Phone + laptop
+561,VEH-043,RVs,Connect the dots,Cost per night is climbing,Laptop
+562,DEA-053,Deals,Check the work,The insurance quote,Two monitors
+563,FAM-043,Estate Records,Connect the dots,The first week's waiting periods,Laptop
+564,HOB-053,Gardening,Check the work,The row cover order,Phone in hand
+565,HOA-034,HOA & Boards,Change it once,Raising the liability limit,Laptop
+566,SAL-043,Sales,Connect the dots,What Q4 cost vs. earned,Two monitors
+567,WRI-034,Book Writing,Change it once,Electric light a year later,Laptop
+568,VEH-053,RVs,Check the work,The reservation confirmation,Phone in hand
+569,EQP-043,Heavy Equipment,Connect the dots,Earned vs. spent,Laptop
+570,SAL-053,Sales,Check the work,A first-contact email,Two monitors
+571,MOV-043,Moving,Connect the dots,Pre-approval vs. the favorite neighborhood,Laptop
+572,STU-057,Students,Check the work,The page count,Phone in hand
+573,LAN-043,Rental Property,Connect the dots,The missing invoice,Laptop
+574,INV-057,Home Inventory,Check the work,A second AI's list,Two monitors
+575,BOA-006,Boats,Remember it,The Seakeeper zinc,Phone in hand
+576,COL-053,Collections,Check the work,An appraiser's list,Laptop
+577,AGC-006,Agentic Coding,Remember it,Have we seen this seat bug before?,Two monitors
+578,MOV-053,Moving,Check the work,The listing agreement,Laptop
+579,COL-006,Collections,Remember it,Is the wine insured?,Phone in hand
+580,HOM-057,Home Ownership,Check the work,The insurance renewal,Laptop
+581,DEA-006,Deals,Remember it,Zoning,Phone in hand
+582,REN-057,Renovations,Check the work,The glass door quote,Laptop
+583,HOB-006,Gardening,Remember it,Soil test,Take a picture
+584,STA-057,Business Startup,Check the work,The assistant's invoice,Laptop
+585,EQP-006,Heavy Equipment,Remember it,Grade control drifting,Phone in hand
+586,HOA-053,HOA & Boards,Check the work,The final paving invoice,Laptop
+587,VEH-006,RVs,Remember it,The batteries in the basement,Phone in hand
+588,EQP-053,Heavy Equipment,Check the work,The track measurement report,Laptop
+589,SAL-006,Sales,Remember it,"""Call me after the holidays""",Phone in hand
+590,LAN-053,Rental Property,Check the work,The move-out deductions,Laptop
+591,FAM-007,Estate Records,Remember it,The insurer asks for a list,Phone in hand
+592,BIZ-057,Business Process,Check the work,The agency's plan,Two monitors
+593,HOA-006,HOA & Boards,Remember it,When is the paving?,Laptop
+594,AGC-044,Agentic Coding,Connect the dots,"Phones, everywhere",Two monitors
+595,WRI-006,Book Writing,Remember it,Is the dog still alive in 1912?,Laptop
+596,BOA-044,Boats,Connect the dots,What the warranty has saved,Phone in hand
+597,FAM-053,Estate Records,Check the work,The heirloom memorandum draft,Laptop
+598,MOV-007,Moving,Remember it,Licenses and plates,Phone in hand
+599,WRI-044,Book Writing,Connect the dots,The two logbooks,Laptop
+600,COL-024,Collections,Stay on course,Decanter shopping,Phone in hand
+601,LAN-006,Rental Property,Remember it,How much rent came in this year,Laptop
+602,DEA-024,Deals,Stay on course,Laundry machines,Phone in hand
+603,FRE-006,Client Projects,Remember it,Fonts and licenses,Laptop
+604,HOB-024,Gardening,Stay on course,Pest gadgets,Phone in hand
+605,FRE-044,Client Projects,Connect the dots,Everything approved in writing,Laptop
+606,EQP-024,Heavy Equipment,Stay on course,Telematics deep dive,Phone in hand
+607,AGC-054,Agentic Coding,Check the work,ChatGPT's homepage draft,Two monitors
+608,LAN-024,Rental Property,Stay on course,Rent-pricing websites,Laptop
+609,FRE-054,Client Projects,Check the work,A color in the wild,Take a picture
+610,SAL-024,Sales,Stay on course,Competitor deep dive,Two monitors
+611,BOA-054,Boats,Check the work,The Volvo service report,Laptop
+612,MOV-024,Moving,Stay on course,Furniture for a house you haven't found,Phone in hand
+613,WRI-054,Book Writing,Check the work,The synopsis,Laptop
+614,FAM-024,Estate Records,Stay on course,Shopping for insurance in December,Phone in hand
+615,STU-019,Students,Map it out,The missing source plan,Laptop
+616,VEH-024,RVs,Stay on course,New tow vehicle,Phone in hand
+617,INV-019,Home Inventory,Map it out,Keeping it current,Laptop
+618,HOA-024,HOA & Boards,Stay on course,Re-arguing the road bid,Phone in hand
+619,BIZ-019,Business Process,Map it out,The Reels edit,Two monitors
+620,COL-035,Collections,Change it once,Moving house,Laptop
+621,HOM-019,Home Ownership,Map it out,Keeping the basement dry,Phone in hand
+622,DEA-035,Deals,Change it once,Laundry income verified,Two monitors
+623,COL-015,Collections,Map it out,A list for the insurer,Laptop
+624,HOB-035,Gardening,Change it once,Starting seeds earlier,Phone in hand
+625,EQP-015,Heavy Equipment,Map it out,"Coverage, mapped",Laptop
+626,HOA-035,HOA & Boards,Change it once,Adding the south aerator,Phone in hand
+627,SAL-015,Sales,Map it out,The next quarter,Two monitors
+628,EQP-035,Heavy Equipment,Change it once,Changing insurers,Laptop
+629,VEH-015,RVs,Map it out,The shakedown trip,Phone in hand
+630,LAN-035,Rental Property,Change it once,Switching insurers,Laptop
+631,AGC-015,Agentic Coding,Map it out,Gaps before coding,Two monitors
+632,VEH-035,RVs,Change it once,Insurance value updated,Laptop
+633,REN-019,Renovations,Map it out,Fixing the fan for real,Phone in hand
+634,SAL-035,Sales,Change it once,A new territory,Two monitors
+635,WRI-015,Book Writing,Map it out,Chapter by chapter,Laptop
+636,MOV-035,Moving,Change it once,The start date moves,Phone + laptop
+637,FAM-015,Estate Records,Map it out,Two January meetings,Laptop
+638,AGC-024,Agentic Coding,Stay on course,A chat widget,Two monitors
+639,LAN-015,Rental Property,Map it out,Winter prep,Phone in hand
+640,FAM-035,Estate Records,Change it once,Changing insurers,Laptop
+641,HOB-015,Gardening,Map it out,Beating the vine borer,Phone in hand
+642,WRI-024,Book Writing,Stay on course,"Rewriting the opening, again",Laptop
+643,DEA-015,Deals,Map it out,The capital list,Two monitors
+644,BOA-024,Boats,Stay on course,Cruise planning to Alaska,Phone in hand
+645,MOV-015,Moving,Map it out,"Moving day, hour by hour",Laptop
+646,DEA-044,Deals,Connect the dots,Below-market rents,Two monitors
+647,STA-019,Business Startup,Map it out,"Insurance, mapped",Laptop
+648,SAL-044,Sales,Connect the dots,The quality problem's reach,Two monitors
+649,HOA-015,HOA & Boards,Map it out,"The budget, built",Laptop
+650,HOM-027,Home Ownership,Stay on course,Landscaping the leach field,Phone in hand
+651,COL-044,Collections,Connect the dots,Biggest gains,Laptop
+652,INV-027,Home Inventory,Stay on course,Patio cushions,Phone in hand
+653,HOB-044,Gardening,Connect the dots,"Brandywine, two years in",Laptop
+654,REN-027,Renovations,Stay on course,Smart mirrors,Phone in hand
+655,HOA-044,HOA & Boards,Connect the dots,"Scope beats price, twice",Laptop
+656,BIZ-027,Business Process,Stay on course,Prestige for business travelers,Two monitors
+657,VEH-044,RVs,Connect the dots,Insured for more than it's worth?,Laptop
+658,AGC-035,Agentic Coding,Change it once,The accountant answers on pickup tax,Phone + laptop
+659,FAM-044,Estate Records,Connect the dots,Don't shred these,Laptop
+660,BOA-035,Boats,Change it once,Dropping Starlink,Phone in hand
+661,STU-027,Students,Stay on course,Reading about the 1937 flood,Laptop
+662,COL-054,Collections,Check the work,Your spouse's picks,Phone in hand
+663,FRE-015,Client Projects,Map it out,Brand guidelines,Laptop
+664,DEA-054,Deals,Check the work,The seller's documents,Two monitors
+665,LAN-044,Rental Property,Connect the dots,Rent vs. market vs. turnover,Laptop
+666,HOB-054,Gardening,Check the work,The new soil test,Take a picture
+667,BOA-015,Boats,Map it out,"The season's cost, laid out",Laptop
+668,LAN-054,Rental Property,Check the work,The tenant's insurance proof,Phone in hand
+669,WRI-035,Book Writing,Change it once,Renaming Port Wren,Laptop
+670,SAL-054,Sales,Check the work,The reorder invoice,Two monitors
+671,FRE-024,Client Projects,Stay on course,Font shopping,Laptop
+672,MOV-054,Moving,Check the work,The utility shutoff confirmation,Phone in hand
+673,STA-027,Business Startup,Stay on course,A second service line,Laptop
+674,AGC-007,Agentic Coding,Remember it,What broke last time we changed checkout?,Two monitors
+675,HOA-054,HOA & Boards,Check the work,The gate latch bid,Laptop
+676,BOA-007,Boats,Remember it,The repair we paid for,Take a picture
+677,VEH-054,RVs,Check the work,The insurance renewal,Laptop
+678,FRE-007,Client Projects,Remember it,What every label needs,Phone in hand
+679,FAM-054,Estate Records,Check the work,The insurance quote form,Laptop
+680,COL-007,Collections,Remember it,Mark a bottle opened,Phone in hand
+681,EQP-054,Heavy Equipment,Check the work,The rental agreement,Laptop
+682,DEA-007,Deals,Remember it,The site visit,Take a picture
+683,FRE-035,Client Projects,Change it once,A new approver,Laptop
+684,HOB-007,Gardening,Remember it,First ripe,Take a picture
+685,EQP-044,Heavy Equipment,Connect the dots,Where does the dozer live?,Laptop
+686,HOA-007,HOA & Boards,Remember it,Snow plowing,Phone in hand
+687,MOV-044,Moving,Connect the dots,When the money arrives vs. when it's due,Laptop
+688,EQP-007,Heavy Equipment,Remember it,Winter layup,Phone in hand
+689,AGC-045,Agentic Coding,Connect the dots,What's overdue,Two monitors
+690,LAN-007,Rental Property,Remember it,Renters insurance,Phone in hand
+691,BOA-045,Boats,Connect the dots,Fixed costs creeping,Laptop
+692,SAL-007,Sales,Remember it,Revisit in June,Phone in hand
+693,WRI-045,Book Writing,Connect the dots,The middle drags,Laptop
+694,MOV-008,Moving,Remember it,The dog's papers,Phone in hand
+695,FRE-045,Client Projects,Connect the dots,The lessons,Laptop
+696,VEH-007,RVs,Remember it,Which trips are booked?,Phone in hand
+697,STU-039,Students,Change it once,Reyes back in,Laptop
+698,FAM-008,Estate Records,Remember it,Before booking the trip,Phone in hand
+699,HOM-039,Home Ownership,Change it once,Replacing the generator,Laptop
+700,COL-025,Collections,Stay on course,Valuation websites,Phone in hand
+701,INV-039,Home Inventory,Change it once,Changing insurers,Laptop
+702,DEA-025,Deals,Stay on course,Property managers,Phone in hand
+703,BIZ-039,Business Process,Change it once,Destination changes,Two monitors
+704,WRI-007,Book Writing,Remember it,"""The Rock"" or ""Gull Rock""?",Laptop
+705,HOB-025,Gardening,Stay on course,Redesigning the beds,Phone in hand
+706,REN-039,Renovations,Change it once,The finish week slips,Laptop
+707,HOA-025,HOA & Boards,Stay on course,"Dues debate, again",Phone in hand
+708,STA-039,Business Startup,Change it once,Raising the insurance limit,Laptop
+709,LAN-025,Rental Property,Stay on course,Lawn service shopping,Phone in hand
+710,AGC-055,Agentic Coding,Check the work,The staging sweep,Two monitors
+711,VEH-025,RVs,Stay on course,Interior makeover,Phone in hand
+712,BOA-055,Boats,Check the work,The insurance renewal,Laptop
+713,FAM-025,Estate Records,Stay on course,Re-deciding the heirlooms,Phone in hand
+714,WRI-055,Book Writing,Check the work,A chapter after revision,Laptop
+715,SAL-025,Sales,Stay on course,"A cold prospect, over and over",Two monitors
+716,FRE-055,Client Projects,Check the work,The delivery package,Laptop
+717,MOV-025,Moving,Stay on course,Re-shopping the movers,Phone in hand
+718,DEA-016,Deals,Map it out,Questions for the seller,Two monitors
+719,EQP-025,Heavy Equipment,Stay on course,Raising the rental rate,Laptop
+720,COL-016,Collections,Map it out,Locker to home,Phone in hand
+721,STU-047,Students,Connect the dots,Demonstration vs. tenants,Laptop
+722,VEH-016,RVs,Map it out,Towing setup,Phone in hand
+723,HOM-047,Home Ownership,Connect the dots,What the well depends on,Laptop
+724,SAL-016,Sales,Map it out,The email sequence,Two monitors
+725,INV-047,Home Inventory,Connect the dots,Where the value is,Laptop
+726,MOV-016,Moving,Map it out,The first ten days,Phone in hand
+727,REN-047,Renovations,Connect the dots,What the cheapest bid would have cost,Laptop
+728,AGC-016,Agentic Coding,Map it out,Who does what,Two monitors
+729,STA-047,Business Startup,Connect the dots,Lessons so far,Laptop
+730,HOB-016,Gardening,Map it out,Winter to-do list,Phone in hand
+731,BIZ-047,Business Process,Connect the dots,"Approved vs. candidate, all of it",Two monitors
+732,FRE-016,Client Projects,Map it out,Final delivery,Laptop
+733,COL-036,Collections,Change it once,A new case arrives,Take a picture
+734,HOA-016,HOA & Boards,Map it out,A parking rule,Laptop
+735,DEA-036,Deals,Change it once,Roof goes first,Two monitors
+736,FAM-016,Estate Records,Map it out,Making the heirloom wishes count,Laptop
+737,HOB-036,Gardening,Change it once,A new fertilizer,Phone in hand
+738,LAN-016,Rental Property,Map it out,The tax packet,Laptop
+739,VEH-036,RVs,Change it once,The window needs new sealant,Phone + laptop
+740,EQP-016,Heavy Equipment,Map it out,"Undercarriage, planned",Laptop
+741,LAN-036,Rental Property,Change it once,Allowing a pet,Phone in hand
+742,WRI-016,Book Writing,Map it out,Before the copyedit,Laptop
+743,SAL-036,Sales,Change it once,Tidewater says yes,Phone + laptop
+744,BOA-016,Boats,Map it out,"Fuel, planned",Laptop
+745,FAM-036,Estate Records,Change it once,Selling the second car,Phone in hand
+746,AGC-025,Agentic Coding,Stay on course,"Shopify, one more time",Two monitors
+747,EQP-036,Heavy Equipment,Change it once,Selling the dozer,Laptop
+748,BOA-025,Boats,Stay on course,Teak debates,Phone in hand
+749,HOA-036,HOA & Boards,Change it once,A big snow winter,Laptop
+750,DEA-045,Deals,Connect the dots,"Cash to close, all of it",Two monitors
+751,WRI-025,Book Writing,Stay on course,Agent research,Laptop
+752,MOV-036,Moving,Change it once,Adding the patio set back,Phone in hand
+753,COL-045,Collections,Connect the dots,The deepest holdings,Laptop
+754,AGC-036,Agentic Coding,Change it once,A session sells out,Two monitors
+755,HOB-045,Gardening,Connect the dots,Earlier planting paid off,Laptop
+756,BOA-036,Boats,Change it once,Replacing the tender,Phone in hand
+757,HOA-045,HOA & Boards,Connect the dots,What the 10 p.m. rule did,Laptop
+758,FRE-036,Client Projects,Change it once,Delivery moves a week,Phone in hand
+759,VEH-045,RVs,Connect the dots,Service costs rising,Laptop
+760,COL-055,Collections,Check the work,The dinner list,Phone in hand
+761,FAM-045,Estate Records,Connect the dots,The one bill that isn't automatic,Laptop
+762,DEA-055,Deals,Check the work,The rent roll update,Two monitors
+763,FRE-025,Client Projects,Stay on course,Packaging dreams,Laptop
+764,SAL-045,Sales,Connect the dots,Who decides,Two monitors
+765,WRI-036,Book Writing,Change it once,Bringing back the prologue,Laptop
+766,HOB-055,Gardening,Check the work,The garden helper's notes,Take a picture
+767,EQP-045,Heavy Equipment,Connect the dots,Wear speeding up,Laptop
+768,VEH-055,RVs,Check the work,The tire shop quote,Phone in hand
+769,LAN-045,Rental Property,Connect the dots,Furnishings vs. coverage,Laptop
+770,EQP-055,Heavy Equipment,Check the work,The fuel ticket,Take a picture
+771,MOV-045,Moving,Connect the dots,The travel budget is almost gone,Laptop
+772,SAL-055,Sales,Check the work,The meeting notes,Phone in hand
+773,AGC-046,Agentic Coding,Connect the dots,Double-selling,Two monitors
+774,LAN-055,Rental Property,Check the work,The insurance renewal,Laptop
+775,COL-026,Collections,Stay on course,Wine club offers,Phone in hand
+776,HOA-055,HOA & Boards,Check the work,The draft minutes,Laptop
+777,DEA-026,Deals,Stay on course,Interest rate predictions,Phone in hand
+778,BOA-046,Boats,Connect the dots,The busiest season vs. this one,Laptop
+779,HOM-058,Home Ownership,Check the work,The softener service,Phone in hand
+780,FRE-046,Client Projects,Connect the dots,"What they owe, all of it",Laptop
+781,REN-058,Renovations,Check the work,The punch list,Phone in hand
+782,WRI-046,Book Writing,Connect the dots,The 1911 turning point,Laptop
+783,BIZ-058,Business Process,Check the work,The five-day claim,Two monitors
+784,HOB-026,Gardening,Stay on course,Heirloom stories,Phone in hand
+785,INV-058,Home Inventory,Check the work,The settlement letter,Laptop
+786,EQP-026,Heavy Equipment,Stay on course,LED upgrades again,Phone in hand
+787,STU-058,Students,Check the work,The filename,Laptop
+788,HOA-026,HOA & Boards,Stay on course,Paint palette expansion,Phone in hand
+789,STA-058,Business Startup,Check the work,The sales tax return,Laptop
+790,LAN-026,Rental Property,Stay on course,"A new sofa, or not",Phone in hand
+791,AGC-056,Agentic Coding,Check the work,Production settings,Two monitors
+792,VEH-026,RVs,Stay on course,Selling vs. keeping,Phone in hand
+793,BOA-056,Boats,Check the work,The warranty claim form,Laptop
+794,SAL-026,Sales,Stay on course,Trade show shopping,Two monitors
+795,MOV-055,Moving,Check the work,The internet install date,Phone in hand
+796,MOV-026,Moving,Stay on course,Raleigh restaurants,Phone in hand
+797,WRI-056,Book Writing,Check the work,The query letter,Laptop
+798,FAM-026,Estate Records,Stay on course,Relabeling the file cabinet,Phone in hand
+799,FRE-056,Client Projects,Check the work,The guidelines draft,Laptop
+800,FAM-055,Estate Records,Check the work,The January tax payment,Phone in hand
