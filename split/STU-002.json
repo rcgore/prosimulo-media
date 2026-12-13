@@ -1,0 +1,172 @@
+{
+  "id": "STU-002",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The AI policy",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "What does the syllabus allow?",
+      "h2": "Brainstorm. Not the sentences you turn in.",
+      "body": [
+        "The rule is still there when the draft is due."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save what the syllabus allows AI to do."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "AI may brainstorm, organize notes, and locate sources",
+              "It may not write submitted text. Add a note on how it was used"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What does the syllabus allow AI to do on this paper?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Brainstorming, organizing research notes and locating sources.\n\nAI may not write any text you submit as your own."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The syllabus",
+      "h1": "The syllabus, on the laptop.",
+      "h2": "Brainstorm, notes, finding sources.",
+      "body": [
+        "That's the allowed list."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The syllabus"
+          ],
+          [
+            "user",
+            "AI can help brainstorm, organize notes, find sources."
+          ],
+          [
+            "user",
+            "It can't write any text I submit."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Add the line that binds you.",
+      "h2": "No AI text submitted as yours.",
+      "body": [
+        "A short note at the end, and check every quote."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save what the syllabus allows AI to do."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "AI may brainstorm, organize notes, and locate sources",
+              "It may not write submitted text. Add a note on how it was used"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "What can AI do on this paper?",
+      "h2": "Notes and sources. Not the prose.",
+      "body": [
+        "Every citation still has to match the original."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What does the syllabus allow AI to do on this paper?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Brainstorming, organizing research notes and locating sources.\n\nAI may not write any text you submit as your own.\n\nYou must add a short note at the end saying how AI was used, and every quote and citation must be checked against the original."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The policy outlived the syllabus file.",
+      "h2": "Send this to your study group.",
+      "body": [
+        "Say how AI was used. Check every quote."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What does the syllabus allow AI to do on this paper?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Brainstorming, organizing research notes and locating sources.\n\nAI may not write any text you submit as your own.\n\nYou must add a short note at the end saying how AI was used, and every quote and citation must be checked against the original."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "FRE-001",
+  "item": "Client — Cedar & Pine Bakery Rebrand",
+  "link": "prosimulo.ai/cedar-pine",
+  "title": "Was that in scope?",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Was the website in the contract?",
+      "h2": "The agreement already says no.",
+      "body": [
+        "Months later, a new chat reads the scope."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the signed scope, including what was left out."
+          ],
+          [
+            "review",
+            "Ready to save to Client — Cedar & Pine Bakery Rebrand",
+            [
+              "Agreed scope: logo, palette, labels for 6 products, storefront sign",
+              "Out of scope: website, social templates, photography, printing"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "They want a website refresh. Was that in scope?"
+          ],
+          [
+            "got",
+            "Retrieved from Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "ai",
+            "No. The agreement lists the website as out of scope, along with social templates, photography and printing.\n\nWhen Dev asked on October 5, you referred him to a web developer and offered to send them the brand files."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The agreement",
+      "h1": "The signed agreement, at the desk.",
+      "h2": "Logo, palette, six labels, the sign.",
+      "body": [
+        "That's the work you agreed to do."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The agreement"
+          ],
+          [
+            "user",
+            "Logo, palette, 6 labels, sign artwork."
+          ],
+          [
+            "user",
+            "Excluded: website, social, photography, printing."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Attach it. Confirm what's out.",
+      "h2": "Website, social, photos, printing.",
+      "body": [
+        "Excluded, in the same agreement."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the signed scope, including what was left out."
+          ],
+          [
+            "review",
+            "Ready to save to Client — Cedar & Pine Bakery Rebrand",
+            [
+              "Agreed scope: logo, palette, labels for 6 products, storefront sign",
+              "Out of scope: website, social templates, photography, printing"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Client — Cedar & Pine Bakery Rebrand"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "They want a website refresh.",
+      "h2": "Was that in scope?",
+      "body": [
+        "You already pointed Dev to a web developer."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "They want a website refresh. Was that in scope?"
+          ],
+          [
+            "got",
+            "Retrieved from Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "ai",
+            "No. The agreement lists the website as out of scope, along with social templates, photography and printing.\n\nWhen Dev asked on October 5, you referred him to a web developer and offered to send them the brand files."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The scope outlived the chat.",
+      "h2": "Send this to another freelancer.",
+      "body": [
+        "The website was out of scope on October 5."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "They want a website refresh. Was that in scope?"
+          ],
+          [
+            "got",
+            "Retrieved from Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "ai",
+            "No. The agreement lists the website as out of scope, along with social templates, photography and printing.\n\nWhen Dev asked on October 5, you referred him to a web developer and offered to send them the brand files."
+          ]
+        ]
+      ]
+    }
+  ]
+}

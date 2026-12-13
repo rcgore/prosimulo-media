@@ -1,0 +1,226 @@
+{
+  "id": "DEA-001",
+  "item": "Elm Street",
+  "link": "prosimulo.ai/elm-street",
+  "title": "Which cap rate did we assume, and why?",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Which cap rate, and why?",
+      "h2": "You wrote down 6.75%.",
+      "body": [
+        "Six weeks later the reason is still there."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the 6.75% cap rate and why we used it."
+          ],
+          [
+            "review",
+            "Ready to save to Elm Street",
+            [
+              "Valuation cap rate 6.75%, midpoint of the comparable sales",
+              "Comps 6.5%, 6.8%, 7.1%; weighted toward the 6.8% Birch Hollow sale"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Elm Street"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "Which cap rate did we assume, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "6.75%.\n\nIt's the midpoint of the comparable sales, 6.5% to 7.1%, weighted toward the 6.8% Birch Hollow sale, which has similar age and unit mix."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The comps",
+      "h1": "The comps are on the desk.",
+      "h2": "6.5%, 6.8%, and 7.1%.",
+      "body": [
+        "Similar age and unit mix on the 6.8% sale."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The comps"
+          ],
+          [
+            "user",
+            "Using 6.75%."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The assumption"
+          ],
+          [
+            "user",
+            "Comps at 6.5%, 6.8%, 7.1%."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Save the assumption with the why.",
+      "h2": "6.75%, weighted toward Birch Hollow.",
+      "body": [
+        "Midpoint of three sales within 10 miles."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The comps"
+          ],
+          [
+            "user",
+            "Using 6.75%."
+          ],
+          [
+            "user",
+            "Comps at 6.5%, 6.8%, 7.1%."
+          ]
+        ],
+        [
+          [
+            "user",
+            "Save the 6.75% cap rate and why we used it."
+          ],
+          [
+            "review",
+            "Ready to save to Elm Street",
+            [
+              "Valuation cap rate 6.75%, midpoint of the comparable sales",
+              "Comps 6.5%, 6.8%, 7.1%; weighted toward the 6.8% Birch Hollow sale"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Elm Street"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Weeks later",
+      "h1": "Weeks later, a new chat.",
+      "h2": "Which cap rate did we assume?",
+      "body": [
+        "The why is the comps, not a new guess."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The comps"
+          ],
+          [
+            "user",
+            "Six weeks in. The model is open and the cap rate line is easy to forget."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Back at the model"
+          ],
+          [
+            "user",
+            "Which cap rate did we assume, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "6.75%.\n\nIt's the midpoint of the comparable sales, 6.5% to 7.1%, weighted toward the 6.8% Birch Hollow sale, which has similar age and unit mix."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The reason outlived the model.",
+      "h2": "Send this to your partner.",
+      "body": [
+        "6.75%, toward the 6.8% Birch Hollow sale."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "When it was saved"
+          ],
+          [
+            "review",
+            "Ready to save to Elm Street",
+            [
+              "Valuation cap rate 6.75%, midpoint of the comparable sales",
+              "Comps 6.5%, 6.8%, 7.1%; weighted toward the 6.8% Birch Hollow sale"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Elm Street"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Which cap rate did we assume, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "6.75%.\n\nIt's the midpoint of the comparable sales, 6.5% to 7.1%, weighted toward the 6.8% Birch Hollow sale, which has similar age and unit mix."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "VEH-001",
+  "item": "Flying Cloud",
+  "link": "prosimulo.ai/airstream",
+  "title": "Before the first trip",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "What did you forget last fall?",
+      "h2": "The window stain is still open.",
+      "body": [
+        "Before the first trip, the list is still there."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FRONT WINDOW",
+            [
+              "Water stain",
+              "Under the front window",
+              "After heavy rain",
+              "Not yet repaired"
+            ]
+          ],
+          [
+            "user",
+            "Save the window stain and the drawer latch."
+          ],
+          [
+            "review",
+            "Ready to save to Flying Cloud",
+            [
+              "Front window: small water stain after heavy rain, likely gasket, not repaired",
+              "Kitchen drawer latch opens on rough roads; tape it on travel days"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Flying Cloud"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What needs fixing before the first trip?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "Two open repairs: the front window leak, where the dealer will check the gasket and the frame sealant on April 6, and the kitchen drawer latch, with a $24 part identified but not ordered.\n\nTape it on travel days until then."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "At the trailer",
+      "h1": "At the trailer.",
+      "h2": "Stain under the front window.",
+      "body": [
+        "The drawer latch only has tape on it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the trailer"
+          ],
+          [
+            "user",
+            "Water stain under the front window."
+          ],
+          [
+            "user",
+            "Drawer latch broke; tape for now."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap the stain.",
+      "h2": "Confirm the latch too.",
+      "body": [
+        "Gasket not repaired. Latch not ordered."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FRONT WINDOW",
+            [
+              "Water stain",
+              "Under the front window",
+              "After heavy rain",
+              "Not yet repaired"
+            ]
+          ],
+          [
+            "user",
+            "Save the window stain and the drawer latch."
+          ],
+          [
+            "review",
+            "Ready to save to Flying Cloud",
+            [
+              "Front window: small water stain after heavy rain, likely gasket, not repaired",
+              "Kitchen drawer latch opens on rough roads; tape it on travel days"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Flying Cloud"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "Before the first trip.",
+      "h2": "Two repairs are still open.",
+      "body": [
+        "The dealer checks the window gasket April 6."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What needs fixing before the first trip?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "Two open repairs: the front window leak, where the dealer will check the gasket and the frame sealant on April 6, and the kitchen drawer latch, with a $24 part identified but not ordered.\n\nTape it on travel days until then.\n\nThe awning arm squeak from the July trip was never logged as an issue."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "Tape the drawer until the part.",
+      "h2": "Send this to your travel partner.",
+      "body": [
+        "The awning squeak was never logged."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What needs fixing before the first trip?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "Two open repairs: the front window leak, where the dealer will check the gasket and the frame sealant on April 6, and the kitchen drawer latch, with a $24 part identified but not ordered.\n\nTape it on travel days until then.\n\nThe awning arm squeak from the July trip was never logged as an issue."
+          ]
+        ]
+      ]
+    }
+  ]
+}

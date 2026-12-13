@@ -1,0 +1,172 @@
+{
+  "id": "STA-004",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "The price list",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "A client asks your rate. You hesitate.",
+      "h2": "The list is half-day $650.",
+      "body": [
+        "Two months later you don't have to guess."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the price list."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Half day, up to 15 edited images: $650. Full day, up to 35: $1,150",
+              "Extra edited images: $25 each"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "Two months later · new chat"
+          ],
+          [
+            "user",
+            "What are our prices?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Half day, up to 15 edited images: $650.\n\nFull day, up to 35: $1,150."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The price list",
+      "h1": "The price list, on the laptop.",
+      "h2": "Half day $650, full day $1,150.",
+      "body": [
+        "Fifteen images, or thirty-five."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The price list"
+          ],
+          [
+            "user",
+            "Half-day $650, full day $1,150."
+          ],
+          [
+            "user",
+            "$25 per extra image."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Add the extra-image price.",
+      "h2": "$25 each, after the package.",
+      "body": [
+        "Confirm the list before the next proposal."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the price list."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Half day, up to 15 edited images: $650. Full day, up to 35: $1,150",
+              "Extra edited images: $25 each"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Two months later",
+      "h1": "The client is on the phone.",
+      "h2": "What are our prices?",
+      "body": [
+        "Half day $650. Full day $1,150. Extras $25."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Two months later · new chat"
+          ],
+          [
+            "user",
+            "What are our prices?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Half day, up to 15 edited images: $650.\n\nFull day, up to 35: $1,150.\n\nExtra edited images: $25 each.\n\nLogo and brand kit: $1,800, rising to $2,400 for new clients on January 1.\n\nMonthly social graphics, 12 posts: $400."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The list outlived the hesitation.",
+      "h2": "Send this to a friend starting out.",
+      "body": [
+        "Brand kits rise to $2,400 on January 1."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What are our prices?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Half day, up to 15 edited images: $650.\n\nFull day, up to 35: $1,150.\n\nExtra edited images: $25 each.\n\nLogo and brand kit: $1,800, rising to $2,400 for new clients on January 1.\n\nMonthly social graphics, 12 posts: $400."
+          ]
+        ]
+      ]
+    }
+  ]
+}

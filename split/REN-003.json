@@ -1,0 +1,192 @@
+{
+  "id": "REN-003",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "The water shutoff",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Day one, where's the shutoff?",
+      "h2": "Above the laundry sink.",
+      "body": [
+        "Two valves in the basement ceiling."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SHUTOFF",
+            [
+              "Basement ceiling",
+              "Above the laundry sink",
+              "Two quarter-turn valves, hot and cold",
+              "Main is next to the meter"
+            ]
+          ],
+          [
+            "user",
+            "Save the upstairs shutoff and the main."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Upstairs bath: two quarter-turn valves in the ceiling above the laundry sink",
+              "Main shutoff is next to the water meter"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Demo day · new chat"
+          ],
+          [
+            "user",
+            "Where's the water shutoff for the upstairs bath?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "In the basement ceiling above the laundry sink: two quarter-turn valves, hot and cold, for the upstairs bathroom branch.\n\nThe main shutoff is next to the water meter."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "In the basement",
+      "h1": "In the basement, before the photo.",
+      "h2": "Ceiling above the laundry sink.",
+      "body": [
+        "Hot and cold, quarter-turn, for the upstairs bath."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the basement"
+          ],
+          [
+            "user",
+            "Upstairs bath shutoff: basement ceiling above the laundry sink."
+          ],
+          [
+            "user",
+            "Main is next to the meter."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap the shutoff.",
+      "h2": "Confirm the main is by the meter.",
+      "body": [
+        "Branch valves up. Main next to the meter."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SHUTOFF",
+            [
+              "Basement ceiling",
+              "Above the laundry sink",
+              "Two quarter-turn valves, hot and cold",
+              "Main is next to the meter"
+            ]
+          ],
+          [
+            "user",
+            "Save the upstairs shutoff and the main."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Upstairs bath: two quarter-turn valves in the ceiling above the laundry sink",
+              "Main shutoff is next to the water meter"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Demo day",
+      "h1": "Demo day.",
+      "h2": "Where's the upstairs shutoff?",
+      "body": [
+        "Basement ceiling, above the laundry sink."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Demo day · new chat"
+          ],
+          [
+            "user",
+            "Where's the water shutoff for the upstairs bath?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "In the basement ceiling above the laundry sink: two quarter-turn valves, hot and cold, for the upstairs bathroom branch.\n\nThe main shutoff is next to the water meter."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The valves outlived the demo chat.",
+      "h2": "Send this to your contractor.",
+      "body": [
+        "Hot and cold, and the main by the meter."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Where's the water shutoff for the upstairs bath?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "In the basement ceiling above the laundry sink: two quarter-turn valves, hot and cold, for the upstairs bathroom branch.\n\nThe main shutoff is next to the water meter."
+          ]
+        ]
+      ]
+    }
+  ]
+}

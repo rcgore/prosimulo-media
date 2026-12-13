@@ -1,0 +1,172 @@
+{
+  "id": "COL-001",
+  "item": "Wine Collection",
+  "link": "prosimulo.ai/wine-cellar",
+  "title": "Which bottles are past their window?",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Which bottles are past their window?",
+      "h2": "The window was on the bottle.",
+      "body": [
+        "Thirteen California Chardonnays, still listed."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Ramey bottles with their drinking windows."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "2012 Ramey Hyde Vineyard Chardonnay, bottles 1 and 2 of 3, upper cabinet",
+              "Drinking window 2015–2024, on each bottle record"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Which bottles are past their window?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "13 bottles, all California Chardonnay: the 2012 and 2013 Ramey Hyde Vineyard (3 in the upper cabinet, 4 on rack C3) and the 2012 and 2013 Kistler Les Noisetiers (3 on A2, 3 on A3).\n\nTheir windows ended in 2024 and 2025."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The cellar list",
+      "h1": "The cellar list, at the desk.",
+      "h2": "Ramey Hyde 2012, upper cabinet.",
+      "body": [
+        "Two of the three bottles, windows included."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The cellar list"
+          ],
+          [
+            "user",
+            "Here's the whole cellar."
+          ],
+          [
+            "user",
+            "Include drinking windows."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Add the drinking windows.",
+      "h2": "2015 to 2024, on each bottle.",
+      "body": [
+        "Confirm the windows before you close the list."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Ramey bottles with their drinking windows."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "2012 Ramey Hyde Vineyard Chardonnay, bottles 1 and 2 of 3, upper cabinet",
+              "Drinking window 2015–2024, on each bottle record"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "Months later. What's past?",
+      "h2": "Thirteen bottles, windows closed.",
+      "body": [
+        "Ramey Hyde and Kistler, 2012 and 2013."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Which bottles are past their window?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "13 bottles, all California Chardonnay: the 2012 and 2013 Ramey Hyde Vineyard (3 in the upper cabinet, 4 on rack C3) and the 2012 and 2013 Kistler Les Noisetiers (3 on A2, 3 on A3).\n\nTheir windows ended in 2024 and 2025."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The windows outlived the list.",
+      "h2": "Send this to your spouse.",
+      "body": [
+        "Ended in 2024 and 2025."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Which bottles are past their window?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "13 bottles, all California Chardonnay: the 2012 and 2013 Ramey Hyde Vineyard (3 in the upper cabinet, 4 on rack C3) and the 2012 and 2013 Kistler Les Noisetiers (3 on A2, 3 on A3).\n\nTheir windows ended in 2024 and 2025."
+          ]
+        ]
+      ]
+    }
+  ]
+}

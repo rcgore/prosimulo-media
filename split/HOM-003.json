@@ -1,0 +1,192 @@
+{
+  "id": "HOM-003",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "The filter size",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "What size is the furnace filter?",
+      "h2": "16 x 25 x 4, MERV 11.",
+      "body": [
+        "The aisle question is already answered."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FILTER",
+            [
+              "16 x 25 x 4",
+              "MERV 11",
+              "Every 6 months",
+              "Spare on the basement shelf"
+            ]
+          ],
+          [
+            "user",
+            "Save the filter size, the interval, and the spare."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "4-inch 16 x 25 x 4 MERV 11, replaced every 6 months",
+              "Last changed October 14, 2026; next due April 2027; spare by the furnace"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What filter does the furnace take, and when is it due?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "A 4-inch media filter, 16 x 25 x 4, MERV 11, replaced every 6 months.\n\nIt was last changed October 14, 2026 at the tune-up, so the next is due April 2027."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "At the furnace",
+      "h1": "At the furnace.",
+      "h2": "The label, before you photograph it.",
+      "body": [
+        "Every six months. One spare on the shelf."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the furnace"
+          ],
+          [
+            "user",
+            "16 x 25 x 4, MERV 11, every 6 months."
+          ],
+          [
+            "user",
+            "Spare on the basement shelf."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap the filter label.",
+      "h2": "Confirm the size and the spare.",
+      "body": [
+        "Next change is April 2027."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FILTER",
+            [
+              "16 x 25 x 4",
+              "MERV 11",
+              "Every 6 months",
+              "Spare on the basement shelf"
+            ]
+          ],
+          [
+            "user",
+            "Save the filter size, the interval, and the spare."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "4-inch 16 x 25 x 4 MERV 11, replaced every 6 months",
+              "Last changed October 14, 2026; next due April 2027; spare by the furnace"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "In the hardware aisle.",
+      "h2": "Which filter, and is it due?",
+      "body": [
+        "Last changed October 14 at the tune-up."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What filter does the furnace take, and when is it due?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "A 4-inch media filter, 16 x 25 x 4, MERV 11, replaced every 6 months.\n\nIt was last changed October 14, 2026 at the tune-up, so the next is due April 2027.\n\nOne spare is on the basement shelf by the furnace."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The size outlived the hardware trip.",
+      "h2": "Send this to your partner.",
+      "body": [
+        "Spare is on the basement shelf by the furnace."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What filter does the furnace take, and when is it due?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "A 4-inch media filter, 16 x 25 x 4, MERV 11, replaced every 6 months.\n\nIt was last changed October 14, 2026 at the tune-up, so the next is due April 2027.\n\nOne spare is on the basement shelf by the furnace."
+          ]
+        ]
+      ]
+    }
+  ]
+}

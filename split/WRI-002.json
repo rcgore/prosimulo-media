@@ -1,0 +1,172 @@
+{
+  "id": "WRI-002",
+  "item": "The Lighthouse Keeper's Daughter — Series Bible",
+  "link": "prosimulo.ai/series-bible",
+  "title": "Is she left-handed?",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "One trait, twenty-two chapters.",
+      "h2": "Is Nora left-handed?",
+      "body": [
+        "The rule is to check every logbook scene."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save that Nora is left-handed, and where it shows."
+          ],
+          [
+            "review",
+            "Ready to save to The Lighthouse Keeper's Daughter — Series Bible",
+            [
+              "Nora writes with her left hand; ink often on the outer edge",
+              "Check every logbook scene, including the 1905 private logbook"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Is Nora left-handed, and where does it show?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "Yes. She writes with her left hand and often has ink on the outer edge of it.\n\nThe bible says to check every logbook scene, including the official log from 1898 and her private logbook from 1905, the evidence at the 1912 inquiry."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The rule",
+      "h1": "A continuity note, at the laptop.",
+      "h2": "She writes with her left hand.",
+      "body": [
+        "Ink on the outer edge of that hand."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The rule"
+          ],
+          [
+            "user",
+            "Nora is left-handed."
+          ],
+          [
+            "user",
+            "She writes the private logbook left-handed."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Add the private logbook.",
+      "h2": "Begun in 1905, blue school notebook.",
+      "body": [
+        "It becomes evidence at the 1912 inquiry."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save that Nora is left-handed, and where it shows."
+          ],
+          [
+            "review",
+            "Ready to save to The Lighthouse Keeper's Daughter — Series Bible",
+            [
+              "Nora writes with her left hand; ink often on the outer edge",
+              "Check every logbook scene, including the 1905 private logbook"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to The Lighthouse Keeper's Daughter — Series Bible"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "Months later, a logbook scene.",
+      "h2": "Where does the left hand show?",
+      "body": [
+        "Official log, 1898, and the private one, 1905."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Is Nora left-handed, and where does it show?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "Yes. She writes with her left hand and often has ink on the outer edge of it.\n\nThe bible says to check every logbook scene, including the official log from 1898 and her private logbook from 1905, the evidence at the 1912 inquiry."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The rule outlived the chapter.",
+      "h2": "Send this to your critique partner.",
+      "body": [
+        "Check the hand in every logbook scene."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Is Nora left-handed, and where does it show?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "Yes. She writes with her left hand and often has ink on the outer edge of it.\n\nThe bible says to check every logbook scene, including the official log from 1898 and her private logbook from 1905, the evidence at the 1912 inquiry."
+          ]
+        ]
+      ]
+    }
+  ]
+}

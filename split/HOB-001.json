@@ -1,0 +1,172 @@
+{
+  "id": "HOB-001",
+  "item": "Vegetable Garden Log",
+  "link": "prosimulo.ai/vegetable-garden",
+  "title": "Which tomatoes did best?",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Which tomatoes did best?",
+      "h2": "You order the same ones every January.",
+      "body": [
+        "Last year's pounds are still in the log."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the 2026 pounds per plant."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "2026 pounds per plant: Celebrity 17, Sungold 15.5, Juliet 13",
+              "Cherokee Purple 9; Brandywine 6, after 5.5 in 2025"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ],
+          [
+            "tag",
+            "Next January · new chat"
+          ],
+          [
+            "user",
+            "Which tomatoes did best last year?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "Celebrity, at 17 lb from one disease-free plant.\n\nThen Sungold at 15.5 lb a plant, Juliet 13 and Cherokee Purple 9."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The harvest",
+      "h1": "Weighing the harvest.",
+      "h2": "Celebrity, 17 pounds, one plant.",
+      "body": [
+        "Brandywine came in at 6."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The harvest"
+          ],
+          [
+            "user",
+            "Celebrity 17 lb from one plant."
+          ],
+          [
+            "user",
+            "Brandywine just 6."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the pounds per plant.",
+      "h2": "Celebrity first, Brandywine last.",
+      "body": [
+        "Eight plants, 98 pounds, up from 80."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the 2026 pounds per plant."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "2026 pounds per plant: Celebrity 17, Sungold 15.5, Juliet 13",
+              "Cherokee Purple 9; Brandywine 6, after 5.5 in 2025"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Next January",
+      "h1": "Ordering seed, at the table.",
+      "h2": "Which ones did best last year?",
+      "body": [
+        "Celebrity led. Brandywine was last again."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Ordering seed"
+          ],
+          [
+            "user",
+            "Which tomatoes did best last year?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "Celebrity, at 17 lb from one disease-free plant.\n\nThen Sungold at 15.5 lb a plant, Juliet 13 and Cherokee Purple 9.\n\nBrandywine was last again at 6 lb, after 5.5 in 2025.\n\nAll 8 plants gave 98 lb, up from 80."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Same sitting. Order from the log.",
+      "h2": "Celebrity led at 17 pounds.",
+      "body": [
+        "Sungold 15.5, Juliet 13, Cherokee Purple 9."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Same sitting"
+          ],
+          [
+            "user",
+            "Which tomatoes did best last year?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "Celebrity, at 17 lb from one disease-free plant.\n\nThen Sungold at 15.5 lb a plant, Juliet 13 and Cherokee Purple 9.\n\nBrandywine was last again at 6 lb, after 5.5 in 2025.\n\nAll 8 plants gave 98 lb, up from 80."
+          ]
+        ]
+      ]
+    }
+  ]
+}

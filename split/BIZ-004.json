@@ -1,0 +1,226 @@
+{
+  "id": "BIZ-004",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "Will it fit in the overhead bin?",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Will it fit in the overhead bin?",
+      "h2": "Say the inches. Not every airline.",
+      "body": [
+        "The size page still has the exact line."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the carry-on dimensions and what we can say."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Waypoint 38: 21.7 × 14.0 × 9.0 inches including wheels and handles",
+              "Never claim every airline. Requirements vary; travelers check their carrier"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Two months later · new chat"
+          ],
+          [
+            "user",
+            "Will it fit in the overhead bin, and what can we say?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Never claim it's accepted by every airline.\n\nSay the exact dimensions, 21.7 × 14.0 × 9.0 inches including wheels and handles, and note that carry-on requirements vary by airline, aircraft, route and fare, so travelers should check their carrier."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The spec",
+      "h1": "The spec, on the desk.",
+      "h2": "21.7 by 14.0 by 9.0 inches.",
+      "body": [
+        "Including wheels and handles. 38 liters, 7.4 lb."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The spec"
+          ],
+          [
+            "user",
+            "21.7 × 14.0 × 9.0 inches, including wheels and handles."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The size page"
+          ],
+          [
+            "user",
+            "Size page: no airline-acceptance claim. Travelers check their carrier."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Save what the size page can say.",
+      "h2": "Exact dimensions, plus the caveat.",
+      "body": [
+        "Carrier rules vary. Say the inches."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The spec"
+          ],
+          [
+            "user",
+            "21.7 × 14.0 × 9.0 inches, including wheels and handles."
+          ],
+          [
+            "user",
+            "Size page: no airline-acceptance claim. Travelers check their carrier."
+          ]
+        ],
+        [
+          [
+            "user",
+            "Save the carry-on dimensions and what we can say."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Waypoint 38: 21.7 × 14.0 × 9.0 inches including wheels and handles",
+              "Never claim every airline. Requirements vary; travelers check their carrier"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Two months later",
+      "h1": "Two months later, the ad asks.",
+      "h2": "What can we actually say?",
+      "body": [
+        "The inches, and that travelers should check."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The spec"
+          ],
+          [
+            "user",
+            "The size page is open. Someone wants a line that it fits every airline."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The size page"
+          ],
+          [
+            "user",
+            "Will it fit in the overhead bin, and what can we say?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Never claim it's accepted by every airline.\n\nSay the exact dimensions, 21.7 × 14.0 × 9.0 inches including wheels and handles, and note that carry-on requirements vary by airline, aircraft, route and fare, so travelers should check their carrier."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The caveat outlived the draft.",
+      "h2": "Send this to your copywriter.",
+      "body": [
+        "Never claim it's accepted by every airline."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "When it was saved"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Waypoint 38: 21.7 × 14.0 × 9.0 inches including wheels and handles",
+              "Never claim every airline. Requirements vary; travelers check their carrier"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Will it fit in the overhead bin, and what can we say?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Never claim it's accepted by every airline.\n\nSay the exact dimensions, 21.7 × 14.0 × 9.0 inches including wheels and handles, and note that carry-on requirements vary by airline, aircraft, route and fare, so travelers should check their carrier."
+          ]
+        ]
+      ]
+    }
+  ]
+}

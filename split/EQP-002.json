@@ -1,0 +1,192 @@
+{
+  "id": "EQP-002",
+  "item": "Heavy Machinery - D5 Dozer",
+  "link": "prosimulo.ai/d5-dozer",
+  "title": "When was the last major service?",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "The dealer asks when the last PM was.",
+      "h2": "October 4, at 2,004 hours.",
+      "body": [
+        "The work order is still the answer."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "WORK ORDER",
+            [
+              "PM4, 2,000-hour service",
+              "October 4, 2026",
+              "2,004 hours",
+              "$4,860, no problems"
+            ]
+          ],
+          [
+            "user",
+            "Save the PM4 work order and the next checkpoint."
+          ],
+          [
+            "review",
+            "Ready to save to Heavy Machinery - D5 Dozer",
+            [
+              "PM4 completed October 4, 2026 at 2,004 hours, $4,860, no problems reported",
+              "Next is PM1 at 2,250 hours"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "tag",
+            "Two months later · new chat"
+          ],
+          [
+            "user",
+            "When was the last major service, and what's next?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "The PM4 2,000-hour service, October 4, 2026, at 2,004 hours: $4,860, and the dealer reported no problems.\n\nNext is PM1 at 2,250 hours."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "On site",
+      "h1": "On site, before the photo.",
+      "h2": "PM4 was the 2,000-hour service.",
+      "body": [
+        "Next checkpoint is PM1 at 2,250 hours."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On site"
+          ],
+          [
+            "user",
+            "PM4 at 2,004 hours, October 4."
+          ],
+          [
+            "user",
+            "Next PM1 at 2,250."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap the work order.",
+      "h2": "$4,860, and no problems found.",
+      "body": [
+        "October 4, 2026, at 2,004 hours."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "WORK ORDER",
+            [
+              "PM4, 2,000-hour service",
+              "October 4, 2026",
+              "2,004 hours",
+              "$4,860, no problems"
+            ]
+          ],
+          [
+            "user",
+            "Save the PM4 work order and the next checkpoint."
+          ],
+          [
+            "review",
+            "Ready to save to Heavy Machinery - D5 Dozer",
+            [
+              "PM4 completed October 4, 2026 at 2,004 hours, $4,860, no problems reported",
+              "Next is PM1 at 2,250 hours"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Heavy Machinery - D5 Dozer"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Two months later",
+      "h1": "Two months later, on site again.",
+      "h2": "When was the last major service?",
+      "body": [
+        "PM4. Next is PM1 at 2,250."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Two months later · new chat"
+          ],
+          [
+            "user",
+            "When was the last major service, and what's next?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "The PM4 2,000-hour service, October 4, 2026, at 2,004 hours: $4,860, and the dealer reported no problems.\n\nNext is PM1 at 2,250 hours."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The meter still says what's next.",
+      "h2": "Send this to your operator.",
+      "body": [
+        "The dealer reported no problems."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "When was the last major service, and what's next?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "The PM4 2,000-hour service, October 4, 2026, at 2,004 hours: $4,860, and the dealer reported no problems.\n\nNext is PM1 at 2,250 hours."
+          ]
+        ]
+      ]
+    }
+  ]
+}

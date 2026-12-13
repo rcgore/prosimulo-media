@@ -1,0 +1,172 @@
+{
+  "id": "STU-004",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "Sources I rejected",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Why didn't you use that source?",
+      "h2": "You wrote the reason down.",
+      "body": [
+        "The professor's question has an answer waiting."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the sources you rejected, and why."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Rejected a popular history site: no author, no citations, dates conflict",
+              "Rejected a Dust Bowl documentary: whole region, not Lakeview County"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "When you're asked · new chat"
+          ],
+          [
+            "user",
+            "Which sources did I reject, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Three.\n\nA Dust Bowl documentary covers the whole region, not Lakeview County, and the instructor prefers print; kept as background."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The website",
+      "h1": "On the phone, dropping a source.",
+      "h2": "No author, and the dates conflict.",
+      "body": [
+        "The website doesn't match the extension reports."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The website"
+          ],
+          [
+            "user",
+            "Skipping the history website: no author, wrong dates."
+          ],
+          [
+            "user",
+            "And the documentary covers the whole region."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Add the documentary.",
+      "h2": "It covers the whole region, not the county.",
+      "body": [
+        "Kept as background. The instructor wants print."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the sources you rejected, and why."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Rejected a popular history site: no author, no citations, dates conflict",
+              "Rejected a Dust Bowl documentary: whole region, not Lakeview County"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "When you're asked",
+      "h1": "The professor asks.",
+      "h2": "Which sources did you reject?",
+      "body": [
+        "Three, each with a reason."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "When you're asked · new chat"
+          ],
+          [
+            "user",
+            "Which sources did I reject, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Three.\n\nA Dust Bowl documentary covers the whole region, not Lakeview County, and the instructor prefers print; kept as background.\n\nA popular history website had no author, no citations and dates that conflict with the extension reports.\n\nA 1950s textbook had outdated framing, no footnotes and nothing county-specific."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The rejections outlived the draft.",
+      "h2": "Send this to a classmate.",
+      "body": [
+        "Website, documentary, and a 1950s textbook."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Which sources did I reject, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Three.\n\nA Dust Bowl documentary covers the whole region, not Lakeview County, and the instructor prefers print; kept as background.\n\nA popular history website had no author, no citations and dates that conflict with the extension reports.\n\nA 1950s textbook had outdated framing, no footnotes and nothing county-specific."
+          ]
+        ]
+      ]
+    }
+  ]
+}

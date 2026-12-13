@@ -1,0 +1,192 @@
+{
+  "id": "REN-002",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Will it fit through the door?",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Will the bathroom door still open?",
+      "h2": "The opening is 28 inches.",
+      "body": [
+        "A 24-inch vanity leaves about 3 inches."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "DOOR",
+            [
+              "Opening 28 inches",
+              "Door swings into the room",
+              "Clears a 24-inch vanity by about 3 inches",
+              "Vanity max 24 wide, 18 deep"
+            ]
+          ],
+          [
+            "user",
+            "Save the door opening and the vanity that fits."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Door opening 28 inches, swings into the room",
+              "A 24-inch vanity clears by about 3 inches; max 24 wide by 18 deep"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What size vanity fits, and how much room does the door leave?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "A vanity up to 24 inches wide and 18 inches deep.\n\nThe door opening is 28 inches and swings into the room; with a 24-inch vanity, it clears the vanity front by about 3 inches."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "At the door",
+      "h1": "At the door, before the photo.",
+      "h2": "It swings in. The opening is 28.",
+      "body": [
+        "A 24-inch front clears by about 3 inches."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the door"
+          ],
+          [
+            "user",
+            "Door opening 28 inches, swings in. Clears a 24-inch vanity by about 3 inches."
+          ],
+          [
+            "user",
+            "Vanity space max 24 wide, 18 deep."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap the opening.",
+      "h2": "Confirm the vanity max with it.",
+      "body": [
+        "24 inches wide, 18 inches deep."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "DOOR",
+            [
+              "Opening 28 inches",
+              "Door swings into the room",
+              "Clears a 24-inch vanity by about 3 inches",
+              "Vanity max 24 wide, 18 deep"
+            ]
+          ],
+          [
+            "user",
+            "Save the door opening and the vanity that fits."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Door opening 28 inches, swings into the room",
+              "A 24-inch vanity clears by about 3 inches; max 24 wide by 18 deep"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "What size vanity fits?",
+      "h2": "24 wide, 18 deep, door still clears.",
+      "body": [
+        "The door swings in and still clears the front."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What size vanity fits, and how much room does the door leave?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "A vanity up to 24 inches wide and 18 inches deep.\n\nThe door opening is 28 inches and swings into the room; with a 24-inch vanity, it clears the vanity front by about 3 inches."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The clearance outlived the showroom.",
+      "h2": "Send this to your partner.",
+      "body": [
+        "About 3 inches between door and vanity."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What size vanity fits, and how much room does the door leave?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "A vanity up to 24 inches wide and 18 inches deep.\n\nThe door opening is 28 inches and swings into the room; with a 24-inch vanity, it clears the vanity front by about 3 inches."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "BIZ-001",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "Where did we leave Work Trip Ready?",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Where did we leave Work Trip Ready?",
+      "h2": "Approved, but not cleared to launch.",
+      "body": [
+        "The budget and the rules are still there."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Work Trip Ready decision to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "$60,000: Meta Reels $36,000, ChatGPT Ads $15,000, Google AI $9,000",
+              "Continue while CAC stays under $85 and ROAS above 3.5"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Two weeks later · new chat"
+          ],
+          [
+            "user",
+            "Where did we leave Work Trip Ready?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Work Trip Ready is approved but not cleared to launch.\n\nBudget: $60,000, approved Oct 4. Meta Reels $36,000, ChatGPT Ads $15,000, Google AI $9,000\n\nRules: continue at CAC ≤ $85 and ROAS ≥ 3.5; step in at once for any claim or compliance issue\n\nStill open: final approval of the six corrected creative files"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The decision",
+      "h1": "Friday's decision, Monday's question.",
+      "h2": "$60,000, mostly Meta Reels.",
+      "body": [
+        "ChatGPT and Google stay tests."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Let's go with the full $60k. Most on Meta Reels; ChatGPT and Google can be tests."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The rules"
+          ],
+          [
+            "user",
+            "Keep going while CAC stays under $85 and ROAS above 3.5. Stop for any compliance issue."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "The rules go in with the budget.",
+      "h2": "Confirm both before anyone launches.",
+      "body": [
+        "CAC under $85 and ROAS above 3.5."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Let's go with the full $60k. Most on Meta Reels; ChatGPT and Google can be tests."
+          ],
+          [
+            "user",
+            "Keep going while CAC stays under $85 and ROAS above 3.5. Stop for any compliance issue."
+          ]
+        ],
+        [
+          [
+            "user",
+            "Save the Work Trip Ready decision to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "$60,000: Meta Reels $36,000, ChatGPT Ads $15,000, Google AI $9,000",
+              "Continue while CAC stays under $85 and ROAS above 3.5"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Two weeks later",
+      "h1": "A new chat, two weeks later.",
+      "h2": "The six files are still open.",
+      "body": [
+        "Approved October 4. Not cleared to launch."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Approved October 4. Final creative on the six files is still open."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Two weeks on"
+          ],
+          [
+            "user",
+            "Where did we leave Work Trip Ready?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Work Trip Ready is approved but not cleared to launch.\n\nBudget: $60,000, approved Oct 4. Meta Reels $36,000, ChatGPT Ads $15,000, Google AI $9,000\n\nRules: continue at CAC ≤ $85 and ROAS ≥ 3.5; step in at once for any claim or compliance issue\n\nStill open: final approval of the six corrected creative files"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The decision outlived the chat.",
+      "h2": "Send this to your team.",
+      "body": [
+        "Budget, rules, and the files still waiting."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "When it was saved"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "$60,000: Meta Reels $36,000, ChatGPT Ads $15,000, Google AI $9,000",
+              "Continue while CAC stays under $85 and ROAS above 3.5"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Where did we leave Work Trip Ready?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Work Trip Ready is approved but not cleared to launch.\n\nBudget: $60,000, approved Oct 4. Meta Reels $36,000, ChatGPT Ads $15,000, Google AI $9,000\n\nRules: continue at CAC ≤ $85 and ROAS ≥ 3.5; step in at once for any claim or compliance issue\n\nStill open: final approval of the six corrected creative files"
+          ]
+        ]
+      ]
+    }
+  ]
+}

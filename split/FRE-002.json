@@ -1,0 +1,172 @@
+{
+  "id": "FRE-002",
+  "item": "Client — Cedar & Pine Bakery Rebrand",
+  "link": "prosimulo.ai/cedar-pine",
+  "title": "Who approves what",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Two owners, two kinds of yes.",
+      "h2": "Design is not the same as cost.",
+      "body": [
+        "Months later you don't ask the wrong one."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save who approves design and who approves cost."
+          ],
+          [
+            "review",
+            "Ready to save to Client — Cedar & Pine Bakery Rebrand",
+            [
+              "Marta approves design choices",
+              "Dev approves anything that changes cost; both copied on approvals"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Who approves designs and who approves costs?"
+          ],
+          [
+            "got",
+            "Retrieved from Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "ai",
+            "Marta approves design choices; Dev approves anything that changes cost. Both must be copied on approvals.\n\nYour lesson: splitting approvals that way worked well."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The note",
+      "h1": "The contact note, at the desk.",
+      "h2": "Marta says yes to design.",
+      "body": [
+        "Dev says yes when the cost changes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Design"
+          ],
+          [
+            "user",
+            "Marta approves design."
+          ],
+          [
+            "user",
+            "Dev approves anything that costs money."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save both kinds of approval.",
+      "h2": "And copy both of them.",
+      "body": [
+        "Confirm who signs before you send the work."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save who approves design and who approves cost."
+          ],
+          [
+            "review",
+            "Ready to save to Client — Cedar & Pine Bakery Rebrand",
+            [
+              "Marta approves design choices",
+              "Dev approves anything that changes cost; both copied on approvals"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Client — Cedar & Pine Bakery Rebrand"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "Who says yes to this?",
+      "h2": "Marta for design, Dev for cost.",
+      "body": [
+        "Both must be copied on approvals."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Who approves designs and who approves costs?"
+          ],
+          [
+            "got",
+            "Retrieved from Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "ai",
+            "Marta approves design choices; Dev approves anything that changes cost. Both must be copied on approvals.\n\nYour lesson: splitting approvals that way worked well."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The split outlived the project chat.",
+      "h2": "Send this to another freelancer.",
+      "body": [
+        "Splitting approvals that way worked well."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Who approves designs and who approves costs?"
+          ],
+          [
+            "got",
+            "Retrieved from Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "ai",
+            "Marta approves design choices; Dev approves anything that changes cost. Both must be copied on approvals.\n\nYour lesson: splitting approvals that way worked well."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "BOA-002",
+  "item": "Cool Change",
+  "link": "prosimulo.ai/sabre-45",
+  "title": "Fuel this year",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "What did a dozen fill-ups add up to?",
+      "h2": "Two receipts start the year.",
+      "body": [
+        "The total is still there months later."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FUEL RECEIPT",
+            [
+              "298 gallons at $6.28",
+              "Cap Sante, June 20",
+              "Marine diesel"
+            ]
+          ],
+          [
+            "user",
+            "Save the June and September fill-ups."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "June 20: 298 gallons at $6.28, Cap Sante Marina Fuel Dock",
+              "September 17: 318 gallons at $7.92, Roche Harbor Fuel Dock"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What did we spend on fuel in 2026?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "$23,847.19 for 3,325 gallons over 11 fill-ups, about $7.17 a gallon.\n\nPrices ran from $6.28 at Cap Sante on June 20 to $7.92 at Roche Harbor on September 17."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "At the fuel dock",
+      "h1": "At the fuel dock.",
+      "h2": "June at Cap Sante, September at Roche.",
+      "body": [
+        "$6.28 a gallon, then $7.92."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the fuel dock"
+          ],
+          [
+            "user",
+            "298 gallons at $6.28, Cap Sante, June 20."
+          ],
+          [
+            "user",
+            "318 gallons at $7.92, Roche Harbor, September 17."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap this fill-up too.",
+      "h2": "318 gallons at Roche Harbor.",
+      "body": [
+        "September 17, $7.92 a gallon."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FUEL RECEIPT",
+            [
+              "318 gallons at $7.92",
+              "Roche Harbor, September 17",
+              "Marine diesel"
+            ]
+          ],
+          [
+            "user",
+            "Save the June and September fill-ups."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "June 20: 298 gallons at $6.28, Cap Sante Marina Fuel Dock",
+              "September 17: 318 gallons at $7.92, Roche Harbor Fuel Dock"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "What did fuel cost in 2026?",
+      "h2": "Eleven fill-ups, one total.",
+      "body": [
+        "Prices ran from $6.28 to $7.92."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What did we spend on fuel in 2026?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "$23,847.19 for 3,325 gallons over 11 fill-ups, about $7.17 a gallon.\n\nPrices ran from $6.28 at Cap Sante on June 20 to $7.92 at Roche Harbor on September 17.\n\nThat's 385 fewer gallons than 2025, but $6,183.87 more."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Fewer gallons. A bigger bill.",
+      "h2": "Send this to your cruising partner.",
+      "body": [
+        "385 fewer gallons than 2025, and $6,183.87 more."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What did we spend on fuel in 2026?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "$23,847.19 for 3,325 gallons over 11 fill-ups, about $7.17 a gallon.\n\nPrices ran from $6.28 at Cap Sante on June 20 to $7.92 at Roche Harbor on September 17.\n\nThat's 385 fewer gallons than 2025, but $6,183.87 more."
+          ]
+        ]
+      ]
+    }
+  ]
+}

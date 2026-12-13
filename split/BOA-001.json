@@ -1,0 +1,192 @@
+{
+  "id": "BOA-001",
+  "item": "Cool Change",
+  "link": "prosimulo.ai/sabre-45",
+  "title": "What does an hour at the helm cost in fuel?",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "What does an hour at the helm cost?",
+      "h2": "Not the gallon price. The hour.",
+      "body": [
+        "The receipt and the meter still answer it."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FUEL RECEIPT",
+            [
+              "301 gallons at $7.71",
+              "Cap Sante, October 1",
+              "Hour meter 611",
+              "145 hours this season"
+            ]
+          ],
+          [
+            "user",
+            "Save the October 1 receipt and the hour meter."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "October 1: 301 gallons at $7.71, Cap Sante Marina Fuel Dock",
+              "Hour meter 611; 145 hours from June 1 to October 1"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What does an hour at the helm cost in fuel?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "About 22.5 gallons an hour, every season: 13,800 gallons over 611 engine hours.\n\nIn 2026 that was about $164 an hour in fuel, at an average $7.17 a gallon."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "At the fuel dock",
+      "h1": "At the fuel dock.",
+      "h2": "301 gallons, meter at 611.",
+      "body": [
+        "Cap Sante, October 1, $7.71 a gallon."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the fuel dock"
+          ],
+          [
+            "user",
+            "301 gallons at $7.71, Cap Sante, October 1."
+          ],
+          [
+            "user",
+            "Hour meter at 611."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap the receipt and the meter.",
+      "h2": "301 gallons, 611 hours.",
+      "body": [
+        "Cap Sante, October 1, and the season's hours."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FUEL RECEIPT",
+            [
+              "301 gallons at $7.71",
+              "Cap Sante, October 1",
+              "Hour meter 611",
+              "145 hours this season"
+            ]
+          ],
+          [
+            "user",
+            "Save the October 1 receipt and the hour meter."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "October 1: 301 gallons at $7.71, Cap Sante Marina Fuel Dock",
+              "Hour meter 611; 145 hours from June 1 to October 1"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "Months later, at the laptop.",
+      "h2": "What does an hour cost in fuel?",
+      "body": [
+        "Same gallons per hour, every season."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What does an hour at the helm cost in fuel?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "About 22.5 gallons an hour, every season: 13,800 gallons over 611 engine hours.\n\nIn 2026 that was about $164 an hour in fuel, at an average $7.17 a gallon.\n\nIn 2025, at $4.76, it was about $107 an hour."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "About $164 an hour in 2026.",
+      "h2": "Send this to your cruising partner.",
+      "body": [
+        "22.5 gallons an hour, from 611 engine hours."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What does an hour at the helm cost in fuel?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "About 22.5 gallons an hour, every season: 13,800 gallons over 611 engine hours.\n\nIn 2026 that was about $164 an hour in fuel, at an average $7.17 a gallon.\n\nIn 2025, at $4.76, it was about $107 an hour."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "MOV-001",
+  "item": "Family Move — Spring 2027",
+  "link": "prosimulo.ai/family-move",
+  "title": "The box that rides in the car",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Don't let the passports ride the truck.",
+      "h2": "The box goes in the car.",
+      "body": [
+        "On May 13 the list is still there."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FIREPROOF BOX",
+            [
+              "Passports",
+              "Birth certificates",
+              "House closing papers",
+              "Car titles"
+            ]
+          ],
+          [
+            "user",
+            "Save the fireproof box: it rides in the car, not the truck."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Fireproof box: passports, birth certificates, closing papers, car titles",
+              "The box travels in the car, not the truck"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ],
+          [
+            "tag",
+            "May 13 · new chat"
+          ],
+          [
+            "user",
+            "It's May 13. What has to go in the car, not on the truck?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "The fireproof box from the home office, with the passports, birth certificates, house closing papers and car titles; it travels in the car, not the truck.\n\nAlso in the cars: sheets and towels, chargers, a basic kitchen box, dog food and bowls, the important documents folder and a few days of clothes."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Packing",
+      "h1": "Packing the house.",
+      "h2": "The box is not a truck item.",
+      "body": [
+        "Passports, certificates, closing papers, titles."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Packing the house"
+          ],
+          [
+            "user",
+            "Passports, birth certificates, closing papers, car titles: fireproof box."
+          ],
+          [
+            "user",
+            "It travels in the car, not the truck."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap the box that rides in the car.",
+      "h2": "Confirm what is inside it.",
+      "body": [
+        "Home office box. Car, not the moving truck."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FIREPROOF BOX",
+            [
+              "Passports",
+              "Birth certificates",
+              "House closing papers",
+              "Car titles"
+            ]
+          ],
+          [
+            "user",
+            "Save the fireproof box: it rides in the car, not the truck."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Fireproof box: passports, birth certificates, closing papers, car titles",
+              "The box travels in the car, not the truck"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "May 13",
+      "h1": "It's May 13.",
+      "h2": "What cannot go on the truck?",
+      "body": [
+        "The fireproof box, plus the first-night things."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "May 13 · new chat"
+          ],
+          [
+            "user",
+            "It's May 13. What has to go in the car, not on the truck?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "The fireproof box from the home office, with the passports, birth certificates, house closing papers and car titles; it travels in the car, not the truck.\n\nAlso in the cars: sheets and towels, chargers, a basic kitchen box, dog food and bowls, the important documents folder and a few days of clothes."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The box outlived the packing chat.",
+      "h2": "Send this to your partner.",
+      "body": [
+        "Car titles and passports stay with you."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "It's May 13. What has to go in the car, not on the truck?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "The fireproof box from the home office, with the passports, birth certificates, house closing papers and car titles; it travels in the car, not the truck.\n\nAlso in the cars: sheets and towels, chargers, a basic kitchen box, dog food and bowls, the important documents folder and a few days of clothes."
+          ]
+        ]
+      ]
+    }
+  ]
+}

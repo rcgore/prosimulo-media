@@ -1,0 +1,192 @@
+{
+  "id": "INV-002",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "One photo, a priced list",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "One photo of the living room.",
+      "h2": "The art is the valuable thing.",
+      "body": [
+        "Months later the room still has a total."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "GREAT ROOM",
+            [
+              "Light-neutral sofa",
+              "Two patterned armchairs",
+              "Large neutral rug",
+              "Bar, four stools, abstract art"
+            ]
+          ],
+          [
+            "user",
+            "Save the Great Room photo and the four values with proof."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Framed abstract artwork $35,000, from the September 2026 appraisal",
+              "Rug $7,500 with receipt; sofa $6,000; armchairs $4,000 the pair"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What's the most valuable thing in the Great Room, and what's the room worth?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The framed abstract artwork, appraised at $35,000 in September 2026.\n\nThe Great Room's 15 items total $67,700 now that the leather lounge chair has moved to the Office."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "In the room",
+      "h1": "In the Great Room.",
+      "h2": "Four pieces have proof behind them.",
+      "body": [
+        "The rest of the room stays an estimate."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the Great Room"
+          ],
+          [
+            "user",
+            "Here's the Great Room."
+          ],
+          [
+            "user",
+            "Add the four with proof behind the value. The rest are estimates."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap the room.",
+      "h2": "Confirm the four with proof.",
+      "body": [
+        "Appraisal, receipt, and two purchase prices."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "GREAT ROOM",
+            [
+              "Light-neutral sofa",
+              "Two patterned armchairs",
+              "Large neutral rug",
+              "Bar, four stools, abstract art"
+            ]
+          ],
+          [
+            "user",
+            "Save the Great Room photo and the four values with proof."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Framed abstract artwork $35,000, from the September 2026 appraisal",
+              "Rug $7,500 with receipt; sofa $6,000; armchairs $4,000 the pair"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "What's the room worth now?",
+      "h2": "The artwork leads, at $35,000.",
+      "body": [
+        "Fifteen items, $67,700 after the chair moved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What's the most valuable thing in the Great Room, and what's the room worth?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The framed abstract artwork, appraised at $35,000 in September 2026.\n\nThe Great Room's 15 items total $67,700 now that the leather lounge chair has moved to the Office.\n\nNext: the rug ($7,500, with a receipt), the sofa ($6,000) and the pair of armchairs ($4,000)."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The total outlived the photo.",
+      "h2": "Send this to your partner.",
+      "body": [
+        "Rug $7,500, sofa $6,000, chairs $4,000."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What's the most valuable thing in the Great Room, and what's the room worth?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The framed abstract artwork, appraised at $35,000 in September 2026.\n\nThe Great Room's 15 items total $67,700 now that the leather lounge chair has moved to the Office.\n\nNext: the rug ($7,500, with a receipt), the sofa ($6,000) and the pair of armchairs ($4,000)."
+          ]
+        ]
+      ]
+    }
+  ]
+}

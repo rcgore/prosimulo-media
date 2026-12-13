@@ -1,0 +1,172 @@
+{
+  "id": "STA-002",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "The tax ID, without the number",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Where is the tax ID?",
+      "h2": "Not in the chat. With the accountant.",
+      "body": [
+        "The number was never what you saved."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save where the tax ID is kept, not the number."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "EIN obtained online September 10, for the bank and client forms",
+              "The number stays with the accountant and the bank, not in ProSimulo"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Where's our tax ID kept?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "With the accountant and in the bank's records, not in ProSimulo.\n\nThe EIN was obtained online September 10; the scan of the EIN letter is with the accountant."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The letter",
+      "h1": "The letter, at the laptop.",
+      "h2": "Obtained online September 10.",
+      "body": [
+        "Needed for the bank account and client forms."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The letter"
+          ],
+          [
+            "user",
+            "EIN received."
+          ],
+          [
+            "user",
+            "The number stays with the accountant and the bank."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save where it lives.",
+      "h2": "Not the number itself.",
+      "body": [
+        "The EIN letter scan stays with the accountant."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save where the tax ID is kept, not the number."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "EIN obtained online September 10, for the bank and client forms",
+              "The number stays with the accountant and the bank, not in ProSimulo"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "Months later, someone asks.",
+      "h2": "Where is our tax ID kept?",
+      "body": [
+        "Accountant and the bank. Not in ProSimulo."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Where's our tax ID kept?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "With the accountant and in the bank's records, not in ProSimulo.\n\nThe EIN was obtained online September 10; the scan of the EIN letter is with the accountant."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The location outlived the letter.",
+      "h2": "Send this to a friend starting out.",
+      "body": [
+        "September 10. The scan is with the accountant."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Where's our tax ID kept?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "With the accountant and in the bank's records, not in ProSimulo.\n\nThe EIN was obtained online September 10; the scan of the EIN letter is with the accountant."
+          ]
+        ]
+      ]
+    }
+  ]
+}

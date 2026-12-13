@@ -1,0 +1,192 @@
+{
+  "id": "REN-004",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "The toilet rough-in",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Will the new toilet match the wall?",
+      "h2": "The rough-in is 12 inches.",
+      "body": [
+        "The one you ordered is a 12-inch model."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "ROUGH-IN",
+            [
+              "12 inches",
+              "Finished wall to flange center",
+              "Toilet TL-12-EL ordered",
+              "Elongated, comfort height"
+            ]
+          ],
+          [
+            "user",
+            "Save the 12-inch rough-in and the toilet we ordered."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Toilet rough-in: 12 inches from the finished back wall to the flange center",
+              "TL-12-EL ordered November 12: elongated, comfort height, 12-inch rough-in"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "After the order · new chat"
+          ],
+          [
+            "user",
+            "What's our toilet rough-in, and does the toilet we ordered match?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "12 inches from the finished back wall to the center of the flange.\n\nThe TL-12-EL you ordered is a 12-inch rough-in, elongated, comfort height, so it matches."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "At the flange",
+      "h1": "At the flange, before the photo.",
+      "h2": "Twelve inches, wall to center.",
+      "body": [
+        "That's the measurement the order has to match."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the flange"
+          ],
+          [
+            "user",
+            "Rough-in 12 inches, wall to flange."
+          ],
+          [
+            "user",
+            "Ordered the TL-12-EL, 12-inch rough-in."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap the rough-in.",
+      "h2": "Confirm the TL-12-EL matches.",
+      "body": [
+        "Ordered November 12. Elongated, comfort height."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "ROUGH-IN",
+            [
+              "12 inches",
+              "Finished wall to flange center",
+              "Toilet TL-12-EL ordered",
+              "Elongated, comfort height"
+            ]
+          ],
+          [
+            "user",
+            "Save the 12-inch rough-in and the toilet we ordered."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Toilet rough-in: 12 inches from the finished back wall to the flange center",
+              "TL-12-EL ordered November 12: elongated, comfort height, 12-inch rough-in"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "After the order",
+      "h1": "The toilet is already ordered.",
+      "h2": "Does the rough-in match?",
+      "body": [
+        "12 inches, and the TL-12-EL is 12 inches."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "After the order · new chat"
+          ],
+          [
+            "user",
+            "What's our toilet rough-in, and does the toilet we ordered match?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "12 inches from the finished back wall to the center of the flange.\n\nThe TL-12-EL you ordered is a 12-inch rough-in, elongated, comfort height, so it matches."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The match outlived the order chat.",
+      "h2": "Send this to your partner.",
+      "body": [
+        "Elongated, comfort height, 1.28 gallons."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What's our toilet rough-in, and does the toilet we ordered match?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "12 inches from the finished back wall to the center of the flange.\n\nThe TL-12-EL you ordered is a 12-inch rough-in, elongated, comfort height, so it matches."
+          ]
+        ]
+      ]
+    }
+  ]
+}

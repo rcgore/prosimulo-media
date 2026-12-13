@@ -1,0 +1,192 @@
+{
+  "id": "INV-003",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "The rug receipt",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Could you prove what the rug cost?",
+      "h2": "The receipt is $7,500.",
+      "body": [
+        "August 2026, Cliffside Rug Co."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "RUG RECEIPT",
+            [
+              "Cliffside Rug Co.",
+              "August 2026",
+              "$7,500",
+              "Great Room area rug"
+            ]
+          ],
+          [
+            "user",
+            "Save the rug receipt and attach it to the rug."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Receipt: Cliffside Rug Co., August 2026, $7,500",
+              "Great Room rug value is that purchase price"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Do we have proof of what we paid for the Great Room rug?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Yes.\n\nThe receipt from Cliffside Rug Co., August 2026, $7,500, is saved as Rug-Receipt.jpg, and it's the source of the $7,500 value on the Great Room rug record."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The receipt",
+      "h1": "The receipt, in hand.",
+      "h2": "$7,500, August 2026.",
+      "body": [
+        "It belongs on the Great Room rug record."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The receipt"
+          ],
+          [
+            "user",
+            "The rug receipt. $7,500, August 2026."
+          ],
+          [
+            "user",
+            "Attach it to the rug."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Snap the receipt.",
+      "h2": "Tie it to the rug.",
+      "body": [
+        "The $7,500 value comes from this paper."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "RUG RECEIPT",
+            [
+              "Cliffside Rug Co.",
+              "August 2026",
+              "$7,500",
+              "Great Room area rug"
+            ]
+          ],
+          [
+            "user",
+            "Save the rug receipt and attach it to the rug."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Receipt: Cliffside Rug Co., August 2026, $7,500",
+              "Great Room rug value is that purchase price"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "Do we have proof?",
+      "h2": "Yes. Rug-Receipt, August 2026.",
+      "body": [
+        "That's the source of the $7,500."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Do we have proof of what we paid for the Great Room rug?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Yes.\n\nThe receipt from Cliffside Rug Co., August 2026, $7,500, is saved as Rug-Receipt.jpg, and it's the source of the $7,500 value on the Great Room rug record."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The receipt outlived the purchase.",
+      "h2": "Send this to your partner.",
+      "body": [
+        "Cliffside Rug Co., $7,500."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Do we have proof of what we paid for the Great Room rug?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Yes.\n\nThe receipt from Cliffside Rug Co., August 2026, $7,500, is saved as Rug-Receipt.jpg, and it's the source of the $7,500 value on the Great Room rug record."
+          ]
+        ]
+      ]
+    }
+  ]
+}

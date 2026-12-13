@@ -1,0 +1,172 @@
+{
+  "id": "LAN-002",
+  "item": "Maple Street House",
+  "link": "prosimulo.ai/maple-street",
+  "title": "The deposit rules",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Security deposits come with a clock.",
+      "h2": "$2,150, and 30 days.",
+      "body": [
+        "The account and the deadline are both saved."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save where the deposit sits, and the 30-day clock."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "$2,150 deposit received February 24, 2026, in a separate account, not mixed with rent",
+              "Return it with an itemized list within 30 days of move-out"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Where's the deposit held, and what are the rules at move-out?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "The $2,150 deposit, received February 24, 2026, is in a separate deposit account, not mixed with rent.\n\nAt move-out it has to be returned with an itemized list within 30 days."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The deposit",
+      "h1": "The lease, at the laptop.",
+      "h2": "Separate account, not mixed with rent.",
+      "body": [
+        "Received February 24, 2026."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The deposit"
+          ],
+          [
+            "user",
+            "$2,150 deposit, separate account."
+          ],
+          [
+            "user",
+            "Return it with an itemized list within 30 days."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the move-out clock.",
+      "h2": "Itemized list, within 30 days.",
+      "body": [
+        "Confirm the rule before the next move-out."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save where the deposit sits, and the 30-day clock."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "$2,150 deposit received February 24, 2026, in a separate account, not mixed with rent",
+              "Return it with an itemized list within 30 days of move-out"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "Where is the deposit held?",
+      "h2": "A separate account, then 30 days.",
+      "body": [
+        "Not mixed with the rent."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Where's the deposit held, and what are the rules at move-out?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "The $2,150 deposit, received February 24, 2026, is in a separate deposit account, not mixed with rent.\n\nAt move-out it has to be returned with an itemized list within 30 days.\n\nLast time, $1,640 of $1,950 went back, with $310 deducted for carpet cleaning, a blind and a wall patch."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The clock outlived the move-in.",
+      "h2": "Send this to a first-time landlord.",
+      "body": [
+        "Last deduction was $310, itemized."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Where's the deposit held, and what are the rules at move-out?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "The $2,150 deposit, received February 24, 2026, is in a separate deposit account, not mixed with rent.\n\nAt move-out it has to be returned with an itemized list within 30 days.\n\nLast time, $1,640 of $1,950 went back, with $310 deducted for carpet cleaning, a blind and a wall patch."
+          ]
+        ]
+      ]
+    }
+  ]
+}
