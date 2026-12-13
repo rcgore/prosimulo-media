@@ -1,0 +1,192 @@
+{
+  "id": "HOB-031",
+  "item": "Vegetable Garden Log",
+  "link": "prosimulo.ai/vegetable-garden",
+  "title": "Dropping Brandywine",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Brandywine is off the list.",
+      "h2": "The order and the map change.",
+      "body": [
+        "One variety out. The seed order loses its open question."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "We're dropping Brandywine. Save what that changes in Vegetable Garden Log."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "Open 2027 seed order: Brandywine is the open question",
+              "2027 season roadmap"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If I drop Brandywine, what changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "The seed order loses its open question, and you'd look for a replacement: your note says a large slicing tomato listed with early blight tolerance and crack resistance."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "In the garden",
+      "h1": "We're dropping Brandywine.",
+      "h2": "Said in the garden.",
+      "body": [
+        "The other four are already covered by leftover seed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the garden"
+          ],
+          [
+            "user",
+            "We're dropping Brandywine."
+          ],
+          [
+            "user",
+            "Leftover seed already covers the other four."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The decision",
+      "h1": "What does dropping it change?",
+      "h2": "The decision, at the desk.",
+      "body": [
+        "Look for a large slicing tomato with blight tolerance and crack resistance."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "If I drop Brandywine, what changes?"
+          ],
+          [
+            "ai",
+            "The seed order loses its open question, and you'd look for a replacement: your note says a large slicing tomato listed with early blight tolerance and crack resistance.\nLeftover seed already covers the other four.\nRecords to update: Open — 2027 seed order and Plan — 2027 season roadmap."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "Open 2027 seed order: Brandywine is the open question",
+              "2027 season roadmap"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What changed in the seed order?",
+      "h2": "The order and the 2027 plan.",
+      "body": [
+        "The open order, and the 2027 season plan."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If I drop Brandywine, what changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "The seed order loses its open question, and you'd look for a replacement: your note says a large slicing tomato listed with early blight tolerance and crack resistance.\nLeftover seed already covers the other four.\nRecords to update: Open — 2027 seed order and Plan — 2027 season roadmap."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The order",
+      "h1": "The order, and the roadmap.",
+      "h2": "Both lose Brandywine.",
+      "body": [
+        "The replacement note stays with the order."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "We're dropping Brandywine. Save what that changes in Vegetable Garden Log."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "Open 2027 seed order: Brandywine is the open question",
+              "2027 season roadmap"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "VEH-031",
+  "item": "Airstream Flying Cloud 25",
+  "link": "prosimulo.ai/airstream",
+  "title": "Service moves after pickup",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "April has a date conflict.",
+      "h2": "The service has to follow pickup.",
+      "body": [
+        "One move. The window, the anode, and the shakedown."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "Move the service so it's after storage pickup. Save what that changes in Airstream Flying Cloud 25."
+          ],
+          [
+            "review",
+            "Ready to save to Airstream Flying Cloud 25",
+            [
+              "Dealer service appointment, the spring 2027 to-do order, and the season roadmap",
+              "April 6 service moves if it can't be done after pickup"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Airstream Flying Cloud 25"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we pick up mid-April, what has to move?"
+          ],
+          [
+            "got",
+            "Retrieved from Airstream Flying Cloud 25"
+          ],
+          [
+            "ai",
+            "The April 6 service, if it can't be done after pickup. The window inspection and anode replacement ride with it.\nDe-winterizing, the registration by April 30 and the mid-May shakedown follow in order."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "After pickup",
+      "h1": "Move service to after pickup.",
+      "h2": "A planning decision, at the desk.",
+      "body": [
+        "Pickup is mid-April. The service is April 6."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Move the service so it's after storage pickup."
+          ],
+          [
+            "user",
+            "The April 6 service, if it can't be done after pickup. Registration is due by April 30."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What moves with it",
+      "h1": "What has to move with it?",
+      "h2": "Decided at the desk.",
+      "body": [
+        "De-winterizing, registration by April 30, shakedown in mid-May."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "If we pick up mid-April, what has to move?"
+          ],
+          [
+            "ai",
+            "The April 6 service, if it can't be done after pickup. The window inspection and anode replacement ride with it.\nDe-winterizing, the registration by April 30 and the mid-May shakedown follow in order.\nRecords to update: Dealer service appointment, Spring 2027 to-do order and Plan — 2027 season roadmap."
+          ],
+          [
+            "review",
+            "Ready to save to Airstream Flying Cloud 25",
+            [
+              "Dealer service appointment, the spring 2027 to-do order, and the season roadmap",
+              "April 6 service moves if it can't be done after pickup"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Airstream Flying Cloud 25"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "If we pick up mid-April, what moves?",
+      "h2": "Service, registration, shakedown.",
+      "body": [
+        "The appointment, the to-do order, and the season plan."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we pick up mid-April, what has to move?"
+          ],
+          [
+            "got",
+            "Retrieved from Airstream Flying Cloud 25"
+          ],
+          [
+            "ai",
+            "The April 6 service, if it can't be done after pickup. The window inspection and anode replacement ride with it.\nDe-winterizing, the registration by April 30 and the mid-May shakedown follow in order.\nRecords to update: Dealer service appointment, Spring 2027 to-do order and Plan — 2027 season roadmap."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Updated at the desk",
+      "h1": "Three records, updated here.",
+      "h2": "Appointment, order, roadmap.",
+      "body": [
+        "The window inspection and the anode ride with the service."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Move the service so it's after storage pickup. Save what that changes in Airstream Flying Cloud 25."
+          ],
+          [
+            "review",
+            "Ready to save to Airstream Flying Cloud 25",
+            [
+              "Dealer service appointment, the spring 2027 to-do order, and the season roadmap",
+              "April 6 service moves if it can't be done after pickup"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Airstream Flying Cloud 25"
+          ]
+        ]
+      ]
+    }
+  ]
+}

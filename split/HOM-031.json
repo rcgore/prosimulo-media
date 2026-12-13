@@ -1,0 +1,192 @@
+{
+  "id": "HOM-031",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "Switching propane companies",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "A cheaper propane price.",
+      "h2": "The tank is not yours.",
+      "body": [
+        "Switching suppliers touches the tank and the maintenance list."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "We may switch propane suppliers. Save what that changes in 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Propane tank: 500 gallons, leased from the current supplier",
+              "Owner's upcoming maintenance list, including the tank safety check"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we change propane suppliers, what's affected?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The 500-gallon tank is leased from the current supplier, and it feeds the furnace, generator, water heater and range."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Switching",
+      "h1": "Thinking of switching.",
+      "h2": "The 500-gallon tank is leased.",
+      "body": [
+        "The 500-gallon tank is leased."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Away from the desk"
+          ],
+          [
+            "user",
+            "We're thinking of switching propane suppliers."
+          ],
+          [
+            "user",
+            "The 500-gallon tank is leased, and it feeds the furnace, generator, water heater, and range."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What it touches",
+      "h1": "What does a new supplier touch?",
+      "h2": "Furnace, generator, and range.",
+      "body": [
+        "The tank feeds the furnace, generator, water heater, and range."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "If we change propane suppliers, what's affected?"
+          ],
+          [
+            "ai",
+            "The 500-gallon tank is leased from the current supplier, and it feeds the furnace, generator, water heater and range.\nThe last fill was 380 gallons at $2.79 on October 21.\nThe owner's list also has a tank safety check to ask the supplier for.\nRecords to update: Propane tank and Owner's upcoming maintenance list."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Propane tank: 500 gallons, leased from the current supplier",
+              "Owner's upcoming maintenance list, including the tank safety check"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What's tied to this supplier?",
+      "h2": "The tank is leased.",
+      "body": [
+        "The last fill, and a safety check still on the list."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we change propane suppliers, what's affected?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The 500-gallon tank is leased from the current supplier, and it feeds the furnace, generator, water heater and range.\nThe last fill was 380 gallons at $2.79 on October 21.\nThe owner's list also has a tank safety check to ask the supplier for.\nRecords to update: Propane tank and Owner's upcoming maintenance list."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The tank and the list",
+      "h1": "The tank, and the owner's list.",
+      "h2": "Both change with the supplier.",
+      "body": [
+        "Last fill: 380 gallons at $2.79 on October 21."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "We may switch propane suppliers. Save what that changes in 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Propane tank: 500 gallons, leased from the current supplier",
+              "Owner's upcoming maintenance list, including the tank safety check"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    }
+  ]
+}

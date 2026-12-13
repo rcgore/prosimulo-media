@@ -1,0 +1,180 @@
+{
+  "id": "STU-010",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "Grades so far",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Halfway through, how are you doing?",
+      "h2": "The grades so far.",
+      "body": [
+        "Save the scores. Add what the final is worth."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving them"
+          ],
+          [
+            "user",
+            "Save the grades so far to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Annotated source list 9/10. Thesis 14/15.",
+              "The final paper is 30% of the course grade."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Halfway · new chat"
+          ],
+          [
+            "user",
+            "How am I doing on this assignment so far?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Annotated source list 9/10; thesis 14/15.\nThe final paper is worth 30% of the course grade."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The scores",
+      "h1": "Source list 9 out of 10.",
+      "h2": "Thesis 14 out of 15.",
+      "body": [
+        "The final's weight is the line you add."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The scores"
+          ],
+          [
+            "user",
+            "Source list 9/10; thesis 14/15."
+          ],
+          [
+            "user",
+            "Final paper is 30% of the course."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving them",
+      "h1": "Save the grades so far.",
+      "h2": "The final is 30% of the course.",
+      "body": [
+        "Two scores, and what they're still worth."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving them"
+          ],
+          [
+            "user",
+            "Save the grades so far to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Annotated source list 9/10. Thesis 14/15.",
+              "The final paper is 30% of the course grade."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Halfway",
+      "h1": "How am I doing so far?",
+      "h2": "Halfway, at the laptop.",
+      "body": [
+        "The scores are still the ones you saved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Halfway · new chat"
+          ],
+          [
+            "user",
+            "How am I doing on this assignment so far?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Annotated source list 9/10; thesis 14/15.\nThe final paper is worth 30% of the course grade."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What's left",
+      "h1": "9/10 and 14/15.",
+      "h2": "The final is still 30%.",
+      "body": [
+        "Halfway, and the big piece is ahead."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "How am I doing on this assignment so far?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Annotated source list 9/10; thesis 14/15.\nThe final paper is worth 30% of the course grade."
+          ]
+        ]
+      ]
+    }
+  ]
+}

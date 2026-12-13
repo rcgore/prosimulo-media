@@ -1,0 +1,212 @@
+{
+  "id": "REN-031",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "The subfloor is rotten",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Demolition found soft subfloor.",
+      "h2": "The budget and the schedule move.",
+      "body": [
+        "December 7, by the toilet. Confirm the records it touches."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "DEMO NOTE",
+            [
+              "December 7",
+              "Subfloor by the toilet is soft",
+              "Needs replacing",
+              "Photos before a change order"
+            ]
+          ],
+          [
+            "tag",
+            "The photograph"
+          ],
+          [
+            "user",
+            "The subfloor by the toilet is soft. Save what that changes in Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Allowance for subfloor repair, if needed",
+              "Running cost total, and the open budget-overrun decision"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the subfloor needs replacing, what does that affect?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Brookside replaces sections at $85 a square foot, estimated up to $900, but it isn't approved in advance: it's decided with photos, the square footage and a written change order signed before work."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "On site",
+      "h1": "The subfloor is soft.",
+      "h2": "December 7, by the toilet.",
+      "body": [
+        "By the toilet. It is not approved in advance."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On site"
+          ],
+          [
+            "user",
+            "It's December 7. The subfloor by the toilet is soft and needs replacing."
+          ],
+          [
+            "user",
+            "December 7. It needs replacing, and it is not approved in advance."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "The photograph",
+      "h1": "Photograph it.",
+      "h2": "Then see what it touches.",
+      "body": [
+        "Photos, the square footage, and a signed change order before work."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "DEMO NOTE",
+            [
+              "December 7",
+              "Subfloor by the toilet is soft",
+              "Needs replacing",
+              "Photos before a change order"
+            ]
+          ],
+          [
+            "tag",
+            "The photograph"
+          ],
+          [
+            "user",
+            "If the subfloor needs replacing, what does that affect?"
+          ],
+          [
+            "ai",
+            "Brookside replaces sections at $85 a square foot, estimated up to $900, but it isn't approved in advance: it's decided with photos, the square footage and a written change order signed before work."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Allowance for subfloor repair, if needed",
+              "Running cost total, and the open budget-overrun decision"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What does the soft floor change?",
+      "h2": "Allowance, total, overrun.",
+      "body": [
+        "The allowance, the running total, and the overrun decision."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the subfloor needs replacing, what does that affect?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Brookside replaces sections at $85 a square foot, estimated up to $900, but it isn't approved in advance: it's decided with photos, the square footage and a written change order signed before work.\nIt adds to a projected $3,000–$3,600 overrun.\nRecords to update: Allowance — subfloor repair, Running cost total and Open: budget overrun decision."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The records",
+      "h1": "Not approved until it's signed.",
+      "h2": "Three records move with it.",
+      "body": [
+        "Up to $900 at $85 a square foot, inside a $3,000 to $3,600 overrun."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "The subfloor by the toilet is soft. Save what that changes in Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Allowance for subfloor repair, if needed",
+              "Running cost total, and the open budget-overrun decision"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    }
+  ]
+}

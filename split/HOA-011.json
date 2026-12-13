@@ -1,0 +1,180 @@
+{
+  "id": "HOA-011",
+  "item": "Oak Hollow HOA Board",
+  "link": "prosimulo.ai/oak-hollow",
+  "title": "The officer handoff",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Half the board's memory walks out.",
+      "h2": "Save the handoff first.",
+      "body": [
+        "Think it through. Confirm one plan. Then the new officers ask."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The handoff"
+          ],
+          [
+            "user",
+            "Save the officer handoff to Oak Hollow HOA Board."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "Take office in January. Latch bids were due December 1. BlueWave's quote is due December 15.",
+              "2027 dues stay $1,560. Use the reserve of $218,350, not $236,000."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ],
+          [
+            "tag",
+            "New officers · new chat"
+          ],
+          [
+            "user",
+            "Write a short handoff for our new treasurer and secretary."
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "You take office in January. Pool gate latch bids were due December 1 and BlueWave's renewal quote is due December 15."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The final version",
+      "h1": "Contracts, open items, decisions.",
+      "h2": "The final version only.",
+      "body": [
+        "Latch bids, the pool quote, dues, and the reserve number."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Final handoff: contracts, open items, decisions, access."
+          ],
+          [
+            "user",
+            "Pool gate latch bids were due December 1. BlueWave's renewal quote is due December 15."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Confirming it",
+      "h1": "Confirm the handoff.",
+      "h2": "One record for the new board.",
+      "body": [
+        "January, the December deadlines, and the corrected reserve."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The handoff"
+          ],
+          [
+            "user",
+            "Save the officer handoff to Oak Hollow HOA Board."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "Take office in January. Latch bids were due December 1. BlueWave's quote is due December 15.",
+              "2027 dues stay $1,560. Use the reserve of $218,350, not $236,000."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "For the new officers",
+      "h1": "A new chat, for the new officers.",
+      "h2": "Treasurer and secretary.",
+      "body": [
+        "The plan, not the thread it was written in."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New officers · new chat"
+          ],
+          [
+            "user",
+            "Write a short handoff for our new treasurer and secretary."
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "You take office in January. Pool gate latch bids were due December 1 and BlueWave's renewal quote is due December 15.\nDecide whether to renew or rebid by February 15; replace the latch before the May opening. Treasurer: 2027 dues stay at $1,560 per home, with $24,000 budgeted for reserves."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What comes first",
+      "h1": "Start from the handoff.",
+      "h2": "Deadlines first.",
+      "body": [
+        "December 1, December 15, February 15, and the May opening."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Write a short handoff for our new treasurer and secretary."
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "Overdue dues totaled $3,900 on October 31. Checks over $5,000 need two signatures. Use the corrected year-end reserve estimate of $218,350, not $236,000: the $17,650 paving deposit is already paid.\nThe $158,850 due after April's final walk-through leaves about $59,500 before 2027 contributions. Request the insurance quote by February 1."
+          ]
+        ]
+      ]
+    }
+  ]
+}

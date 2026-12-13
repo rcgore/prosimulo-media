@@ -1,0 +1,194 @@
+{
+  "id": "MOV-031",
+  "item": "Family Move — Spring 2027",
+  "link": "prosimulo.ai/family-move",
+  "title": "The move slips two weeks",
+  "slides": [
+    {
+      "template": "Phone + laptop",
+      "h1": "One date moves.",
+      "h2": "Loading is only the start.",
+      "body": [
+        "A two-week slip. Confirm every record it touches."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "The move might slip two weeks. What would that affect?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "A two-week slip moves loading from May 14 to about May 28, four days after the job starts May 24."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The records"
+          ],
+          [
+            "user",
+            "The move might slip two weeks. Save what that changes in Family Move — Spring 2027."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Key dates, Buckeye schedule, and the moving-day plan",
+              "Utilities transfer list and mail forwarding"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The slip",
+      "h1": "The move might slip two weeks.",
+      "h2": "A what-if, not a new date yet.",
+      "body": [
+        "Loading is May 14. The job starts May 24."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The dates"
+          ],
+          [
+            "user",
+            "The move might slip two weeks."
+          ],
+          [
+            "user",
+            "Loading is May 14. A two-week slip lands about May 28, after the job starts May 24."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What it touches",
+      "h1": "What would the slip touch?",
+      "h2": "Mover, utilities, and mail.",
+      "body": [
+        "The mover, the utilities, the mail, and the neighbor's checks."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What it touches"
+          ],
+          [
+            "user",
+            "The move might slip two weeks. What would that affect?"
+          ],
+          [
+            "ai",
+            "A two-week slip moves loading from May 14 to about May 28, four days after the job starts May 24.\nBuckeye is booked May 12–14 with no note on rescheduling fees, and storage past two weeks is $285 a month plus redelivery, with $200 left in the mover line."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Key dates, Buckeye schedule, and the moving-day plan",
+              "Utilities transfer list and mail forwarding"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What does two weeks change?",
+      "h2": "Loading, Buckeye, and the mail.",
+      "body": [
+        "The answer is the plan, not the thread."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "The move might slip two weeks. What would that affect?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "A two-week slip moves loading from May 14 to about May 28, four days after the job starts May 24.\nBuckeye is booked May 12–14 with no note on rescheduling fees, and storage past two weeks is $285 a month plus redelivery, with $200 left in the mover line.\nThe utilities stop and start dates, mail forwarding and the neighbor's checks shift too."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Update them together",
+      "h1": "Five records, one change.",
+      "h2": "Update them together.",
+      "body": [
+        "Key dates, Buckeye, the moving-day plan, utilities, and mail."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "The move might slip two weeks. Save what that changes in Family Move — Spring 2027."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Key dates, Buckeye schedule, and the moving-day plan",
+              "Utilities transfer list and mail forwarding"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ]
+        ]
+      ]
+    }
+  ]
+}

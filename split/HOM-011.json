@@ -1,0 +1,180 @@
+{
+  "id": "HOM-011",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "The garage doors, before calling anyone",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A phone call is not a plan.",
+      "h2": "Write the garage doors first.",
+      "body": [
+        "Openings, openers, budget. Confirm before anyone quotes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The door plan"
+          ],
+          [
+            "user",
+            "Save the garage door plan to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Two 9 x 7 insulated steel doors, belt-drive openers, battery backup",
+              "Budget $8,500 plus $1,250 contingency. Nothing is authorized."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Before quotes · new chat"
+          ],
+          [
+            "user",
+            "What did we decide the garage door project includes, and what do we have to check before getting quotes?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Remove two doors and install two insulated steel doors for the two 9 x 7 openings, with two quiet belt-drive openers with smartphone control and battery backup, plus weather seals, trim, electrical work and permits."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The final scope",
+      "h1": "Two openings, 9 by 7.",
+      "h2": "Insulated steel, belt drive.",
+      "body": [
+        "Battery backup, and nothing is authorized yet."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Two 9 x 7 openings, insulated steel, belt-drive openers with battery backup."
+          ],
+          [
+            "user",
+            "Budget $8,500 plus $1,250 contingency, $9,750. Nothing is authorized."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Confirming it",
+      "h1": "Confirm the door plan.",
+      "h2": "Budget $8,500 plus contingency.",
+      "body": [
+        "$1,250 contingency. $9,750 in all."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The door plan"
+          ],
+          [
+            "user",
+            "Save the garage door plan to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Two 9 x 7 insulated steel doors, belt-drive openers, battery backup",
+              "Budget $8,500 plus $1,250 contingency. Nothing is authorized."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Before quotes",
+      "h1": "Before anyone quotes.",
+      "h2": "The checklist stays at the desk.",
+      "body": [
+        "Electrical, framing, headroom, specs, and permits."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before quotes · new chat"
+          ],
+          [
+            "user",
+            "What did we decide the garage door project includes, and what do we have to check before getting quotes?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Remove two doors and install two insulated steel doors for the two 9 x 7 openings, with two quiet belt-drive openers with smartphone control and battery backup, plus weather seals, trim, electrical work and permits.\nBudget: $8,500 plus $1,250 contingency, $9,750.\nBefore quotes: verify the electrical requirements and wiring route, the framing and headroom, the final door and opener specs, and permits."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The checks",
+      "h1": "Checks before quotes.",
+      "h2": "Still at the desk.",
+      "body": [
+        "Nothing is authorized until those checks are done."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "What did we decide the garage door project includes, and what do we have to check before getting quotes?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Nothing is authorized."
+          ]
+        ]
+      ]
+    }
+  ]
+}

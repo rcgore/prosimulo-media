@@ -1,0 +1,180 @@
+{
+  "id": "REN-010",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "The bathroom's out for a month",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Four people, one bathroom.",
+      "h2": "Five weeks downstairs.",
+      "body": [
+        "Save the dates. Add the morning schedule."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the plan"
+          ],
+          [
+            "user",
+            "Save the temporary bathroom plan to Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Upstairs bath out December 7 to about January 8",
+              "Everyone uses the downstairs bath. Weekday morning showers are scheduled."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "While it's out · new chat"
+          ],
+          [
+            "user",
+            "How long is the upstairs bath out, and what's the plan?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "From demolition on December 7 to about January 8, after the finish work."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "One bathroom",
+      "h1": "Upstairs is out.",
+      "h2": "December 7 to about January 8.",
+      "body": [
+        "The shower schedule is the line you add."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The household"
+          ],
+          [
+            "user",
+            "Everyone uses the downstairs bath December 7 to about January 8."
+          ],
+          [
+            "user",
+            "Weekday morning shower schedule."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving the plan",
+      "h1": "Save the backup bath.",
+      "h2": "Everyone downstairs.",
+      "body": [
+        "Weekday mornings, on a schedule you already agreed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the plan"
+          ],
+          [
+            "user",
+            "Save the temporary bathroom plan to Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Upstairs bath out December 7 to about January 8",
+              "Everyone uses the downstairs bath. Weekday morning showers are scheduled."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "While it's out",
+      "h1": "The upstairs bath is out.",
+      "h2": "How long, and what's the plan?",
+      "body": [
+        "A household question, on the phone."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "While it's out · new chat"
+          ],
+          [
+            "user",
+            "How long is the upstairs bath out, and what's the plan?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "From demolition on December 7 to about January 8, after the finish work.\nEveryone uses the downstairs full bathroom, with a shower schedule agreed for weekday mornings."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The morning schedule",
+      "h1": "Shower schedule, weekday mornings.",
+      "h2": "Still on the phone.",
+      "body": [
+        "Downstairs, from December 7 to about January 8."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On the phone"
+          ],
+          [
+            "user",
+            "How long is the upstairs bath out, and what's the plan?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "From demolition on December 7 to about January 8, after the finish work.\nEveryone uses the downstairs full bathroom, with a shower schedule agreed for weekday mornings."
+          ]
+        ]
+      ]
+    }
+  ]
+}

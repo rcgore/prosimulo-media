@@ -1,0 +1,192 @@
+{
+  "id": "REN-032",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "The back wall is an exterior wall",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The back wall is exterior.",
+      "h2": "The niche can't go there.",
+      "body": [
+        "Demo day. The niche moves to the interior side wall."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "The shower back wall is exterior. Save what that changes in Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Recessed niche moves to the interior side wall",
+              "Old spot: back-wall stud bay. Open check: not an exterior wall."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the shower back wall is exterior, what changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The niche can't go in an exterior wall, so it moves to the interior side wall."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "On site",
+      "h1": "Demo shows an exterior wall.",
+      "h2": "The planned bay was the back wall.",
+      "body": [
+        "The planned bay was the back wall."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Away from the desk"
+          ],
+          [
+            "user",
+            "Demo shows the back wall is exterior."
+          ],
+          [
+            "user",
+            "The niche can't go in an exterior wall. The planned bay was 14½ inches clear, top at 54 inches."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What it changes",
+      "h1": "What does an exterior wall change?",
+      "h2": "It moves to the side wall.",
+      "body": [
+        "The niche moves. The old spot was 14½ inches clear, top at 54 inches."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "If the shower back wall is exterior, what changes?"
+          ],
+          [
+            "ai",
+            "The niche can't go in an exterior wall, so it moves to the interior side wall.\nThe planned spot was the back-wall stud bay, 14½ inches clear, with the top at 54 inches.\nRecords to update: Decision — recessed niche, Measurement: niche location and Open: confirm niche is not in an exterior wall."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Recessed niche moves to the interior side wall",
+              "Old spot: back-wall stud bay. Open check: not an exterior wall."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Where does the niche go now?",
+      "h2": "Not the back wall.",
+      "body": [
+        "The decision, the measurement, and the open check."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the shower back wall is exterior, what changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The niche can't go in an exterior wall, so it moves to the interior side wall.\nThe planned spot was the back-wall stud bay, 14½ inches clear, with the top at 54 inches.\nRecords to update: Decision — recessed niche, Measurement: niche location and Open: confirm niche is not in an exterior wall."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The niche moves",
+      "h1": "Side wall, not the back wall.",
+      "h2": "Three records follow demo.",
+      "body": [
+        "Decision, measurement, and the open exterior-wall check."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "The shower back wall is exterior. Save what that changes in Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Recessed niche moves to the interior side wall",
+              "Old spot: back-wall stud bay. Open check: not an exterior wall."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    }
+  ]
+}

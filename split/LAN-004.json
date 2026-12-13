@@ -1,0 +1,180 @@
+{
+  "id": "LAN-004",
+  "item": "Maple Street House",
+  "link": "prosimulo.ai/maple-street",
+  "title": "The filter swap",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Did the tenant swap the filter?",
+      "h2": "The date is easy to miss.",
+      "body": [
+        "Say the size and the rhythm. Add the last date."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the date"
+          ],
+          [
+            "user",
+            "Save the furnace filter schedule to Maple Street House."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "16x25x1 filter, every three months",
+              "Last changed October 13, 2026. Next due mid-January 2027."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ],
+          [
+            "tag",
+            "January 5 · new chat"
+          ],
+          [
+            "user",
+            "It's January 5. Is a furnace filter due?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "Yes, about now.\nThe 16x25x1 filter is changed every three months; it was last changed October 13, so the next is due mid-January 2027."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The filter",
+      "h1": "16x25x1, every three months.",
+      "h2": "Last changed October 13.",
+      "body": [
+        "The next date is the line you add."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The filter"
+          ],
+          [
+            "user",
+            "16x25x1 every three months."
+          ],
+          [
+            "user",
+            "Last October 13; next mid-January."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving the date",
+      "h1": "Save the filter rhythm.",
+      "h2": "October 13, then mid-January.",
+      "body": [
+        "One record. Nothing moves until you confirm."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the date"
+          ],
+          [
+            "user",
+            "Save the furnace filter schedule to Maple Street House."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "16x25x1 filter, every three months",
+              "Last changed October 13, 2026. Next due mid-January 2027."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "January 5",
+      "h1": "It's January 5.",
+      "h2": "Is a filter due?",
+      "body": [
+        "A new chat. Mid-January is the date you saved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "January 5 · new chat"
+          ],
+          [
+            "user",
+            "It's January 5. Is a furnace filter due?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "Yes, about now.\nThe 16x25x1 filter is changed every three months; it was last changed October 13, so the next is due mid-January 2027.\nYou drop off filters and the tenant swaps them, or you change them at a visit."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Who swaps it",
+      "h1": "Due about now.",
+      "h2": "You drop filters off.",
+      "body": [
+        "Or you change it yourself, at a visit."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "It's January 5. Is a furnace filter due?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "Yes, about now.\nThe 16x25x1 filter is changed every three months; it was last changed October 13, so the next is due mid-January 2027.\nYou drop off filters and the tenant swaps them, or you change them at a visit."
+          ]
+        ]
+      ]
+    }
+  ]
+}

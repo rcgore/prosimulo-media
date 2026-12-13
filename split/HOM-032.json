@@ -1,0 +1,192 @@
+{
+  "id": "HOM-032",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "A new water heater",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The water heater needs replacing.",
+      "h2": "What else is tied to it?",
+      "body": [
+        "Propane, the vendor, and an older note still open."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "The water heater needs replacing. Save what that changes in 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Vendors the owner uses, and the propane tank",
+              "Add the new water heater as its own record"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we replace the water heater, what records tie to it?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "It runs on propane from the leased tank, and ClearFlow Water Systems is the vendor for it."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "It failed",
+      "h1": "It needs replacing.",
+      "h2": "It runs on the leased tank.",
+      "body": [
+        "It runs on propane from the leased tank."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Away from the desk"
+          ],
+          [
+            "user",
+            "The water heater needs replacing."
+          ],
+          [
+            "user",
+            "It runs on propane from the leased tank. ClearFlow Water Systems is the vendor."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What ties to it",
+      "h1": "Which records name it?",
+      "h2": "ClearFlow, and the tank.",
+      "body": [
+        "ClearFlow is the vendor. The imported notes aren't verified."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "If we replace the water heater, what records tie to it?"
+          ],
+          [
+            "ai",
+            "It runs on propane from the leased tank, and ClearFlow Water Systems is the vendor for it.\nThe imported water heater records aren't verified, and one older water heater issue is still open.\nRecords to update: Vendors the owner actually uses and Propane tank, with the new water heater added as its own record."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Vendors the owner uses, and the propane tank",
+              "Add the new water heater as its own record"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What ties to the water heater?",
+      "h2": "Propane, vendor, the old note.",
+      "body": [
+        "The vendor list, the tank, and a record for the new one."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we replace the water heater, what records tie to it?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "It runs on propane from the leased tank, and ClearFlow Water Systems is the vendor for it.\nThe imported water heater records aren't verified, and one older water heater issue is still open.\nRecords to update: Vendors the owner actually uses and Propane tank, with the new water heater added as its own record."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Three records",
+      "h1": "Vendors, the tank, the new heater.",
+      "h2": "Its own record, plus the tank.",
+      "body": [
+        "One older water heater issue is still open."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "The water heater needs replacing. Save what that changes in 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Vendors the owner uses, and the propane tank",
+              "Add the new water heater as its own record"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    }
+  ]
+}

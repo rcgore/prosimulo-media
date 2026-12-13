@@ -1,0 +1,228 @@
+{
+  "id": "DEA-031",
+  "item": "Elm Street",
+  "link": "prosimulo.ai/elm-street",
+  "title": "Taxes get reassessed",
+  "slides": [
+    {
+      "template": "Phone + laptop",
+      "h1": "One tax letter changes the value.",
+      "h2": "Full reassessment at sale.",
+      "body": [
+        "The county's letter. Every figure that used the old tax."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If taxes are fully reassessed, what changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "Taxes rise to about $26,800, $4,400 over the $22,400 assumption.\nExpenses go to $79,284, 44.5% of EGI.\nNOI falls to $99,012, value at 6.75% to about $1,467,000, and coverage at 70% LTV to 0.94x."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The records"
+          ],
+          [
+            "user",
+            "The county says full reassessment at sale. Save what that changes in Elm Street."
+          ],
+          [
+            "review",
+            "Ready to save to Elm Street",
+            [
+              "Real estate taxes, the full-reassessment scenario, and base-case NOI",
+              "Open item: property tax after the sale"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Elm Street"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The letter",
+      "h1": "The county reassesses at sale.",
+      "h2": "The letter is the change.",
+      "body": [
+        "Taxes were assumed at about $22,400."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The letter"
+          ],
+          [
+            "user",
+            "The county says full reassessment at sale."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The old assumption"
+          ],
+          [
+            "user",
+            "Taxes were assumed at about $22,400. Full reassessment puts them about $26,800."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "What it changes",
+      "h1": "What moves if taxes are reassessed?",
+      "h2": "The news, on the phone.",
+      "body": [
+        "Taxes, expenses, NOI, and the open item after the sale."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On the phone"
+          ],
+          [
+            "user",
+            "If taxes are fully reassessed, what changes?"
+          ],
+          [
+            "ai",
+            "Taxes rise to about $26,800, $4,400 over the $22,400 assumption.\nExpenses go to $79,284, 44.5% of EGI."
+          ],
+          [
+            "review",
+            "Ready to save to Elm Street",
+            [
+              "Real estate taxes, the full-reassessment scenario, and base-case NOI",
+              "Open item: property tax after the sale"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Elm Street"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "What does full reassessment change?",
+      "h2": "Taxes, NOI, and the value.",
+      "body": [
+        "The scenario, the base case, and the tax line."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The letter"
+          ],
+          [
+            "user",
+            "The county says full reassessment at sale."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If taxes are fully reassessed, what changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "Taxes rise to about $26,800, $4,400 over the $22,400 assumption.\nExpenses go to $79,284, 44.5% of EGI.\nNOI falls to $99,012, value at 6.75% to about $1,467,000, and coverage at 70% LTV to 0.94x.\nRecords to update: Underwriting expense — real estate taxes, Scenario — full reassessment, Base case NOI and value, and Open — property tax after sale."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The new figures",
+      "h1": "The old tax assumption is done.",
+      "h2": "Four figures move with it.",
+      "body": [
+        "Taxes about $26,800. NOI $99,012. Value about $1,467,000."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "The county says full reassessment at sale. Save what that changes in Elm Street."
+          ],
+          [
+            "review",
+            "Ready to save to Elm Street",
+            [
+              "Real estate taxes, the full-reassessment scenario, and base-case NOI",
+              "Open item: property tax after the sale"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Elm Street"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If taxes are fully reassessed, what changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "Taxes rise to about $26,800, $4,400 over the $22,400 assumption.\nExpenses go to $79,284, 44.5% of EGI.\nNOI falls to $99,012, value at 6.75% to about $1,467,000, and coverage at 70% LTV to 0.94x.\nRecords to update: Underwriting expense — real estate taxes, Scenario — full reassessment, Base case NOI and value, and Open — property tax after sale."
+          ]
+        ]
+      ]
+    }
+  ]
+}

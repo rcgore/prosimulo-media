@@ -1,0 +1,192 @@
+{
+  "id": "BOA-031",
+  "item": "Cool Change",
+  "link": "prosimulo.ai/sabre-45",
+  "title": "Moving the home port",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A new marina changes more than the slip.",
+      "h2": "Fuel dock and yard too.",
+      "body": [
+        "Cap Sante is written into more than one record."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The records"
+          ],
+          [
+            "user",
+            "We may leave Cap Sante. Save what that changes in Cool Change."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "Home port, the spring 2027 plan, and the winter storage contract",
+              "Seasonal slip June 1 to October 1. Winter storage on the hard in Anacortes."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's tied to Cap Sante Marina in our records?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "Tied to Cap Sante: the home port record; the seasonal home slip, June 1–October 1 ($7,200 in 2026); winter storage on the hard at an Anacortes boatyard, with haul-out and spring launch included ($10,850 for 2026/27); and the spring plan's June 1 slip renewal."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new port",
+      "h1": "We may move to Bellingham.",
+      "h2": "A what-if, at the laptop.",
+      "body": [
+        "The home port, the seasonal slip, and winter storage."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "We may move to Bellingham."
+          ],
+          [
+            "user",
+            "The seasonal slip is June 1 to October 1, $7,200 in 2026. Winter storage is $10,850."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "What's tied there",
+      "h1": "What's tied to Cap Sante?",
+      "h2": "The question, on the phone.",
+      "body": [
+        "The slip, the hard storage, and the June 1 renewal."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On the phone"
+          ],
+          [
+            "user",
+            "What's tied to Cap Sante Marina in our records?"
+          ],
+          [
+            "ai",
+            "Tied to Cap Sante: the home port record; the seasonal home slip, June 1–October 1 ($7,200 in 2026); winter storage on the hard at an Anacortes boatyard, with haul-out and spring launch included ($10,850 for 2026/27); and the spring plan's June 1 slip renewal."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "Home port, the spring 2027 plan, and the winter storage contract",
+              "Seasonal slip June 1 to October 1. Winter storage on the hard in Anacortes."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What still names Cap Sante?",
+      "h2": "Asked again, at the laptop.",
+      "body": [
+        "12 of 44 fill-ups were at that fuel dock."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's tied to Cap Sante Marina in our records?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "Tied to Cap Sante: the home port record; the seasonal home slip, June 1–October 1 ($7,200 in 2026); winter storage on the hard at an Anacortes boatyard, with haul-out and spring launch included ($10,850 for 2026/27); and the spring plan's June 1 slip renewal.\nRecords to update: the home port record, the spring 2027 plan and the winter storage contract."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Three records",
+      "h1": "Port, spring plan, winter contract.",
+      "h2": "Updated at the laptop.",
+      "body": [
+        "The 2026 slip was $7,200. Winter storage is $10,850."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "We may leave Cap Sante. Save what that changes in Cool Change."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "Home port, the spring 2027 plan, and the winter storage contract",
+              "Seasonal slip June 1 to October 1. Winter storage on the hard in Anacortes."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ]
+        ]
+      ]
+    }
+  ]
+}

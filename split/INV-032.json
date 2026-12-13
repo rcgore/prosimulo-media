@@ -1,0 +1,192 @@
+{
+  "id": "INV-032",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "Selling the bunk bed",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "You sold the bunk bed.",
+      "h2": "Is it still on the list?",
+      "body": [
+        "November 2026. $450. Bedroom 4's total has to change."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Sold the bunk bed for $450. Save what that changes in Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Bedroom 4: wooden bunk bed sold for $450 in November 2026",
+              "No longer in the house or in the inventory"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What have we gotten rid of since the inventory?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The Bedroom 4 wooden bunk bed, sold for $450 in November 2026.\nIt's no longer in the house or part of the inventory."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Sold",
+      "h1": "Sold, for $450.",
+      "h2": "No longer in the house.",
+      "body": [
+        "It is no longer in the house."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Away from the desk"
+          ],
+          [
+            "user",
+            "Sold the bunk bed for $450."
+          ],
+          [
+            "user",
+            "The Bedroom 4 wooden bunk bed, sold in November 2026."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Which record",
+      "h1": "What has left since the inventory?",
+      "h2": "Bedroom 4's wooden bunk.",
+      "body": [
+        "Bedroom 4's wooden bunk bed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "What have we gotten rid of since the inventory?"
+          ],
+          [
+            "ai",
+            "The Bedroom 4 wooden bunk bed, sold for $450 in November 2026.\nIt's no longer in the house or part of the inventory.\nRecords to update: Bedroom 4's room total."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Bedroom 4: wooden bunk bed sold for $450 in November 2026",
+              "No longer in the house or in the inventory"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What have we gotten rid of?",
+      "h2": "Since the inventory.",
+      "body": [
+        "One room record. The bed is off the inventory."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What have we gotten rid of since the inventory?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The Bedroom 4 wooden bunk bed, sold for $450 in November 2026.\nIt's no longer in the house or part of the inventory.\nRecords to update: Bedroom 4's room total."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Off the list",
+      "h1": "Bedroom 4 comes off the list.",
+      "h2": "Sold for $450.",
+      "body": [
+        "Sold for $450. Not part of the inventory anymore."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Sold the bunk bed for $450. Save what that changes in Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Bedroom 4: wooden bunk bed sold for $450 in November 2026",
+              "No longer in the house or in the inventory"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    }
+  ]
+}

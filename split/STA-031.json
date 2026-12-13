@@ -1,0 +1,192 @@
+{
+  "id": "STA-031",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Moving out of the house",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A studio downtown changes the permit.",
+      "h2": "And the home office.",
+      "body": [
+        "One decision. Every record that still says home."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The records"
+          ],
+          [
+            "user",
+            "We're taking a studio downtown. Save what that changes in Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Home occupation permit, home office, and the city license",
+              "Business location, and where the formation papers are kept"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we move out of the home office, what records change?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "The home occupation permit and the home office share, about 7.8%.\nThe city license is for a home-based business."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Leaving the house",
+      "h1": "Taking a studio downtown.",
+      "h2": "Her decision, at the laptop.",
+      "body": [
+        "The permit, the license, and where the papers live."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "Taking a studio downtown."
+          ],
+          [
+            "user",
+            "The home occupation permit and the home office share, about 7.8%."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What it touches",
+      "h1": "Which records still say home?",
+      "h2": "Decided at the laptop.",
+      "body": [
+        "The occupation permit, the 7.8% share, and the city license."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "If we move out of the home office, what records change?"
+          ],
+          [
+            "ai",
+            "The home occupation permit and the home office share, about 7.8%.\nThe city license is for a home-based business.\nThe equipment policy covers gear on and off premises, and the formation papers are in the office file drawer."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Home occupation permit, home office, and the city license",
+              "Business location, and where the formation papers are kept"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What changes if we move out?",
+      "h2": "The home records, again.",
+      "body": [
+        "The answer is the records, not the last message."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we move out of the home office, what records change?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "The home occupation permit and the home office share, about 7.8%.\nThe city license is for a home-based business.\nThe equipment policy covers gear on and off premises, and the formation papers are in the office file drawer.\nRecords to update: Home occupation permit, Home office, Local business license, Business location and Where documents are kept."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Update them together",
+      "h1": "The house is no longer the office.",
+      "h2": "Five records move with it.",
+      "body": [
+        "Permit, home office, license, location, and where documents are kept."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "We're taking a studio downtown. Save what that changes in Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Home occupation permit, home office, and the city license",
+              "Business location, and where the formation papers are kept"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    }
+  ]
+}

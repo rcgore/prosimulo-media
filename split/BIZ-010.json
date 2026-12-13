@@ -1,0 +1,238 @@
+{
+  "id": "BIZ-010",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "Where should the ad send people?",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "The ad sent people to the homepage.",
+      "h2": "Match the page to the intent.",
+      "body": [
+        "Save the destination test. Confirm the rule."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the rule"
+          ],
+          [
+            "user",
+            "Save the destination test to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Compare the homepage, the Waypoint 38 page, and an education page",
+              "Product ads to the product page. Don't default to the homepage."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Where should the ad send people?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "To the most relevant page for the person's intent.\nProduct-specific ads go to the product page; comparison or education queries go to an educational page."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The test",
+      "h1": "The test is on the desk.",
+      "h2": "Three pages, not one.",
+      "body": [
+        "Homepage, the product page, or an education page."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The homepage"
+          ],
+          [
+            "user",
+            "Destination test results. Save it."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Approved: match the destination to intent."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving the rule",
+      "h1": "Save the destination rule.",
+      "h2": "Don't send everything home.",
+      "body": [
+        "Product ads to the product page. Comparisons to an education page."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The homepage"
+          ],
+          [
+            "user",
+            "Destination test results. Save it."
+          ],
+          [
+            "user",
+            "Approved: match the destination to intent."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Saving the rule"
+          ],
+          [
+            "user",
+            "Save the destination test to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Compare the homepage, the Waypoint 38 page, and an education page",
+              "Product ads to the product page. Don't default to the homepage."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Months later",
+      "h1": "Where should the ad send people?",
+      "h2": "Months after the test.",
+      "body": [
+        "The April 2026 test is still the practice."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The homepage"
+          ],
+          [
+            "user",
+            "Destination test results. Save it."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Where should the ad send people?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "To the most relevant page for the person's intent.\nProduct-specific ads go to the product page; comparison or education queries go to an educational page.\nDon't default everything to the homepage. That's an approved practice, from the April 2026 destination test."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The right page",
+      "h1": "Match the page to the person.",
+      "h2": "The homepage is the wrong default.",
+      "body": [
+        "Approved in the April 2026 destination test."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saved"
+          ],
+          [
+            "user",
+            "Save the destination test to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Compare the homepage, the Waypoint 38 page, and an education page",
+              "Product ads to the product page. Don't default to the homepage."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Where should the ad send people?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "To the most relevant page for the person's intent.\nProduct-specific ads go to the product page; comparison or education queries go to an educational page.\nDon't default everything to the homepage. That's an approved practice, from the April 2026 destination test."
+          ]
+        ]
+      ]
+    }
+  ]
+}

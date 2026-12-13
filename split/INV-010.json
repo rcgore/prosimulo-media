@@ -1,0 +1,180 @@
+{
+  "id": "INV-010",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "What's left off, and why",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Every inventory leaves something out.",
+      "h2": "Know what, and why.",
+      "body": [
+        "Say what you skipped. Add the policy note."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the gaps"
+          ],
+          [
+            "user",
+            "Save what's left off the inventory to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Jewelry, the car, and the wine collection are left off",
+              "Jewelry is tracked separately. Wine isn't scheduled on the policy."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What's left off the home inventory, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The wine collection (its own Item), the car and jewelry, which is tracked separately on purpose."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "What's missing",
+      "h1": "Wine, the car, and jewelry.",
+      "h2": "Left off on purpose.",
+      "body": [
+        "The policy line is the one you add."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What's missing"
+          ],
+          [
+            "user",
+            "Wine, the car and jewelry aren't in this inventory."
+          ],
+          [
+            "user",
+            "Wine isn't scheduled on the policy."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving the gaps",
+      "h1": "Save what's excluded.",
+      "h2": "Jewelry is tracked on its own.",
+      "body": [
+        "Wine isn't scheduled on the homeowners policy."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the gaps"
+          ],
+          [
+            "user",
+            "Save what's left off the inventory to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Jewelry, the car, and the wine collection are left off",
+              "Jewelry is tracked separately. Wine isn't scheduled on the policy."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "Months later, at the laptop.",
+      "h2": "What's left off, and why?",
+      "body": [
+        "A new chat. The gaps are still written down."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What's left off the home inventory, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The wine collection (its own Item), the car and jewelry, which is tracked separately on purpose.\nThe wine isn't scheduled on the homeowners policy either."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Why it's off",
+      "h1": "Jewelry is its own list.",
+      "h2": "Wine isn't on the policy.",
+      "body": [
+        "The wine isn't on the homeowners policy either."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "What's left off the home inventory, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The wine collection (its own Item), the car and jewelry, which is tracked separately on purpose.\nThe wine isn't scheduled on the homeowners policy either."
+          ]
+        ]
+      ]
+    }
+  ]
+}

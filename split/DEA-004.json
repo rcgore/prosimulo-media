@@ -1,0 +1,180 @@
+{
+  "id": "DEA-004",
+  "item": "Elm&nbsp;Street",
+  "link": "prosimulo.ai/elm-street",
+  "title": "The seller's story",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Why are they selling?",
+      "h2": "It matters, and it gets lost.",
+      "body": [
+        "Say who owns it. Add why. Confirm."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Save the seller background to Elm&nbsp;Street."
+          ],
+          [
+            "review",
+            "Ready to save to Elm&nbsp;Street",
+            [
+              "Owned since 1998, and self-manages",
+              "Selling to retire, according to the broker"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Elm&nbsp;Street"
+          ],
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "Who's selling, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm&nbsp;Street"
+          ],
+          [
+            "ai",
+            "The seller has owned it since 1998, self-manages and is selling to retire, according to the broker."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The seller",
+      "h1": "Owned it since 1998.",
+      "h2": "They self-manage.",
+      "body": [
+        "The reason for selling is the line you add."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The seller"
+          ],
+          [
+            "user",
+            "Seller's owned it since 1998 and self-manages."
+          ],
+          [
+            "user",
+            "Yes, and include why: selling to retire, per the broker."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the seller's story.",
+      "h2": "Confirm the reason too.",
+      "body": [
+        "Since 1998, self-manages, selling to retire."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Save the seller background to Elm&nbsp;Street."
+          ],
+          [
+            "review",
+            "Ready to save to Elm&nbsp;Street",
+            [
+              "Owned since 1998, and self-manages",
+              "Selling to retire, according to the broker"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Elm&nbsp;Street"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Weeks later",
+      "h1": "Weeks later, a new chat.",
+      "h2": "Who's selling, and why?",
+      "body": [
+        "The broker's account is still on the deal."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "Who's selling, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm&nbsp;Street"
+          ],
+          [
+            "ai",
+            "The seller has owned it since 1998, self-manages and is selling to retire, according to the broker."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The reason",
+      "h1": "Selling to retire.",
+      "h2": "That's the broker's account.",
+      "body": [
+        "Owned since 1998, and they self-manage."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Who's selling, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm&nbsp;Street"
+          ],
+          [
+            "ai",
+            "The seller has owned it since 1998, self-manages and is selling to retire, according to the broker."
+          ]
+        ]
+      ]
+    }
+  ]
+}
