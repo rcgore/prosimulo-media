@@ -1,0 +1,223 @@
+{
+  "id": "BIZ-044",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "Engagement vs. trust",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "More views, less trust.",
+      "h2": "The louder version lost.",
+      "body": [
+        "More initial engagement, more questioning, weaker trust."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the sensational test and the decision not to scale it."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "More initial engagement, more questioning, weaker trust",
+              "Do not scale the sensational durability language",
+              "Durable, Not Indestructible, and Evidence Before Amplification"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What did we learn about engagement versus trust?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The sensational creator version won much more initial engagement but more questioning and weaker trust."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The records",
+      "h1": "A sensational cut was tested.",
+      "h2": "Attention up, trust down.",
+      "body": [
+        "The variant, the result and the decision not to scale it are saved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The test"
+          ],
+          [
+            "user",
+            "The sensational creator version won much more initial engagement."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "It also brought more questioning and weaker trust."
+          ],
+          [
+            "user",
+            "Scaling it was rejected."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The question",
+      "h1": "Engagement versus trust.",
+      "h2": "Performance didn't win.",
+      "body": [
+        "Durable, Not Indestructible and Evidence Before Amplification held."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "The variant, the result and the two claim boundaries are saved."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did we learn about engagement versus trust?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The sensational creator version won much more initial engagement but more questioning and weaker trust.\nYou rejected scaling it: performance doesn't override Durable, Not Indestructible or Evidence Before Amplification."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "Which records won?",
+      "h2": "The claim boundaries.",
+      "body": [
+        "Not the version with more views."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The boundaries"
+          ],
+          [
+            "user",
+            "Durable, Not Indestructible. Evidence Before Amplification."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which records won?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Durable, Not Indestructible, and Evidence Before Amplification."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The louder claim stays small.",
+      "h2": "The decision is the record.",
+      "body": [
+        "Saved when the test ended. Recalled when the views look tempting."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the decision not to scale the sensational version."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "More engagement, weaker trust",
+              "Performance doesn't override the claim boundaries"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What did we learn about engagement versus trust?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The sensational creator version won much more initial engagement but more questioning and weaker trust.\nYou rejected scaling it: performance doesn't override Durable, Not Indestructible or Evidence Before Amplification."
+          ]
+        ]
+      ]
+    }
+  ]
+}

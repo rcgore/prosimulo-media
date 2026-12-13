@@ -1,0 +1,169 @@
+{
+  "id": "HOM-044",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "The downspout keeps coming off",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Fixing the same small thing twice is a pattern.",
+      "h2": "The downspout came off twice.",
+      "body": [
+        "September 22 and October 3. The drainage issue is still open."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save both times the rear downspout came off."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Reattached September 22 and again October 3",
+              "After 1.8 inches of rain on November 12, it held and the basement was dry",
+              "The drainage issue is still marked open"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Has anything needed fixing more than once?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Yes.\nThe rear downspout extension came off twice: reattached September 22 and again October 3."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The records",
+      "h1": "Two reattachments, one rain check.",
+      "h2": "Saved as they happened.",
+      "body": [
+        "Off on September 22, off again October 3, checked after November 12."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "The rear downspout extension was reattached September 22 and again October 3."
+          ],
+          [
+            "user",
+            "After 1.8 inches of rain on November 12 it was still connected, and the basement was dry."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The question",
+      "h1": "Has anything been fixed twice?",
+      "h2": "Yes. The rear downspout.",
+      "body": [
+        "After 1.8 inches of rain it held, and the basement was dry."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Has anything needed fixing more than once?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Yes.\nThe rear downspout extension came off twice: reattached September 22 and again October 3.\nAfter 1.8 inches of rain on November 12, it was still connected and the basement was dry.\nThe drainage issue is still marked open."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Is the drainage issue solved?",
+      "h2": "The records don't say so.",
+      "body": [
+        "Dry in one heavy rain. Still marked open, pending verification."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is the drainage issue solved?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The records don't say so yet.\nThe basement stayed dry in one heavy rain; the issue is still marked open pending verification."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "One dry basement isn't a close.",
+      "h2": "The issue stays open.",
+      "body": [
+        "The pattern is in the records. A new chat can find it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Has anything needed fixing more than once?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Yes.\nThe rear downspout extension came off twice: reattached September 22 and again October 3."
+          ]
+        ]
+      ]
+    }
+  ]
+}

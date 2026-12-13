@@ -1,0 +1,165 @@
+{
+  "id": "STA-053",
+  "item": "Harbor Lane Studio",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "The accountant's estimate",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The accountant sends a January estimate.",
+      "h2": "Check it against the earlier note.",
+      "body": [
+        "A small loss is possible for 2026. The estimate waits on November."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the accountant's note about the January estimate."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio",
+            [
+              "Startup equipment may be deductible in year one",
+              "The business may show a small loss for 2026",
+              "January 15 estimate, after the November books close"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What did the accountant say about the January estimate before?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "The accountant said that because startup equipment may be deductible in year one, the business may show a small loss for 2026."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The guidance is already saved.",
+      "h2": "A small loss is possible for 2026.",
+      "body": [
+        "The January 15 estimate is calculated after the November books close."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The accountant's note"
+          ],
+          [
+            "user",
+            "Because startup equipment may be deductible in year one, 2026 may show a small loss."
+          ],
+          [
+            "user",
+            "The January 15 estimate waits until the November books close."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The letter arrives",
+      "h1": "The estimate letter arrives.",
+      "h2": "An attachment, on the laptop.",
+      "body": [
+        "The earlier note is what the letter gets checked against."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The letter"
+          ],
+          [
+            "user",
+            "The accountant's January estimate."
+          ],
+          [
+            "user",
+            "It's the estimate letter, as an attachment."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The check",
+      "h1": "What the January note said.",
+      "h2": "Calculate it after November.",
+      "body": [
+        "A small loss for 2026 is possible because equipment may be deductible."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did the accountant say about the January estimate before?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "The accountant said that because startup equipment may be deductible in year one, the business may show a small loss for 2026.\nThey'll calculate the January 15 estimate after the November books close."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The next step",
+      "h1": "When is the estimate due?",
+      "h2": "January 15.",
+      "body": [
+        "The next step stays with the letter, on the laptop."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "When is it due?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "January 15."
+          ]
+        ]
+      ]
+    }
+  ]
+}

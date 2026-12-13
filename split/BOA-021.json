@@ -1,0 +1,189 @@
+{
+  "id": "BOA-021",
+  "item": "Cool Change",
+  "link": "prosimulo.ai/sabre-45",
+  "title": "A bigger boat, already?",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Browsing 55-footers in December.",
+      "h2": "This boat stays.",
+      "body": [
+        "Cool Change is kept for private cruising and isn't for sale."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save that Cool Change stays, and isn't offered for sale."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "Privately owned for personal recreational cruising",
+              "Not offered for sale, as of October 1, 2026",
+              "The saved plans are the 2027 season on this boat"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Is a bigger boat part of our plans?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "No."
+          ],
+          [
+            "ai",
+            "As of October 1, 2026, Cool Change is kept for private cruising and isn't for sale."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The plan",
+      "h1": "The ownership plan is saved.",
+      "h2": "Not offered for sale.",
+      "body": [
+        "As of October 1, 2026, it stays for personal recreational cruising."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "As of October 1, 2026, Cool Change stays privately owned and is not offered for sale."
+          ],
+          [
+            "user",
+            "The saved plans are spring commissioning and the last full season under warranty."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The rabbit hole",
+      "h1": "More room. A real guest cabin.",
+      "h2": "Forty messages on bigger boats.",
+      "body": [
+        "Just looking. The saved plan is the 2027 season on this boat."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Bigger boats"
+          ],
+          [
+            "user",
+            "Been browsing 55-footers all night."
+          ],
+          [
+            "user",
+            "More room. A real guest cabin."
+          ],
+          [
+            "user",
+            "Both, maybe. Just looking."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Still on plan",
+      "h1": "Is a bigger boat in the plans?",
+      "h2": "No. This one isn't for sale.",
+      "body": [
+        "The saved plans are spring commissioning and the last warranty season."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is a bigger boat part of our plans?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "No."
+          ],
+          [
+            "ai",
+            "As of October 1, 2026, Cool Change is kept for private cruising and isn't for sale."
+          ],
+          [
+            "ai",
+            "The saved plans are for the 2027 season on this boat: spring commissioning and the last full season under warranty."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The next step",
+      "h1": "What's due before next season?",
+      "h2": "Coolant service in May 2027.",
+      "body": [
+        "Spring launch, the watermaker, the safety inspection, and the June 1 renewals."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's due on our boat before next season?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "Before the 2027 season: the Volvo two-year coolant service in May 2027, spring launch and commissioning, watermaker recommissioning, the annual safety inspection, spares, and the June 1 renewals."
+          ],
+          [
+            "ai",
+            "The propulsion service follows by October 1, 2027 or 811 hours."
+          ]
+        ]
+      ]
+    }
+  ]
+}

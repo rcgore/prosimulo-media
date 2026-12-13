@@ -1,0 +1,211 @@
+{
+  "id": "BIZ-024",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "Redesigning the logo",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Mid-campaign, someone wants a new logo.",
+      "h2": "Final approval is still pending.",
+      "body": [
+        "The direction is approved. The corrected assets are not."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save what is approved, and what final approval is waiting on."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Direction and revised specifications are approved",
+              "The six original files are not final production assets",
+              "Final approval waits on the corrected assets"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What's actually blocking final approval?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The corrected assets."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The plan",
+      "h1": "The approval decision is saved.",
+      "h2": "Specs yes. Original files no.",
+      "body": [
+        "Final production approval waits on the corrected assets."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Approved"
+          ],
+          [
+            "user",
+            "Work Trip Ready is approved as a direction, and the revised specifications are approved."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Not approved"
+          ],
+          [
+            "user",
+            "The six original files are not final production assets."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The rabbit hole",
+      "h1": "A logo refresh, mid-campaign.",
+      "h2": "The logo chat saves nothing.",
+      "body": [
+        "New colors, a few mockups. Approval is waiting on corrected assets."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Brand refresh"
+          ],
+          [
+            "user",
+            "Thinking about a new logo."
+          ],
+          [
+            "user",
+            "Maybe a whole brand refresh while we're at it."
+          ]
+        ],
+        [
+          [
+            "user",
+            "New colors too, maybe."
+          ],
+          [
+            "user",
+            "I'll mock up a few options."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Still on plan",
+      "h1": "What's blocking final approval?",
+      "h2": "The corrected assets.",
+      "body": [
+        "The direction and revised specifications are already approved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The open piece"
+          ],
+          [
+            "user",
+            "Final production approval is still pending."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's actually blocking final approval?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The corrected assets."
+          ],
+          [
+            "ai",
+            "The direction and revised specifications are approved, but final production approval waits on reviewing the corrected assets against the requirements."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The next step",
+      "h1": "Who approves?",
+      "h2": "A named responsible role.",
+      "body": [
+        "Final approval has to be attributable to the responsible role."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The approval"
+          ],
+          [
+            "user",
+            "The corrected assets still have to be reviewed against the requirements."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Who approves?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Final approval must be attributable to the responsible role."
+          ]
+        ]
+      ]
+    }
+  ]
+}

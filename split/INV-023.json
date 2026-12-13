@@ -1,0 +1,189 @@
+{
+  "id": "INV-023",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "Redecorating the Great Room",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Updating the inventory turned into redecorating.",
+      "h2": "The plan was the receipts.",
+      "body": [
+        "The Great Room step is finding receipts for the sofa and armchairs."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Great Room sofa and armchairs, and why they're recorded."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Sofa $6,000 and armchairs $4,000, owner prices",
+              "The room's 15 items total $67,700",
+              "The plan's step is finding the receipts"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What did we actually set out to do with the Great Room records?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "To document what's there for insurance."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The plan",
+      "h1": "Sofa $6,000, armchairs $4,000.",
+      "h2": "Both are owner prices.",
+      "body": [
+        "Fifteen items in the room total $67,700. Receipts are still open."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Great Room"
+          ],
+          [
+            "user",
+            "The sofa is $6,000 and the pair of armchairs is $4,000, both owner prices."
+          ],
+          [
+            "user",
+            "The room's 15 items total $67,700."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The rabbit hole",
+      "h1": "Twenty tabs of new sofas.",
+      "h2": "The inventory chat drifted.",
+      "body": [
+        "Lighter fabric, a sectional, armchairs to match. Nothing saved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New sofas"
+          ],
+          [
+            "user",
+            "Was updating the Great Room list. Now I'm looking at new sofas."
+          ],
+          [
+            "user",
+            "Something lighter? Or a sectional."
+          ],
+          [
+            "user",
+            "And new armchairs to match."
+          ],
+          [
+            "user",
+            "About twenty tabs open now."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Still on plan",
+      "h1": "What did we set out to do?",
+      "h2": "Document it for insurance.",
+      "body": [
+        "Finding receipts for the sofa and armchairs is the plan's step."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did we actually set out to do with the Great Room records?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "To document what's there for insurance."
+          ],
+          [
+            "ai",
+            "The plan's Great Room step is finding receipts for the sofa and armchairs."
+          ],
+          [
+            "ai",
+            "The room's 15 items total $67,700."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The next step",
+      "h1": "Do we have those receipts?",
+      "h2": "Not yet. That's step 2.",
+      "body": [
+        "The $6,000 sofa and $4,000 armchairs are still owner prices."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Do we have those receipts?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Not yet."
+          ],
+          [
+            "ai",
+            "The sofa ($6,000) and armchairs ($4,000) values are owner prices; finding receipts is step 2."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "STU-054",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The AI-use note",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Does your note match the policy?",
+      "h2": "Brainstorm, organize, find sources.",
+      "body": [
+        "AI may not write text you submit. The note at the end is required."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the course AI policy before the note is checked."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "AI may brainstorm, organize notes and locate sources",
+              "AI may not write submitted text",
+              "A short note at the end is required, and quotes must be checked"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Check my AI note against the course policy."
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "The policy allows brainstorming, organizing notes and locating sources, requires the note, and bars AI-written text."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The decision",
+      "h1": "The syllabus rule is saved.",
+      "h2": "A short note, and checked quotes.",
+      "body": [
+        "Brainstorming, organizing notes and locating sources are allowed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The policy"
+          ],
+          [
+            "user",
+            "AI may brainstorm, organize research notes and locate sources."
+          ],
+          [
+            "user",
+            "It may not write submitted text. The paper needs a short note, and quotes checked against the original."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The note arrives",
+      "h1": "The draft note is on the laptop.",
+      "h2": "Checked at the desk.",
+      "body": [
+        "It says AI organized notes, kept a source log and suggested where to look."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The draft note"
+          ],
+          [
+            "user",
+            "My AI note."
+          ],
+          [
+            "user",
+            "AI organized notes, kept a source log and suggested where to look. The text is mine. Quotes were checked."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The check",
+      "h1": "Check the note against the policy.",
+      "h2": "The draft says the text is yours.",
+      "body": [
+        "Quotes were checked. AI-written text is barred."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check my AI note against the course policy."
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "The policy allows brainstorming, organizing notes and locating sources, requires the note, and bars AI-written text.\nYour draft says AI organized notes, kept a source log and suggested where to look; all text is yours; all quotes were checked."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The next step",
+      "h1": "Can AI write any text?",
+      "h2": "No.",
+      "body": [
+        "The note describes how AI was used. The sentences stay yours."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Can AI write any text?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "No."
+          ]
+        ]
+      ]
+    }
+  ]
+}

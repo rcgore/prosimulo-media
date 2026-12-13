@@ -1,0 +1,223 @@
+{
+  "id": "SAL-041",
+  "item": "Coffee prospects",
+  "link": "prosimulo.ai/coffee-prospects",
+  "title": "Fast deal, slow deal",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "One deal took 14 days.",
+      "h2": "Another is still stuck. Why?",
+      "body": [
+        "Capitol Hill closed in 14 days. Two others are still waiting on owners."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the fast deal, the stalled ones, and the lessons."
+          ],
+          [
+            "review",
+            "Ready to save to Coffee prospects",
+            [
+              "Capitol Hill: September 10 call to September 24 order, 14 days",
+              "Ironworks and Cobblestone waiting on owners",
+              "Cobblestone's quote slipped six weeks"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Coffee prospects"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Compare our fastest deal with the ones that stalled."
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "Fastest: Capitol Hill, first call September 10 to prepaid order September 24, 14 days.\nStalled: Ironworks and Cobblestone, both waiting on owners; and Cobblestone's quote slipped six weeks waiting for details."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The records",
+      "h1": "Fast deal, stalled deals.",
+      "h2": "Both are on the prospect list.",
+      "body": [
+        "Capitol Hill ordered September 24. Two others are still waiting."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Capitol Hill"
+          ],
+          [
+            "user",
+            "First call September 10. Prepaid order September 24. Fourteen days."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Still waiting"
+          ],
+          [
+            "user",
+            "Ironworks and Cobblestone are both waiting on owners."
+          ],
+          [
+            "user",
+            "Cobblestone's quote slipped six weeks waiting for details."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The question",
+      "h1": "Compare fast with stalled.",
+      "h2": "Owners, and a late quote.",
+      "body": [
+        "Cobblestone's quote slipped six weeks waiting for details."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The pipeline"
+          ],
+          [
+            "user",
+            "Capitol Hill, Ironworks and Cobblestone are all on the list."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Compare our fastest deal with the ones that stalled."
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "Fastest: Capitol Hill, first call September 10 to prepaid order September 24, 14 days.\nStalled: Ironworks and Cobblestone, both waiting on owners; and Cobblestone's quote slipped six weeks waiting for details.\nLessons: ask who approves suppliers on the first call, and send a price range the same day."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "How long did Cobblestone wait?",
+      "h2": "Six weeks.",
+      "body": [
+        "The quote waited on details. The lesson is already saved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The quote"
+          ],
+          [
+            "user",
+            "The price range had not gone out yet."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How long did Cobblestone wait?"
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "Six weeks."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The lessons outlived the deals.",
+      "h2": "Send this to the sales lead.",
+      "body": [
+        "Ask who approves suppliers. Send a price range the same day."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the two lessons from the fast deal and the slow ones."
+          ],
+          [
+            "review",
+            "Ready to save to Coffee prospects",
+            [
+              "Ask who approves suppliers on the first call",
+              "Send a price range the same day"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Coffee prospects"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Compare our fastest deal with the ones that stalled."
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "Fastest: Capitol Hill, first call September 10 to prepaid order September 24, 14 days."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "INV-053",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "The mover's inventory",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The movers' list and yours should agree.",
+      "h2": "The chandelier stays with the house.",
+      "body": [
+        "Your records put it with the house, not with the contents."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the dining chandelier with the house, not as contents."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Suspended circular chandelier, $3,000, low confidence",
+              "Recorded with the house, not contents",
+              "Classification still to confirm with the insurer"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "The movers listed the dining chandelier. Are we taking it?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Our records put the Dining Room's suspended circular chandelier ($3,000, low confidence) with the house, not contents, so it would normally stay."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Recorded above the dining table.",
+      "h2": "Classification still open.",
+      "body": [
+        "One suspended circular chandelier. Replacement cost $3,000, low confidence."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The inventory"
+          ],
+          [
+            "user",
+            "The dining chandelier hangs above the table, on slender rods from a small canopy."
+          ],
+          [
+            "user",
+            "It is recorded with the house. The insurance classification is still to be confirmed."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The list arrives",
+      "h1": "The movers listed the chandelier.",
+      "h2": "Their inventory just arrived.",
+      "body": [
+        "The list came in by email. Yours says the chandelier stays."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Email"
+          ],
+          [
+            "user",
+            "The movers' inventory came in."
+          ],
+          [
+            "user",
+            "The chandelier is listed."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The check",
+      "h1": "Are we taking the chandelier?",
+      "h2": "The records say it stays.",
+      "body": [
+        "Classification is something to verify with the insurer."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "The movers listed the dining chandelier. Are we taking it?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Our records put the Dining Room's suspended circular chandelier ($3,000, low confidence) with the house, not contents, so it would normally stay.\nClassification to verify with your insurer."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The next step",
+      "h1": "What do I tell the movers?",
+      "h2": "It stays, pending the insurer.",
+      "body": [
+        "The inventory treats the chandelier as part of the house."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What do I tell the movers?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "That our inventory treats it as part of the house, pending the insurer's answer."
+          ]
+        ]
+      ]
+    }
+  ]
+}

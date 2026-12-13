@@ -1,0 +1,177 @@
+{
+  "id": "HOM-024",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "Roof materials",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Researching metal roofs.",
+      "h2": "Not sure what year this roof is.",
+      "body": [
+        "Architectural shingle, 2016 by the owner's understanding. The history is unclear."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save what is actually known about the roof."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Architectural asphalt shingle",
+              "Replaced in 2016, by the owner's understanding",
+              "Imported history unclear; a 2024 follow-up is still open"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What do we actually know about our roof?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Architectural asphalt shingle, replaced in 2016 by the owner's understanding, but the imported history is unclear, and a 2024 roof follow-up from it is still open."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The plan",
+      "h1": "What we know is one line.",
+      "h2": "2016, owner's understanding.",
+      "body": [
+        "The imported history is unclear. A 2024 roof follow-up is still open."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The roof record"
+          ],
+          [
+            "user",
+            "Architectural asphalt shingle, replaced in 2016, by the owner's understanding."
+          ],
+          [
+            "user",
+            "The imported history is unclear, and a 2024 roof follow-up is still open."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The rabbit hole",
+      "h1": "Standing seam, and the rain.",
+      "h2": "Forty messages on metal.",
+      "body": [
+        "The chat is pricing a new roof. The record doesn't have the year settled."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Roof materials"
+          ],
+          [
+            "user",
+            "Is standing seam worth the extra cost?"
+          ],
+          [
+            "user",
+            "How loud is a metal roof in the rain?"
+          ],
+          [
+            "user",
+            "Metal would look great on a farmhouse."
+          ],
+          [
+            "user",
+            "Let's keep comparing. Standing seam, probably."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Still on plan",
+      "h1": "What do we actually know?",
+      "h2": "2016, and an open follow-up.",
+      "body": [
+        "Architectural asphalt shingle. The imported history is unclear."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What do we actually know about our roof?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Architectural asphalt shingle, replaced in 2016 by the owner's understanding, but the imported history is unclear, and a 2024 roof follow-up from it is still open."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The next step",
+      "h1": "What would settle the year?",
+      "h2": "The original invoice.",
+      "body": [
+        "Find the invoice or work order and check the vendor."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What would settle it?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The reconciliation plan: find the original invoice or work order for the roof records and check the vendor.\nThe owner's records win."
+          ]
+        ]
+      ]
+    }
+  ]
+}

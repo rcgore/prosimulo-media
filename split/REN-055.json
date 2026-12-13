@@ -1,0 +1,165 @@
+{
+  "id": "REN-055",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "The shower head before ordering",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Fixtures have to match the valve.",
+      "h2": "The one behind the wall.",
+      "body": [
+        "SV-220-BN is pressure-balancing. The set has to work with it."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the valve and the shower set that has to match it."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Valve SV-220-BN, brushed nickel, pressure-balancing",
+              "Set SH-2W-BN: wall head, slide-bar hand shower, 1.8 gpm",
+              "The set must be compatible with that valve"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Will this shower set work with our valve?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Check two things against our records.\nThe valve, SV-220-BN, is pressure-balancing and works with a 3-way diverter for the hand shower."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "A product page, on the phone.",
+      "h2": "It isn't the set we chose.",
+      "body": [
+        "The valve and the chosen set are already saved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On site"
+          ],
+          [
+            "user",
+            "A product page."
+          ],
+          [
+            "user",
+            "A different shower set."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The set",
+      "h1": "A different set, on the phone.",
+      "h2": "Check it before ordering.",
+      "body": [
+        "The chosen set is SH-2W-BN, and it has to match SV-220-BN."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The product page"
+          ],
+          [
+            "user",
+            "A different shower set."
+          ],
+          [
+            "user",
+            "The valve behind the wall is SV-220-BN."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The check",
+      "h1": "Will this set work with our valve?",
+      "h2": "Two checks, already saved.",
+      "body": [
+        "The chosen set is a wall head plus a slide-bar hand shower, 1.8 gpm."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Will this shower set work with our valve?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Check two things against our records.\nThe valve, SV-220-BN, is pressure-balancing and works with a 3-way diverter for the hand shower.\nThe chosen set, SH-2W-BN, is a wall head plus a slide-bar hand shower, 1.8 gpm, brushed nickel, and must be compatible with that valve."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The next step",
+      "h1": "When do we have to order?",
+      "h2": "December 10.",
+      "body": [
+        "For the January 4 finish work."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's our ordering deadline?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "December 10, for the January 4 finish work."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "BIZ-043",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "The discount's hidden cost",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Great ROAS, less money.",
+      "h2": "The 20% test, then a decision.",
+      "body": [
+        "Conversion went up. Contribution analysis showed a smaller gain."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the 72-hour test and the decision that followed."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "72-hour 20%-off test: conversion up, CAC down, strong ROAS",
+              "Contribution analysis showed a smaller gain",
+              "Don't make discounting normal"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What did the discount test really show?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The 72-hour 20%-off test raised conversion, lowered CAC and showed strong ROAS.\nBut contribution analysis showed much less improvement than top-line ROAS suggested."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The records",
+      "h1": "A 72-hour, 20%-off test.",
+      "h2": "Strong ROAS on the surface.",
+      "body": [
+        "The test is saved, and so is the decision not to make discounts normal."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The test"
+          ],
+          [
+            "user",
+            "The 72-hour 20%-off test raised conversion, lowered CAC and showed strong ROAS."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Contribution analysis showed much less improvement than top-line ROAS."
+          ],
+          [
+            "user",
+            "The decision: don't make discounting normal."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The question",
+      "h1": "What did the test really show?",
+      "h2": "The gain was smaller.",
+      "body": [
+        "The decision was to protect normal-price credibility."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "The test, the contribution analysis and the December 2025 decision are all saved."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did the discount test really show?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The 72-hour 20%-off test raised conversion, lowered CAC and showed strong ROAS.\nBut contribution analysis showed much less improvement than top-line ROAS suggested.\nThe decision: don't make discounting normal; protect normal-price credibility."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "Who decided?",
+      "h2": "Management, December 2025.",
+      "body": [
+        "The decision is a saved record, not a memory of the test chat."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Don't make discounting normal. Protect normal-price credibility."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Who decided?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "A management decision, approved December 2025."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The decision outlived the test.",
+      "h2": "Send it to the team.",
+      "body": [
+        "The decision not to discount all the time is still there."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the 72-hour test and the decision that followed."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "72-hour 20%-off test: conversion up, CAC down, strong ROAS",
+              "Don't make discounting normal"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What did the discount test really show?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The 72-hour 20%-off test raised conversion, lowered CAC and showed strong ROAS.\nBut contribution analysis showed much less improvement than top-line ROAS suggested."
+          ]
+        ]
+      ]
+    }
+  ]
+}

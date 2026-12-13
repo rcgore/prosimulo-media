@@ -1,0 +1,207 @@
+{
+  "id": "AGC-021",
+  "item": "Fernwood Studio",
+  "link": "prosimulo.ai/website-relaunch",
+  "title": "Switching frameworks mid-sprint",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Two hours into planning.",
+      "h2": "The chat wants a rewrite.",
+      "body": [
+        "Scripts 1 through 6 are the job. Framework changes are not."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the sprint master, including what is out of scope."
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Close the November 30 mismatches before January 18",
+              "In scope: Scripts 1 through 6",
+              "Out of scope: framework changes"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Is a framework change part of this sprint?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "No.\nThe sprint master lists framework changes as out of scope, and Maya decided on October 14 to rebuild on the existing site because the class booking code already works."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The plan",
+      "h1": "The sprint master is saved.",
+      "h2": "Launch is January 18.",
+      "body": [
+        "Close the November 30 mismatches. Stay on the existing site."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In scope"
+          ],
+          [
+            "user",
+            "Scripts 1 through 6. Close the November 30 mismatches and the open launch issues."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Out of scope"
+          ],
+          [
+            "user",
+            "Framework changes, the calendar library upgrade, gift cards and live chat."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The rabbit hole",
+      "h1": "Shopify or Squarespace.",
+      "h2": "Forty messages on a rewrite.",
+      "body": [
+        "The class booking code already works. Maya decided that on October 14."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A rewrite"
+          ],
+          [
+            "user",
+            "Should we rewrite the site on Shopify instead?"
+          ],
+          [
+            "user",
+            "What about Squarespace? A rewrite still sounds cleaner."
+          ]
+        ],
+        [
+          [
+            "user",
+            "Let's keep comparing. A rewrite this sprint."
+          ],
+          [
+            "user",
+            "Shopify or Squarespace. Either beats patching the current site."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Still on plan",
+      "h1": "Is a rewrite in this sprint?",
+      "h2": "No. Out of scope.",
+      "body": [
+        "The job is the mismatches and the open launch issues."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The sprint"
+          ],
+          [
+            "user",
+            "Framework changes are on the out-of-scope list."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is a framework change part of this sprint?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "No.\nThe sprint master lists framework changes as out of scope, and Maya decided on October 14 to rebuild on the existing site because the class booking code already works.\nThe sprint's job is to close the November 30 mismatches and the open launch issues before January 18."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The next step",
+      "h1": "What's next on the sprint?",
+      "h2": "Script 1, one price source.",
+      "body": [
+        "Build it on staging. Nothing deploys December 5 to 14."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Script 1"
+          ],
+          [
+            "user",
+            "One data file becomes the only source of prices."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "So what's next on the sprint?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Script 1, one price source: make one data file the only source of prices for session pages, the calendar, the cart and the shop, and add a check that fails the build on any price that isn't in that file.\nBuild it on staging; nothing deploys December 5–14."
+          ]
+        ]
+      ]
+    }
+  ]
+}

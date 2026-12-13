@@ -1,0 +1,161 @@
+{
+  "id": "STA-054",
+  "item": "Harbor Lane Studio",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "The business card statement",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A personal charge slipped on again.",
+      "h2": "The card is for the business.",
+      "body": [
+        "Supplies and subscriptions only. A $38 lunch already slipped on in November."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the card rule, and the lunch that already broke it."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio",
+            [
+              "Supplies and subscriptions only",
+              "$5,000 limit, paid in full monthly from business checking",
+              "A $38 personal lunch on November 7"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What's our rule for the business card?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "Supplies and subscriptions only, paid in full monthly from business checking, $5,000 limit."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The decision",
+      "h1": "The card rule is saved.",
+      "h2": "$5,000, paid in full monthly.",
+      "body": [
+        "From business checking. The accountant said no personal spending."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The card"
+          ],
+          [
+            "user",
+            "Supplies and subscriptions only, $5,000 limit, paid in full monthly from business checking."
+          ],
+          [
+            "user",
+            "A $38 personal lunch was charged on November 7 and reimbursed November 9."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The statement arrives",
+      "h1": "This month's statement arrived.",
+      "h2": "An attachment, not a photo.",
+      "body": [
+        "Check it against the rule: supplies and subscriptions only."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The statement"
+          ],
+          [
+            "user",
+            "This month's card statement."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The check",
+      "h1": "What's the rule for the card?",
+      "h2": "Nothing personal on it.",
+      "body": [
+        "Paid in full monthly from business checking. The limit is $5,000."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's our rule for the business card?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "Supplies and subscriptions only, paid in full monthly from business checking, $5,000 limit.\nThe accountant said to keep all personal spending off it."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The next step",
+      "h1": "What's the limit?",
+      "h2": "$5,000.",
+      "body": [
+        "The $38 lunch was reimbursed. The rule is still the check."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's the limit?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "$5,000."
+          ]
+        ]
+      ]
+    }
+  ]
+}

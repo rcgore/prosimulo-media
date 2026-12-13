@@ -1,0 +1,177 @@
+{
+  "id": "COL-021",
+  "item": "Wine Collection",
+  "link": "prosimulo.ai/wine-cellar",
+  "title": "Auction browsing",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "An evening on auction sites.",
+      "h2": "13 bottles are past their window.",
+      "body": [
+        "2012 and 2013 Ramey and Kistler Chardonnay, still at home."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the bottles past their window, and the ones closing soon."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "13 Chardonnays past their window: 2012 and 2013 Ramey and Kistler",
+              "7 more closing by 2028",
+              "Past: racks A2, A3, C3 and the upper cabinet"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What in our own cellar needs attention first?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "The 13 Chardonnays past their window: 2012 and 2013 Ramey Hyde Vineyard and Kistler Les Noisetiers."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The plan",
+      "h1": "The windows are saved.",
+      "h2": "This one ended in 2024.",
+      "body": [
+        "2012 Kistler Les Noisetiers, rack A2, drinking window 2015 to 2024."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The cellar plan"
+          ],
+          [
+            "user",
+            "2012 Kistler Les Noisetiers Chardonnay is on rack A2. Its window was 2015 to 2024."
+          ],
+          [
+            "user",
+            "Thirteen Chardonnays are past their window. Seven more close by 2028."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The rabbit hole",
+      "h1": "A few lots. Just looking.",
+      "h2": "Haven't looked at what's home.",
+      "body": [
+        "Thirteen Chardonnays are already past their window at home."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Auctions"
+          ],
+          [
+            "user",
+            "Been on auction sites all evening."
+          ],
+          [
+            "user",
+            "A few lots. Just looking."
+          ],
+          [
+            "user",
+            "Haven't looked at what we already have."
+          ],
+          [
+            "user",
+            "Maybe one more lot. Or not."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Still on plan",
+      "h1": "What needs attention first?",
+      "h2": "The 13, then 7 more.",
+      "body": [
+        "Past: 2012 and 2013 Ramey and Kistler. Seven more close by 2028."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What in our own cellar needs attention first?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "The 13 Chardonnays past their window: 2012 and 2013 Ramey Hyde Vineyard and Kistler Les Noisetiers.\nThen the 7 closing by 2028: four 2016 Ramey on C4 and three 2016 Kistler in the upper cabinet."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The next step",
+      "h1": "Where are they?",
+      "h2": "A2, A3, C3, and the cabinet.",
+      "body": [
+        "The ones closing by 2028 are on C4 and in the upper cabinet."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where are they?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "Past: A2, A3, C3 and the upper cabinet.\nClosing: C4 and the cabinet."
+          ]
+        ]
+      ]
+    }
+  ]
+}

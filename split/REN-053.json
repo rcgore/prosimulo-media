@@ -1,0 +1,161 @@
+{
+  "id": "REN-053",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "The final invoice",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The last invoice is the careful one.",
+      "h2": "$25,385, with conditions.",
+      "body": [
+        "The final 30% is $7,380, and it waits on inspection and the punch list."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the contract, the change orders, and the final-payment conditions."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Contract $24,600 plus two change orders, $785",
+              "Contract now $25,385",
+              "Final 30% of $7,380 only after inspection and the punch list"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Check this final invoice. Is it the right amount, and have the conditions been met?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The contract is $24,600 plus two change orders, $785, for $25,385."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Contract and two change orders.",
+      "h2": "Now $25,385.",
+      "body": [
+        "A window at $460 and a fan duct at $325. Final payment only after inspection."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The contract"
+          ],
+          [
+            "user",
+            "Brookside's contract was $24,600. Change orders added $460 and $325, now $25,385."
+          ],
+          [
+            "user",
+            "The final 30%, $7,380, is due only after the final inspection and a complete punch list."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The invoice arrives",
+      "h1": "The final invoice arrived.",
+      "h2": "On the phone, from Brookside.",
+      "body": [
+        "The amount and the conditions are both in the saved records."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Email"
+          ],
+          [
+            "user",
+            "The final invoice came in."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The check",
+      "h1": "Is it the right amount?",
+      "h2": "$25,385, and not yet due.",
+      "body": [
+        "Due only after the final inspection and a complete punch list."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check this final invoice. Is it the right amount, and have the conditions been met?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The contract is $24,600 plus two change orders, $785, for $25,385.\nThe final 30% is $7,380; the records don't say when the change orders are billed.\nIt's due only after the final inspection passes and the punch list is complete, and you get lien waivers with it."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The next step",
+      "h1": "What comes with the payment?",
+      "h2": "Lien waivers from Brookside.",
+      "body": [
+        "The records don't say when the change orders are billed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What do I get with the payment?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Lien waivers from Brookside."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "STU-022",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "Reading one more book",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "One more source would make it perfect.",
+      "h2": "Eleven already meet the bar.",
+      "body": [
+        "The minimum is 6 sources. This paper has 11, with 7 primary."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the source count against the assignment minimum."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "11 sources after dropping Reyes",
+              "7 primary, 4 secondary",
+              "Still looking for one more primary outside the demonstration townships"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Do my sources already meet the requirements?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Yes. You have 11 against a minimum of 6, and 7 primary sources where the rubric needs two for full evidence credit."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The plan",
+      "h1": "The source count is saved.",
+      "h2": "Eleven, seven of them primary.",
+      "body": [
+        "Still looking for one more primary outside the demonstration townships."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "Source count: 11 total. Primary 7, secondary 4."
+          ],
+          [
+            "user",
+            "That meets the 6-source minimum and the rubric's two-primary requirement."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The rabbit hole",
+      "h1": "Another book on wheat markets.",
+      "h2": "The wheat book isn't saved.",
+      "body": [
+        "The chat wants one more source. The plan already has the count."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "One more book"
+          ],
+          [
+            "user",
+            "One more source would make this airtight."
+          ],
+          [
+            "user",
+            "There's another book on wheat markets."
+          ],
+          [
+            "user",
+            "I could read it this weekend and add it."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Still on plan",
+      "h1": "Do the sources already qualify?",
+      "h2": "Yes. Eleven against six.",
+      "body": [
+        "Full evidence credit needs two primary sources. There are seven."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Do my sources already meet the requirements?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Yes. You have 11 against a minimum of 6, and 7 primary sources where the rubric needs two for full evidence credit."
+          ],
+          [
+            "ai",
+            "You're still after one more primary on adoption outside the demonstration townships."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The next step",
+      "h1": "What's still missing?",
+      "h2": "One primary, outside townships.",
+      "body": [
+        "The extra book is not the gap the plan names."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's still missing?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "A primary source on adoption outside the demonstration townships."
+          ]
+        ]
+      ]
+    }
+  ]
+}

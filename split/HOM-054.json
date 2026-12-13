@@ -1,0 +1,165 @@
+{
+  "id": "HOM-054",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "The spring HVAC invoice",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The invoice says parts covered.",
+      "h2": "Then why is there a charge?",
+      "body": [
+        "The flame sensor quote was $95. Parts run to June 2031."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the flame-sensor quote and the two warranties."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Quote: $95 to replace the flame sensor",
+              "Parts warranty through June 2031",
+              "Labor warranty ended June 2023"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Check this HVAC invoice against the quote and our warranty."
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The quote was $95 for the flame sensor."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The quote and the warranty.",
+      "h2": "Both saved.",
+      "body": [
+        "$95 for the flame sensor. Labor is billed since June 2023."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The records"
+          ],
+          [
+            "user",
+            "North County HVAC quoted $95 to replace a flame sensor that was reading low."
+          ],
+          [
+            "user",
+            "Parts warranty runs through June 2031. The labor warranty ended June 2023."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The invoice arrives",
+      "h1": "The spring invoice arrived.",
+      "h2": "$95 plus labor, on the phone.",
+      "body": [
+        "The quote is the record. The warranty says how labor is billed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Email"
+          ],
+          [
+            "user",
+            "The HVAC invoice came in."
+          ],
+          [
+            "user",
+            "Flame sensor $95 plus labor."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The check",
+      "h1": "Check the invoice.",
+      "h2": "$95 part, labor billed now.",
+      "body": [
+        "Parts warranty runs to June 2031. The labor warranty ended June 2023."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check this HVAC invoice against the quote and our warranty."
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The quote was $95 for the flame sensor.\nThe parts warranty runs to June 2031, so the part itself may be covered, but labor is billed since the labor warranty ended June 2023."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The next step",
+      "h1": "What should the invoice show?",
+      "h2": "Part and labor, separate.",
+      "body": [
+        "The part may be covered. Labor is billed on its own."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What should the invoice show?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The part, possibly covered by the parts warranty, and labor billed separately."
+          ]
+        ]
+      ]
+    }
+  ]
+}

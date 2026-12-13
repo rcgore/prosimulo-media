@@ -1,0 +1,165 @@
+{
+  "id": "HOA-051",
+  "item": "Oak Hollow HOA Board",
+  "link": "prosimulo.ai/oak-hollow",
+  "title": "The paving notice",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The owner notice is drafted.",
+      "h2": "Does it say what the contract says?",
+      "body": [
+        "The plan is one section at a time. The draft closes the whole road."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the paving plan the owner notice has to match."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "About three weeks, one of four sections at a time",
+              "Access kept for every home",
+              "Section map to owners at least 30 days before work"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Check this owner notice against the paving plan."
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "It doesn't match. The plan is about three weeks, one of four sections at a time, so every home keeps access."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The plan is one section at a time.",
+      "h2": "About three weeks, access kept.",
+      "body": [
+        "Owners get the section map at least 30 days before an April start."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The paving plan"
+          ],
+          [
+            "user",
+            "April work is one of four sections at a time, about three weeks, with access kept."
+          ],
+          [
+            "user",
+            "The section map goes out by early March, at least 30 days before work."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The notice arrives",
+      "h1": "The draft notice is in.",
+      "h2": "Two weeks, whole road closed.",
+      "body": [
+        "Nothing on record closes the whole road for a day."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The draft"
+          ],
+          [
+            "user",
+            "The owner notice is drafted."
+          ],
+          [
+            "user",
+            "It says a two-week project, with the whole road closed one day."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The check",
+      "h1": "Check the notice against the plan.",
+      "h2": "It doesn't match.",
+      "body": [
+        "One of four sections at a time, so every home keeps access."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check this owner notice against the paving plan."
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "It doesn't match. The plan is about three weeks, one of four sections at a time, so every home keeps access.\nNothing on record closes the whole road. The notice also needs the section map, at least 30 days before work starts."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The next step",
+      "h1": "When does the notice go out?",
+      "h2": "By early March.",
+      "body": [
+        "At least 30 days before an April start."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "When does it have to go out?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "At least 30 days before work: by early March for an April start."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "BOA-041",
+  "item": "Cool Change",
+  "link": "prosimulo.ai/sabre-45",
+  "title": "Fewer gallons, bigger bill",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "You used less fuel and paid way more.",
+      "h2": "The price per gallon moved.",
+      "body": [
+        "385 fewer gallons, and $6,183.87 more, from $4.76 to $7.17."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save both seasons of fuel, cost and engine hours."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "2025: 3,710 gallons, about $4.76 a gallon",
+              "2026: 3,325 gallons, $23,847.19, about $7.17 a gallon",
+              "Fuel per hour: 22.5, then 22.9"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Compare fuel use and fuel cost in 2025 and 2026."
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "2026 used 3,325 gallons, 385 fewer than 2025's 3,710, but cost $23,847.19, $6,183.87 more, because the average price went from $4.76 to $7.17 a gallon."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The records",
+      "h1": "Two seasons of fill-ups.",
+      "h2": "Gallons down, dollars up.",
+      "body": [
+        "3,710 gallons in 2025. 3,325 in 2026. The hours are saved too."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "2025 used 3,710 gallons. 2026 used 3,325, and cost $23,847.19."
+          ],
+          [
+            "user",
+            "The average price went from $4.76 to $7.17 a gallon."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The question",
+      "h1": "Fuel per hour barely moved.",
+      "h2": "22.5 gallons, then 22.9.",
+      "body": [
+        "The bill rose with the price, not with how the boat was run."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Compare fuel use and fuel cost in 2025 and 2026."
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "2026 used 3,325 gallons, 385 fewer than 2025's 3,710, but cost $23,847.19, $6,183.87 more, because the average price went from $4.76 to $7.17 a gallon.\nFuel per hour barely moved: 22.5 gallons in 2025, 22.9 in 2026.\nThe bill rose with the price, not with how the boat was run."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Where were the highest prices?",
+      "h2": "Late in the season.",
+      "body": [
+        "$7.92 at Roche Harbor on September 17. The low was $6.28 in June."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where were the highest prices?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "Late in the season: $7.58 at Squalicum on September 5, $7.92 at Roche Harbor on September 17 and $7.71 at Cap Sante on October 1.\nThe lowest was $6.28 at Cap Sante on June 20."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The bill followed the price.",
+      "h2": "Same burn, different receipt.",
+      "body": [
+        "Fuel per hour barely moved. The price per gallon did not."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Compare fuel use and fuel cost in 2025 and 2026."
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "2026 used 3,325 gallons, 385 fewer than 2025's 3,710, but cost $23,847.19, $6,183.87 more, because the average price went from $4.76 to $7.17 a gallon.\nFuel per hour barely moved: 22.5 gallons in 2025, 22.9 in 2026."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "BIZ-054",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "The Reels cut",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "The edit is done.",
+      "h2": "Does it meet the requirements?",
+      "body": [
+        "Open on the packing problem, then show the organizing."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save what WTR-05 requires of the Reels cut."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Open on the packing problem, then the compression",
+              "Then identify Waypoint 38 and Northline",
+              "Native 9:16, meaning and the call to action without sound"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Check this Reels cut against WTR-05."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "WTR-05 asks for: open on the packing problem, demonstrate the organizing and compression, then identify Waypoint 38 and Northline."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The decision",
+      "h1": "The Reels rules are saved.",
+      "h2": "Native 9:16, meaning without sound.",
+      "body": [
+        "Packing problem first, then compression, then Waypoint 38 and Northline."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "WTR-05"
+          ],
+          [
+            "user",
+            "Open on the packing problem, demonstrate the organizing, then name Waypoint 38 and Northline."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The format"
+          ],
+          [
+            "user",
+            "Native 9:16, inside safe zones, with meaning and the call to action working without sound."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The cut arrives",
+      "h1": "The cut arrives as a storyboard.",
+      "h2": "Set it beside WTR-05.",
+      "body": [
+        "The requirements are on one screen. The cut is on the other."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The requirement"
+          ],
+          [
+            "user",
+            "WTR-05: demonstration first, then Waypoint 38 and Northline."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The cut"
+          ],
+          [
+            "doc",
+            "STORYBOARD",
+            [
+              "The Reels cut",
+              "Storyboard to check"
+            ]
+          ],
+          [
+            "user",
+            "The Reels cut."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The check",
+      "h1": "Check the cut against WTR-05.",
+      "h2": "Demonstration first.",
+      "body": [
+        "Meaning and the call to action have to work without sound."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Side by side"
+          ],
+          [
+            "user",
+            "The storyboard is the cut. WTR-05 is the requirement."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check this Reels cut against WTR-05."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "WTR-05 asks for: open on the packing problem, demonstrate the organizing and compression, then identify Waypoint 38 and Northline.\nNative 9:16, inside safe zones, with meaning and call to action working without sound."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The next step",
+      "h1": "What exception covers creators?",
+      "h2": "Same facts, more conversational.",
+      "body": [
+        "Creator voice can be more conversational. The limits stay."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The exception"
+          ],
+          [
+            "user",
+            "Creators get a more conversational voice."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What exception covers creators?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Creator voice: more conversational, same facts and limits."
+          ]
+        ]
+      ]
+    }
+  ]
+}

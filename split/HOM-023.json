@@ -1,0 +1,177 @@
+{
+  "id": "HOM-023",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "Shopping for a new softener",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Comparing water softeners.",
+      "h2": "Yours is due for a service.",
+      "body": [
+        "ClearFlow services it in the spring. It was installed in 2020."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the softener and the plan for it."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Installed 2020, basement utility room",
+              "About two 40-pound bags of salt a month",
+              "ClearFlow services it in the spring"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What's the plan for our softener?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "ClearFlow services it in the spring."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The plan",
+      "h1": "Installed in 2020.",
+      "h2": "Two bags of salt a month.",
+      "body": [
+        "It regenerates at 2 a.m. every 4 days. The plan is a spring service."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The softener"
+          ],
+          [
+            "user",
+            "Installed in 2020. About two 40-pound bags of salt a month."
+          ],
+          [
+            "user",
+            "It regenerates at 2 a.m. every 4 days. ClearFlow services it in the spring."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The rabbit hole",
+      "h1": "Comparing brands at the sink.",
+      "h2": "No new softener was saved.",
+      "body": [
+        "Salt-based or salt-free. The plan is a service, not a replacement."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Softener brands"
+          ],
+          [
+            "user",
+            "Which softener brands last longest?"
+          ],
+          [
+            "user",
+            "Salt-based or salt-free for well water?"
+          ],
+          [
+            "user",
+            "Are the app-connected ones worth it?"
+          ],
+          [
+            "user",
+            "Let's keep comparing brands."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Still on plan",
+      "h1": "What's the plan for the softener?",
+      "h2": "A spring service, not a new one.",
+      "body": [
+        "ClearFlow in the spring. About two 40-pound bags of salt a month."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's the plan for our softener?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "ClearFlow services it in the spring.\nIt was installed in 2020, uses about two 40-pound bags of salt a month and regenerates at 2 a.m. every 4 days."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The next step",
+      "h1": "Anything else due on the water?",
+      "h2": "The 2026 well test isn't done.",
+      "body": [
+        "The 2025 test showed iron above the staining guideline."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is anything else due on the water?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The 2026 well water test isn't done.\nThe 2025 test showed iron above the staining guideline."
+          ]
+        ]
+      ]
+    }
+  ]
+}

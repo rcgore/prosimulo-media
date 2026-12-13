@@ -1,0 +1,173 @@
+{
+  "id": "STU-023",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "Formatting the title page",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "An hour on the title page font.",
+      "h2": "The checklist is the job.",
+      "body": [
+        "Section 4, the conclusion, the quotes, the bibliography, then the filename."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the final checklist before December 12."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Quotes checked against the original",
+              "Chicago footnotes, AI-use note, figure credit, bibliography",
+              "File named per the syllabus"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What actually needs doing before submission?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Section 4 and the conclusion; trimming to 3,000 words; the committee minutes; the Hale quote and Ochoa page; the bibliography; the photo credit and AI note; then the final checklist and the filename."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The plan",
+      "h1": "The final checklist is saved.",
+      "h2": "Due December 12.",
+      "body": [
+        "Quotes checked, Chicago footnotes, the AI note, the figure credit."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The checklist"
+          ],
+          [
+            "user",
+            "Before December 12: quotes checked, Chicago footnotes, 8 to 10 pages, the AI note."
+          ],
+          [
+            "user",
+            "Figure credit, a complete bibliography, and the filename from the syllabus."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The rabbit hole",
+      "h1": "Times, or something narrower.",
+      "h2": "An hour on the font.",
+      "body": [
+        "The title page is the rabbit hole. Submission is the plan."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Title page"
+          ],
+          [
+            "user",
+            "The title page font looks wrong."
+          ],
+          [
+            "user",
+            "Times, or something narrower."
+          ],
+          [
+            "user",
+            "An hour on this already."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Still on plan",
+      "h1": "What still has to get done?",
+      "h2": "Section 4, then the checklist.",
+      "body": [
+        "Trim to 3,000 words. Committee minutes, Hale, Ochoa, the bibliography."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What actually needs doing before submission?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Section 4 and the conclusion; trimming to 3,000 words; the committee minutes; the Hale quote and Ochoa page; the bibliography; the photo credit and AI note; then the final checklist and the filename."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The next step",
+      "h1": "When's it due?",
+      "h2": "December 12.",
+      "body": [
+        "The filename is on the checklist. The font is not."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "When's it due?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "December 12."
+          ]
+        ]
+      ]
+    }
+  ]
+}

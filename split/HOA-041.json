@@ -1,0 +1,169 @@
+{
+  "id": "HOA-041",
+  "item": "Oak Hollow HOA Board",
+  "link": "prosimulo.ai/oak-hollow",
+  "title": "Reserves after the road",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The road gets paid. What's left for the pool?",
+      "h2": "About $59,500, and it's tight.",
+      "body": [
+        "Pool resurfacing is $62,000 around 2030. The HVAC isn't in the study."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the reserve outlook after the road is paid."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "Year-end reserves about $218,350 after the $17,650 deposit",
+              "Paying $158,850 leaves about $59,500",
+              "2027 contribution $24,000"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "After paving, what do reserves look like against what's coming due?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "Projected year-end reserves are about $218,350 after the $17,650 deposit.\nPaying the $158,850 balance leaves about $59,500, plus 2027's $24,000 contribution."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The records",
+      "h1": "Reserves, the contract, the study.",
+      "h2": "All on the desk.",
+      "body": [
+        "Year-end reserves about $218,350 after the $17,650 deposit."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Projected year-end reserves are about $218,350 after the $17,650 road deposit."
+          ],
+          [
+            "user",
+            "The balance is $158,850. Pool resurfacing is $62,000 around 2030."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The question",
+      "h1": "After paving, what's left?",
+      "h2": "About $59,500, with more due.",
+      "body": [
+        "The clubhouse HVAC, about $9,000, isn't in the reserve study."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "After paving, what do reserves look like against what's coming due?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "Projected year-end reserves are about $218,350 after the $17,650 deposit.\nPaying the $158,850 balance leaves about $59,500, plus 2027's $24,000 contribution.\nComing due: pool resurfacing ($62,000) around 2030, and the clubhouse HVAC (about $9,000 within 3 years), which isn't in the reserve study.\nThe treasurer calls it tight but workable at $24,000 a year."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Is the HVAC in those numbers?",
+      "h2": "No. Not in the study yet.",
+      "body": [
+        "That's an open item. The treasurer calls the road plan workable."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is the HVAC in those numbers?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "No.\nThe reserve study doesn't list it yet; that's an open item."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Tight, at $24,000 a year.",
+      "h2": "The pool is the next big one.",
+      "body": [
+        "2027's contribution is $24,000. The clubhouse HVAC is still open."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "After paving, what do reserves look like against what's coming due?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "Projected year-end reserves are about $218,350 after the $17,650 deposit.\nPaying the $158,850 balance leaves about $59,500, plus 2027's $24,000 contribution.\nComing due: pool resurfacing ($62,000) around 2030, and the clubhouse HVAC (about $9,000 within 3 years), which isn't in the reserve study."
+          ]
+        ]
+      ]
+    }
+  ]
+}

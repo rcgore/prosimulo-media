@@ -1,0 +1,173 @@
+{
+  "id": "HOM-053",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "The propane bill",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "A propane bill you didn't expect.",
+      "h2": "450 gallons, on a 500-gallon tank.",
+      "body": [
+        "The tank is filled to 80%, about 400 gallons. October's fill was 380."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "PROPANE TANK",
+            [
+              "500-gallon tank",
+              "Fill to 80%, about 400 gallons",
+              "October fill: 380 gallons"
+            ]
+          ],
+          [
+            "user",
+            "Save the tank size and the October fill."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "500-gallon tank, filled to 80%, about 400 gallons",
+              "October delivery: 380 gallons at $2.79, $1,060.20"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Does a 450-gallon delivery fit our tank?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "No. The tank holds 500 gallons and is filled to 80%, about 400 gallons."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The tank is already on record.",
+      "h2": "500 gallons, filled to 80%.",
+      "body": [
+        "It feeds the generator, the water heater and the kitchen range."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The tank record"
+          ],
+          [
+            "user",
+            "The tank is 500 gallons, leased, and filled to 80%, about 400 gallons."
+          ],
+          [
+            "user",
+            "The October fill was 380 gallons, and the tank was at 80% after."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "The bill arrives",
+      "h1": "The bill says 450 gallons.",
+      "h2": "A fill tops out near 400.",
+      "body": [
+        "October's delivery was 380 gallons. This bill is larger than that."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "PROPANE BILL",
+            [
+              "450 gallons",
+              "A delivery to check"
+            ]
+          ],
+          [
+            "user",
+            "A propane bill I didn't expect."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The check",
+      "h1": "Does 450 gallons fit the tank?",
+      "h2": "More than a fill can hold.",
+      "body": [
+        "The tank holds 500 gallons and is filled to about 400."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Does a 450-gallon delivery fit our tank?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "No. The tank holds 500 gallons and is filled to 80%, about 400 gallons.\nThe October fill was 380 gallons.\nA 450-gallon delivery would be more than a fill can hold."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The next step",
+      "h1": "What do I ask the supplier?",
+      "h2": "Check the delivery amount.",
+      "body": [
+        "Ask them to check 450 gallons against a tank filled to 80%."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What do I ask the supplier?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "To check the delivery amount against a 500-gallon tank filled to 80%."
+          ]
+        ]
+      ]
+    }
+  ]
+}

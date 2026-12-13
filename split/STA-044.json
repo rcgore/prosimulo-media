@@ -1,0 +1,169 @@
+{
+  "id": "STA-044",
+  "item": "Harbor Lane Studio",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "The underpriced brand kit",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Your best seller might be your worst-paid.",
+      "h2": "About $53 an hour.",
+      "body": [
+        "The Dockside brand kit took about 34 hours at $1,800."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Dockside hours and the new brand-kit price."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio",
+            [
+              "Dockside brand kit: about 34 hours at $1,800",
+              "About $53 an hour, below the $75 target",
+              "New brand kits $2,400 from January 1"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Why did we raise the brand kit price?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "The Dockside brand kit took about 34 hours.\nAt $1,800 that's about $53 an hour, below your $75 target."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The records",
+      "h1": "Hours, price, and the new rate.",
+      "h2": "All three are saved.",
+      "body": [
+        "The $75 target, the Dockside job, and the January 1 price."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "The Dockside brand kit took about 34 hours. The price was $1,800."
+          ],
+          [
+            "user",
+            "The target is $75 an hour. New brand kits are $2,400 from January 1."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The question",
+      "h1": "Why did the price go up?",
+      "h2": "34 hours, about $53 an hour.",
+      "body": [
+        "New brand kits are $2,400 from January 1."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Why did we raise the brand kit price?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "The Dockside brand kit took about 34 hours.\nAt $1,800 that's about $53 an hour, below your $75 target.\nSo new brand kits are $2,400 from January 1, with existing proposals honored."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Do current proposals change?",
+      "h2": "No. They keep $1,800.",
+      "body": [
+        "Existing proposals keep the old price."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Do current proposals change?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "No. Existing proposals keep the old price."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The new price starts January 1.",
+      "h2": "Proposals already out stay put.",
+      "body": [
+        "Existing proposals keep $1,800. New kits are $2,400."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Why did we raise the brand kit price?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "The Dockside brand kit took about 34 hours.\nAt $1,800 that's about $53 an hour, below your $75 target."
+          ]
+        ]
+      ]
+    }
+  ]
+}

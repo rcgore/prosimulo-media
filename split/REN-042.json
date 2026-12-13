@@ -1,0 +1,169 @@
+{
+  "id": "REN-042",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "The owner allowance is almost gone",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Your fixture allowance was $3,000.",
+      "h2": "How much is left?",
+      "body": [
+        "$633.30 is left. The glass door alone is $1,850 installed."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the allowance and what it has already bought."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "$3,000 owner allowance",
+              "$2,366.70 spent on the valve, tile, mosaic, toilet and fan",
+              "$633.30 left"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "How much of the $3,000 owner allowance is left, and what still has to come out of it?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "$633.30 is left.\nYou've spent $2,366.70 of the $3,000 on the valve, tile, mosaic, toilet and fan."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The records",
+      "h1": "Spent $2,366.70 so far.",
+      "h2": "Valve, tile, toilet, fan.",
+      "body": [
+        "The mosaic is in that total. The glass door alone is $1,850 installed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "The owner allowance is $3,000. Spent so far: $2,366.70."
+          ],
+          [
+            "user",
+            "Still to buy includes the vanity, at $640 or $890, and the $1,850 glass door."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The question",
+      "h1": "What still comes out of it?",
+      "h2": "About $3,500 to $3,800.",
+      "body": [
+        "The vanity is $640 or $890. The glass door is $1,850."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How much of the $3,000 owner allowance is left, and what still has to come out of it?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "$633.30 is left.\nYou've spent $2,366.70 of the $3,000 on the valve, tile, mosaic, toilet and fan.\nStill to buy: the vanity ($640 or $890), faucet, shower set, light, mirror, accessories and the $1,850 glass door, about $3,500–$3,800."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "The biggest piece left.",
+      "h2": "The glass door, $1,850.",
+      "body": [
+        "Installed. It is still ahead of the $633.30 that remains."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's the biggest piece left?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The glass door, $1,850 installed."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The allowance is almost gone.",
+      "h2": "The door is the next number.",
+      "body": [
+        "$633.30 left, with about $3,500 to $3,800 still to buy."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "How much of the $3,000 owner allowance is left, and what still has to come out of it?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "$633.30 is left.\nYou've spent $2,366.70 of the $3,000 on the valve, tile, mosaic, toilet and fan.\nStill to buy: the vanity ($640 or $890), faucet, shower set, light, mirror, accessories and the $1,850 glass door, about $3,500–$3,800."
+          ]
+        ]
+      ]
+    }
+  ]
+}

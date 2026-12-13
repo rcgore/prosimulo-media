@@ -1,0 +1,177 @@
+{
+  "id": "REN-023",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Handmade tile, again",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The $18 tile is still in your browser tabs.",
+      "h2": "The glossy white was chosen.",
+      "body": [
+        "The handmade look was about $1,000 more for the walls."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the tile that was ruled out, and the one that was chosen."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "4 x 4 handmade-look tile at $18 a square foot, ruled out",
+              "About $1,000 more for the walls",
+              "3 x 12 glossy white was chosen"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What did we rule out on tile, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "A 4 x 4 handmade-look tile at $18 a square foot, about $1,000 more for the walls."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The plan",
+      "h1": "The showroom choice is saved.",
+      "h2": "Glossy white, not the $18 tile.",
+      "body": [
+        "The handmade-look tile was about $1,000 more for the walls."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The showroom"
+          ],
+          [
+            "user",
+            "The 4 x 4 handmade-look tile was $18 a square foot, about $1,000 more."
+          ],
+          [
+            "user",
+            "The 3 x 12 glossy white was chosen."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The rabbit hole",
+      "h1": "Back to the $18 tile.",
+      "h2": "Forty messages on the glaze.",
+      "body": [
+        "The tab is still open. The choice is already saved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Handmade-look tile"
+          ],
+          [
+            "user",
+            "Back to the handmade-look tile. Look at that glaze."
+          ],
+          [
+            "user",
+            "Would 4 x 4 look better than 3 x 12?"
+          ],
+          [
+            "user",
+            "Stacked or offset for a handmade look?"
+          ],
+          [
+            "user",
+            "I still have the $18 tile open in a tab."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Still on plan",
+      "h1": "What did we rule out, and why?",
+      "h2": "Cost. About $1,000 more.",
+      "body": [
+        "The 3 x 12 glossy white was chosen instead."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did we rule out on tile, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "A 4 x 4 handmade-look tile at $18 a square foot, about $1,000 more for the walls.\nThe 3 x 12 glossy white was chosen instead."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The next step",
+      "h1": "When does the tile arrive?",
+      "h2": "December 2, to the garage.",
+      "body": [
+        "With the toilet and the mosaic. The $18 tile is not on the order."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "When does the tile arrive?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "December 2, to the garage, with the toilet and the mosaic."
+          ]
+        ]
+      ]
+    }
+  ]
+}

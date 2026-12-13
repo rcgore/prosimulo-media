@@ -1,0 +1,173 @@
+{
+  "id": "REN-054",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "The tile delivery slip",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "The delivery driver wants a signature.",
+      "h2": "Count first.",
+      "body": [
+        "The wall order was 110 square feet. The slip says 96."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "DELIVERY SLIP",
+            [
+              "Wall tile",
+              "96 sq ft"
+            ]
+          ],
+          [
+            "user",
+            "Save the tile order before anyone signs the slip."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Wall tile: 110 sq ft, WT-312-GL, $984.50",
+              "Floor tile: 48 sq ft, $307.20",
+              "Niche mosaic: 3 sheets, $72"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Does this delivery match what we ordered?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "No. The wall tile order was 110 square feet: 96 square feet of wall plus about 15% for waste."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "The truck is at the door.",
+      "h2": "The order is already saved.",
+      "body": [
+        "110 square feet of wall tile, 48 of floor, and 3 mosaic sheets."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On site"
+          ],
+          [
+            "user",
+            "Wall tile was 110 square feet: 96 of wall plus about 15% for waste."
+          ],
+          [
+            "user",
+            "Floor tile is 48 square feet. The mosaic is 3 sheets. Delivery was December 2."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "The slip",
+      "h1": "The slip is in hand.",
+      "h2": "96 square feet of wall tile.",
+      "body": [
+        "Floor tile and the mosaic should be on it too."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "DELIVERY SLIP",
+            [
+              "Wall tile",
+              "96 sq ft"
+            ]
+          ],
+          [
+            "user",
+            "The delivery slip."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The check",
+      "h1": "Does the slip match the order?",
+      "h2": "96 leaves no waste.",
+      "body": [
+        "The wall order was 110 square feet. Floor and mosaic should be listed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Does this delivery match what we ordered?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "No. The wall tile order was 110 square feet: 96 square feet of wall plus about 15% for waste.\n96 square feet leaves no waste.\nThe floor tile (48 square feet) and mosaic (3 sheets) should be on it too."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The next step",
+      "h1": "What do I do before signing?",
+      "h2": "Count the boxes.",
+      "body": [
+        "Check one box per lot before any tile is set."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What do I do?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Count the boxes against the order and check one box per lot before tile is set."
+          ]
+        ]
+      ]
+    }
+  ]
+}
