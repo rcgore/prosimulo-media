@@ -1,0 +1,164 @@
+{
+  "id": "HOM-045",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "One trip for the HVAC tech",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Three separate notes, one April visit.",
+      "h2": "What does spring actually need?",
+      "body": [
+        "The HVAC plan, the sensor and the filter schedule are all saved."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the HVAC notes to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Plan for the spring 2027 HVAC visit, and the open flame-sensor note",
+              "Filter schedule, warranty, and the April and October service records"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What does the HVAC system need in the spring, across all our notes?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Three things, one visit: the spring AC service (as in April 2026, $169), the flame sensor ($95 quote; parts are under warranty, labor is billed) and the filter, due April 2027.\nBook by March 20."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Service, sensor, filter.",
+      "h2": "Each one was written down alone.",
+      "body": [
+        "The warranty says which of those the visit can cover."
+      ],
+      "label": "The records",
+      "screens": [
+        [
+          [
+            "tag",
+            "Three notes"
+          ],
+          [
+            "user",
+            "The spring visit, the flame sensor and the filter schedule are separate records."
+          ],
+          [
+            "user",
+            "Last April's AC service and the October furnace tune-up are saved too."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What does spring need,",
+      "h2": "across every HVAC note?",
+      "body": [
+        "One visit only shows up when the notes are read together."
+      ],
+      "label": "The question",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "Spring is scattered across the HVAC notes. I want one list."
+          ],
+          [
+            "user",
+            "What does the HVAC system need in the spring, across all our notes?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Service, sensor, filter.",
+      "h2": "One visit covers them.",
+      "body": [
+        "April's service was $169, and the sensor quote is $95."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What does the HVAC system need in the spring, across all our notes?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Three things, one visit: the spring AC service (as in April 2026, $169), the flame sensor ($95 quote; parts are under warranty, labor is billed) and the filter, due April 2027.\nBook by March 20."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Book by March 20.",
+      "h2": "For an April visit.",
+      "body": [
+        "The date is on the spring plan."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "By when?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Book by March 20 for an April visit."
+          ]
+        ]
+      ]
+    }
+  ]
+}

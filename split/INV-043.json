@@ -1,0 +1,165 @@
+{
+  "id": "INV-043",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "The limit vs. the list",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Your contents coverage and your list",
+      "h2": "are two different numbers.",
+      "body": [
+        "The policy and the room inventories are both saved."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the coverage and the contents list to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Contents coverage is on the homeowners policy",
+              "Room inventories are saved; jewelry is tracked separately"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How much contents coverage do we have, and how much have we inventoried?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Contents coverage is $1,100,000.\nInventoried contents total about $222,000 in replacement value, with about $107,800 more recorded as likely part of the house.\nWine, the car and jewelry aren't in the inventory."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "One number is the policy.",
+      "h2": "The other is the list.",
+      "body": [
+        "Jewelry is tracked separately.",
+        "Wine and the car are not in the inventory."
+      ],
+      "label": "The records",
+      "screens": [
+        [
+          [
+            "tag",
+            "Two numbers"
+          ],
+          [
+            "user",
+            "The policy and the renewal notice are saved."
+          ],
+          [
+            "user",
+            "So are the room inventories. Wine, the car and jewelry sit outside them."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "How much is covered,",
+      "h2": "and how much is listed?",
+      "body": [
+        "The gap only shows up when the two records are read together."
+      ],
+      "label": "The question",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "Coverage and the inventory have never been put on the same page."
+          ],
+          [
+            "user",
+            "How much contents coverage do we have, and how much have we inventoried?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "$1,100,000 of coverage.",
+      "h2": "About $222,000 listed.",
+      "body": [
+        "About $107,800 more is recorded as likely part of the house."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How much contents coverage do we have, and how much have we inventoried?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Contents coverage is $1,100,000.\nInventoried contents total about $222,000 in replacement value, with about $107,800 more recorded as likely part of the house.\nWine, the car and jewelry aren't in the inventory."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Left out entirely.",
+      "h2": "Wine, the car, jewelry.",
+      "body": [
+        "Three things the inventory does not count."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What isn't counted at all?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The wine, the car and jewelry."
+          ]
+        ]
+      ]
+    }
+  ]
+}

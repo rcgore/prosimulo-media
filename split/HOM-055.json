@@ -1,0 +1,165 @@
+{
+  "id": "HOM-055",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "The garage door quote",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The first quote is in.",
+      "h2": "Is it for what you planned?",
+      "body": [
+        "The plan is two 9 by 7 openings and belt-drive openers."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the garage door plan to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Two openings, each 9 ft wide by 7 ft high",
+              "Insulated steel doors and quiet belt-drive openers with phone control and battery backup"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check this quote against our garage door plan."
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Two mismatches.\nOur openings are 9 x 7 feet, not 8 x 7.\nAnd the plan calls for quiet belt-drive openers with smartphone control and battery backup, not chain-drive."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Two openings. Belt drive.",
+      "h2": "Measured by the owner.",
+      "body": [
+        "Weather seals, trim, electrical work and permits are in the scope."
+      ],
+      "label": "The decision",
+      "screens": [
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "The garage door plan is saved from the owner's measurements."
+          ],
+          [
+            "user",
+            "Two 9 by 7 openings. Belt-drive openers, smartphone control, battery backup."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The quote arrives by email.",
+      "h2": "8 by 7, chain drive.",
+      "body": [
+        "It names two 8 by 7 doors and chain-drive openers."
+      ],
+      "label": "The work arrives",
+      "screens": [
+        [
+          [
+            "tag",
+            "The quote"
+          ],
+          [
+            "user",
+            "Here's the first quote."
+          ],
+          [
+            "user",
+            "Two 8 x 7 doors, chain-drive openers."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Two mismatches.",
+      "h2": "The size, and the opener.",
+      "body": [
+        "Ours are 9 by 7.",
+        "The plan calls for belt-drive, not chain-drive."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check this quote against our garage door plan."
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Two mismatches.\nOur openings are 9 x 7 feet, not 8 x 7.\nAnd the plan calls for quiet belt-drive openers with smartphone control and battery backup, not chain-drive."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What else belongs on the quote?",
+      "h2": "Removal, seals, electrical, permits.",
+      "body": [
+        "All of that is already in the plan's scope."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What else should the quote include?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Removal and disposal of the old doors, weather seals and trim, the electrical work and permits, all in our plan's scope."
+          ]
+        ]
+      ]
+    }
+  ]
+}

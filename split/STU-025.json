@@ -1,0 +1,175 @@
+{
+  "id": "STU-025",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "Down a research rabbit hole",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Three hours on wheat futures in 1937.",
+      "h2": "Section 4 is already mapped.",
+      "body": [
+        "The reply is saved: adoption came before the price rise."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the section 4 plan to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Section 4, about 2 pages: markets, tenants, Ochoa's prices, Interview 22",
+              "Reply: most adoption came before the price rise; tenants lagged but followed"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What does section 4 need, and what do I already have for it?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Section 4, about 2 pages: Ochoa's wheat-price argument and the tenant lag from Interview 22.\nYour reply: most adoption came before the price rise, and tenants lagged but still followed.\nYou have the timing finding (adoption jumped 1936–1938; prices rose mainly after 1937), the tenant finding and the Interview 22 quote.\nOchoa's page is still to confirm."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The plan is two pages.",
+      "h2": "Ochoa, Interview 22, and the reply.",
+      "body": [
+        "Most adoption came before the price rise.",
+        "Tenants lagged, then followed."
+      ],
+      "label": "The plan",
+      "screens": [
+        [
+          [
+            "tag",
+            "Section 4"
+          ],
+          [
+            "user",
+            "Section 4 is mapped: markets and tenants, about two pages."
+          ],
+          [
+            "user",
+            "Ochoa's wheat-price argument and the tenant lag from Interview 22."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Monthly prices. Then the year before.",
+      "h2": "Still down in the tables.",
+      "body": [
+        "Three hours on 1937 wheat futures.",
+        "Section 4 is two pages."
+      ],
+      "label": "The rabbit hole",
+      "screens": [
+        [
+          [
+            "tag",
+            "Wheat prices"
+          ],
+          [
+            "user",
+            "Three hours on wheat futures in 1937."
+          ],
+          [
+            "user",
+            "Monthly prices. Then the year before."
+          ],
+          [
+            "user",
+            "Still down in the tables."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What does section 4 need?",
+      "h2": "Ochoa, the tenants, the reply.",
+      "body": [
+        "The timing finding and Interview 22 are in hand.",
+        "Ochoa's page is not confirmed."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What does section 4 need, and what do I already have for it?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Section 4, about 2 pages: Ochoa's wheat-price argument and the tenant lag from Interview 22.\nYour reply: most adoption came before the price rise, and tenants lagged but still followed.\nYou have the timing finding (adoption jumped 1936–1938; prices rose mainly after 1937), the tenant finding and the Interview 22 quote.\nOchoa's page is still to confirm."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "How long should it be?",
+      "h2": "About 450 words.",
+      "body": [
+        "That is the length already on the outline."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "How long should it be?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "About 450 words."
+          ]
+        ]
+      ]
+    }
+  ]
+}

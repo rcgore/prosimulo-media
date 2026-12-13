@@ -1,0 +1,179 @@
+{
+  "id": "HOM-056",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "The generator service ticket",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Annual service done. Was everything done?",
+      "h2": "Check the ticket against last year.",
+      "body": [
+        "Last service is saved: filters, plugs, battery test, transfer switch, $340."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "GENERATOR SERVICE",
+            [
+              "November 6, 2026",
+              "NorthStar Generator Service",
+              "Oil, oil filter, air filter, spark plugs",
+              "Battery load test passed; transfer switch tested",
+              "$340"
+            ]
+          ],
+          [
+            "user",
+            "Save the November generator service to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "NorthStar Generator Service, November 6, 2026, $340",
+              "Oil, oil filter, air filter, spark plugs, battery load test, transfer switch test"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Did this year's generator service cover what last year's did?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Not all of it.\nLast service: oil and oil filter, air filter, spark plugs, a battery load test and a transfer switch test.\nThis ticket shows oil and plugs only."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Last year is the list.",
+      "h2": "November 6, NorthStar, $340.",
+      "body": [
+        "Oil and filter, air filter, plugs, battery load test, transfer switch."
+      ],
+      "label": "The decision",
+      "screens": [
+        [
+          [
+            "tag",
+            "Last service"
+          ],
+          [
+            "user",
+            "Last year's generator service is saved."
+          ],
+          [
+            "user",
+            "November 6, NorthStar, $340. Oil, filters, plugs, battery test, transfer switch."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "h1": "This year's ticket.",
+      "h2": "Oil and plugs only.",
+      "body": [
+        "The ticket is the thing to photograph and check."
+      ],
+      "label": "The ticket",
+      "screens": [
+        [
+          [
+            "doc",
+            "SERVICE TICKET",
+            [
+              "Oil and plugs",
+              "Annual service"
+            ]
+          ],
+          [
+            "user",
+            "Annual service done."
+          ],
+          [
+            "user",
+            "Oil and plugs."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Did this year cover last year?",
+      "h2": "Not all of it.",
+      "body": [
+        "Air filter, battery load test and transfer switch are not on this ticket."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Did this year's generator service cover what last year's did?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Not all of it.\nLast service: oil and oil filter, air filter, spark plugs, a battery load test and a transfer switch test.\nThis ticket shows oil and plugs only."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What do I ask NorthStar?",
+      "h2": "Three things missing from the ticket.",
+      "body": [
+        "The air filter, the battery load test and the transfer switch test."
+      ],
+      "label": "The next step",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What do I ask NorthStar?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Whether they did the air filter, the battery load test and the transfer switch test this year."
+          ]
+        ]
+      ]
+    }
+  ]
+}

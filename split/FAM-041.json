@@ -1,0 +1,165 @@
+{
+  "id": "FAM-041",
+  "item": "Family Records",
+  "link": "prosimulo.ai/family-records",
+  "title": "It all runs through one person",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "How much depends on one person?",
+      "h2": "Look across the family records.",
+      "body": [
+        "Every role is saved.",
+        "Nobody has been walked through them yet."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save who is named for what to Family Records."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records",
+            [
+              "Executor, power of attorney, the fireproof box, email legacy, password manager",
+              "Where to start in an emergency, and the plan to walk the kids through it"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Look across everything. How much of this depends on our older son alone?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "Almost everything.\nHe's the backup executor and second-named power of attorney, knows the fireproof box combination, is the email inactive-account contact and the password manager's emergency contact, and is the first call in an emergency, including for the neighbors.\nThe daughter and younger son aren't named in any of those roles, and none of the three has been walked through this Item yet."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Each role was written down alone.",
+      "h2": "Together they may be one person.",
+      "body": [
+        "The open item is telling the kids where this list is."
+      ],
+      "label": "The records",
+      "screens": [
+        [
+          [
+            "tag",
+            "Who is named"
+          ],
+          [
+            "user",
+            "Executor, power of attorney and the fireproof box are each their own record."
+          ],
+          [
+            "user",
+            "Email legacy, the password manager and the emergency start are saved too."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "How much depends on our older son?",
+      "h2": "Look across all of it.",
+      "body": [
+        "The other two are either named, or they are not."
+      ],
+      "label": "The question",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "I want to see how much of this depends on one person."
+          ],
+          [
+            "user",
+            "Look across everything. How much of this depends on our older son alone?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Almost everything.",
+      "h2": "The other two are not named.",
+      "body": [
+        "Executor backup, power of attorney, the box, email, passwords, first call."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Look across everything. How much of this depends on our older son alone?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "Almost everything.\nHe's the backup executor and second-named power of attorney, knows the fireproof box combination, is the email inactive-account contact and the password manager's emergency contact, and is the first call in an emergency, including for the neighbors.\nThe daughter and younger son aren't named in any of those roles, and none of the three has been walked through this Item yet."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What the other two would need.",
+      "h2": "Where the papers are, who to call.",
+      "body": [
+        "The December 27 walkthrough covers all three."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What would the other two need to know?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "Where the papers are: the fireproof box, the file cabinet, the green binder and the safe deposit box.\nWho to call first: their older brother, then Henley & Ross.\nThe December 27 walkthrough covers all three."
+          ]
+        ]
+      ]
+    }
+  ]
+}

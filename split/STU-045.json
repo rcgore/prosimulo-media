@@ -1,0 +1,166 @@
+{
+  "id": "STU-045",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "What's unchecked",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Two quotes you meant to check.",
+      "h2": "The rest are marked done.",
+      "body": [
+        "Sources and quotes are saved.",
+        "Two of them still need checking."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the quotes and sources to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Hale, The Conservation Years, and the Ochoa quote on page 161",
+              "Open: confirm the Ochoa page number. The other quotes are saved too."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which quotes and citations still need checking?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Two.\nThe Hale quote, \"Contour plowing spread by demonstration, not decree,\" page 112, still needs checking against the book.\nAnd the Ochoa page number, 161, needs confirming.\nEvery other quote is marked checked."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "A quote saved is not a quote checked.",
+      "h2": "The open item says so.",
+      "body": [
+        "Hale, Ochoa, the extension reports, two interviews, Brandt and the Gazette."
+      ],
+      "label": "The records",
+      "screens": [
+        [
+          [
+            "tag",
+            "Quotes and sources"
+          ],
+          [
+            "user",
+            "Quotes and sources are saved as I went: Hale, Ochoa, the extension reports."
+          ],
+          [
+            "user",
+            "One open item: confirm the Ochoa page number."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Which quotes still need checking?",
+      "h2": "Ask across all of them.",
+      "body": [
+        "Checked and unchecked only separate when you ask."
+      ],
+      "label": "The question",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "I want the quotes that are still unchecked, not the ones I already marked."
+          ],
+          [
+            "user",
+            "Which quotes and citations still need checking?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Two still need checking.",
+      "h2": "Hale's page, and Ochoa's.",
+      "body": [
+        "The Hale line is about demonstration, not decree.",
+        "Ochoa is page 161."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which quotes and citations still need checking?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Two.\nThe Hale quote, \"Contour plowing spread by demonstration, not decree,\" page 112, still needs checking against the book.\nAnd the Ochoa page number, 161, needs confirming.\nEvery other quote is marked checked."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Which page for Hale?",
+      "h2": "Page 112.",
+      "body": [
+        "That page is the one still to check against the book."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "Which page for Hale?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Page 112."
+          ]
+        ]
+      ]
+    }
+  ]
+}

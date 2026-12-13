@@ -1,0 +1,211 @@
+{
+  "id": "BIZ-056",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "The product page",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "The page is live.",
+      "h2": "Does it have what WTR-06 required?",
+      "body": [
+        "The headline, the callouts and three banned phrases are saved."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the page rules to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "WTR-06 headline: Designed for repeated travel",
+              "No Weather Resistant, no Impact Protection, no undefined comparisons"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check the product page against WTR-06."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "WTR-06: the headline \"Designed for repeated travel,\" callouts limited to the impact-resistant shell, replaceable wheels and selected serviceable parts, and no \"Weather Resistant,\" \"Impact Protection\" or undefined comparisons."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "The rule is WTR-06.",
+      "h2": "The approved page is Waypoint 38.",
+      "body": [
+        "Specs, warranty and serviceability are what that page was for."
+      ],
+      "label": "The decision",
+      "screens": [
+        [
+          [
+            "tag",
+            "What the page must say"
+          ],
+          [
+            "user",
+            "WTR-06 is saved: the headline and the callouts that are allowed."
+          ],
+          [
+            "user",
+            "Impact-resistant shell, replaceable wheels, selected serviceable parts."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Same sitting"
+          ],
+          [
+            "user",
+            "The Waypoint 38 landing page was approved March 12, 2025."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "The live page is on one screen.",
+      "h2": "The rule is on the other.",
+      "body": [
+        "Designed for repeated travel.",
+        "Three phrases that have to stay off."
+      ],
+      "label": "The work arrives",
+      "screens": [
+        [
+          [
+            "tag",
+            "The page"
+          ],
+          [
+            "user",
+            "The product page."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Beside the record"
+          ],
+          [
+            "user",
+            "WTR-06 is the rule it has to match."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Check the page against WTR-06.",
+      "h2": "Headline, callouts, three bans.",
+      "body": [
+        "No Weather Resistant, no Impact Protection, no undefined comparisons."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "The work"
+          ],
+          [
+            "user",
+            "The product page."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check the product page against WTR-06."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "WTR-06: the headline \"Designed for repeated travel,\" callouts limited to the impact-resistant shell, replaceable wheels and selected serviceable parts, and no \"Weather Resistant,\" \"Impact Protection\" or undefined comparisons."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "What page was approved?",
+      "h2": "Waypoint 38.",
+      "body": [
+        "Specs, warranty and serviceability."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check the product page against WTR-06."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "WTR-06: the headline \"Designed for repeated travel,\" callouts limited to the impact-resistant shell, replaceable wheels and selected serviceable parts, and no \"Weather Resistant,\" \"Impact Protection\" or undefined comparisons."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What was the approved page?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The Waypoint 38 landing page: specs, warranty and serviceability."
+          ]
+        ]
+      ]
+    }
+  ]
+}

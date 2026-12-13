@@ -1,0 +1,179 @@
+{
+  "id": "WRI-021",
+  "item": "The Lighthouse Keeper's Daughter — Series Bible",
+  "link": "prosimulo.ai/series-bible",
+  "title": "A sequel, already",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Planning book two before book one is revised.",
+      "h2": "Chapters 10–22 are still open.",
+      "body": [
+        "The second draft is due January 31.",
+        "Then a read-aloud in February."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the revision plan to The Lighthouse Keeper's Daughter — Series Bible."
+          ],
+          [
+            "review",
+            "Ready to save to The Lighthouse Keeper's Daughter — Series Bible",
+            [
+              "Chapters 10 through 22, about 3 a week, second draft by January 31, 2027",
+              "Then a read-aloud pass in February"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where's the revision right now?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "Revised through chapter 9, 41,500 words, as of November 16.\nChapters 10–22 are next, at about 3 a week, due January 31."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The plan is the remaining chapters.",
+      "h2": "Book two is not on it.",
+      "body": [
+        "Revised through chapter 9 is where the plan left off."
+      ],
+      "label": "The plan",
+      "screens": [
+        [
+          [
+            "tag",
+            "Chapters 10 to 22"
+          ],
+          [
+            "user",
+            "The revision plan is saved."
+          ],
+          [
+            "user",
+            "Thirteen chapters left, about three a week, done by January 31."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Nora through the war years.",
+      "h2": "After Gull Rock? Fog Signal?",
+      "body": [
+        "Sketching a sequel is more fun than revising.",
+        "The chat says so."
+      ],
+      "label": "The rabbit hole",
+      "screens": [
+        [
+          [
+            "tag",
+            "A sequel"
+          ],
+          [
+            "user",
+            "Can't stop thinking about book two."
+          ],
+          [
+            "user",
+            "Nora through the war years, maybe?"
+          ],
+          [
+            "user",
+            "Titles: After Gull Rock? Fog Signal?"
+          ],
+          [
+            "user",
+            "Just sketching. It's more fun than revising."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Where's the revision right now?",
+      "h2": "Through chapter 9. 41,500 words.",
+      "body": [
+        "Chapters 10 through 22 are next, about three a week."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where's the revision right now?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "Revised through chapter 9, 41,500 words, as of November 16.\nChapters 10–22 are next, at about 3 a week, due January 31."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "When's the deadline?",
+      "h2": "January 31, 2027.",
+      "body": [
+        "The second draft.",
+        "The read-aloud is February."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "When's the deadline?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "January 31, 2027."
+          ]
+        ]
+      ]
+    }
+  ]
+}

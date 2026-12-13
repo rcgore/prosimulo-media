@@ -1,0 +1,173 @@
+{
+  "id": "STA-025",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Website tweaks",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Fiddling with the website",
+      "h2": "instead of following up on proposals.",
+      "body": [
+        "Two proposals are out: $1,150 and $650."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the lead pipeline to Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "As of November 20: Seaside Grill proposal sent, $1,150",
+              "Harbor Wine Cellars proposal sent, $650. A boutique and a coffee shop in conversation."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which proposals are out?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Two: Seaside Grill, menu photos, $1,150, and Harbor Wine Cellars, bottle shots, $650.\nTwo more are in conversation, a boutique and a coffee shop."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The plan is the pipeline.",
+      "h2": "The website type is not in it.",
+      "body": [
+        "Seaside Grill menu photos.",
+        "Harbor Wine Cellars bottle shots."
+      ],
+      "label": "The plan",
+      "screens": [
+        [
+          [
+            "tag",
+            "Two proposals out"
+          ],
+          [
+            "user",
+            "The pipeline is saved as of November 20."
+          ],
+          [
+            "user",
+            "Seaside Grill and Harbor Wine Cellars have proposals out. Two more are in conversation."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The type feels too heavy.",
+      "h2": "Smaller nav. Lighter headlines.",
+      "body": [
+        "Website tweaks, forty messages in, while two proposals sit out."
+      ],
+      "label": "The rabbit hole",
+      "screens": [
+        [
+          [
+            "tag",
+            "Website tweaks"
+          ],
+          [
+            "user",
+            "The website type feels too heavy."
+          ],
+          [
+            "user",
+            "What if the nav were smaller?"
+          ],
+          [
+            "user",
+            "And the headlines. Something lighter."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Which proposals are out?",
+      "h2": "Two. $1,150 and $650.",
+      "body": [
+        "A boutique and a coffee shop are still only in conversation."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which proposals are out?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Two: Seaside Grill, menu photos, $1,150, and Harbor Wine Cellars, bottle shots, $650.\nTwo more are in conversation, a boutique and a coffee shop."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What they add up to.",
+      "h2": "$1,800.",
+      "body": [
+        "The two proposals that are actually out."
+      ],
+      "label": "The next step",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What's their total?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "$1,800."
+          ]
+        ]
+      ]
+    }
+  ]
+}

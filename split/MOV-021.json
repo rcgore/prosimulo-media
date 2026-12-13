@@ -1,0 +1,179 @@
+{
+  "id": "MOV-021",
+  "item": "Family Move — Spring 2027",
+  "link": "prosimulo.ai/family-move",
+  "title": "Soccer leagues before a place to live",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Every soccer league in Raleigh.",
+      "h2": "Still no place to live.",
+      "body": [
+        "Five open tasks are saved.",
+        "Soccer registration is not one of them."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the move status to Family Move — Spring 2027."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Movers booked, realtor chosen, mortgage pre-approval in hand, job start confirmed",
+              "Five open tasks, including the temporary rental and school enrollment"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "I've spent all night on soccer leagues. What's actually open that's more urgent?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Five open tasks: listing prep for March 1, school enrollment, the temporary rental, the utilities transfers and the change-of-address list.\nYouth soccer's fall registration opens in May."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The plan is the five tasks.",
+      "h2": "A rental is one of them.",
+      "body": [
+        "Listing prep is March 1.",
+        "The rental has to be secured by April 1."
+      ],
+      "label": "The plan",
+      "screens": [
+        [
+          [
+            "tag",
+            "Five tasks open"
+          ],
+          [
+            "user",
+            "Status is saved: movers, realtor, pre-approval, job start."
+          ],
+          [
+            "user",
+            "Still open: listing prep for March 1, schools, a rental, utilities, change of address."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Rec league or club league.",
+      "h2": "Which fields are nicest?",
+      "body": [
+        "Travel-team tryouts, forty messages in, and no rental yet."
+      ],
+      "label": "The rabbit hole",
+      "screens": [
+        [
+          [
+            "tag",
+            "Soccer leagues"
+          ],
+          [
+            "user",
+            "Which youth soccer league in Raleigh is best?"
+          ],
+          [
+            "user",
+            "What about the travel teams? Tryouts?"
+          ],
+          [
+            "user",
+            "Compare the rec league and the club league again."
+          ],
+          [
+            "user",
+            "Okay, one more: which fields are nicest?"
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What's more urgent than soccer?",
+      "h2": "Five tasks. Soccer is May.",
+      "body": [
+        "Listing prep, schools, the rental, utilities, change of address."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "I've spent all night on soccer leagues. What's actually open that's more urgent?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Five open tasks: listing prep for March 1, school enrollment, the temporary rental, the utilities transfers and the change-of-address list.\nYouth soccer's fall registration opens in May."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What's due first?",
+      "h2": "Schools in March. Listing March 1.",
+      "body": [
+        "The rental by April 1.",
+        "Decluttering starts January 9."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What's due first?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "School registration opens in March, the listing is March 1, and the rental needs to be secured by April 1.\nDecluttering starts January 9."
+          ]
+        ]
+      ]
+    }
+  ]
+}

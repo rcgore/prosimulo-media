@@ -1,0 +1,164 @@
+{
+  "id": "INV-044",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "What the deductible means for small losses",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Last time, most of the claim",
+      "h2": "went to the deductible.",
+      "body": [
+        "The settled claim and the room values are both saved."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the last claim and the room values to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Game Room water leak claim, filed and settled",
+              "Room records, plus questions for the insurer at renewal"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Last claim, how much did the deductible take, and which rooms have less than that in them?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Last time, the deductible took $2,500 of a $3,200 claim, and the insurer paid $700.\nOnly the 2nd Floor Hall ($2,800) is close to that; every other room has more than $3,000 in it."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The claim is one record.",
+      "h2": "Each room is another.",
+      "body": [
+        "The questions for the insurer at renewal are saved too."
+      ],
+      "label": "The records",
+      "screens": [
+        [
+          [
+            "tag",
+            "The last claim"
+          ],
+          [
+            "user",
+            "The Game Room water leak is saved, filed and settled."
+          ],
+          [
+            "user",
+            "The room values are saved beside it, including the 2nd Floor Hall."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What did the deductible take,",
+      "h2": "and which rooms are smaller?",
+      "body": [
+        "The last claim and the room values answer it together."
+      ],
+      "label": "The question",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "I want the deductible from the last claim set next to the smaller rooms."
+          ],
+          [
+            "user",
+            "Last claim, how much did the deductible take, and which rooms have less than that in them?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The deductible took $2,500.",
+      "h2": "One room is close.",
+      "body": [
+        "The insurer paid $700 of a $3,200 claim."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Last claim, how much did the deductible take, and which rooms have less than that in them?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Last time, the deductible took $2,500 of a $3,200 claim, and the insurer paid $700.\nOnly the 2nd Floor Hall ($2,800) is close to that; every other room has more than $3,000 in it."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "A small claim, last time.",
+      "h2": "The deductible took most of it.",
+      "body": [
+        "The questions plan already asks the agent about that."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What does that mean for a small claim?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The records show the last one: the deductible took most of it.\nThe questions plan asks the agent about it."
+          ]
+        ]
+      ]
+    }
+  ]
+}

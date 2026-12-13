@@ -1,0 +1,164 @@
+{
+  "id": "REN-056",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "The electrician's plan",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The electrician has a plan. Does it match yours?",
+      "h2": "Right side, about 42 inches.",
+      "body": [
+        "The saved decision and the old outlet location are both on the remodel."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the outlet decision to Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Move the vanity outlet to the right of the mirror, about 42 inches, on a GFCI",
+              "The existing outlet is 40 inches up, 6 inches left of center, not GFCI protected"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check the electrician's plan against ours."
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Two differences. Our plan puts the outlet on the right side of the mirror at about 42 inches, on a GFCI-protected circuit.\nThe sketch has it on the left at 40 inches, which is where the old one was."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Ours is the right side.",
+      "h2": "The old one was the left, at 40 inches.",
+      "body": [
+        "Not GFCI protected, 6 inches left of the vanity centerline."
+      ],
+      "label": "The decision",
+      "screens": [
+        [
+          [
+            "tag",
+            "Right side, about 42 in."
+          ],
+          [
+            "user",
+            "The outlet decision is saved."
+          ],
+          [
+            "user",
+            "Right side of the mirror, about 42 inches, GFCI-protected, as code requires."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The sketch arrives by email.",
+      "h2": "Left side, 40 inches.",
+      "body": [
+        "That is where the old outlet was."
+      ],
+      "label": "The work arrives",
+      "screens": [
+        [
+          [
+            "tag",
+            "The sketch"
+          ],
+          [
+            "user",
+            "The electrician's sketch."
+          ],
+          [
+            "user",
+            "Outlet on the left at 40 inches."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Two differences.",
+      "h2": "Right side, about 42 inches.",
+      "body": [
+        "Ours is the right side at about 42 inches, on a GFCI circuit."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check the electrician's plan against ours."
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Two differences. Our plan puts the outlet on the right side of the mirror at about 42 inches, on a GFCI-protected circuit.\nThe sketch has it on the left at 40 inches, which is where the old one was."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "When is that confirmed?",
+      "h2": "At rough-in, December 8–11.",
+      "body": [
+        "With Brookside's electrician."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "When is that confirmed?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "At rough-in, December 8–11, with Brookside's electrician."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": "SAL-021",
+  "item": "Prospect list",
+  "link": "prosimulo.ai/coffee-prospects",
+  "title": "Researching every roaster's Instagram",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "An afternoon on prospects' Instagram feeds.",
+      "h2": "December already has a plan.",
+      "body": [
+        "The weekly routine is five touches, then a status pass."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the weekly routine to Prospect list."
+          ],
+          [
+            "review",
+            "Ready to save to Prospect list",
+            [
+              "Monday: review the list and plan five prospect touches",
+              "Friday: update each prospect's status and next step"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Prospect list"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where should my time go in December?"
+          ],
+          [
+            "got",
+            "Retrieved from Prospect list"
+          ],
+          [
+            "ai",
+            "Start with the overdue: the Ridgeback follow-up was due November 18.\nTidewater Bean has a meeting December 3: bring all three sizes and the 5,000-bag quote.\nBrandywine gets one phone call, then a pause.\nShenandoah Valley is the largest prospect not yet contacted.\nThe December 8–9 trip covers Blue Heron and Cobblestone's quote."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The plan is five touches a week.",
+      "h2": "Not fifteen feeds.",
+      "body": [
+        "Saved September 14.",
+        "Monday plan, Friday update."
+      ],
+      "label": "The plan",
+      "screens": [
+        [
+          [
+            "tag",
+            "Five touches"
+          ],
+          [
+            "user",
+            "The weekly routine is saved."
+          ],
+          [
+            "user",
+            "Monday, five prospect touches. Friday, update status and the next step."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Bag photos, feed by feed.",
+      "h2": "Calls can wait, the chat says.",
+      "body": [
+        "Fifteen roaster feeds before a single phone call."
+      ],
+      "label": "The rabbit hole",
+      "screens": [
+        [
+          [
+            "tag",
+            "Instagram feeds"
+          ],
+          [
+            "user",
+            "An afternoon on every roaster's Instagram."
+          ],
+          [
+            "user",
+            "Saving bag photos, feed by feed."
+          ],
+          [
+            "user",
+            "Maybe I should finish the feeds before I call anyone."
+          ],
+          [
+            "user",
+            "Fifteen feeds. Then I'll start the calls."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Where should December go?",
+      "h2": "Overdue first. Then the trip.",
+      "body": [
+        "Ridgeback was due November 18.",
+        "Tidewater Bean meets December 3."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "The rabbit hole"
+          ],
+          [
+            "user",
+            "An afternoon on every roaster's Instagram."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where should my time go in December?"
+          ],
+          [
+            "got",
+            "Retrieved from Prospect list"
+          ],
+          [
+            "ai",
+            "Start with the overdue: the Ridgeback follow-up was due November 18.\nTidewater Bean has a meeting December 3: bring all three sizes and the 5,000-bag quote.\nBrandywine gets one phone call, then a pause.\nShenandoah Valley is the largest prospect not yet contacted.\nThe December 8–9 trip covers Blue Heron and Cobblestone's quote."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "What's the pipeline?",
+      "h2": "About $10,030.",
+      "body": [
+        "One number, from the same prospect list."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where should my time go in December?"
+          ],
+          [
+            "got",
+            "Retrieved from Prospect list"
+          ],
+          [
+            "ai",
+            "Start with the overdue: the Ridgeback follow-up was due November 18.\nTidewater Bean has a meeting December 3: bring all three sizes and the 5,000-bag quote.\nBrandywine gets one phone call, then a pause.\nShenandoah Valley is the largest prospect not yet contacted.\nThe December 8–9 trip covers Blue Heron and Cobblestone's quote."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What's the pipeline?"
+          ],
+          [
+            "got",
+            "Retrieved from Prospect list"
+          ],
+          [
+            "ai",
+            "About $10,030."
+          ]
+        ]
+      ]
+    }
+  ]
+}

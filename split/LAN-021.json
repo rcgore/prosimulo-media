@@ -1,0 +1,172 @@
+{
+  "id": "LAN-021",
+  "item": "Maple Street House",
+  "link": "prosimulo.ai/maple-street",
+  "title": "Redecorating the rental",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Choosing throw pillows",
+      "h2": "for a house you don't live in.",
+      "body": [
+        "The renewal offer or notice is due December 30."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the renewal decision to Maple Street House."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "Decide whether to offer a renewal, and at what rent",
+              "Lease ends February 28, 2027. Notice is due December 30, 2026."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's actually due on the rental this month?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "The renewal decision: the offer or notice has to go out by December 30, 2026, 60 days before the lease ends February 28."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The plan is the renewal.",
+      "h2": "Pillows are not on it.",
+      "body": [
+        "December 30 is 60 days before the lease ends."
+      ],
+      "label": "The plan",
+      "screens": [
+        [
+          [
+            "tag",
+            "The renewal"
+          ],
+          [
+            "user",
+            "The renewal decision is still open."
+          ],
+          [
+            "user",
+            "The lease ends February 28, 2027, and 60 days' notice means December 30."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Rust and cream. Maybe a lamp.",
+      "h2": "Just looking.",
+      "body": [
+        "Throw pillows for a living room in a house you don't live in."
+      ],
+      "label": "The rabbit hole",
+      "screens": [
+        [
+          [
+            "tag",
+            "Throw pillows"
+          ],
+          [
+            "user",
+            "Choosing throw pillows for the living room."
+          ],
+          [
+            "user",
+            "Rust and cream against the gray sofa."
+          ],
+          [
+            "user",
+            "Maybe a new lamp. Just looking."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What's due this month?",
+      "h2": "The renewal, by December 30.",
+      "body": [
+        "The offer or the notice, 60 days before February 28."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's actually due on the rental this month?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "The renewal decision: the offer or notice has to go out by December 30, 2026, 60 days before the lease ends February 28."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What the decision needs.",
+      "h2": "Rent history and the market check.",
+      "body": [
+        "November's range was $2,200 to $2,350, plus last February's turnover."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What do we need to decide that?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "The rent history, the November market check ($2,200–$2,350) and last February's turnover and vacancy costs."
+          ]
+        ]
+      ]
+    }
+  ]
+}

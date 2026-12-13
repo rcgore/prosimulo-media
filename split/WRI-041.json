@@ -1,0 +1,164 @@
+{
+  "id": "WRI-041",
+  "item": "Series bible",
+  "link": "prosimulo.ai/series-bible",
+  "title": "What did we already fix?",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Every slip you've fixed",
+      "h2": "is a slip you'll make again.",
+      "body": [
+        "Resolved slips and the continuity rules are both saved."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the resolved slips and the rules to Series bible."
+          ],
+          [
+            "review",
+            "Ready to save to Series bible",
+            [
+              "Resolved: Samuel's accent, Tuesday mail, electric light, Nora's age",
+              "Rules: ages by year, mail boat days, no electric light until 1911"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Series bible"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Look across the resolved slips. Is there a pattern?"
+          ],
+          [
+            "got",
+            "Retrieved from Series bible"
+          ],
+          [
+            "ai",
+            "Four slips, all resolved: Samuel's accent written as Irish in chapter 4; the first letter on a Monday in chapter 5; electric light in 1904 in chapter 9; Nora called 19 in 1903 in chapter 7.\nEach contradicted a bible rule: a character detail, the mail days, the era's technology and the age table."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Four slips, all marked resolved.",
+      "h2": "Each one broke a rule.",
+      "body": [
+        "Samuel, the mail day, the electric light and Nora's age."
+      ],
+      "label": "The records",
+      "screens": [
+        [
+          [
+            "tag",
+            "Fixed once"
+          ],
+          [
+            "user",
+            "Four resolved slips are on the series bible."
+          ],
+          [
+            "user",
+            "The rules they broke are saved beside them: ages, mail days, the era."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Is there a pattern?",
+      "h2": "Look across the resolved slips.",
+      "body": [
+        "A pattern only shows up across the four of them."
+      ],
+      "label": "The question",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "I want the resolved slips read against the rules, not one at a time."
+          ],
+          [
+            "user",
+            "Look across the resolved slips. Is there a pattern?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Each slip broke a bible rule.",
+      "h2": "Character, mail, era, age.",
+      "body": [
+        "Chapter 4, chapter 5, chapter 9 and chapter 7."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Look across the resolved slips. Is there a pattern?"
+          ],
+          [
+            "got",
+            "Retrieved from Series bible"
+          ],
+          [
+            "ai",
+            "Four slips, all resolved: Samuel's accent written as Irish in chapter 4; the first letter on a Monday in chapter 5; electric light in 1904 in chapter 9; Nora called 19 in 1903 in chapter 7.\nEach contradicted a bible rule: a character detail, the mail days, the era's technology and the age table."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Seven are still open.",
+      "h2": "The fog signal is first.",
+      "body": [
+        "Chapter 7's fog signal leads the open list."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "Any still open?"
+          ],
+          [
+            "got",
+            "Retrieved from Series bible"
+          ],
+          [
+            "ai",
+            "Seven, starting with chapter 7's fog signal."
+          ]
+        ]
+      ]
+    }
+  ]
+}

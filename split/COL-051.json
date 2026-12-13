@@ -1,0 +1,164 @@
+{
+  "id": "COL-051",
+  "item": "Wine Collection",
+  "link": "prosimulo.ai/wine-cellar",
+  "title": "The locker statement",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The storage company's count",
+      "h2": "and yours should match.",
+      "body": [
+        "Locker 1 is saved bottle by bottle, with estimates."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the locker bottles to Wine Collection."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "Off-site Storage, Locker 1, with a per-bottle estimate",
+              "2014 and 2017 DRC Échezeaux, and 2005 Château Latour Grand Vin"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Does the storage company's count match ours?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "Yes.\nYour records also show 60 bottles in Locker 1, estimated at about $74,725."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Their statement is a count.",
+      "h2": "Ours is a list of bottles.",
+      "body": [
+        "Échezeaux and Latour are in Locker 1, with estimated values."
+      ],
+      "label": "The decision",
+      "screens": [
+        [
+          [
+            "tag",
+            "Locker 1"
+          ],
+          [
+            "user",
+            "The locker bottles are saved one record at a time."
+          ],
+          [
+            "user",
+            "Each one has a bottle count and an estimated value, in Locker 1."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The statement arrives.",
+      "h2": "Locker 1: 60 bottles.",
+      "body": [
+        "The storage company's count is the thing to check."
+      ],
+      "label": "The work arrives",
+      "screens": [
+        [
+          [
+            "tag",
+            "The statement"
+          ],
+          [
+            "user",
+            "The storage company's statement."
+          ],
+          [
+            "user",
+            "Locker 1: 60 bottles."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Does their count match ours?",
+      "h2": "Yes. 60 bottles.",
+      "body": [
+        "Estimated at about $74,725."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Does the storage company's count match ours?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "Yes.\nYour records also show 60 bottles in Locker 1, estimated at about $74,725."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What's it worth?",
+      "h2": "About $74,725 estimated.",
+      "body": [
+        "The same figure as the count check."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What's it worth?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "About $74,725 estimated."
+          ]
+        ]
+      ]
+    }
+  ]
+}

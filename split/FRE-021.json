@@ -1,0 +1,178 @@
+{
+  "id": "FRE-021",
+  "item": "Cedar & Pine",
+  "link": "prosimulo.ai/cedar-pine",
+  "title": "Website mockups nobody asked for",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Mocking up a website for a client",
+      "h2": "who didn't buy one.",
+      "body": [
+        "The website is on the out-of-scope list, saved in August."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the exclusions to Cedar & Pine."
+          ],
+          [
+            "review",
+            "Ready to save to Cedar & Pine",
+            [
+              "Website, social media templates, photography and printing are not included",
+              "Agreed August 12, 2026"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cedar & Pine"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is the website part of this project?"
+          ],
+          [
+            "got",
+            "Retrieved from Cedar & Pine"
+          ],
+          [
+            "ai",
+            "No.\nThe website is listed as out of scope.\nDev asked in October; you referred him to a web developer and offered to send the brand files."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The plan says the website is out.",
+      "h2": "That was agreed August 12.",
+      "body": [
+        "Social templates, photography and printing are out with it."
+      ],
+      "label": "The plan",
+      "screens": [
+        [
+          [
+            "tag",
+            "Out of scope"
+          ],
+          [
+            "user",
+            "The exclusions are saved."
+          ],
+          [
+            "user",
+            "Website, social templates, photography and printing are not in this project."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Pine green and cream type.",
+      "h2": "A shop page. A visit page.",
+      "body": [
+        "The hero could be the stacked logo.",
+        "One more pass on the homepage."
+      ],
+      "label": "The rabbit hole",
+      "screens": [
+        [
+          [
+            "tag",
+            "Mocking up a site"
+          ],
+          [
+            "user",
+            "What if the homepage was pine green, with cream type?"
+          ],
+          [
+            "user",
+            "A shop page. A visit page. Just sketching."
+          ],
+          [
+            "user",
+            "The hero could be the stacked logo."
+          ],
+          [
+            "user",
+            "One more pass on the homepage."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Is the website in this project?",
+      "h2": "No. Dev was referred out.",
+      "body": [
+        "You offered to send the brand files.",
+        "The site stayed out of scope."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is the website part of this project?"
+          ],
+          [
+            "got",
+            "Retrieved from Cedar & Pine"
+          ],
+          [
+            "ai",
+            "No.\nThe website is listed as out of scope.\nDev asked in October; you referred him to a web developer and offered to send the brand files."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Who did we refer?",
+      "h2": "A web developer.",
+      "body": [
+        "With an offer to send the brand files."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "Who did we refer them to?"
+          ],
+          [
+            "got",
+            "Retrieved from Cedar & Pine"
+          ],
+          [
+            "ai",
+            "A web developer, with an offer to send the brand files."
+          ]
+        ]
+      ]
+    }
+  ]
+}

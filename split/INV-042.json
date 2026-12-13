@@ -1,0 +1,164 @@
+{
+  "id": "INV-042",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "The biggest guesses",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The items you'd lose the most on",
+      "h2": "are the ones you guessed.",
+      "body": [
+        "The big uncertain items are saved with the rest of the inventory."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the low-confidence items to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Closet cabinetry, wine racking, office cabinetry and the shoe collection",
+              "Photo overviews for the Master Closet, the Wine Cellar and the Office"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which low-confidence items are worth the most?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The closet cabinetry ($24,000), the wine racking ($23,000), the office cabinetry ($20,000) and the shoe collection ($18,000): $85,000 together.\nThree of them are recorded as likely part of the house."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Four items stand out.",
+      "h2": "Three of them may belong to the house.",
+      "body": [
+        "Photo overviews for the closet, the cellar and the office are saved too."
+      ],
+      "label": "The records",
+      "screens": [
+        [
+          [
+            "tag",
+            "The guesses"
+          ],
+          [
+            "user",
+            "The big low-confidence items are saved with everything else."
+          ],
+          [
+            "user",
+            "Closet cabinetry, wine racking, office cabinetry and the shoes."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Which low-confidence items",
+      "h2": "are worth the most?",
+      "body": [
+        "A guess only ranks when the values are read together."
+      ],
+      "label": "The question",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "I want the low-confidence items that are worth the most."
+          ],
+          [
+            "user",
+            "Which low-confidence items are worth the most?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Four items, $85,000.",
+      "h2": "Three may be part of the house.",
+      "body": [
+        "Closet cabinetry, wine racking, office cabinetry and the shoes."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which low-confidence items are worth the most?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The closet cabinetry ($24,000), the wine racking ($23,000), the office cabinetry ($20,000) and the shoe collection ($18,000): $85,000 together.\nThree of them are recorded as likely part of the house."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Where are they?",
+      "h2": "Closet, cellar and office.",
+      "body": [
+        "Cabinetry and shoes, racking, then the office."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "Where are they?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The Master Closet (cabinetry, shoes), the Wine Cellar (racking) and the Office (cabinetry)."
+          ]
+        ]
+      ]
+    }
+  ]
+}

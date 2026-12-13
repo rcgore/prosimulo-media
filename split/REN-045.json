@@ -1,0 +1,164 @@
+{
+  "id": "REN-045",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Three different \"after\" dates",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "What has to happen after something else?",
+      "h2": "Each date waits on another.",
+      "body": [
+        "Inspections, tile, the glass door and the payments are saved."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the schedule dependencies to Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Rough-in inspections, waterproofing and tile are on the schedule",
+              "Glass door selection, final payment conditions, warranty registrations"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What has to happen after something else, and what is it waiting on?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The second payment waits for both rough‑in inspections.\nTile waits for the membrane flood test.\nThe glass door waits for the tile and grout to cure.\nThe final payment waits for the final inspection, the punch list and lien waivers.\nWarranty registrations wait for installation, then 30 days."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Five steps. Five waits.",
+      "h2": "None of them say so in one place.",
+      "body": [
+        "The glass door, the second payment and the warranties are separate records."
+      ],
+      "label": "The records",
+      "screens": [
+        [
+          [
+            "tag",
+            "Waiting on something"
+          ],
+          [
+            "user",
+            "Inspections, waterproofing, tile and the glass door are each saved."
+          ],
+          [
+            "user",
+            "Final payment and the warranty reminder are their own records."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What is waiting,",
+      "h2": "and what is it waiting on?",
+      "body": [
+        "The schedule only lines up when the records are read together."
+      ],
+      "label": "The question",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "I want every step that is waiting, and the thing it is waiting on."
+          ],
+          [
+            "user",
+            "What has to happen after something else, and what is it waiting on?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Five things are waiting.",
+      "h2": "Each one on something else.",
+      "body": [
+        "The second payment, the tile, the glass, the final payment, the warranties."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What has to happen after something else, and what is it waiting on?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The second payment waits for both rough‑in inspections.\nTile waits for the membrane flood test.\nThe glass door waits for the tile and grout to cure.\nThe final payment waits for the final inspection, the punch list and lien waivers.\nWarranty registrations wait for installation, then 30 days."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The soonest of them.",
+      "h2": "The second payment.",
+      "body": [
+        "It waits on the December 14 inspections."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "Which is soonest?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The second payment, after the December 14 inspections."
+          ]
+        ]
+      ]
+    }
+  ]
+}
