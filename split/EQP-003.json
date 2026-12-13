@@ -1,0 +1,172 @@
+{
+  "id": "EQP-003",
+  "item": "Heavy Machinery - D5 Dozer",
+  "link": "prosimulo.ai/d5-dozer",
+  "title": "Undercarriage wear",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Undercarriage is the most",
+      "h2": "expensive wear on a dozer.",
+      "body": [
+        "Save the measurement before the next 500 hours."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the undercarriage measurement to Heavy Machinery - D5 Dozer."
+          ],
+          [
+            "review",
+            "Ready to save to Heavy Machinery - D5 Dozer",
+            [
+              "42% wear at the 1,900-hour service in August 2026, balanced side to side.",
+              "No cracked links, leaking rollers or loose shoes. 31% at 1,500 hours."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "How worn is the undercarriage?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "42% at the 1,900-hour Custom Track Service in August 2026, balanced side to side, with no cracked links, leaking rollers or loose shoes."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The report is a file.",
+      "h2": "August 2026, 1,900 hours.",
+      "body": [
+        "42% at 1,900 hours, and 31% the time before."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The report"
+          ],
+          [
+            "user",
+            "Custom Track Service at 1,900 hours: overall wear 42%, balanced side to side."
+          ],
+          [
+            "user",
+            "No cracked links, leaking rollers or loose shoes. At 1,500 hours it measured 31%."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Attach the track report.",
+      "h2": "42%, balanced side to side.",
+      "body": [
+        "Confirm the wear while the file is open."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the undercarriage measurement to Heavy Machinery - D5 Dozer."
+          ],
+          [
+            "review",
+            "Ready to save to Heavy Machinery - D5 Dozer",
+            [
+              "42% wear at the 1,900-hour service in August 2026, balanced side to side.",
+              "No cracked links, leaking rollers or loose shoes. 31% at 1,500 hours."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Heavy Machinery - D5 Dozer"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "Someone asks about the tracks.",
+      "h2": "How worn is it now?",
+      "body": [
+        "The 1,900-hour reading is still the latest."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "How worn is the undercarriage?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "42% at the 1,900-hour Custom Track Service in August 2026, balanced side to side, with no cracked links, leaking rollers or loose shoes.\nBefore that: 9% at 500 hours, 20% at 1,000 and 31% at 1,500."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "42% at 1,900 hours.",
+      "h2": "It was 31% at 1,500.",
+      "body": [
+        "Saved from the report. Recalled when the tracks come up."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "How worn is the undercarriage?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "42% at the 1,900-hour Custom Track Service in August 2026, balanced side to side, with no cracked links, leaking rollers or loose shoes.\nBefore that: 9% at 500 hours, 20% at 1,000 and 31% at 1,500."
+          ]
+        ]
+      ]
+    }
+  ]
+}

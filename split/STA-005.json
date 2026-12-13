@@ -1,0 +1,172 @@
+{
+  "id": "STA-005",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Deposits on everything",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "No deposit, no date.",
+      "h2": "The rule is in the contract.",
+      "body": [
+        "Attach the template and confirm what holds a date."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the deposit rule to Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "A 50% deposit books any shoot or brand kit. Balance due on delivery, net 15.",
+              "The deposit is non-refundable. Cancelling within 48 hours forfeits it."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What's our deposit and cancellation rule?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "A 50% deposit books any shoot or brand kit; the balance is due on delivery, net 15."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The contract is a file here.",
+      "h2": "A date starts with 50%.",
+      "body": [
+        "The deposit and the 48 hours are in the file."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The contract"
+          ],
+          [
+            "user",
+            "A 50% deposit books any shoot or brand kit. Balance due on delivery, net 15."
+          ],
+          [
+            "user",
+            "Cancelling within 48 hours forfeits the deposit."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the deposit rule.",
+      "h2": "Cancel inside 48 hours, forfeited.",
+      "body": [
+        "Balance on delivery, net 15, after you confirm."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the deposit rule to Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "A 50% deposit books any shoot or brand kit. Balance due on delivery, net 15.",
+              "The deposit is non-refundable. Cancelling within 48 hours forfeits it."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "A client is asking for a date.",
+      "h2": "The rule is on the phone.",
+      "body": [
+        "The deposit answer is still the contract."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What's our deposit and cancellation rule?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "A 50% deposit books any shoot or brand kit; the balance is due on delivery, net 15.\nThe contract makes the deposit non-refundable, and cancelling within 48 hours forfeits it."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The deposit rule stayed put.",
+      "h2": "50% books it. Net 15 after.",
+      "body": [
+        "Saved from the template. Recalled when someone wants a date."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What's our deposit and cancellation rule?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "A 50% deposit books any shoot or brand kit; the balance is due on delivery, net 15.\nThe contract makes the deposit non-refundable, and cancelling within 48 hours forfeits it."
+          ]
+        ]
+      ]
+    }
+  ]
+}

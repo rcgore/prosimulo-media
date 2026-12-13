@@ -1,0 +1,172 @@
+{
+  "id": "HOA-003",
+  "item": "Oak Hollow HOA Board",
+  "link": "prosimulo.ai/oak-hollow",
+  "title": "The late-dues policy",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A neighbor's behind on dues.",
+      "h2": "What does the policy say?",
+      "body": [
+        "Attach the late-dues policy and confirm the steps."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the late-dues policy to Oak Hollow HOA Board."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "$25 late fee after 30 days. Payment plans up to six months.",
+              "Association attorney only after 120 days and a board vote."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "How much is overdue, and what's our late-dues policy?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "As of October 31, four homes were behind, totaling $3,900: two on payment plans and two sent second notices."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The policy is a file here.",
+      "h2": "Fee, then a plan, then a vote.",
+      "body": [
+        "$25 after 30 days. Plans up to six months."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The policy"
+          ],
+          [
+            "user",
+            "$25 late fee after 30 days, and payment plans of up to six months on request."
+          ],
+          [
+            "user",
+            "The association attorney only after 120 days and a board vote."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the late-dues policy.",
+      "h2": "Attorney only after a board vote.",
+      "body": [
+        "Confirm the fee, the plan and the 120 days."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the late-dues policy to Oak Hollow HOA Board."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "$25 late fee after 30 days. Payment plans up to six months.",
+              "Association attorney only after 120 days and a board vote."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "A neighbor is behind again.",
+      "h2": "What does the policy allow?",
+      "body": [
+        "Four homes, and the steps beside them."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "How much is overdue, and what's our late-dues policy?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "As of October 31, four homes were behind, totaling $3,900: two on payment plans and two sent second notices.\nThe policy: a $25 late fee after 30 days, payment plans of up to six months on request, and the association attorney only after 120 days and a board vote."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The policy is still the policy.",
+      "h2": "$3,900 across four homes.",
+      "body": [
+        "Saved from the file. Recalled when someone asks what's late."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "How much is overdue, and what's our late-dues policy?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "As of October 31, four homes were behind, totaling $3,900: two on payment plans and two sent second notices.\nThe policy: a $25 late fee after 30 days, payment plans of up to six months on request, and the association attorney only after 120 days and a board vote."
+          ]
+        ]
+      ]
+    }
+  ]
+}

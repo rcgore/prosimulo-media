@@ -1,0 +1,192 @@
+{
+  "id": "INV-006",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "Something new comes in",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "The inventory is done.",
+      "h2": "Then you buy a chair.",
+      "body": [
+        "Snap the new chair and confirm it landed after October."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "READING CHAIR",
+            [
+              "Light gray, Bedroom 3",
+              "Delivered November 14, 2026",
+              "$1,100",
+              "After the October inventory"
+            ]
+          ],
+          [
+            "user",
+            "Save the new reading chair to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Light gray upholstered reading chair, corner of Bedroom 3.",
+              "Delivered November 14, 2026, $1,100, after the October inventory."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "A few weeks later · new chat"
+          ],
+          [
+            "user",
+            "What have we bought since the inventory?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "One new purchase: a light gray upholstered reading chair for the corner of Bedroom 3, delivered November 14, 2026, $1,100, with a delivery photo."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "The chair is in the corner.",
+      "h2": "The photo comes next.",
+      "body": [
+        "Bedroom 3, light gray, delivered November 14."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The new chair"
+          ],
+          [
+            "user",
+            "Light gray reading chair in the corner of Bedroom 3, delivered November 14, 2026, for $1,100."
+          ],
+          [
+            "user",
+            "It came in after the October inventory."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Take a picture of the chair.",
+      "h2": "$1,100, after the inventory.",
+      "body": [
+        "Confirm the new purchase before the next count."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "READING CHAIR",
+            [
+              "Light gray, Bedroom 3",
+              "Delivered November 14, 2026",
+              "$1,100",
+              "After the October inventory"
+            ]
+          ],
+          [
+            "user",
+            "Save the new reading chair to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Light gray upholstered reading chair, corner of Bedroom 3.",
+              "Delivered November 14, 2026, $1,100, after the October inventory."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A few weeks later",
+      "h1": "What came in since October?",
+      "h2": "The chair is the new one.",
+      "body": [
+        "A new chat has the chair, added after the October inventory."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A few weeks later · new chat"
+          ],
+          [
+            "user",
+            "What have we bought since the inventory?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "One new purchase: a light gray upholstered reading chair for the corner of Bedroom 3, delivered November 14, 2026, $1,100, with a delivery photo.\nThe king mattress in Bedroom 1 was also recorded separately ($2,400), and the bunk bed was sold."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "One new purchase since October.",
+      "h2": "The chair, $1,100.",
+      "body": [
+        "Saved from a photo. Recalled when the inventory is asked again."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A few weeks later · new chat"
+          ],
+          [
+            "user",
+            "What have we bought since the inventory?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "One new purchase: a light gray upholstered reading chair for the corner of Bedroom 3, delivered November 14, 2026, $1,100, with a delivery photo.\nThe king mattress in Bedroom 1 was also recorded separately ($2,400), and the bunk bed was sold."
+          ]
+        ]
+      ]
+    }
+  ]
+}

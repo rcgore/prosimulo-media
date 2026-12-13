@@ -1,0 +1,172 @@
+{
+  "id": "MOV-003",
+  "item": "Family Move — Spring 2027",
+  "link": "prosimulo.ai/family-move",
+  "title": "What the movers won't take",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Moving day is the wrong day",
+      "h2": "to learn what they won't take.",
+      "body": [
+        "Save Buckeye's no list and the plan for each."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save what the movers won't take to Family Move — Spring 2027."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Buckeye won't move propane tanks, paint, gasoline, cleaning chemicals or houseplants.",
+              "Use up or give away the paint, empty the mower, carry two plants in the car."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What won't the movers take, and what's our plan for each?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Buckeye won't move propane tanks, paint, gasoline, cleaning chemicals or houseplants."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "Five things stay off the truck.",
+      "h2": "Paint, gasoline and houseplants.",
+      "body": [
+        "Propane and cleaning chemicals too."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The no list"
+          ],
+          [
+            "user",
+            "Buckeye won't move propane tanks, paint, gasoline, cleaning chemicals or houseplants."
+          ],
+          [
+            "user",
+            "Plan: use up or give away the paint, empty the mower, and carry two plants in the car."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save what Buckeye won't move.",
+      "h2": "And what happens to each.",
+      "body": [
+        "Paint used up, mower emptied, two plants in the car."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save what the movers won't take to Family Move — Spring 2027."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Buckeye won't move propane tanks, paint, gasoline, cleaning chemicals or houseplants.",
+              "Use up or give away the paint, empty the mower, carry two plants in the car."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "Months later, same question.",
+      "h2": "What won't the movers take?",
+      "body": [
+        "The list and the plan are still one record."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What won't the movers take, and what's our plan for each?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Buckeye won't move propane tanks, paint, gasoline, cleaning chemicals or houseplants.\nThe plan: use up or give away the paint, empty the mower, and carry two plants in the car."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The plan is still the plan.",
+      "h2": "Paint, mower, two plants.",
+      "body": [
+        "Saved before the truck. Recalled before moving day."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What won't the movers take, and what's our plan for each?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Buckeye won't move propane tanks, paint, gasoline, cleaning chemicals or houseplants.\nThe plan: use up or give away the paint, empty the mower, and carry two plants in the car."
+          ]
+        ]
+      ]
+    }
+  ]
+}

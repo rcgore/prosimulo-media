@@ -1,0 +1,172 @@
+{
+  "id": "WRI-004",
+  "item": "The Lighthouse Keeper's Daughter — Series Bible",
+  "link": "prosimulo.ai/series-bible",
+  "title": "Which day does the mail come?",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Tuesday in chapter 4.",
+      "h2": "Monday in chapter 12.",
+      "body": [
+        "Save which days the mail boat actually runs."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the mail-boat days to the series bible."
+          ],
+          [
+            "review",
+            "Ready to save to The Lighthouse Keeper's Daughter — Series Bible",
+            [
+              "The mail boat runs Tuesdays and Fridays only, weather permitting.",
+              "Chapter 5 had Margaret's first letter on a Monday. It was moved to Tuesday."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Which day does the mail come?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "Tuesdays and Fridays only, weather permitting."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The mail boat has two days.",
+      "h2": "A Monday letter was a slip.",
+      "body": [
+        "Tuesdays and Fridays, weather permitting."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Mail days"
+          ],
+          [
+            "user",
+            "The mail boat runs Tuesdays and Fridays only, weather permitting."
+          ],
+          [
+            "user",
+            "Chapter 5 had a letter arrive on a Monday. It was moved to Tuesday."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the mail-boat days.",
+      "h2": "Chapter 5 moved to Tuesday.",
+      "body": [
+        "Confirm the rule before the next letter scene."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the mail-boat days to the series bible."
+          ],
+          [
+            "review",
+            "Ready to save to The Lighthouse Keeper's Daughter — Series Bible",
+            [
+              "The mail boat runs Tuesdays and Fridays only, weather permitting.",
+              "Chapter 5 had Margaret's first letter on a Monday. It was moved to Tuesday."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to The Lighthouse Keeper's Daughter — Series Bible"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "A letter scene is being placed.",
+      "h2": "Which day can it land?",
+      "body": [
+        "The two days, and the Monday that was fixed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Which day does the mail come?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "Tuesdays and Fridays only, weather permitting.\nAny letter scene must fall on those days or after.\nChapter 5 had Margaret's first letter arrive on a Monday; it's been moved to Tuesday."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Letters land on two days.",
+      "h2": "Tuesday and Friday.",
+      "body": [
+        "The Monday in chapter 5 was moved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Which day does the mail come?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "Tuesdays and Fridays only, weather permitting.\nAny letter scene must fall on those days or after.\nChapter 5 had Margaret's first letter arrive on a Monday; it's been moved to Tuesday."
+          ]
+        ]
+      ]
+    }
+  ]
+}

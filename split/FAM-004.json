@@ -1,0 +1,172 @@
+{
+  "id": "FAM-004",
+  "item": "Family Records",
+  "link": "prosimulo.ai/family-records",
+  "title": "The first call",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The hardest part is knowing",
+      "h2": "who to call first.",
+      "body": [
+        "Save the first call, and where the papers are."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the first-call list to Family Records."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records",
+            [
+              "Call the older son first, then Henley & Ross.",
+              "Fireproof box in the home office closet holds the deed, titles and will copies."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records"
+          ],
+          [
+            "tag",
+            "On a hard day · new chat"
+          ],
+          [
+            "user",
+            "If something happened to us, who should the kids call first, and where do they start?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "Call the older son first, then Henley & Ross, the family attorney."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "Older son, then the attorney.",
+      "h2": "The box is in the closet.",
+      "body": [
+        "The neighbors have a key and know to call him."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Who to call"
+          ],
+          [
+            "user",
+            "Call the older son first, then Henley & Ross, the family attorney."
+          ],
+          [
+            "user",
+            "The next-door neighbors have a house key and know to call the older son."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the first-call list.",
+      "h2": "Son, then Henley & Ross.",
+      "body": [
+        "Confirm it before anyone has to use it."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the first-call list to Family Records."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records",
+            [
+              "Call the older son first, then Henley & Ross.",
+              "Fireproof box in the home office closet holds the deed, titles and will copies."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "On a hard day",
+      "h1": "On a hard day.",
+      "h2": "Who should the kids call?",
+      "body": [
+        "The order and the box are still written down."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On a hard day · new chat"
+          ],
+          [
+            "user",
+            "If something happened to us, who should the kids call first, and where do they start?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "Call the older son first, then Henley & Ross, the family attorney.\nThe fireproof box in the home office closet holds the deed, titles, certificates and will copies; the original wills are at the attorney's office.\nThe next-door neighbors have a house key and know to call the older son."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The first call is the older son.",
+      "h2": "Then Henley & Ross.",
+      "body": [
+        "The fireproof box is in the home office closet."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On a hard day · new chat"
+          ],
+          [
+            "user",
+            "If something happened to us, who should the kids call first, and where do they start?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "Call the older son first, then Henley & Ross, the family attorney.\nThe fireproof box in the home office closet holds the deed, titles, certificates and will copies; the original wills are at the attorney's office.\nThe next-door neighbors have a house key and know to call the older son."
+          ]
+        ]
+      ]
+    }
+  ]
+}

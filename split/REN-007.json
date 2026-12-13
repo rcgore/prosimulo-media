@@ -1,0 +1,172 @@
+{
+  "id": "REN-007",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Warranties to register",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Most warranties need registering.",
+      "h2": "Most people never do it.",
+      "body": [
+        "Save which ones, and how soon they have to be in."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the warranties to register to Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Shower valve: finish covered 5 years. Register within 30 days of installation.",
+              "Exhaust fan: 6-year motor warranty. Keep the model and serial label photo."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "It's January 15 · new chat"
+          ],
+          [
+            "user",
+            "It's January 15. Which warranties do I need to register, and by when?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The shower valve, the exhaust fan and the toilet, within 30 days of installation, by about February 8, 2027."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Registration is a desk job.",
+      "h2": "Valve, fan, within 30 days.",
+      "body": [
+        "The fan motor is 6 years. The valve finish is 5."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Shower valve: register within 30 days. Finish covered 5 years."
+          ],
+          [
+            "user",
+            "Exhaust fan: 6-year motor warranty. Keep the photo of the model and serial label."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the warranties to register.",
+      "h2": "Within 30 days of installation.",
+      "body": [
+        "Confirm the list while you're at the desk."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the warranties to register to Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Shower valve: finish covered 5 years. Register within 30 days of installation.",
+              "Exhaust fan: 6-year motor warranty. Keep the model and serial label photo."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "It's January 15",
+      "h1": "It's January 15.",
+      "h2": "Which ones are still open?",
+      "body": [
+        "Valve, fan and toilet, by about February 8."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "It's January 15 · new chat"
+          ],
+          [
+            "user",
+            "It's January 15. Which warranties do I need to register, and by when?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The shower valve, the exhaust fan and the toilet, within 30 days of installation, by about February 8, 2027.\nThe valve's finish is covered 5 years, the cartridge for the original owner.\nThe fan has a 6-year motor warranty; keep the photo of the model and serial label."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Same desk, same list.",
+      "h2": "About February 8, 2027.",
+      "body": [
+        "The valve finish is 5 years. The fan motor is 6."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "It's January 15 · new chat"
+          ],
+          [
+            "user",
+            "It's January 15. Which warranties do I need to register, and by when?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The shower valve, the exhaust fan and the toilet, within 30 days of installation, by about February 8, 2027.\nThe valve's finish is covered 5 years, the cartridge for the original owner.\nThe fan has a 6-year motor warranty; keep the photo of the model and serial label."
+          ]
+        ]
+      ]
+    }
+  ]
+}

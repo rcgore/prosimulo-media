@@ -1,0 +1,172 @@
+{
+  "id": "REN-005",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "When the final payment is due",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Never make the last payment",
+      "h2": "before the last thing is done.",
+      "body": [
+        "Attach the contract and confirm when the final 30% is due."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Brookside payment schedule to Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "$24,600: 30% deposit, 40% after rough-in, 30% at completion.",
+              "Final $7,380 only after inspection, the punch list and lien waivers."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Before the last payment · new chat"
+          ],
+          [
+            "user",
+            "When is the final payment due, and what do we need before paying it?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The final 30%, $7,380, is due only after the final inspection passes (January 11) and the punch list is complete."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The signed contract is on the laptop.",
+      "h2": "30% waits at the end.",
+      "body": [
+        "Deposit, then rough-in, then completion."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The contract"
+          ],
+          [
+            "user",
+            "Brookside contract for $24,600. 30% deposit, 40% after rough-in, 30% at completion."
+          ],
+          [
+            "user",
+            "The final payment only after the final inspection passes and the punch list is done, with lien waivers."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the final-payment terms.",
+      "h2": "Inspection, punch list, waivers.",
+      "body": [
+        "The last $7,380 waits until those are done."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Brookside payment schedule to Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "$24,600: 30% deposit, 40% after rough-in, 30% at completion.",
+              "Final $7,380 only after inspection, the punch list and lien waivers."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Before the last payment",
+      "h1": "Before the last payment.",
+      "h2": "When is the final 30% due?",
+      "body": [
+        "A new chat reads the conditions off the contract."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before the last payment · new chat"
+          ],
+          [
+            "user",
+            "When is the final payment due, and what do we need before paying it?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The final 30%, $7,380, is due only after the final inspection passes (January 11) and the punch list is complete.\nGet lien waivers from Brookside with the final payment."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Check the conditions at the desk.",
+      "h2": "Not before the punch list.",
+      "body": [
+        "January 11 inspection, punch list, and lien waivers from Brookside."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before the last payment · new chat"
+          ],
+          [
+            "user",
+            "When is the final payment due, and what do we need before paying it?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The final 30%, $7,380, is due only after the final inspection passes (January 11) and the punch list is complete.\nGet lien waivers from Brookside with the final payment."
+          ]
+        ]
+      ]
+    }
+  ]
+}

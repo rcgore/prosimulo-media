@@ -1,0 +1,192 @@
+{
+  "id": "HOM-008",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "Propane, by the numbers",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "The propane bill is the one",
+      "h2": "you have to remember to order.",
+      "body": [
+        "Snap the delivery ticket and confirm the fill."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "PROPANE TICKET",
+            [
+              "October 21, 2026",
+              "380 gallons at $2.79",
+              "$1,060.20",
+              "Tank at 80%"
+            ]
+          ],
+          [
+            "user",
+            "Save the October propane delivery to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "October 21, 2026: 380 gallons at $2.79, $1,060.20.",
+              "Leased 500-gallon tank left at 80%."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "When was the last propane fill, and what did it cost?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "October 21, 2026: 380 gallons at $2.79 a gallon, $1,060.20, leaving the leased 500-gallon tank at 80%."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "At the tank, before the photo.",
+      "h2": "380 gallons, October 21.",
+      "body": [
+        "The leased tank is 500 gallons. The fill left it at 80%."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the tank"
+          ],
+          [
+            "user",
+            "Last fill was October 21, 2026: 380 gallons at $2.79 a gallon, $1,060.20."
+          ],
+          [
+            "user",
+            "The leased tank is 500 gallons. The fill left it at 80%."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Take a picture of the ticket.",
+      "h2": "$2.79 a gallon.",
+      "body": [
+        "Confirm the fill and what it cost."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "PROPANE TICKET",
+            [
+              "October 21, 2026",
+              "380 gallons at $2.79",
+              "$1,060.20",
+              "Tank at 80%"
+            ]
+          ],
+          [
+            "user",
+            "Save the October propane delivery to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "October 21, 2026: 380 gallons at $2.79, $1,060.20.",
+              "Leased 500-gallon tank left at 80%."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Weeks later",
+      "h1": "Weeks after the fill.",
+      "h2": "What did the last fill cost?",
+      "body": [
+        "October 21 is still the last ticket."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "When was the last propane fill, and what did it cost?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "October 21, 2026: 380 gallons at $2.79 a gallon, $1,060.20, leaving the leased 500-gallon tank at 80%."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The last fill was October 21.",
+      "h2": "380 gallons, $1,060.20.",
+      "body": [
+        "Saved from the ticket. Recalled when the tank needs ordering."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "When was the last propane fill, and what did it cost?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "October 21, 2026: 380 gallons at $2.79 a gallon, $1,060.20, leaving the leased 500-gallon tank at 80%."
+          ]
+        ]
+      ]
+    }
+  ]
+}

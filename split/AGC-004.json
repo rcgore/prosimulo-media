@@ -1,0 +1,246 @@
+{
+  "id": "AGC-004",
+  "item": "Fernwood Studio",
+  "link": "prosimulo.ai/website-relaunch",
+  "title": "Why was the library upgrade rolled back?",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Someone's about to upgrade",
+      "h2": "a dependency you rolled back.",
+      "body": [
+        "Save why version 5 was rolled back."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Save the calendar-library rollback to Fernwood Studio."
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Version 5 on November 29 broke the redirect to /classes and was rolled back.",
+              "Stay on version 4 until after the January 18 launch. Revisit in February."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "A new session in Cursor · new chat"
+          ],
+          [
+            "user",
+            "Can I upgrade the calendar library?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Not before launch. Cursor tried version 5 on November 29; it changed how dates are compared and broke the redirect from past session pages to /classes, so it was rolled back."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "Version 5 broke the redirect.",
+      "h2": "Stay on version 4.",
+      "body": [
+        "Past-session pages stopped sending people to /classes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The rollback"
+          ],
+          [
+            "user",
+            "On November 29, version 5 changed how dates are compared and broke the redirect from past session pages to /classes."
+          ],
+          [
+            "user",
+            "It was rolled back."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Stay on version 4 until after the January 18 launch, and revisit in February."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Save the rollback.",
+      "h2": "Version 4 until after launch.",
+      "body": [
+        "Confirm it before the next upgrade attempt."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "On November 29, version 5 changed how dates are compared and broke the redirect from past session pages to /classes."
+          ],
+          [
+            "user",
+            "It was rolled back."
+          ],
+          [
+            "user",
+            "Stay on version 4 until after the January 18 launch, and revisit in February."
+          ],
+          [
+            "user",
+            "Save the calendar-library rollback to Fernwood Studio."
+          ]
+        ],
+        [
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Version 5 on November 29 broke the redirect to /classes and was rolled back.",
+              "Stay on version 4 until after the January 18 launch. Revisit in February."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new session in Cursor",
+      "h1": "A new session wants version 5.",
+      "h2": "Can the library move?",
+      "body": [
+        "The November 29 rollback is still the answer."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "On November 29, version 5 changed how dates are compared and broke the redirect from past session pages to /classes."
+          ],
+          [
+            "user",
+            "It was rolled back."
+          ],
+          [
+            "user",
+            "Stay on version 4 until after the January 18 launch, and revisit in February."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Can I upgrade the calendar library?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Not before launch. Cursor tried version 5 on November 29; it changed how dates are compared and broke the redirect from past session pages to /classes, so it was rolled back.\nTheo decided, with Maya's approval, to stay on version 4 until after the January 18 launch and revisit in February.\nThe sprint also lists it as out of scope."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "Not before launch.",
+      "h2": "Revisit in February.",
+      "body": [
+        "Saved after the rollback. Recalled when the upgrade comes up again."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saved earlier"
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Version 5 on November 29 broke the redirect to /classes and was rolled back.",
+              "Stay on version 4 until after the January 18 launch. Revisit in February."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Can I upgrade the calendar library?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Not before launch. Cursor tried version 5 on November 29; it changed how dates are compared and broke the redirect from past session pages to /classes, so it was rolled back.\nTheo decided, with Maya's approval, to stay on version 4 until after the January 18 launch and revisit in February.\nThe sprint also lists it as out of scope."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "FRE-003",
+  "item": "Client — Cedar & Pine Bakery Rebrand",
+  "link": "prosimulo.ai/cedar-pine",
+  "title": "Payment terms",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Late payments start with vague terms.",
+      "h2": "Write the due date down.",
+      "body": [
+        "Attach the agreement and confirm when the rest is due."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the payment terms to Client — Cedar & Pine Bakery Rebrand."
+          ],
+          [
+            "review",
+            "Ready to save to Client — Cedar & Pine Bakery Rebrand",
+            [
+              "50% deposit, $3,400, received August 19. Balance plus changes due on completion, net 15.",
+              "Late fee 1.5% a month after 30 days."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What are the payment terms?"
+          ],
+          [
+            "got",
+            "Retrieved from Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "ai",
+            "A 50% deposit, $3,400, to start; it came in August 19. The other 50% plus approved changes is due on completion, net 15."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The agreement is on the laptop.",
+      "h2": "Half to start, half at the end.",
+      "body": [
+        "$3,400 came in on August 19."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The agreement"
+          ],
+          [
+            "user",
+            "50% deposit, $3,400, to start. It came in August 19."
+          ],
+          [
+            "user",
+            "The other 50% plus approved changes is due on completion, net 15. Late fee 1.5% a month after 30 days."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the payment terms.",
+      "h2": "1.5% a month after 30 days.",
+      "body": [
+        "Balance on completion, net 15, once you confirm."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the payment terms to Client — Cedar & Pine Bakery Rebrand."
+          ],
+          [
+            "review",
+            "Ready to save to Client — Cedar & Pine Bakery Rebrand",
+            [
+              "50% deposit, $3,400, received August 19. Balance plus changes due on completion, net 15.",
+              "Late fee 1.5% a month after 30 days."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Client — Cedar & Pine Bakery Rebrand"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "An invoice is going out.",
+      "h2": "What are the payment terms?",
+      "body": [
+        "Deposit, balance and the late fee are still there."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What are the payment terms?"
+          ],
+          [
+            "got",
+            "Retrieved from Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "ai",
+            "A 50% deposit, $3,400, to start; it came in August 19. The other 50% plus approved changes is due on completion, net 15.\nLate fee: 1.5% a month after 30 days."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The terms outlived the file.",
+      "h2": "Half, then net 15.",
+      "body": [
+        "Saved from the agreement. Recalled when a bill goes out."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What are the payment terms?"
+          ],
+          [
+            "got",
+            "Retrieved from Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "ai",
+            "A 50% deposit, $3,400, to start; it came in August 19. The other 50% plus approved changes is due on completion, net 15.\nLate fee: 1.5% a month after 30 days."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "VEH-003",
+  "item": "Flying Cloud",
+  "link": "prosimulo.ai/airstream",
+  "title": "Tire age",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Trailer tires age out",
+      "h2": "before they wear out.",
+      "body": [
+        "Snap the date code and confirm when they went on."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "TIRE DATE CODE",
+            [
+              "Week 08, 2025",
+              "Installed May 2025",
+              "All four, $860",
+              "Replace around 2030"
+            ]
+          ],
+          [
+            "user",
+            "Save the tire date code to Flying Cloud."
+          ],
+          [
+            "review",
+            "Ready to save to Flying Cloud",
+            [
+              "All four replaced May 2025 for $860. The old set was 5 years old by date code.",
+              "New date code week 08, 2025. Plan replacement around 2030 regardless of tread."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Flying Cloud"
+          ],
+          [
+            "tag",
+            "The next season · new chat"
+          ],
+          [
+            "user",
+            "How old are the tires, and when were they replaced?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "All four were replaced in May 2025 for $860, when the old set was 5 years old by date code."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "Beside the tire, not the photo.",
+      "h2": "The old set was 5 years old.",
+      "body": [
+        "Replaced in May 2025 for $860. The picture is next."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Beside the tire"
+          ],
+          [
+            "user",
+            "The old set was 5 years old by date code."
+          ],
+          [
+            "user",
+            "All four were replaced in May 2025 for $860."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Take a picture of the date code.",
+      "h2": "Week 08 of 2025.",
+      "body": [
+        "Confirm the new tires and the 2030 plan."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "TIRE DATE CODE",
+            [
+              "Week 08, 2025",
+              "Installed May 2025",
+              "All four, $860",
+              "Replace around 2030"
+            ]
+          ],
+          [
+            "user",
+            "Save the tire date code to Flying Cloud."
+          ],
+          [
+            "review",
+            "Ready to save to Flying Cloud",
+            [
+              "All four replaced May 2025 for $860. The old set was 5 years old by date code.",
+              "New date code week 08, 2025. Plan replacement around 2030 regardless of tread."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Flying Cloud"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The next season",
+      "h1": "Next season, at the laptop.",
+      "h2": "How old are the tires?",
+      "body": [
+        "The date code and the replacement are in a new chat."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The next season · new chat"
+          ],
+          [
+            "user",
+            "How old are the tires, and when were they replaced?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "All four were replaced in May 2025 for $860, when the old set was 5 years old by date code.\nThe new tires have a date code of week 08, 2025.\nPlan replacement around 2030 regardless of tread."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Plan on 2030, not the tread.",
+      "h2": "Week 08, 2025, all four.",
+      "body": [
+        "Saved from the sidewall. Recalled before the next season."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The next season · new chat"
+          ],
+          [
+            "user",
+            "How old are the tires, and when were they replaced?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "All four were replaced in May 2025 for $860, when the old set was 5 years old by date code.\nThe new tires have a date code of week 08, 2025.\nPlan replacement around 2030 regardless of tread."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "FRE-004",
+  "item": "Client — Cedar & Pine Bakery Rebrand",
+  "link": "prosimulo.ai/cedar-pine",
+  "title": "Who owns the work?",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The client asks if they own the files.",
+      "h2": "The agreement answers.",
+      "body": [
+        "Attach the usage terms and confirm when ownership passes."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the usage rights to Client — Cedar & Pine Bakery Rebrand."
+          ],
+          [
+            "review",
+            "Ready to save to Client — Cedar & Pine Bakery Rebrand",
+            [
+              "The client owns the final logo, palette and artwork once paid in full.",
+              "You may show the work in a portfolio. Unused concepts stay with you."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Who owns the work, and when can I show it?"
+          ],
+          [
+            "got",
+            "Retrieved from Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "ai",
+            "The client owns the final logo, palette and artwork once paid in full. You may show the work in a portfolio; unused concepts stay with you."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The agreement is on the laptop.",
+      "h2": "Ownership waits on payment.",
+      "body": [
+        "Portfolio use is allowed. Unused concepts stay with you."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The agreement"
+          ],
+          [
+            "user",
+            "The client owns the final logo, palette and artwork once paid in full."
+          ],
+          [
+            "user",
+            "The work can be shown in a portfolio. Unused concepts stay with you."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save who owns the work.",
+      "h2": "After it is paid in full.",
+      "body": [
+        "Confirm the portfolio line, and that unused concepts stay."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the usage rights to Client — Cedar & Pine Bakery Rebrand."
+          ],
+          [
+            "review",
+            "Ready to save to Client — Cedar & Pine Bakery Rebrand",
+            [
+              "The client owns the final logo, palette and artwork once paid in full.",
+              "You may show the work in a portfolio. Unused concepts stay with you."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Client — Cedar & Pine Bakery Rebrand"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "The client asked about the files.",
+      "h2": "Who owns the work?",
+      "body": [
+        "Payment, the portfolio and the case study are in the answer."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Who owns the work, and when can I show it?"
+          ],
+          [
+            "got",
+            "Retrieved from Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "ai",
+            "The client owns the final logo, palette and artwork once paid in full. You may show the work in a portfolio; unused concepts stay with you.\nHold the case study until the storefront sign is installed, planned for January, and send it to the owners first."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Ownership follows payment.",
+      "h2": "The case study waits.",
+      "body": [
+        "Unused concepts stay. The sign is planned for January."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Who owns the work, and when can I show it?"
+          ],
+          [
+            "got",
+            "Retrieved from Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "ai",
+            "The client owns the final logo, palette and artwork once paid in full. You may show the work in a portfolio; unused concepts stay with you.\nHold the case study until the storefront sign is installed, planned for January, and send it to the owners first."
+          ]
+        ]
+      ]
+    }
+  ]
+}

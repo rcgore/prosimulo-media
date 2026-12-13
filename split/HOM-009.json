@@ -1,0 +1,172 @@
+{
+  "id": "HOM-009",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "Who we actually call",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The previous owner's vendor list",
+      "h2": "is not your vendor list.",
+      "body": [
+        "Save the names you actually call."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the vendors we actually call to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Well, softener and water heater: ClearFlow Water Systems.",
+              "Generator: NorthStar Generator Service. Furnace and AC: North County HVAC."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Who do we call for the well, the generator and the furnace?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Well, softener and water heater: ClearFlow Water Systems."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The real list is a file.",
+      "h2": "Not the old owner's.",
+      "body": [
+        "ClearFlow, NorthStar and North County HVAC."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Your vendors"
+          ],
+          [
+            "user",
+            "Well, softener and water heater: ClearFlow Water Systems."
+          ],
+          [
+            "user",
+            "Generator: NorthStar Generator Service. Furnace and AC: North County HVAC."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Attach who you actually call.",
+      "h2": "Well, generator, furnace.",
+      "body": [
+        "Confirm the three names at the desk."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the vendors we actually call to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Well, softener and water heater: ClearFlow Water Systems.",
+              "Generator: NorthStar Generator Service. Furnace and AC: North County HVAC."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "Something needs a repair call.",
+      "h2": "Who do we actually call?",
+      "body": [
+        "Three vendors, the ones on your own invoices."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Who do we call for the well, the generator and the furnace?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Well, softener and water heater: ClearFlow Water Systems.\nGenerator: NorthStar Generator Service.\nFurnace and AC: North County HVAC."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "Your list, not the old one.",
+      "h2": "ClearFlow, NorthStar, North County.",
+      "body": [
+        "Saved from your invoices. Recalled when something needs a call."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Who do we call for the well, the generator and the furnace?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Well, softener and water heater: ClearFlow Water Systems.\nGenerator: NorthStar Generator Service.\nFurnace and AC: North County HVAC."
+          ]
+        ]
+      ]
+    }
+  ]
+}

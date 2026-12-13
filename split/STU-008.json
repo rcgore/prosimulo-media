@@ -1,0 +1,172 @@
+{
+  "id": "STU-008",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "Peer review prep",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Peer review tomorrow.",
+      "h2": "Two printed copies?",
+      "body": [
+        "Save what you bring, and the question you want asked."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the peer review plan to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Peer review December 3. Two printed copies of the full draft, printed by December 2.",
+              "Ask whether the timing argument against Ochoa is convincing."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "December 2 · new chat"
+          ],
+          [
+            "user",
+            "Peer review is December 3. What do I need to bring, and what do I want feedback on?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Two printed copies of the full draft; print them by December 2."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "December 3, in class.",
+      "h2": "Print them by December 2.",
+      "body": [
+        "Ask whether the timing argument is convincing."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before class"
+          ],
+          [
+            "user",
+            "Peer review is December 3. Bring two printed copies of the full draft."
+          ],
+          [
+            "user",
+            "Print them by December 2. Ask if the timing argument against Ochoa is convincing."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the peer review plan.",
+      "h2": "Two copies of the full draft.",
+      "body": [
+        "Confirm the date and the question."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the peer review plan to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Peer review December 3. Two printed copies of the full draft, printed by December 2.",
+              "Ask whether the timing argument against Ochoa is convincing."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "December 2",
+      "h1": "December 2.",
+      "h2": "What do I need to bring?",
+      "body": [
+        "Two copies, and one question for your partner."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "December 2 · new chat"
+          ],
+          [
+            "user",
+            "Peer review is December 3. What do I need to bring, and what do I want feedback on?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Two printed copies of the full draft; print them by December 2.\nAsk your partner whether the timing argument against Ochoa is convincing."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "Print by December 2.",
+      "h2": "Ask about the timing argument.",
+      "body": [
+        "Saved before class. Recalled the day you print."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "December 2 · new chat"
+          ],
+          [
+            "user",
+            "Peer review is December 3. What do I need to bring, and what do I want feedback on?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Two printed copies of the full draft; print them by December 2.\nAsk your partner whether the timing argument against Ochoa is convincing."
+          ]
+        ]
+      ]
+    }
+  ]
+}

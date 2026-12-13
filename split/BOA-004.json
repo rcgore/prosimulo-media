@@ -1,0 +1,172 @@
+{
+  "id": "BOA-004",
+  "item": "Cool Change",
+  "link": "prosimulo.ai/sabre-45",
+  "title": "Coolant",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The coolant service is every two years.",
+      "h2": "Which year is this?",
+      "body": [
+        "Save the last one before the season asks."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the coolant service to Cool Change."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "Last done May 30, 2025, at 301 hours, on both Volvo D6-440 engines.",
+              "Every 24 months. Due in May 2027, before the season."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "When is the coolant due?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "Last done May 30, 2025, at 301 hours, on both Volvo D6-440 engines."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The record is a file.",
+      "h2": "Both Volvo engines.",
+      "body": [
+        "May 30, 2025, at 301 hours, both engines."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The invoice"
+          ],
+          [
+            "user",
+            "Coolant was renewed May 30, 2025, at 301 hours, on both Volvo D6-440 engines."
+          ],
+          [
+            "user",
+            "The interval is 24 months, so the next one is May 2027."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Attach the coolant invoice.",
+      "h2": "Next one is May 2027.",
+      "body": [
+        "Confirm the 24-month interval at the desk."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the coolant service to Cool Change."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "Last done May 30, 2025, at 301 hours, on both Volvo D6-440 engines.",
+              "Every 24 months. Due in May 2027, before the season."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "The season is coming up.",
+      "h2": "When is the coolant due?",
+      "body": [
+        "May 2027, before the season."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "When is the coolant due?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "Last done May 30, 2025, at 301 hours, on both Volvo D6-440 engines.\nCoolant is every 24 months, so it's due in May 2027, before the season."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "Due before next season.",
+      "h2": "Last done May 30, 2025.",
+      "body": [
+        "Saved from the invoice. Recalled when the interval comes up."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "When is the coolant due?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "Last done May 30, 2025, at 301 hours, on both Volvo D6-440 engines.\nCoolant is every 24 months, so it's due in May 2027, before the season."
+          ]
+        ]
+      ]
+    }
+  ]
+}

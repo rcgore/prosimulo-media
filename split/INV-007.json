@@ -1,0 +1,172 @@
+{
+  "id": "INV-007",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "The mattress was separate",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Is the mattress part of the bed?",
+      "h2": "Your adjuster will ask.",
+      "body": [
+        "Save the mattress on its own record."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the mattress separately to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "King mattress bought separately, $2,400.",
+              "The bed's $3,200 covers only the frame and upholstered headboard."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Is the mattress included in the bed's value?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "No. The bed is a king, and the mattress was bought separately."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "King mattress, on its own.",
+      "h2": "The bed's price stops at the frame.",
+      "body": [
+        "$2,400 for the mattress. $3,200 for the bed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The mattress"
+          ],
+          [
+            "user",
+            "The king mattress was bought separately from the bed, $2,400."
+          ],
+          [
+            "user",
+            "The bed's $3,200 is the frame and upholstered headboard only."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the mattress apart.",
+      "h2": "The bed does not include it.",
+      "body": [
+        "Confirm the two prices."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the mattress separately to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "King mattress bought separately, $2,400.",
+              "The bed's $3,200 covers only the frame and upholstered headboard."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "Someone is totaling the bedroom.",
+      "h2": "Is the mattress in the bed?",
+      "body": [
+        "The answer is no, with both prices."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Is the mattress included in the bed's value?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "No. The bed is a king, and the mattress was bought separately.\nIt has its own record at $2,400; the bed's $3,200 covers only the frame and upholstered headboard."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Two records, not one.",
+      "h2": "$2,400 and $3,200.",
+      "body": [
+        "Saved separately. Recalled when someone asks what's included."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Is the mattress included in the bed's value?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "No. The bed is a king, and the mattress was bought separately.\nIt has its own record at $2,400; the bed's $3,200 covers only the frame and upholstered headboard."
+          ]
+        ]
+      ]
+    }
+  ]
+}

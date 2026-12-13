@@ -1,0 +1,172 @@
+{
+  "id": "DEA-003",
+  "item": "Elm Street",
+  "link": "prosimulo.ai/elm-street",
+  "title": "Who pays the utilities?",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Owner-paid heat changes the whole deal.",
+      "h2": "Who pays which bill?",
+      "body": [
+        "Save the split, and what was underwritten."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the utility split to Elm Street."
+          ],
+          [
+            "review",
+            "Ready to save to Elm Street",
+            [
+              "Owner pays heat, hot water, water, sewer and trash. Tenants pay electric.",
+              "Utilities underwritten at $16,800."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Elm Street"
+          ],
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "Who pays which utilities, and what did we underwrite?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "The owner pays heat from the central boilers, hot water, water and sewer, and trash; tenants pay their own electric."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "Heat, water and trash stay here.",
+      "h2": "Tenants pay their own electric.",
+      "body": [
+        "The underwriting number is $16,800."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Utilities"
+          ],
+          [
+            "user",
+            "The owner pays heat, hot water, water and sewer, and trash. Tenants pay their own electric."
+          ],
+          [
+            "user",
+            "Underwritten at $16,800: water and sewer $6,600, boiler gas $6,600, common-area electric $1,800, trash $1,800."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save who pays which utility.",
+      "h2": "And the $16,800 behind it.",
+      "body": [
+        "Confirm the split and the underwritten total."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the utility split to Elm Street."
+          ],
+          [
+            "review",
+            "Ready to save to Elm Street",
+            [
+              "Owner pays heat, hot water, water, sewer and trash. Tenants pay electric.",
+              "Utilities underwritten at $16,800."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Elm Street"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Weeks later",
+      "h1": "The bills are back.",
+      "h2": "Who pays heat and water?",
+      "body": [
+        "The split and the $16,800 are still there."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "Who pays which utilities, and what did we underwrite?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "The owner pays heat from the central boilers, hot water, water and sewer, and trash; tenants pay their own electric.\nUnderwritten at $16,800: water and sewer $6,600, boiler gas $6,600, common-area electric $1,800 and trash $1,800."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The payoff",
+      "h1": "The split is still the split.",
+      "h2": "Heat here. Electric with tenants.",
+      "body": [
+        "Saved with the underwriting. Recalled when the bills come up."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "Who pays which utilities, and what did we underwrite?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "The owner pays heat from the central boilers, hot water, water and sewer, and trash; tenants pay their own electric.\nUnderwritten at $16,800: water and sewer $6,600, boiler gas $6,600, common-area electric $1,800 and trash $1,800."
+          ]
+        ]
+      ]
+    }
+  ]
+}

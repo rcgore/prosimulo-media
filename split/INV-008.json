@@ -1,0 +1,172 @@
+{
+  "id": "INV-008",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "The last claim",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "You've had one claim.",
+      "h2": "Do you remember how it went?",
+      "body": [
+        "Save the Game Room leak before the details fade."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Game Room claim to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "March 2025 leak in the Game Room. Claimed $3,200: $2,400 rug, $800 console.",
+              "Deductible $2,500. Insurer paid $700. Closed April 2025. The rug was not replaced."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Have we ever made a claim? What happened?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Once. A water leak in the lower-level Game Room in March 2025 damaged the area rug and a wood console."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "The settlement letter, on the phone.",
+      "h2": "Game Room, March 2025.",
+      "body": [
+        "Claimed $3,200. The insurer paid $700."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The letter"
+          ],
+          [
+            "user",
+            "A water leak in the Game Room in March 2025 damaged the area rug and a wood console."
+          ],
+          [
+            "user",
+            "Claimed $3,200. With the $2,500 deductible, the insurer paid $700. Closed April 2025."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save how the claim ended.",
+      "h2": "$700 after a $2,500 deductible.",
+      "body": [
+        "Confirm the numbers from the letter."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Game Room claim to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "March 2025 leak in the Game Room. Claimed $3,200: $2,400 rug, $800 console.",
+              "Deductible $2,500. Insurer paid $700. Closed April 2025. The rug was not replaced."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Months later",
+      "h1": "Has there been a claim?",
+      "h2": "Once, in the Game Room.",
+      "body": [
+        "The letter's numbers are still there."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Have we ever made a claim? What happened?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Once. A water leak in the lower-level Game Room in March 2025 damaged the area rug and a wood console.\nYou claimed $3,200 ($2,400 rug, $800 console); with the $2,500 deductible, the insurer paid $700, and the claim closed in April 2025.\nThe rug wasn't replaced."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "One claim, closed in April.",
+      "h2": "Paid $700 on $3,200.",
+      "body": [
+        "The rug was not replaced. The record still says so."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Have we ever made a claim? What happened?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Once. A water leak in the lower-level Game Room in March 2025 damaged the area rug and a wood console.\nYou claimed $3,200 ($2,400 rug, $800 console); with the $2,500 deductible, the insurer paid $700, and the claim closed in April 2025.\nThe rug wasn't replaced."
+          ]
+        ]
+      ]
+    }
+  ]
+}
