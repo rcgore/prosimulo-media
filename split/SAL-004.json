@@ -1,0 +1,224 @@
+{
+  "id": "SAL-004",
+  "item": "Coffee prospects",
+  "link": "prosimulo.ai/coffee-prospects",
+  "title": "What's in the sample kit?",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "The sample kit is your best salesperson.",
+      "h2": "Does the new hire know what's in it?",
+      "body": [
+        "Take a picture of the kit card. Confirm what's saved."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SAMPLE KIT",
+            [
+              "1 bag of each size",
+              "Valve spec card",
+              "3 printed finish samples",
+              "Ships 2-day, about $38"
+            ]
+          ],
+          [
+            "user",
+            "Save the sample kit to Coffee prospects."
+          ],
+          [
+            "review",
+            "Ready to save to Coffee prospects",
+            [
+              "Sample kit: one bag of each size, valve spec card, three finish samples",
+              "About $38 a kit with 2-day shipping"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Coffee prospects"
+          ],
+          [
+            "tag",
+            "Weeks later · new chat"
+          ],
+          [
+            "user",
+            "What's in the sample kit?"
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "One bag of each size, a valve spec card and three printed finish samples. About $38 a kit, including 2-day shipping."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "Fieldstone wants samples.",
+      "h2": "The kit gets packed from memory.",
+      "body": [
+        "What goes in it, and what it costs to send, lives in one person's head."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Packing samples"
+          ],
+          [
+            "user",
+            "Packing a sample kit for Fieldstone Packaging: one bag of each size, the valve spec card and three printed finish samples."
+          ],
+          [
+            "user",
+            "About $38 a kit with 2-day shipping."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "Saving it",
+      "h1": "Take a picture of the kit card.",
+      "h2": "Nothing is saved until you say so.",
+      "body": [
+        "ProSimulo shows exactly what will be kept. You confirm, edit or cancel."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SAMPLE KIT",
+            [
+              "1 bag of each size",
+              "Valve spec card",
+              "3 printed finish samples",
+              "Ships 2-day, about $38"
+            ]
+          ],
+          [
+            "user",
+            "Save the sample kit to Coffee prospects."
+          ],
+          [
+            "review",
+            "Ready to save to Coffee prospects",
+            [
+              "Sample kit: one bag of each size, valve spec card, three printed finish samples",
+              "Cost: about $38 a kit, 2-day shipping"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Coffee prospects"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Weeks later",
+      "h1": "A new hire. A brand-new chat.",
+      "h2": "The kit list is still there.",
+      "body": [
+        "No one has to remember which chat it was in."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "First week"
+          ],
+          [
+            "user",
+            "Fieldstone asked for another sample kit. I'm new on Coffee prospects."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's in the sample kit?"
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "One bag of each size, a valve spec card and three printed finish samples.\nAbout $38 a kit, including 2-day shipping."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The kit list outlived the chat.",
+      "h2": "Send this to a new hire.",
+      "body": [
+        "Saved once from a picture. Recalled in any new chat."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Last month"
+          ],
+          [
+            "review",
+            "Ready to save to Coffee prospects",
+            [
+              "Sample kit: one bag of each size, valve spec card, three printed finish samples",
+              "Cost: about $38 a kit, 2-day shipping"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Coffee prospects"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What's in the sample kit?"
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "One bag of each size, a valve spec card and three printed finish samples.\nAbout $38 a kit, including 2-day shipping."
+          ]
+        ]
+      ]
+    }
+  ]
+}
