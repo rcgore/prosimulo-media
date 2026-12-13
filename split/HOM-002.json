@@ -90,7 +90,7 @@
     {
       "template": "Take a picture",
       "label": "Saving it",
-      "h1": "Snap where the lid is.",
+      "h1": "Take a picture of where the lid is.",
       "h2": "Confirm where the truck can't park.",
       "body": [
         "1,000-gallon tank. Field behind the barn."

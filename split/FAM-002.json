@@ -90,7 +90,7 @@
     {
       "template": "Take a picture",
       "label": "Saving it",
-      "h1": "Snap what's inside.",
+      "h1": "Take a picture of what's inside.",
       "h2": "Confirm the key and the papers.",
       "body": [
         "Discharge papers and one safe deposit key."

@@ -90,7 +90,7 @@
     {
       "template": "Take a picture",
       "label": "Saving it",
-      "h1": "Snap the tune-up note.",
+      "h1": "Take a picture of the tune-up note.",
       "h2": "Confirm the sensor is still open.",
       "body": [
         "October 14, North County HVAC, $189."

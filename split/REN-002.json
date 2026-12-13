@@ -90,7 +90,7 @@
     {
       "template": "Take a picture",
       "label": "Saving it",
-      "h1": "Snap the opening.",
+      "h1": "Take a picture of the opening.",
       "h2": "Confirm the vanity max with it.",
       "body": [
         "24 inches wide, 18 inches deep."
