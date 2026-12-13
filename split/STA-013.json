@@ -1,0 +1,180 @@
+{
+  "id": "STA-013",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "The compliance year",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Filings, renewals and taxes.",
+      "h2": "Each one has its own date.",
+      "body": [
+        "Save the year. A new chat says what is due, and when."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Every deadline in one place."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Plan — the compliance year",
+              "January 15 estimated tax, January 20 sales tax, January 31 license",
+              "September 2027: annual report, website and domain",
+              "October 1, 2027: insurance renewals"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's due next year, and when?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "January 15: estimated tax.\nJanuary 20: first quarterly sales tax return.\nJanuary 31: city business license renewal."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "January is three deadlines.",
+      "h2": "September and October follow.",
+      "body": [
+        "Estimated tax, sales tax, the city license, then the annual report."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "January 31: city business license renewal."
+          ],
+          [
+            "user",
+            "September 25, 2027: the camera warranty ends."
+          ],
+          [
+            "user",
+            "Every deadline in one place."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the compliance year.",
+      "h2": "You confirm the dates.",
+      "body": [
+        "From January 15 through the October 1 insurance renewals."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Every deadline in one place."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Plan — the compliance year",
+              "January 15 estimated tax, January 20 sales tax, January 31 license",
+              "September 2027: annual report, website and domain",
+              "October 1, 2027: insurance renewals"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What's due",
+      "h1": "What's due next year, and when?",
+      "h2": "Asked at the laptop.",
+      "body": [
+        "A new chat reads January, September and October."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's due next year, and when?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "January 15: estimated tax.\nJanuary 20: first quarterly sales tax return.\nJanuary 31: city business license renewal.\nSeptember 2027: state annual report, and the website and domain renewal.\nSeptember 25, 2027: camera warranty ends.\nOctober 1, 2027: insurance renewals."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The calendar",
+      "h1": "The calendar stays on the laptop.",
+      "h2": "The dates don't move.",
+      "body": [
+        "January 31 is still the city license renewal."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's due next year, and when?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "January 15: estimated tax.\nJanuary 20: first quarterly sales tax return.\nJanuary 31: city business license renewal.\nSeptember 2027: state annual report, and the website and domain renewal.\nSeptember 25, 2027: camera warranty ends.\nOctober 1, 2027: insurance renewals."
+          ]
+        ]
+      ]
+    }
+  ]
+}

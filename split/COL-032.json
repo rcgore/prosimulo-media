@@ -1,0 +1,190 @@
+{
+  "id": "COL-032",
+  "item": "Wine Collection",
+  "link": "prosimulo.ai/wine-cellar",
+  "title": "Closing a locker",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Closing one locker moves $75,000 of wine.",
+      "h2": "Sixty records, and no destination.",
+      "body": [
+        "Locker 1 is 60 bottles, about $74,725. Nothing says where they go."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Closing Locker 1."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "Storage location on all 60 bottle records in Locker 1",
+              "About $74,725, roughly 22% of the cellar",
+              "DRC Échezeaux, first growths, Grange, Masseto, Vega Sicilia",
+              "The records don't say where the bottles would go"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's in Locker 1, and where would it go?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "60 bottles, about $74,725, roughly 22% of the cellar's value: DRC Échezeaux 2014 and 2017, 2005 and 2010 first growths, Hill of Grace, Grange, Masseto, Rousseau and Vega Sicilia."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Locker 1 is closing.",
+      "h2": "Sixty locations have to change.",
+      "body": [
+        "Échezeaux, first growths, Grange, Masseto and the rest."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What changed"
+          ],
+          [
+            "user",
+            "60 bottles, roughly 22% of the cellar's value."
+          ],
+          [
+            "user",
+            "The records don't say where they would go."
+          ],
+          [
+            "user",
+            "Closing Locker 1."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The replan",
+      "h1": "Replan it at the desk.",
+      "h2": "Sixty records, one field.",
+      "body": [
+        "The storage location on every bottle in Locker 1."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Closing Locker 1."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "Storage location on all 60 bottle records in Locker 1",
+              "About $74,725, roughly 22% of the cellar",
+              "DRC Échezeaux, first growths, Grange, Masseto, Vega Sicilia",
+              "The records don't say where the bottles would go"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What's in Locker 1, and where would it go?",
+      "h2": "The where is still blank.",
+      "body": [
+        "A new chat reads the 60 bottles and the missing destination."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's in Locker 1, and where would it go?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "60 bottles, about $74,725, roughly 22% of the cellar's value: DRC Échezeaux 2014 and 2017, 2005 and 2010 first growths, Hill of Grace, Grange, Masseto, Rousseau and Vega Sicilia.\nYour records don't say where they'd go.\nRecords to update: the storage location on all 60 bottle records."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The move is ready to confirm.",
+      "h2": "The destination is still open.",
+      "body": [
+        "Sixty bottle records are confirmed as the ones that change."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Consistent again"
+          ],
+          [
+            "user",
+            "Closing Locker 1."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "Storage location on all 60 bottle records in Locker 1",
+              "About $74,725, roughly 22% of the cellar",
+              "DRC Échezeaux, first growths, Grange, Masseto, Vega Sicilia",
+              "The records don't say where the bottles would go"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ]
+        ]
+      ]
+    }
+  ]
+}

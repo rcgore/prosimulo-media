@@ -1,0 +1,232 @@
+{
+  "id": "BIZ-013",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "The ChatGPT brief",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "A new channel needs its own playbook.",
+      "h2": "Save the brief, then write.",
+      "body": [
+        "What worked in ChatGPT ads is one record. A new chat drafts from it."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "What works in ChatGPT ads."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Brief — ChatGPT ads",
+              "Audience: luggage for frequent business travel",
+              "Utility, replaceable components, organization, 10-year limited warranty",
+              "Send each ad to the most relevant Waypoint page"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Write the outline for our next ChatGPT ad brief from what we know."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Audience: people evaluating luggage for frequent business travel. Strategy: clear product utility, replaceable components, organization and the 10-year limited warranty."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "Titles, descriptions, images.",
+      "h2": "The rules came from the last test.",
+      "body": [
+        "Specific use-case language beat generic premium-luggage variants."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Use several materially different benefit angles, not rewrites."
+          ],
+          [
+            "user",
+            "Last time, specific use-case language beat generic premium-luggage variants."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "What works in ChatGPT ads."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Save only the final brief.",
+      "h2": "You confirm it before the next ads.",
+      "body": [
+        "Audience, strategy, angles, and which Waypoint page each ad uses."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "What works in ChatGPT ads."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Ready to save"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Brief — ChatGPT ads",
+              "Audience: luggage for frequent business travel",
+              "Utility, replaceable components, organization, 10-year limited warranty",
+              "Send each ad to the most relevant Waypoint page"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The brief",
+      "h1": "Write the next brief from what we know.",
+      "h2": "At the desk, from the record.",
+      "body": [
+        "A new chat outlines audience, angles, images and landing pages."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "What works in ChatGPT ads."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Write the outline for our next ChatGPT ad brief from what we know."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Audience: people evaluating luggage for frequent business travel. Strategy: clear product utility, replaceable components, organization and the 10-year limited warranty.\nUse several materially different benefit angles, not rewrites. Titles state useful value; descriptions add information. Images are simple and on-message.\nSend each ad to the most relevant Waypoint page. Last time, specific use-case language beat generic premium-luggage variants."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Start from it",
+      "h1": "Start the next ads from the brief.",
+      "h2": "Still at the desk.",
+      "body": [
+        "The same rules come back: different angles, useful titles, the right page."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The update"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Brief — ChatGPT ads",
+              "Audience: luggage for frequent business travel",
+              "Utility, replaceable components, organization, 10-year limited warranty",
+              "Send each ad to the most relevant Waypoint page"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Write the outline for our next ChatGPT ad brief from what we know."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Audience: people evaluating luggage for frequent business travel. Strategy: clear product utility, replaceable components, organization and the 10-year limited warranty.\nUse several materially different benefit angles, not rewrites. Titles state useful value; descriptions add information. Images are simple and on-message.\nSend each ad to the most relevant Waypoint page. Last time, specific use-case language beat generic premium-luggage variants."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "REN-013",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Demolition-day checklist",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Some decisions wait on open walls.",
+      "h2": "Plan them before demolition day.",
+      "body": [
+        "Save the six checks. On site, a new chat reads them back."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final: six things to check when the floor and walls come out."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Plan — demolition-day checks",
+              "Subfloor at the toilet, before any repair",
+              "Shower back wall, vanity bay, drain, GFCI",
+              "Blocking for the towel bar, ring, paper holder and robe hook"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's December 7. What do we have to check before drywall goes up?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Six checks before drywall: (1) the subfloor at the toilet: photos, square footage and a written change order before any repair, up to about $900; (2) whether the shower back wall is exterior, and if so, move the niche to the interior side wall; (3) an empty stud bay behind the vanity for a medicine cabinet; (4) the drain location for the left-drain base; (5) the new GFCI outlet at about 42 inches, right of the mirror; (6) blocking for the towel bar, ring, paper holder and robe hook."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The planning",
+      "h1": "December 7, walls open.",
+      "h2": "Six things before drywall.",
+      "body": [
+        "Subfloor, back wall, vanity bay, drain, outlet and blocking."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "December 7, when the floor and walls are open."
+          ],
+          [
+            "user",
+            "A written change order before any subfloor repair, up to about $900."
+          ],
+          [
+            "user",
+            "Final: six things to check when the floor and walls come out."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the checklist at the desk.",
+      "h2": "You confirm it before the day.",
+      "body": [
+        "Photos and a change order before any subfloor repair."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final: six things to check when the floor and walls come out."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Plan — demolition-day checks",
+              "Subfloor at the toilet, before any repair",
+              "Shower back wall, vanity bay, drain, GFCI",
+              "Blocking for the towel bar, ring, paper holder and robe hook"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Before drywall",
+      "h1": "It's December 7. What do we check?",
+      "h2": "Before drywall goes up.",
+      "body": [
+        "The phone reads the six checks while the walls are open."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's December 7. What do we have to check before drywall goes up?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Six checks before drywall: (1) the subfloor at the toilet: photos, square footage and a written change order before any repair, up to about $900; (2) whether the shower back wall is exterior, and if so, move the niche to the interior side wall; (3) an empty stud bay behind the vanity for a medicine cabinet; (4) the drain location for the left-drain base; (5) the new GFCI outlet at about 42 inches, right of the mirror; (6) blocking for the towel bar, ring, paper holder and robe hook."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "On site",
+      "h1": "On site, the same six checks.",
+      "h2": "Drywall waits on them.",
+      "body": [
+        "Subfloor, niche, cabinet bay, drain, outlet and blocking."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On site"
+          ],
+          [
+            "user",
+            "It's December 7. What do we have to check before drywall goes up?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Six checks before drywall: (1) the subfloor at the toilet: photos, square footage and a written change order before any repair, up to about $900; (2) whether the shower back wall is exterior, and if so, move the niche to the interior side wall; (3) an empty stud bay behind the vanity for a medicine cabinet; (4) the drain location for the left-drain base; (5) the new GFCI outlet at about 42 inches, right of the mirror; (6) blocking for the towel bar, ring, paper holder and robe hook."
+          ]
+        ]
+      ]
+    }
+  ]
+}

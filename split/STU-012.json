@@ -1,0 +1,180 @@
+{
+  "id": "STU-012",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The last ten days",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Ten days, six open items, one deadline.",
+      "h2": "Save the day-by-day plan.",
+      "body": [
+        "December 3 is peer review. December 12 is submit. A new chat reads the day you're on."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final plan for December 3–12."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Plan — last ten days before submission",
+              "December 3 peer review through December 12 submit",
+              "December 4: write section 4, about 450 words",
+              "December 5: writing center at 11:00"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's December 4. What's on today's plan, and what's left after it?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Today, December 4: write section 4, about 450 words. Then: December 5, writing center at 11:00. December 6, the conclusion, then trim to 3,000 words."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Six things still open.",
+      "h2": "The days are already assigned.",
+      "body": [
+        "Peer review, section 4, the writing center, then the library and the checks."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "December 3 is peer review with two printed copies."
+          ],
+          [
+            "user",
+            "December 12 is the submit day."
+          ],
+          [
+            "user",
+            "Final plan for December 3–12."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save only the final ten days.",
+      "h2": "You confirm the day-by-day plan.",
+      "body": [
+        "December 4 is section 4. December 12 is submit."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final plan for December 3–12."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Plan — last ten days before submission",
+              "December 3 peer review through December 12 submit",
+              "December 4: write section 4, about 450 words",
+              "December 5: writing center at 11:00"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "It's December 4. What's today?",
+      "h2": "And what's left after it.",
+      "body": [
+        "The new chat starts with section 4 and reads through to submit."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's December 4. What's on today's plan, and what's left after it?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Today, December 4: write section 4, about 450 words. Then: December 5, writing center at 11:00. December 6, the conclusion, then trim to 3,000 words.\nDecember 7, the library: committee minutes, Box 5, folder 4. December 8, check the Hale quote and Ochoa page. December 9, bibliography.\nDecember 10, photo credit and AI note. December 11, final checklist. December 12, submit."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The plan holds the rest of the days.",
+      "h2": "Start from today.",
+      "body": [
+        "December 4 through December 12 stay in order on the laptop."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's December 4. What's on today's plan, and what's left after it?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Today, December 4: write section 4, about 450 words. Then: December 5, writing center at 11:00. December 6, the conclusion, then trim to 3,000 words.\nDecember 7, the library: committee minutes, Box 5, folder 4. December 8, check the Hale quote and Ochoa page. December 9, bibliography.\nDecember 10, photo credit and AI note. December 11, final checklist. December 12, submit."
+          ]
+        ]
+      ]
+    }
+  ]
+}

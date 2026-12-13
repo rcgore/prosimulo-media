@@ -1,0 +1,232 @@
+{
+  "id": "BIZ-015",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "Onboarding an agency",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "New agency, day one.",
+      "h2": "What do they need to know?",
+      "body": [
+        "Save roles, claims and results. A new chat writes the brief from them."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Roles, claims, what's worked."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Brief — agency onboarding",
+              "Brand Lead owns voice and standards",
+              "Product Marketing verifies product facts",
+              "Never lifetime, impact-proof, indestructible, or accepted by every airline"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Write an onboarding brief for a new agency."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Roles: the Brand Lead owns voice and standards; Product Marketing verifies product facts."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "Who owns voice. What you can claim.",
+      "h2": "And which ads worked.",
+      "body": [
+        "Demonstrations and specific use cases beat feature lists."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "30-Second Pack: $46.15 CAC and 8.88 ROAS. Five Days: $48.21 and 8.30."
+          ],
+          [
+            "user",
+            "What works: demonstrations, specific use cases, benefit-led copy."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "Roles, claims, what's worked."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Save the onboarding brief.",
+      "h2": "You confirm it before day one.",
+      "body": [
+        "Roles, the words they may not use, and the two campaign results."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Roles, claims, what's worked."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Ready to save"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Brief — agency onboarding",
+              "Brand Lead owns voice and standards",
+              "Product Marketing verifies product facts",
+              "Never lifetime, impact-proof, indestructible, or accepted by every airline"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "Write the brief for a new agency.",
+      "h2": "From the saved record.",
+      "body": [
+        "A new chat covers roles, claims, results and what has worked."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "Roles, claims, what's worked."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Write an onboarding brief for a new agency."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Roles: the Brand Lead owns voice and standards; Product Marketing verifies product facts.\nClaims: the Waypoint 38 shell is impact-resistant; never lifetime, impact-proof or indestructible; never accepted by every airline.\nResults: 30-Second Pack, $46.15 CAC and 8.88 ROAS; Five Days, $48.21 and 8.30.\nWhat works: demonstrations, specific use cases and benefit-led copy over feature lists."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "Day one starts from the brief.",
+      "h2": "The limits are still in it.",
+      "body": [
+        "Lifetime, impact-proof and indestructible are still off limits."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The update"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Brief — agency onboarding",
+              "Brand Lead owns voice and standards",
+              "Product Marketing verifies product facts",
+              "Never lifetime, impact-proof, indestructible, or accepted by every airline"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Write an onboarding brief for a new agency."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Roles: the Brand Lead owns voice and standards; Product Marketing verifies product facts.\nClaims: the Waypoint 38 shell is impact-resistant; never lifetime, impact-proof or indestructible; never accepted by every airline.\nResults: 30-Second Pack, $46.15 CAC and 8.88 ROAS; Five Days, $48.21 and 8.30.\nWhat works: demonstrations, specific use cases and benefit-led copy over feature lists."
+          ]
+        ]
+      ]
+    }
+  ]
+}

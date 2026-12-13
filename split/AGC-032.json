@@ -1,0 +1,229 @@
+{
+  "id": "AGC-032",
+  "item": "Fernwood Studio",
+  "link": "prosimulo.ai/website-relaunch",
+  "title": "A class price changes",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "One new price.",
+      "h2": "How many places does it live?",
+      "body": [
+        "The wheel class goes to $80. One record should have to change."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Wheel class goes to $80."
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Class price list — updated November 1",
+              "Intro to the wheel $80 per session (was $75)",
+              "One data file is the only price source"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the wheel price changes, where does it need to change?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Only one record should need to change: \"Class price list — updated November 1.\""
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "Intro to the wheel was $75.",
+      "h2": "The new session price is $80.",
+      "body": [
+        "Script 1 fails the build if any other price appears."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What changed"
+          ],
+          [
+            "user",
+            "Only the class price list should need to change."
+          ],
+          [
+            "user",
+            "Copy never types a price. Session pages read from the list."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The change"
+          ],
+          [
+            "user",
+            "Wheel class goes to $80."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The update",
+      "h1": "Decided in the planning chat.",
+      "h2": "One record takes the $80.",
+      "body": [
+        "The November 1 class price list, after you confirm."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Wheel class goes to $80."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Ready to save"
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Class price list — updated November 1",
+              "Intro to the wheel $80 per session (was $75)",
+              "One data file is the only price source"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "Where does a wheel-price change land?",
+      "h2": "One list, then the site.",
+      "body": [
+        "A new chat names the price list and the check that guards it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "Wheel class goes to $80."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the wheel price changes, where does it need to change?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Only one record should need to change: \"Class price list — updated November 1.\"\nScript 1 makes one data file the only price source for session pages, the calendar, the cart and the shop, and its check fails if any other price appears.\nCopy never types a price (style notes), and the session page template reads from the price list.\nThen the deploy checklist confirms every price on the site matches the list."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "$80 is on the price list.",
+      "h2": "One record is supposed to hold it.",
+      "body": [
+        "Ask where a price change lands. The answer is the class price list."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The update"
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Class price list — updated November 1",
+              "Intro to the wheel $80 per session (was $75)",
+              "One data file is the only price source"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "If the wheel price changes, where does it need to change?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Only one record should need to change: \"Class price list — updated November 1.\"\nScript 1 makes one data file the only price source for session pages, the calendar, the cart and the shop, and its check fails if any other price appears.\nCopy never types a price (style notes), and the session page template reads from the price list.\nThen the deploy checklist confirms every price on the site matches the list."
+          ]
+        ]
+      ]
+    }
+  ]
+}

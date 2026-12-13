@@ -1,0 +1,180 @@
+{
+  "id": "STA-012",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Getting legal, step by step",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "LLC, EIN, bank, licenses.",
+      "h2": "In what order?",
+      "body": [
+        "Save the setup in the order it happened. A new chat reads it back."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "The order we did it in."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Plan — getting legal",
+              "Single-member LLC, name search September 3",
+              "Filing September 8, EIN September 10, bank September 17",
+              "City license September 24, sales tax September 26"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Walk me through how we set up the business, in order."
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Chose a single-member LLC over a sole proprietorship. Picked the name after a September 3 availability search."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The steps were settled in chat.",
+      "h2": "Only the final order is kept.",
+      "body": [
+        "A single-member LLC, then the filing, the EIN, the bank and the licenses."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Filed the Certificate of Formation September 8 ($125). Got the EIN September 10."
+          ],
+          [
+            "user",
+            "Opened the business checking September 17 and deposited $10,000."
+          ],
+          [
+            "user",
+            "The order we did it in."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "One record, in that order.",
+      "h2": "You confirm it before it is kept.",
+      "body": [
+        "From the September 3 name search through sales tax on September 26."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "The order we did it in."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Plan — getting legal",
+              "Single-member LLC, name search September 3",
+              "Filing September 8, EIN September 10, bank September 17",
+              "City license September 24, sales tax September 26"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "How did we set up, in order?",
+      "h2": "The sequence is still there.",
+      "body": [
+        "A new chat walks from the LLC choice to the September 26 registration."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Walk me through how we set up the business, in order."
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Chose a single-member LLC over a sole proprietorship. Picked the name after a September 3 availability search.\nFiled the Certificate of Formation September 8 ($125). Got the EIN September 10. Signed the operating agreement after attorney review.\nOpened the business checking September 17 and deposited $10,000.\nCity license and home occupation approval September 24; sales tax registration September 26."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The setup steps",
+      "h1": "The order outlived the chat.",
+      "h2": "The steps stay on the laptop.",
+      "body": [
+        "Start from the saved sequence instead of reconstructing it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Walk me through how we set up the business, in order."
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Chose a single-member LLC over a sole proprietorship. Picked the name after a September 3 availability search.\nFiled the Certificate of Formation September 8 ($125). Got the EIN September 10. Signed the operating agreement after attorney review.\nOpened the business checking September 17 and deposited $10,000.\nCity license and home occupation approval September 24; sales tax registration September 26."
+          ]
+        ]
+      ]
+    }
+  ]
+}

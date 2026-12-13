@@ -1,0 +1,197 @@
+{
+  "id": "STU-033",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The deadline moves up",
+  "slides": [
+    {
+      "template": "Phone + laptop",
+      "h1": "Final due December 10 instead.",
+      "h2": "The last ten days compress.",
+      "body": [
+        "The professor moved the deadline. Three records have to move with it."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Professor moved the deadline to December 10."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Key dates — final paper due December 10",
+              "Plan — last ten days: December 4 to 12 work by December 10",
+              "Reminder — final checks move with that deadline"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The news"
+          ],
+          [
+            "user",
+            "Professor moved the deadline to December 10."
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What has to happen by December 10?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Everything on the plan from December 4 to 12: section 4, the writing center, the conclusion and the trim, the library visit, the Hale and Ochoa checks, the bibliography, the photo credit, the AI note and the final checklist."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The news is already in.",
+      "h2": "The old dates are still on the plan.",
+      "body": [
+        "Everything from December 4 to 12 now has to happen by December 10."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What changed"
+          ],
+          [
+            "user",
+            "The plan still runs December 4 to 12."
+          ],
+          [
+            "user",
+            "Section 4, the writing center, the library, the checks and the checklist."
+          ],
+          [
+            "user",
+            "Professor moved the deadline to December 10."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The replan",
+      "h1": "Replan it at the desk.",
+      "h2": "Three records, one deadline.",
+      "body": [
+        "Key dates, the ten-day plan and the final-checks reminder."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Professor moved the deadline to December 10."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Key dates — final paper due December 10",
+              "Plan — last ten days: December 4 to 12 work by December 10",
+              "Reminder — final checks move with that deadline"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What has to happen by December 10?",
+      "h2": "The whole remaining list.",
+      "body": [
+        "A new chat reads section 4 through the final checklist."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What has to happen by December 10?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Everything on the plan from December 4 to 12: section 4, the writing center, the conclusion and the trim, the library visit, the Hale and Ochoa checks, the bibliography, the photo credit, the AI note and the final checklist.\nRecords to update: Key dates, Plan — last ten days and Reminder — final checks."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "One deadline, three records.",
+      "h2": "The list is tight, and consistent.",
+      "body": [
+        "Key dates, the ten-day plan and the reminder now share December 10."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Consistent again"
+          ],
+          [
+            "user",
+            "Professor moved the deadline to December 10."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Key dates — final paper due December 10",
+              "Plan — last ten days: December 4 to 12 work by December 10",
+              "Reminder — final checks move with that deadline"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    }
+  ]
+}

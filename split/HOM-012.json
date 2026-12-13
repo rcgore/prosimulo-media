@@ -1,0 +1,180 @@
+{
+  "id": "HOM-012",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "One spring visit, three jobs",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Three things need the HVAC tech.",
+      "h2": "Most people book three visits.",
+      "body": [
+        "One North County visit in April covers the service, the sensor and the filter."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final: one April visit for the AC service, the flame sensor and the filter."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Plan — spring 2027 HVAC visit",
+              "One April visit: AC service, flame sensor, filter",
+              "Flame sensor quoted $95; parts under warranty to June 2031",
+              "Book by March 20"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's March 20. What do we book with North County for April?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "One North County HVAC visit in April with three jobs: the spring air-conditioning service, as in April 2026; replacing the furnace flame sensor (quoted $95; parts are under warranty to June 2031, labor is billed); and the 16 x 25 x 4 MERV 11 filter, due April 2027."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Three jobs, three appointments.",
+      "h2": "The plan is one visit.",
+      "body": [
+        "The filter is due April 2027. The sensor quote is $95, labor billed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Spring air-conditioning service, as in April 2026."
+          ],
+          [
+            "user",
+            "Replace the furnace flame sensor and change the 16 x 25 x 4 MERV 11 filter."
+          ],
+          [
+            "user",
+            "Final: one April visit for the AC service, the flame sensor and the filter."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the one-visit plan.",
+      "h2": "You confirm it before booking.",
+      "body": [
+        "Book with North County by March 20 for the April visit."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final: one April visit for the AC service, the flame sensor and the filter."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Plan — spring 2027 HVAC visit",
+              "One April visit: AC service, flame sensor, filter",
+              "Flame sensor quoted $95; parts under warranty to June 2031",
+              "Book by March 20"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What to book",
+      "h1": "It's March 20. What do we book?",
+      "h2": "Three jobs, one appointment.",
+      "body": [
+        "The new chat names the service, the sensor and the filter."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's March 20. What do we book with North County for April?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "One North County HVAC visit in April with three jobs: the spring air-conditioning service, as in April 2026; replacing the furnace flame sensor (quoted $95; parts are under warranty to June 2031, labor is billed); and the 16 x 25 x 4 MERV 11 filter, due April 2027.\nBook it by March 20."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The visit list",
+      "h1": "The visit list stays in the chat.",
+      "h2": "Book it from the laptop.",
+      "body": [
+        "April's three jobs are still one visit when you ask again."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's March 20. What do we book with North County for April?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "One North County HVAC visit in April with three jobs: the spring air-conditioning service, as in April 2026; replacing the furnace flame sensor (quoted $95; parts are under warranty to June 2031, labor is billed); and the 16 x 25 x 4 MERV 11 filter, due April 2027.\nBook it by March 20."
+          ]
+        ]
+      ]
+    }
+  ]
+}

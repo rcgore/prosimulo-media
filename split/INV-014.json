@@ -1,0 +1,180 @@
+{
+  "id": "INV-014",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "Contents vs. the house",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Is the chandelier furniture?",
+      "h2": "Or part of the house?",
+      "body": [
+        "Save the split. A new chat lists what is likely part of the house."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Split contents from built-ins."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Plan — contents and the house",
+              "22 items, $107,800, likely part of the house",
+              "Closet cabinetry $24,000, wine racking $23,000, office cabinetry $20,000",
+              "Foyer chandelier $5,000. One $700 item still to verify"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which things count as part of the house, not contents?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "22 items, $107,800, are recorded as likely part of the house: the closet cabinetry ($24,000), wine racking ($23,000), office cabinetry ($20,000), the closet island ($6,000), the wine cooling unit ($5,000), the foyer chandelier ($5,000), light fixtures, blinds and shades."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Twenty-two items, $107,800.",
+      "h2": "Recorded as part of the house.",
+      "body": [
+        "Cabinetry, racking, the chandelier, light fixtures, blinds and shades."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Closet cabinetry, wine racking and the office cabinetry are the largest."
+          ],
+          [
+            "user",
+            "Classification to verify with your insurer."
+          ],
+          [
+            "user",
+            "Split contents from built-ins."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the split before a claim.",
+      "h2": "You confirm the classification.",
+      "body": [
+        "One more item, the Bedroom 2 shades and lamp, is marked to verify."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Split contents from built-ins."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Plan — contents and the house",
+              "22 items, $107,800, likely part of the house",
+              "Closet cabinetry $24,000, wine racking $23,000, office cabinetry $20,000",
+              "Foyer chandelier $5,000. One $700 item still to verify"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What counts as the house?",
+      "h2": "Not as contents.",
+      "body": [
+        "A new chat reads the 22 items and the one still to verify."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which things count as part of the house, not contents?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "22 items, $107,800, are recorded as likely part of the house: the closet cabinetry ($24,000), wine racking ($23,000), office cabinetry ($20,000), the closet island ($6,000), the wine cooling unit ($5,000), the foyer chandelier ($5,000), light fixtures, blinds and shades.\nOne more, the Bedroom 2 shades and lamp ($700), is marked to verify.\nClassification to verify with your insurer."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The split outlived the chat.",
+      "h2": "Use it when a claim starts.",
+      "body": [
+        "The foyer chandelier is still on the house side."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which things count as part of the house, not contents?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "22 items, $107,800, are recorded as likely part of the house: the closet cabinetry ($24,000), wine racking ($23,000), office cabinetry ($20,000), the closet island ($6,000), the wine cooling unit ($5,000), the foyer chandelier ($5,000), light fixtures, blinds and shades.\nOne more, the Bedroom 2 shades and lamp ($700), is marked to verify.\nClassification to verify with your insurer."
+          ]
+        ]
+      ]
+    }
+  ]
+}

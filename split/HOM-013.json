@@ -1,0 +1,180 @@
+{
+  "id": "HOM-013",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "Sorting out the old records",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "You inherited the old records.",
+      "h2": "Half of them don't add up.",
+      "body": [
+        "Save how you'll check them. A new chat says which system is first."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final: verify by system, owner's records win, nothing imported counts until checked."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Plan — reconcile the imported history",
+              "About 100 records imported in September 2026",
+              "One system at a time, open issues first",
+              "The owner's records win. Nothing imported counts until checked"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's our plan for the imported records, and which system is first?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Go one system at a time, starting with the open issues (HVAC, water heater, plumbing, roof, safety, pest control, drainage, appliances)."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "About 100 imported records.",
+      "h2": "None of them count yet.",
+      "body": [
+        "Go one system at a time. The owner's own records win a conflict."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Start with HVAC, the water heater, plumbing, roof, safety, pest, drainage and appliances."
+          ],
+          [
+            "user",
+            "Find the original invoice and check the vendor against the owner's list."
+          ],
+          [
+            "user",
+            "Final: verify by system, owner's records win, nothing imported counts until checked."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the checking order.",
+      "h2": "You confirm it before you start.",
+      "body": [
+        "Open issues first. Confirm, correct, or mark each one unverified."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final: verify by system, owner's records win, nothing imported counts until checked."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Plan — reconcile the imported history",
+              "About 100 records imported in September 2026",
+              "One system at a time, open issues first",
+              "The owner's records win. Nothing imported counts until checked"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The old records",
+      "h1": "Which system is first?",
+      "h2": "Worked out at the desk.",
+      "body": [
+        "A new chat starts with the open issues, HVAC among them."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's our plan for the imported records, and which system is first?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Go one system at a time, starting with the open issues (HVAC, water heater, plumbing, roof, safety, pest control, drainage, appliances).\nFor each, find the original invoice or work order, check the vendor against the owner's vendor list, and confirm, correct or mark it unverified.\nThe owner's records win any conflict; nothing imported counts until it's checked."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Which system first",
+      "h1": "Which system is first stays here.",
+      "h2": "Still at the desk.",
+      "body": [
+        "Open issues are still the start of the list."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's our plan for the imported records, and which system is first?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Go one system at a time, starting with the open issues (HVAC, water heater, plumbing, roof, safety, pest control, drainage, appliances).\nFor each, find the original invoice or work order, check the vendor against the owner's vendor list, and confirm, correct or mark it unverified.\nThe owner's records win any conflict; nothing imported counts until it's checked."
+          ]
+        ]
+      ]
+    }
+  ]
+}

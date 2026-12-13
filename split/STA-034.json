@@ -1,0 +1,190 @@
+{
+  "id": "STA-034",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Changing banks",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "New bank, new autopay, new card.",
+      "h2": "The account, the card, the books.",
+      "body": [
+        "Three records are tied to it: the bank, the card and the books."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Switching banks."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Business bank account opened",
+              "Business credit card",
+              "Bookkeeping setup",
+              "Card subscriptions: design software $59.99, bookkeeping $30 a month"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's tied to our business bank account?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "The owner's $10,000 contribution went in there."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "One account, three records.",
+      "h2": "The card is paid from it.",
+      "body": [
+        "Design software is $59.99 a month. Bookkeeping is $30."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What changed"
+          ],
+          [
+            "user",
+            "The owner's $10,000 contribution went into that account."
+          ],
+          [
+            "user",
+            "The card is paid in full monthly from it."
+          ],
+          [
+            "user",
+            "Switching banks."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The update",
+      "h1": "Her decision, at the laptop.",
+      "h2": "Three records change together.",
+      "body": [
+        "The bank account, the business card and the bookkeeping setup."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Switching banks."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Business bank account opened",
+              "Business credit card",
+              "Bookkeeping setup",
+              "Card subscriptions: design software $59.99, bookkeeping $30 a month"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What's tied to the business account?",
+      "h2": "The contribution, the card, the books.",
+      "body": [
+        "A new chat reads the link and the two subscriptions."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's tied to our business bank account?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "The owner's $10,000 contribution went in there.\nThe bookkeeping software is linked to it and to the business card, and the card is paid in full monthly from it.\nSubscriptions run on the card: design software $59.99 and bookkeeping $30 a month.\nRecords to update: Business bank account opened, Business credit card and Bookkeeping setup."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Bank, card and books agree.",
+      "h2": "The switch is confirmed.",
+      "body": [
+        "Three records now follow the account you confirmed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Consistent again"
+          ],
+          [
+            "user",
+            "Switching banks."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Business bank account opened",
+              "Business credit card",
+              "Bookkeeping setup",
+              "Card subscriptions: design software $59.99, bookkeeping $30 a month"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    }
+  ]
+}

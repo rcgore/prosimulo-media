@@ -1,0 +1,190 @@
+{
+  "id": "STA-033",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Electing S corp next year",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "One tax election.",
+      "h2": "Payroll, filings and fees move with it.",
+      "body": [
+        "The accountant's deferral is the record. Confirm before it changes."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Revisiting the S corp."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Decision — defer S corporation election",
+              "No election for year one, on the accountant's advice",
+              "Revisit when annual profit is expected to pass about $50,000",
+              "November 12 check-in: revisit next fall"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did the accountant say about revisiting the S corp?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "No S corporation election for year one, on the accountant's advice."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Year one stays as it is.",
+      "h2": "The revisit is next fall.",
+      "body": [
+        "The November 12 check-in said to look again when profit passes about $50,000."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What changed"
+          ],
+          [
+            "user",
+            "No S corporation election for year one."
+          ],
+          [
+            "user",
+            "Revisit when annual profit is expected to pass about $50,000."
+          ],
+          [
+            "user",
+            "Revisiting the S corp."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The update",
+      "h1": "Her decision, at the laptop.",
+      "h2": "One record to update.",
+      "body": [
+        "The deferral stays the decision until she confirms a change."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Revisiting the S corp."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Decision — defer S corporation election",
+              "No election for year one, on the accountant's advice",
+              "Revisit when annual profit is expected to pass about $50,000",
+              "November 12 check-in: revisit next fall"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What did the accountant say?",
+      "h2": "No election for year one.",
+      "body": [
+        "A new chat reads the deferral and when to revisit it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did the accountant say about revisiting the S corp?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "No S corporation election for year one, on the accountant's advice.\nRevisit when annual profit is expected to pass about $50,000.\nAt the November 12 check-in they said revisit next fall.\nRecords to update: Decision — defer S corporation election."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The deferral is consistent.",
+      "h2": "Next fall is still the date.",
+      "body": [
+        "The record is confirmed: no election for year one, revisit next fall."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Consistent again"
+          ],
+          [
+            "user",
+            "Revisiting the S corp."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Decision — defer S corporation election",
+              "No election for year one, on the accountant's advice",
+              "Revisit when annual profit is expected to pass about $50,000",
+              "November 12 check-in: revisit next fall"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    }
+  ]
+}

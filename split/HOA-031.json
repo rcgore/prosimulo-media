@@ -1,0 +1,200 @@
+{
+  "id": "HOA-031",
+  "item": "Oak Hollow HOA Board",
+  "link": "prosimulo.ai/oak-hollow",
+  "title": "Paving slips to May",
+  "slides": [
+    {
+      "template": "Phone + laptop",
+      "h1": "The paver moves the start date.",
+      "h2": "Who needs to know?",
+      "body": [
+        "Valley Paving can't start until May. Four records move with that date."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Valley Paving can't start until May."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "Road resurfacing — project schedule",
+              "Plan — paving project, start to finish",
+              "Open — notify owners of paving schedule",
+              "2027 calendar of deadlines"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The news"
+          ],
+          [
+            "user",
+            "Valley Paving can't start until May."
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If paving moves to May, what else changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "The owner notice moves with it: at least 30 days before work."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "May is the new start.",
+      "h2": "The notice and the payment move too.",
+      "body": [
+        "About three weeks of work in May runs toward the pool opening."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What changed"
+          ],
+          [
+            "user",
+            "The owner notice moves with the start: at least 30 days before work."
+          ],
+          [
+            "user",
+            "The $158,850 balance is due on completion and the final walk-through."
+          ],
+          [
+            "user",
+            "Valley Paving can't start until May."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The replan",
+      "h1": "Replan it at the desk.",
+      "h2": "Four records, one new month.",
+      "body": [
+        "Schedule, plan, owner notice and the 2027 calendar."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Valley Paving can't start until May."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "Road resurfacing — project schedule",
+              "Plan — paving project, start to finish",
+              "Open — notify owners of paving schedule",
+              "2027 calendar of deadlines"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "If paving moves to May, what else?",
+      "h2": "Notice, pool week, payment.",
+      "body": [
+        "A new chat finds the notice, the pool opening and the balance due."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If paving moves to May, what else changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "The owner notice moves with it: at least 30 days before work.\nAbout three weeks of work in May would run toward the pool opening, which was May 23 in 2026.\nThe $158,850 balance is due on completion and the final walk-through, so the payment moves too.\nRecords to update: Road resurfacing — project schedule, Plan — paving project, start to finish, Open — notify owners of paving schedule and 2027 calendar of deadlines."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "May is on every record it touches.",
+      "h2": "The board can read one list.",
+      "body": [
+        "Schedule, notice, plan and the 2027 calendar now say May."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Consistent again"
+          ],
+          [
+            "user",
+            "Valley Paving can't start until May."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "Road resurfacing — project schedule",
+              "Plan — paving project, start to finish",
+              "Open — notify owners of paving schedule",
+              "2027 calendar of deadlines"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ]
+        ]
+      ]
+    }
+  ]
+}

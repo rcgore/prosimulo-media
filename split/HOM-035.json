@@ -1,0 +1,190 @@
+{
+  "id": "HOM-035",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "The septic gets pumped",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "One job done updates more than one line.",
+      "h2": "The septic was pumped today.",
+      "body": [
+        "Four records change: the history, the list, the summary and the calendar."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Septic pumped today."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Septic pumping history",
+              "Owner's upcoming maintenance list",
+              "Status summary",
+              "Plan — yearly maintenance calendar"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we pump the septic this month, what changes in our records and lists?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The next pumping would be due three years later, and the overdue item comes off the owner's list and the status summary."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "Pumped today, at the house.",
+      "h2": "The lists still say overdue.",
+      "body": [
+        "The next pumping is three years out, and the overdue item comes off."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the house"
+          ],
+          [
+            "user",
+            "Septic pumped today."
+          ],
+          [
+            "user",
+            "It was overdue. The next pumping is three years out."
+          ],
+          [
+            "user",
+            "It comes off the owner's list and the status summary."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The update",
+      "h1": "Sort the records at the desk.",
+      "h2": "Four of them change together.",
+      "body": [
+        "History, the owner's list, the status summary and the yearly calendar."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Septic pumped today."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Septic pumping history",
+              "Owner's upcoming maintenance list",
+              "Status summary",
+              "Plan — yearly maintenance calendar"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What changes in the records?",
+      "h2": "More than the history line.",
+      "body": [
+        "A new chat names the list, the summary and the calendar too."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we pump the septic this month, what changes in our records and lists?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The next pumping would be due three years later, and the overdue item comes off the owner's list and the status summary.\nRecords to update: Septic pumping history, Owner's upcoming maintenance list, Status summary and Plan — yearly maintenance calendar."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The lists agree with the visit.",
+      "h2": "Overdue is off.",
+      "body": [
+        "Four records are confirmed: history, list, summary and calendar."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Consistent again"
+          ],
+          [
+            "user",
+            "Septic pumped today."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Septic pumping history",
+              "Owner's upcoming maintenance list",
+              "Status summary",
+              "Plan — yearly maintenance calendar"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    }
+  ]
+}

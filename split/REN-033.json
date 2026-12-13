@@ -1,0 +1,190 @@
+{
+  "id": "REN-033",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Choosing the sage vanity",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The prettier vanity takes five weeks.",
+      "h2": "It's December.",
+      "body": [
+        "Choosing VN-24G touches the decision, the comparison and the running total."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "We want the sage vanity."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Open: vanity decision",
+              "Vanity comparison",
+              "Running cost total",
+              "VN-24G is $890, about a 5-week lead time"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we choose VN-24G now, what does it affect?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "VN-24G is $890, $250 more than VN-24W, and has about a 5-week lead time; it needed ordering by December 1 to arrive for the January 4–8 finish work."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Sage is $890.",
+      "h2": "White is $250 less.",
+      "body": [
+        "A 5-week lead time, and it cuts against one of the overrun options."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What changed"
+          ],
+          [
+            "user",
+            "VN-24G is $250 more than VN-24W."
+          ],
+          [
+            "user",
+            "It needed ordering by December 1 to arrive for the January 4–8 finish work."
+          ],
+          [
+            "user",
+            "We want the sage vanity."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The update",
+      "h1": "Sort the records at the desk.",
+      "h2": "Three of them change together.",
+      "body": [
+        "The open decision, the comparison and the running cost total."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "We want the sage vanity."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Open: vanity decision",
+              "Vanity comparison",
+              "Running cost total",
+              "VN-24G is $890, about a 5-week lead time"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "If we choose VN-24G, what does it affect?",
+      "h2": "Price, lead time, the total.",
+      "body": [
+        "A new chat reads the $890, the five weeks and the overrun option."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we choose VN-24G now, what does it affect?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "VN-24G is $890, $250 more than VN-24W, and has about a 5-week lead time; it needed ordering by December 1 to arrive for the January 4–8 finish work.\nIt also cuts against one of the overrun options.\nRecords to update: Open: vanity decision, Vanity comparison and Running cost total."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The choice is on every record it touches.",
+      "h2": "The total includes the $250.",
+      "body": [
+        "The decision, the comparison and the running total now include VN-24G."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Consistent again"
+          ],
+          [
+            "user",
+            "We want the sage vanity."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Open: vanity decision",
+              "Vanity comparison",
+              "Running cost total",
+              "VN-24G is $890, about a 5-week lead time"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    }
+  ]
+}

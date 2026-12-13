@@ -1,0 +1,180 @@
+{
+  "id": "LAN-011",
+  "item": "Maple Street House",
+  "link": "prosimulo.ai/maple-street",
+  "title": "The renewal decision, laid out",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Renewal is one number.",
+      "h2": "It rests on ten.",
+      "body": [
+        "Save the figures. A new chat gives the numbers, not a verdict."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Lay out everything before deciding."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "Plan — renewal decision",
+              "Rent went $1,950, then $2,025, then $2,150",
+              "Market check $2,200–$2,350",
+              "Notice is due December 30"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Should I raise the rent at renewal? Give me the numbers."
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "The numbers on record: rent went $1,950, then $2,025, then $2,150; the market check shows $2,200–$2,350."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Three years of rent, then the market.",
+      "h2": "The leftover was $157.",
+      "body": [
+        "At $2,150 a full year is $25,800. Notice is due December 30."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "2025 left $157 after operating costs and the mortgage."
+          ],
+          [
+            "user",
+            "The last turnover cost $1,465 after the deposit, plus about $2,025 of vacancy."
+          ],
+          [
+            "user",
+            "Lay out everything before deciding."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the layout before deciding.",
+      "h2": "You confirm the figures.",
+      "body": [
+        "Rent history, market range, last year's leftover and the turnover cost."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Lay out everything before deciding."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "Plan — renewal decision",
+              "Rent went $1,950, then $2,025, then $2,150",
+              "Market check $2,200–$2,350",
+              "Notice is due December 30"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Give me the renewal numbers.",
+      "h2": "The decision can wait.",
+      "body": [
+        "A new chat reads the rent path, the market check and the notice date."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Should I raise the rent at renewal? Give me the numbers."
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "The numbers on record: rent went $1,950, then $2,025, then $2,150; the market check shows $2,200–$2,350.\nAt full occupancy, $2,150 is $25,800 a year, $2,250 would be $27,000 and $2,350 $28,200.\n2025 left $157 after operating costs and the mortgage.\nThe last turnover cost $1,465 after the deposit plus about $2,025 of vacancy.\nNotice is due December 30."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The numbers outlived the chat.",
+      "h2": "Decide from the saved layout.",
+      "body": [
+        "December 30 is still the notice date when you ask again."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Should I raise the rent at renewal? Give me the numbers."
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "The numbers on record: rent went $1,950, then $2,025, then $2,150; the market check shows $2,200–$2,350.\nAt full occupancy, $2,150 is $25,800 a year, $2,250 would be $27,000 and $2,350 $28,200.\n2025 left $157 after operating costs and the mortgage.\nThe last turnover cost $1,465 after the deposit plus about $2,025 of vacancy.\nNotice is due December 30."
+          ]
+        ]
+      ]
+    }
+  ]
+}

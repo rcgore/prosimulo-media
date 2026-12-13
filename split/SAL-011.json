@@ -1,0 +1,232 @@
+{
+  "id": "SAL-011",
+  "item": "Mid-Atlantic Coffee Roasters — Prospect List",
+  "link": "prosimulo.ai/coffee-prospects",
+  "title": "The territory, planned before calling anyone",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Most reps dial alphabetically.",
+      "h2": "Plan the list first.",
+      "body": [
+        "Save the call order. A new chat says who to call first."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final: rank by volume, cluster trips, same stage words."
+          ],
+          [
+            "review",
+            "Ready to save to Mid-Atlantic Coffee Roasters — Prospect List",
+            [
+              "Plan — territory and call order",
+              "15 independent Mid-Atlantic roasters",
+              "Call above 300 lb a week first, largest first",
+              "Trips by cluster: Baltimore–Annapolis–Frederick and Harrisburg–Lancaster–Bethlehem"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Mid-Atlantic Coffee Roasters — Prospect List"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Walk me through how the list is organized and who to call first."
+          ],
+          [
+            "got",
+            "Retrieved from Mid-Atlantic Coffee Roasters — Prospect List"
+          ],
+          [
+            "ai",
+            "15 independent Mid-Atlantic roasters: 9 from a roaster association directory, 4 from cafe visits and 2 from distributor referrals."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "Fifteen roasters, one set of stages.",
+      "h2": "The order is by volume.",
+      "body": [
+        "Above 300 lb a week goes first. Smaller ones get the stock-bag offer."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "9 from a roaster association directory, 4 from cafe visits, 2 from referrals."
+          ],
+          [
+            "user",
+            "Every prospect uses the same stages, from not contacted to customer or declined."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "Final: rank by volume, cluster trips, same stage words."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Save the territory before the calls.",
+      "h2": "You confirm the final order.",
+      "body": [
+        "Largest first, and trips run by the two clusters."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Final: rank by volume, cluster trips, same stage words."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Ready to save"
+          ],
+          [
+            "review",
+            "Ready to save to Mid-Atlantic Coffee Roasters — Prospect List",
+            [
+              "Plan — territory and call order",
+              "15 independent Mid-Atlantic roasters",
+              "Call above 300 lb a week first, largest first",
+              "Trips by cluster: Baltimore–Annapolis–Frederick and Harrisburg–Lancaster–Bethlehem"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Mid-Atlantic Coffee Roasters — Prospect List"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "Who do we call first?",
+      "h2": "The order is already saved.",
+      "body": [
+        "A new chat reads the stages, the volume cutoff and the clusters."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "Final: rank by volume, cluster trips, same stage words."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Walk me through how the list is organized and who to call first."
+          ],
+          [
+            "got",
+            "Retrieved from Mid-Atlantic Coffee Roasters — Prospect List"
+          ],
+          [
+            "ai",
+            "15 independent Mid-Atlantic roasters: 9 from a roaster association directory, 4 from cafe visits and 2 from distributor referrals.\nEvery prospect uses the same stages, from not contacted to customer or declined.\nCall roasters above 300 lb a week first, largest first; smaller ones get the stock-bag offer. Trips run by cluster: Baltimore–Annapolis–Frederick and Harrisburg–Lancaster–Bethlehem."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The list outlived the planning chat.",
+      "h2": "Start calling from it.",
+      "body": [
+        "Above 300 lb a week, largest first, is still the order."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The update"
+          ],
+          [
+            "review",
+            "Ready to save to Mid-Atlantic Coffee Roasters — Prospect List",
+            [
+              "Plan — territory and call order",
+              "15 independent Mid-Atlantic roasters",
+              "Call above 300 lb a week first, largest first",
+              "Trips by cluster: Baltimore–Annapolis–Frederick and Harrisburg–Lancaster–Bethlehem"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Mid-Atlantic Coffee Roasters — Prospect List"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Walk me through how the list is organized and who to call first."
+          ],
+          [
+            "got",
+            "Retrieved from Mid-Atlantic Coffee Roasters — Prospect List"
+          ],
+          [
+            "ai",
+            "15 independent Mid-Atlantic roasters: 9 from a roaster association directory, 4 from cafe visits and 2 from distributor referrals.\nEvery prospect uses the same stages, from not contacted to customer or declined.\nCall roasters above 300 lb a week first, largest first; smaller ones get the stock-bag offer. Trips run by cluster: Baltimore–Annapolis–Frederick and Harrisburg–Lancaster–Bethlehem."
+          ]
+        ]
+      ]
+    }
+  ]
+}

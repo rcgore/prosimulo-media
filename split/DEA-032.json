@@ -1,0 +1,204 @@
+{
+  "id": "DEA-032",
+  "item": "Elm Street",
+  "link": "prosimulo.ai/elm-street",
+  "title": "The lender caps the loan",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "The term sheet says less than you planned.",
+      "h2": "Equity goes up over the 70% plan.",
+      "body": [
+        "It's December 10. The cap touches financing, equity and the open term sheet."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "It's December 10. Term sheet: $1,090,000."
+          ],
+          [
+            "review",
+            "Ready to save to Elm Street",
+            [
+              "Financing assumptions",
+              "Equity needed",
+              "Open — lender term sheet",
+              "Equity needed goes up about $298,800 over the 70% plan"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Elm Street"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the loan is about $1,090,700, what happens to equity needed?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "Equity needed goes up about $298,800 over the 70% plan."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "The desk still has the 70% plan.",
+      "h2": "The term sheet hasn't landed there.",
+      "body": [
+        "Equity, the down payment and closing costs are what the cap changes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The 70% plan"
+          ],
+          [
+            "user",
+            "The plan had been a 70% loan."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Still open"
+          ],
+          [
+            "user",
+            "The roof is still outside the number."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The news",
+      "h1": "The term sheet, in hand.",
+      "h2": "December 10.",
+      "body": [
+        "$1,090,000 on the term sheet. The 70% plan was the old number."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "December 10"
+          ],
+          [
+            "user",
+            "It's December 10. Term sheet: $1,090,000."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "What happens to equity needed?",
+      "h2": "It goes up.",
+      "body": [
+        "A new chat reads the down payment, closing costs and the renovation."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "It's December 10. Term sheet: $1,090,000."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the loan is about $1,090,700, what happens to equity needed?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "Equity needed goes up about $298,800 over the 70% plan.\nDown payment about $894,300, plus about $39,700 in closing costs: about $934,000.\nAbout $1,006,000 with the $72,000 renovation, still before the roof.\nRecords to update: Financing assumptions, Equity needed and Open — lender term sheet."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "Financing, equity and the term sheet.",
+      "h2": "They agree with the cap.",
+      "body": [
+        "Ask again and equity is still about $298,800 over the 70% plan."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The update"
+          ],
+          [
+            "review",
+            "Ready to save to Elm Street",
+            [
+              "Financing assumptions",
+              "Equity needed",
+              "Open — lender term sheet",
+              "Equity needed goes up about $298,800 over the 70% plan"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Elm Street"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "If the loan is about $1,090,700, what happens to equity needed?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "Equity needed goes up about $298,800 over the 70% plan.\nDown payment about $894,300, plus about $39,700 in closing costs: about $934,000.\nAbout $1,006,000 with the $72,000 renovation, still before the roof.\nRecords to update: Financing assumptions, Equity needed and Open — lender term sheet."
+          ]
+        ]
+      ]
+    }
+  ]
+}

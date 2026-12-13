@@ -1,0 +1,200 @@
+{
+  "id": "REN-035",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "The inspection fails",
+  "slides": [
+    {
+      "template": "Phone + laptop",
+      "h1": "One failed inspection pushes everything.",
+      "h2": "Three schedules and a payment.",
+      "body": [
+        "The rough-in failed December 14. Membrane, tile and finish wait on it."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "It's December 14. The electrical rough-in didn't pass."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Schedule — rough-in inspections",
+              "Schedule — waterproofing and tile",
+              "Schedule — finish and final inspection",
+              "The $9,840 payment waits until both inspections pass"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The news"
+          ],
+          [
+            "user",
+            "It's December 14. The electrical rough-in didn't pass."
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If an inspection fails on December 14, what moves?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The second payment, $9,840, waits until both inspections pass."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "The rough-in didn't pass.",
+      "h2": "The news arrives on site.",
+      "body": [
+        "Membrane, tile, finish week and the glass door all follow that inspection."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "December 14"
+          ],
+          [
+            "user",
+            "It's December 14. The electrical rough-in didn't pass."
+          ],
+          [
+            "user",
+            "The membrane is December 15–16. Tile is December 17–23."
+          ],
+          [
+            "user",
+            "The second payment, $9,840, waits until both inspections pass."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The update",
+      "h1": "Sort the schedules at the desk.",
+      "h2": "Three records move together.",
+      "body": [
+        "Rough-in, waterproofing and tile, finish and final."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "It's December 14. The electrical rough-in didn't pass."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Schedule — rough-in inspections",
+              "Schedule — waterproofing and tile",
+              "Schedule — finish and final inspection",
+              "The $9,840 payment waits until both inspections pass"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "If it fails on December 14, what moves?",
+      "h2": "Payment, membrane, tile, finish.",
+      "body": [
+        "A new chat reads what waits on both inspections passing."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If an inspection fails on December 14, what moves?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The second payment, $9,840, waits until both inspections pass.\nThe membrane (December 15–16) and tile (December 17–23) follow the rough-in, and the finish week and glass door come after tile.\nRecords to update: Schedule — rough-in inspections, Schedule — waterproofing and tile, and Schedule — finish and final inspection."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The later dates agree with each other.",
+      "h2": "The payment waits too.",
+      "body": [
+        "Three schedule records are confirmed with the failed rough-in."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Consistent again"
+          ],
+          [
+            "user",
+            "It's December 14. The electrical rough-in didn't pass."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Schedule — rough-in inspections",
+              "Schedule — waterproofing and tile",
+              "Schedule — finish and final inspection",
+              "The $9,840 payment waits until both inspections pass"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": "AGC-011",
+  "item": "Fernwood Studio",
+  "link": "prosimulo.ai/website-relaunch",
+  "title": "The sprint, mapped before a single prompt",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Twenty-five rounds of planning.",
+      "h2": "One clean sprint saved.",
+      "body": [
+        "Six scripts, in order, with the checks. A new session reads script 1."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final: six scripts, in this order, with these checks."
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Sprint — pre-launch fixes, and the roadmap",
+              "Scripts 1–4: price source, privacy, sold-out, Pay button",
+              "Script 5 blocked on Maya; script 6 on the accountant",
+              "No deploys December 5–14"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Read the sprint. What's script 1, and what must it not do?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Script 1 is \"one price source\": make a single data file the only source of prices for session pages, the calendar, the cart and the shop, and add a check that fails the build if any page or template shows a price that isn't in that file."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "The launch is January 18.",
+      "h2": "Nothing starts until the sprint is saved.",
+      "body": [
+        "Six scripts, two of them blocked, and no deploys December 5–14."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Six scripts close the November 30 mismatches before the January 18 launch."
+          ],
+          [
+            "user",
+            "No deploys December 5–14."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "Final: six scripts, in this order, with these checks."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Eight records, the final sprint.",
+      "h2": "You confirm before the first prompt.",
+      "body": [
+        "Master, roadmap, and one record for each of the six scripts."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Final: six scripts, in this order, with these checks."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Ready to save"
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Sprint — pre-launch fixes, and the roadmap",
+              "Scripts 1–4: price source, privacy, sold-out, Pay button",
+              "Script 5 blocked on Maya; script 6 on the accountant",
+              "No deploys December 5–14"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "A new session. What's script 1?",
+      "h2": "And what must it not do?",
+      "body": [
+        "One price source. No framework change, no calendar upgrade, no new features."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "Final: six scripts, in this order, with these checks."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Read the sprint. What's script 1, and what must it not do?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Script 1 is \"one price source\": make a single data file the only source of prices for session pages, the calendar, the cart and the shop, and add a check that fails the build if any page or template shows a price that isn't in that file.\nIt must not change frameworks, upgrade the calendar library (stay on version 4) or add gift cards, live chat or new features.\nDone when no page shows $65, the blue-rim mug matches the spreadsheet once Theo confirms the right price, and the check fails on a hard-coded test price."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The sprint outlived the planning chat.",
+      "h2": "Point the next session at it.",
+      "body": [
+        "Script 1 is still one price source, with the same limits."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The update"
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Sprint — pre-launch fixes, and the roadmap",
+              "Scripts 1–4: price source, privacy, sold-out, Pay button",
+              "Script 5 blocked on Maya; script 6 on the accountant",
+              "No deploys December 5–14"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Read the sprint. What's script 1, and what must it not do?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Script 1 is \"one price source\": make a single data file the only source of prices for session pages, the calendar, the cart and the shop, and add a check that fails the build if any page or template shows a price that isn't in that file.\nIt must not change frameworks, upgrade the calendar library (stay on version 4) or add gift cards, live chat or new features.\nDone when no page shows $65, the blue-rim mug matches the spreadsheet once Theo confirms the right price, and the check fails on a hard-coded test price."
+          ]
+        ]
+      ]
+    }
+  ]
+}

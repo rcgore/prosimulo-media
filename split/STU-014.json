@@ -1,0 +1,180 @@
+{
+  "id": "STU-014",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The source plan",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Eleven sources, each with a job.",
+      "h2": "Seven primary, four secondary.",
+      "body": [
+        "Save why each source is in. A new chat reads the jobs back."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Why each source is in the paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Plan — why each source is in",
+              "11 sources: 7 primary, 4 secondary",
+              "Gazette issues, from opposition to a 212 to 41 vote",
+              "Ochoa is the opposing markets argument"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which sources am I using, and why did I choose them?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "11 sources. Primary, 7: two extension reports, for adoption by township; two oral histories, for a demonstration scene and tenant counter-evidence; two Gazette issues, from opposition to a 212–41 vote; and the 1936 photos."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Seven primary, four secondary.",
+      "h2": "None of them is filler.",
+      "body": [
+        "Morrow for acreage, Hale on demonstration, Brandt on payments."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Two extension reports, for adoption by township."
+          ],
+          [
+            "user",
+            "Two oral histories: a demonstration scene, and tenant counter-evidence."
+          ],
+          [
+            "user",
+            "Why each source is in the paper."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the source plan.",
+      "h2": "You confirm the jobs.",
+      "body": [
+        "Primary first: reports, oral histories, the Gazette, the 1936 photos."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Why each source is in the paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Plan — why each source is in",
+              "11 sources: 7 primary, 4 secondary",
+              "Gazette issues, from opposition to a 212 to 41 vote",
+              "Ochoa is the opposing markets argument"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Which sources, and why these?",
+      "h2": "The jobs are saved.",
+      "body": [
+        "A new chat reads the seven primary and the four secondary."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which sources am I using, and why did I choose them?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "11 sources. Primary, 7: two extension reports, for adoption by township; two oral histories, for a demonstration scene and tenant counter-evidence; two Gazette issues, from opposition to a 212–41 vote; and the 1936 photos.\nSecondary, 4: Morrow, for county acreage data; Hale, on demonstration; Brandt, on payments; and Ochoa, the opposing markets argument."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The source plan outlived the outline.",
+      "h2": "Draft from it.",
+      "body": [
+        "Ochoa is still the opposing markets argument."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which sources am I using, and why did I choose them?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "11 sources. Primary, 7: two extension reports, for adoption by township; two oral histories, for a demonstration scene and tenant counter-evidence; two Gazette issues, from opposition to a 212–41 vote; and the 1936 photos.\nSecondary, 4: Morrow, for county acreage data; Hale, on demonstration; Brandt, on payments; and Ochoa, the opposing markets argument."
+          ]
+        ]
+      ]
+    }
+  ]
+}

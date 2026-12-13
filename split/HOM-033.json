@@ -1,0 +1,180 @@
+{
+  "id": "HOM-033",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "The garage doors get approved",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "You said yes to the project.",
+      "h2": "The records have to say so.",
+      "body": [
+        "Approving the garage doors updates the planned-improvement record."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "We're approving the garage doors."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Planned improvement — garage doors",
+              "Verify first: electrical, framing and headroom, specs, permits",
+              "Then estimates",
+              "The $9,750 is a planning budget, not a quote"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we approve the garage doors, what has to happen first, and what changes in our records?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "First the verify list: electrical needs and wiring route, framing and headroom, the final door and opener specs, and permits."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The doors are a yes.",
+      "h2": "The record still says planned.",
+      "body": [
+        "Electrical, framing, specs and permits come before estimates."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What changed"
+          ],
+          [
+            "user",
+            "First the verify list, then estimates."
+          ],
+          [
+            "user",
+            "The $9,750 is a planning budget, not a quote."
+          ],
+          [
+            "user",
+            "We're approving the garage doors."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The update",
+      "h1": "Sort it out at the desk.",
+      "h2": "One record changes.",
+      "body": [
+        "The planned-improvement record takes the approval after you confirm."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "We're approving the garage doors."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Planned improvement — garage doors",
+              "Verify first: electrical, framing and headroom, specs, permits",
+              "Then estimates",
+              "The $9,750 is a planning budget, not a quote"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What has to happen first?",
+      "h2": "Then what the record says.",
+      "body": [
+        "A new chat reads the verify list, then estimates."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we approve the garage doors, what has to happen first, and what changes in our records?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "First the verify list: electrical needs and wiring route, framing and headroom, the final door and opener specs, and permits.\nThen estimates.\nThe $9,750 is a planning budget, not a quote.\nRecords to update: Planned improvement — garage doors."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "What to verify",
+      "h1": "On site, the verify list.",
+      "h2": "Estimates come after.",
+      "body": [
+        "Electrical, framing, the specs and permits are still first."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On site"
+          ],
+          [
+            "user",
+            "If we approve the garage doors, what has to happen first, and what changes in our records?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "First the verify list: electrical needs and wiring route, framing and headroom, the final door and opener specs, and permits.\nThen estimates.\nThe $9,750 is a planning budget, not a quote.\nRecords to update: Planned improvement — garage doors."
+          ]
+        ]
+      ]
+    }
+  ]
+}

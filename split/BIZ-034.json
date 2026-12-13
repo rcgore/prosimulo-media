@@ -1,0 +1,229 @@
+{
+  "id": "BIZ-034",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "A new market",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Launching in Canada.",
+      "h2": "The claims were written for one market.",
+      "body": [
+        "The primary-market record still says United States only."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Expanding to Canada."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "NLT-003 — Primary Market",
+              "United States only. The change is Canada.",
+              "International orders are secondary, not the basis for general claims"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What market are our claims approved for?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The United States only."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "The approved market is the U.S.",
+      "h2": "Canada is the change.",
+      "body": [
+        "General advertising claims were not built on international orders."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What changed"
+          ],
+          [
+            "user",
+            "Claims are approved for the United States only."
+          ],
+          [
+            "user",
+            "International orders are secondary and aren't the basis for general advertising claims."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The change"
+          ],
+          [
+            "user",
+            "Expanding to Canada."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The update",
+      "h1": "Decided in the planning chat.",
+      "h2": "One record, NLT-003.",
+      "body": [
+        "The primary market moves from the United States to include Canada."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Expanding to Canada."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Ready to save"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "NLT-003 — Primary Market",
+              "United States only. The change is Canada.",
+              "International orders are secondary, not the basis for general claims"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "What market are the claims approved for?",
+      "h2": "The United States only.",
+      "body": [
+        "A new chat reads the limit, and that Canada is the change."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "Expanding to Canada."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What market are our claims approved for?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The United States only.\nInternational orders are secondary and aren't the basis for general advertising claims.\nRecords to update: NLT-003."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The market record is ready.",
+      "h2": "Claims were approved for the U.S.",
+      "body": [
+        "You confirm NLT-003. The chat shows the United States was the approved market."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The update"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "NLT-003 — Primary Market",
+              "United States only. The change is Canada.",
+              "International orders are secondary, not the basis for general claims"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What market are our claims approved for?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The United States only.\nInternational orders are secondary and aren't the basis for general advertising claims.\nRecords to update: NLT-003."
+          ]
+        ]
+      ]
+    }
+  ]
+}

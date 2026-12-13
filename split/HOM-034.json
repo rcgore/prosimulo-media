@@ -1,0 +1,190 @@
+{
+  "id": "HOM-034",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "A new HVAC company",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Switching furnace companies.",
+      "h2": "What did the old one know?",
+      "body": [
+        "The equipment, the filter and the open sensor quote have to go with you."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "We might switch from North County HVAC."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Vendors the owner actually uses",
+              "Plan — spring 2027 HVAC visit",
+              "Propane furnace, 80,000 BTU, 96% AFUE, installed June 2021",
+              "Filter 16 x 25 x 4 MERV 11, next due April 2027"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we switch HVAC companies, what should the new one know?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "A propane furnace (80,000 BTU, 96% AFUE, two-stage) and a 3-ton AC, installed June 2021."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "North County has the history.",
+      "h2": "A new company wouldn't.",
+      "body": [
+        "June 2021 install, warranty to June 2031, filter due April 2027."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What changed"
+          ],
+          [
+            "user",
+            "Parts warranty runs to June 2031. Labor is billed."
+          ],
+          [
+            "user",
+            "Open item: the flame sensor, quoted at $95."
+          ],
+          [
+            "user",
+            "We might switch from North County HVAC."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The update",
+      "h1": "Sort the records at the desk.",
+      "h2": "Two of them name the company.",
+      "body": [
+        "The vendor list and the spring 2027 HVAC visit."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "We might switch from North County HVAC."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Vendors the owner actually uses",
+              "Plan — spring 2027 HVAC visit",
+              "Propane furnace, 80,000 BTU, 96% AFUE, installed June 2021",
+              "Filter 16 x 25 x 4 MERV 11, next due April 2027"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What should the new company know?",
+      "h2": "From the records, not memory.",
+      "body": [
+        "A new chat reads the furnace, the filter and the $95 sensor."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we switch HVAC companies, what should the new one know?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "A propane furnace (80,000 BTU, 96% AFUE, two-stage) and a 3-ton AC, installed June 2021.\nParts warranty to June 2031; labor is billed.\nFilter: 16 x 25 x 4 MERV 11, next due April 2027.\nOpen: the flame sensor, quoted $95.\nVisits: AC service April 22, 2026 and the furnace tune-up October 14.\nRecords to update: Vendors the owner actually uses and Plan — spring 2027 HVAC visit."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The handoff is on the records.",
+      "h2": "Vendor list and spring visit.",
+      "body": [
+        "Both records are confirmed for the company change."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Consistent again"
+          ],
+          [
+            "user",
+            "We might switch from North County HVAC."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Vendors the owner actually uses",
+              "Plan — spring 2027 HVAC visit",
+              "Propane furnace, 80,000 BTU, 96% AFUE, installed June 2021",
+              "Filter 16 x 25 x 4 MERV 11, next due April 2027"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    }
+  ]
+}

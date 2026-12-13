@@ -1,0 +1,232 @@
+{
+  "id": "DEA-011",
+  "item": "Deal — Elm Street 12-Unit Garden Apartments",
+  "link": "prosimulo.ai/elm-street",
+  "title": "The underwriting, built before the offer",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Most bad deals start with an offer.",
+      "h2": "The underwriting comes first.",
+      "body": [
+        "Save the assumptions. A new chat walks them back, one by one."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final: EGI, expenses, NOI, cap rate, value-add."
+          ],
+          [
+            "review",
+            "Ready to save to Deal — Elm Street 12-Unit Garden Apartments",
+            [
+              "Plan — underwriting",
+              "EGI $178,296 from $187,680 rent and 5% vacancy",
+              "Expenses 42% of EGI, NOI $103,412",
+              "Cap rate 6.75%, value about $1,532,000"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Deal — Elm Street 12-Unit Garden Apartments"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Walk me through our underwriting, assumption by assumption."
+          ],
+          [
+            "got",
+            "Retrieved from Deal — Elm Street 12-Unit Garden Apartments"
+          ],
+          [
+            "ai",
+            "Gross scheduled rent $187,680, less 5% vacancy and credit loss, from local reports of 4–5%: EGI $178,296."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "The seller's expense ratio is 38%.",
+      "h2": "The plan uses 42%.",
+      "body": [
+        "Deferred maintenance and a likely reassessment sit above the seller's number."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Gross scheduled rent $187,680, vacancy from local reports of 4–5%."
+          ],
+          [
+            "user",
+            "Expenses at 42% of EGI, above the seller's 38%."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "Final: EGI, expenses, NOI, cap rate, value-add."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Save the final assumptions.",
+      "h2": "You confirm before an offer.",
+      "body": [
+        "Rent, vacancy, expenses, NOI, cap rate and the value-add."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Final: EGI, expenses, NOI, cap rate, value-add."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Ready to save"
+          ],
+          [
+            "review",
+            "Ready to save to Deal — Elm Street 12-Unit Garden Apartments",
+            [
+              "Plan — underwriting",
+              "EGI $178,296 from $187,680 rent and 5% vacancy",
+              "Expenses 42% of EGI, NOI $103,412",
+              "Cap rate 6.75%, value about $1,532,000"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Deal — Elm Street 12-Unit Garden Apartments"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "Walk the assumptions.",
+      "h2": "One at a time.",
+      "body": [
+        "A new chat reads EGI, expenses, NOI, the cap rate and the value-add."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "Final: EGI, expenses, NOI, cap rate, value-add."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Walk me through our underwriting, assumption by assumption."
+          ],
+          [
+            "got",
+            "Retrieved from Deal — Elm Street 12-Unit Garden Apartments"
+          ],
+          [
+            "ai",
+            "Gross scheduled rent $187,680, less 5% vacancy and credit loss, from local reports of 4–5%: EGI $178,296.\nExpenses at 42% of EGI, above the seller's 38%, for deferred maintenance and a likely reassessment: $74,884. NOI $103,412.\nCap rate 6.75%, the midpoint of the comps: value about $1,532,000.\nValue-add: renovate four two-beds at $18,000 and bring rents to market over 24 months, for NOI of about $128,900 and value of about $1,910,000."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The underwriting outlived the chat.",
+      "h2": "Start the offer from it.",
+      "body": [
+        "The same assumptions come back, in the same order."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The update"
+          ],
+          [
+            "review",
+            "Ready to save to Deal — Elm Street 12-Unit Garden Apartments",
+            [
+              "Plan — underwriting",
+              "EGI $178,296 from $187,680 rent and 5% vacancy",
+              "Expenses 42% of EGI, NOI $103,412",
+              "Cap rate 6.75%, value about $1,532,000"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Deal — Elm Street 12-Unit Garden Apartments"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Walk me through our underwriting, assumption by assumption."
+          ],
+          [
+            "got",
+            "Retrieved from Deal — Elm Street 12-Unit Garden Apartments"
+          ],
+          [
+            "ai",
+            "Gross scheduled rent $187,680, less 5% vacancy and credit loss, from local reports of 4–5%: EGI $178,296.\nExpenses at 42% of EGI, above the seller's 38%, for deferred maintenance and a likely reassessment: $74,884. NOI $103,412.\nCap rate 6.75%, the midpoint of the comps: value about $1,532,000.\nValue-add: renovate four two-beds at $18,000 and bring rents to market over 24 months, for NOI of about $128,900 and value of about $1,910,000."
+          ]
+        ]
+      ]
+    }
+  ]
+}
