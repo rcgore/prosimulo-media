@@ -1,0 +1,401 @@
+order,story,phase,silo,structure,title,slide1
+1,FAM-001,1 · Remember it,Estate Records,Remember it,Where is the deed?,Take a picture
+2,BIZ-001,1 · Remember it,Business Process,Remember it,Where did we leave Work Trip Ready?,Two monitors
+3,STA-001,1 · Remember it,Business Startup,Remember it,The filing and where the papers are,Phone in hand
+4,INV-001,1 · Remember it,Home Inventory,Remember it,Snap the office,Take a picture
+5,STU-001,1 · Remember it,Students,Remember it,The extension reports,Laptop
+6,REN-001,1 · Remember it,Renovations,Remember it,Where the drain is,Take a picture
+7,AGC-001,1 · Remember it,Agentic Coding,Remember it,Which brief is current?,Two monitors
+8,MOV-001,1 · Remember it,Moving,Remember it,The box that rides in the car,Take a picture
+9,WRI-001,1 · Remember it,Book Writing,Remember it,What color were her eyes?,Laptop
+10,BOA-001,1 · Remember it,Boats,Remember it,What does an hour at the helm cost in fuel?,Take a picture
+11,FRE-001,1 · Remember it,Client Projects,Remember it,Was that in scope?,Laptop
+12,HOM-001,1 · Remember it,Home Ownership,Remember it,The flame sensor,Take a picture
+13,COL-001,1 · Remember it,Collections,Remember it,Which bottles are past their window?,Laptop
+14,DEA-001,1 · Remember it,Deals,Remember it,"Which cap rate did we assume, and why?",Two monitors
+15,HOB-001,1 · Remember it,Gardening,Remember it,Which tomatoes did best?,Phone in hand
+16,EQP-001,1 · Remember it,Heavy Equipment,Remember it,Is this the same leak we fixed?,Take a picture
+17,HOA-001,1 · Remember it,HOA & Boards,Remember it,Why that pool vendor?,Phone in hand
+18,LAN-001,1 · Remember it,Rental Property,Remember it,The renewal deadline,Laptop
+19,VEH-001,1 · Remember it,RVs,Remember it,Before the first trip,Take a picture
+20,SAL-001,1 · Remember it,Sales,Remember it,The overdue follow-up,Phone in hand
+21,AIP-001,1 · Remember it,AI Power Users,Remember it,"Switching AIs, same records",Two monitors
+22,BIZ-002,1 · Remember it,Business Process,Remember it,Who signs off on product claims?,Phone in hand
+23,INV-002,1 · Remember it,Home Inventory,Remember it,"One photo, a priced list",Take a picture
+24,STA-002,1 · Remember it,Business Startup,Remember it,"The tax ID, without the number",Phone in hand
+25,HOM-002,1 · Remember it,Home Ownership,Remember it,Where the septic lid is,Take a picture
+26,STU-002,1 · Remember it,Students,Remember it,The AI policy,Laptop
+27,REN-002,1 · Remember it,Renovations,Remember it,Will it fit through the door?,Take a picture
+28,BIZ-003,1 · Remember it,Business Process,Remember it,"Can we say ""lifetime""?",Two monitors
+29,STA-003,1 · Remember it,Business Startup,Remember it,Who's the registered agent?,Phone in hand
+30,INV-003,1 · Remember it,Home Inventory,Remember it,The rug receipt,Take a picture
+31,STU-003,1 · Remember it,Students,Remember it,The key dates,Laptop
+32,REN-003,1 · Remember it,Renovations,Remember it,The water shutoff,Take a picture
+33,MOV-002,1 · Remember it,Moving,Remember it,The first-night boxes,Phone in hand
+34,FAM-002,1 · Remember it,Estate Records,Remember it,What's in the box?,Take a picture
+35,BIZ-004,1 · Remember it,Business Process,Remember it,Will it fit in the overhead bin?,Two monitors
+36,HOM-003,1 · Remember it,Home Ownership,Remember it,The filter size,Take a picture
+37,STA-004,1 · Remember it,Business Startup,Remember it,The price list,Phone in hand
+38,INV-004,1 · Remember it,Home Inventory,Remember it,The appraisal,Take a picture
+39,HOM-004,1 · Remember it,Home Ownership,Remember it,The generator's weekly test,Phone in hand
+40,REN-004,1 · Remember it,Renovations,Remember it,The toilet rough-in,Take a picture
+41,STU-004,1 · Remember it,Students,Remember it,Sources I rejected,Laptop
+42,AGC-002,1 · Remember it,Agentic Coding,Remember it,Gift cards at checkout?,Phone in hand
+43,BOA-002,1 · Remember it,Boats,Remember it,Fuel this year,Take a picture
+44,WRI-002,1 · Remember it,Book Writing,Remember it,Is she left-handed?,Laptop
+45,FRE-002,1 · Remember it,Client Projects,Remember it,Who approves what,Phone in hand
+46,DEA-002,1 · Remember it,Deals,Remember it,The rent roll,Two monitors
+47,COL-002,1 · Remember it,Collections,Remember it,Where's the Don Melchor?,Phone in hand
+48,EQP-002,1 · Remember it,Heavy Equipment,Remember it,When was the last major service?,Take a picture
+49,HOB-002,1 · Remember it,Gardening,Remember it,When to start seeds,Phone in hand
+50,HOA-002,1 · Remember it,HOA & Boards,Remember it,The spending limit,Laptop
+51,LAN-002,1 · Remember it,Rental Property,Remember it,The deposit rules,Phone in hand
+52,AIP-002,1 · Remember it,AI Power Users,Remember it,"Switching AIs, same records",Two monitors
+53,SAL-002,1 · Remember it,Sales,Remember it,The price list,Phone in hand
+54,BIZ-005,1 · Remember it,Business Process,Remember it,Which market can we make claims for?,Two monitors
+55,VEH-002,1 · Remember it,RVs,Remember it,When is the dealer service?,Phone in hand
+56,INV-005,1 · Remember it,Home Inventory,Remember it,The dryer's not heating,Take a picture
+57,STA-005,1 · Remember it,Business Startup,Remember it,Deposits on everything,Phone in hand
+58,REN-005,1 · Remember it,Renovations,Remember it,When the final payment is due,Laptop
+59,HOM-005,1 · Remember it,Home Ownership,Remember it,Winterized,Phone in hand
+60,STU-005,1 · Remember it,Students,Remember it,The rubric,Laptop
+61,FAM-003,1 · Remember it,Estate Records,Remember it,Water through the ceiling,Take a picture
+62,MOV-003,1 · Remember it,Moving,Remember it,What the movers won't take,Phone in hand
+63,BIZ-006,1 · Remember it,Business Process,Remember it,The guideposts,Two monitors
+64,STA-006,1 · Remember it,Business Startup,Remember it,Who owes me?,Phone in hand
+65,INV-006,1 · Remember it,Home Inventory,Remember it,Something new comes in,Take a picture
+66,HOM-006,1 · Remember it,Home Ownership,Remember it,The sump pump test,Phone in hand
+67,REN-006,1 · Remember it,Renovations,Remember it,Has the permit been issued?,Take a picture
+68,STU-006,1 · Remember it,Students,Remember it,Office hours,Phone in hand
+69,WRI-003,1 · Remember it,Book Writing,Remember it,How old is Nora in 1909?,Laptop
+70,BOA-003,1 · Remember it,Boats,Remember it,Before haul-out,Phone in hand
+71,FRE-003,1 · Remember it,Client Projects,Remember it,Payment terms,Laptop
+72,AGC-003,1 · Remember it,Agentic Coding,Remember it,Where must the refund policy appear?,Phone in hand
+73,COL-003,1 · Remember it,Collections,Remember it,Snap a label,Take a picture
+74,DEA-003,1 · Remember it,Deals,Remember it,Who pays the utilities?,Phone in hand
+75,HOB-003,1 · Remember it,Gardening,Remember it,The vine borer date,Take a picture
+76,EQP-003,1 · Remember it,Heavy Equipment,Remember it,Undercarriage wear,Phone in hand
+77,HOA-003,1 · Remember it,HOA & Boards,Remember it,The late-dues policy,Laptop
+78,LAN-003,1 · Remember it,Rental Property,Remember it,Who pays which utility,Phone in hand
+79,VEH-003,1 · Remember it,RVs,Remember it,Tire age,Take a picture
+80,SAL-003,1 · Remember it,Sales,Remember it,Say it right,Phone in hand
+81,AIP-003,1 · Remember it,AI Power Users,Remember it,"Switching AIs, same records",Two monitors
+82,STA-007,1 · Remember it,Business Startup,Remember it,Serial numbers for insurance,Take a picture
+83,BIZ-007,1 · Remember it,Business Process,Remember it,Verified product facts,Two monitors
+84,INV-007,1 · Remember it,Home Inventory,Remember it,The mattress was separate,Phone in hand
+85,HOM-007,1 · Remember it,Home Ownership,Remember it,What the well test said,Take a picture
+86,REN-007,1 · Remember it,Renovations,Remember it,Warranties to register,Laptop
+87,STU-007,1 · Remember it,Students,Remember it,The writing center,Phone in hand
+88,MOV-004,1 · Remember it,Moving,Remember it,The price that stays the price,Laptop
+89,FAM-004,1 · Remember it,Estate Records,Remember it,The first call,Phone in hand
+90,STA-008,1 · Remember it,Business Startup,Remember it,The Friday receipt habit,Take a picture
+91,BIZ-008,1 · Remember it,Business Process,Remember it,Are packing cubes required?,Phone in hand
+92,HOM-008,1 · Remember it,Home Ownership,Remember it,"Propane, by the numbers",Take a picture
+93,INV-008,1 · Remember it,Home Inventory,Remember it,The last claim,Phone in hand
+94,BIZ-009,1 · Remember it,Business Process,Remember it,Is our category eligible for ChatGPT ads?,Two monitors
+95,STU-008,1 · Remember it,Students,Remember it,Peer review prep,Phone in hand
+96,AGC-004,1 · Remember it,Agentic Coding,Remember it,Why was the library upgrade rolled back?,Two monitors
+97,STA-009,1 · Remember it,Business Startup,Remember it,Mileage,Phone in hand
+98,STU-009,1 · Remember it,Students,Remember it,Where's that table?,Take a picture
+99,HOM-009,1 · Remember it,Home Ownership,Remember it,Who we actually call,Phone in hand
+100,WRI-004,1 · Remember it,Book Writing,Remember it,Which day does the mail come?,Laptop
+101,INV-009,1 · Remember it,Home Inventory,Remember it,The renewal notice,Phone in hand
+102,FRE-004,1 · Remember it,Client Projects,Remember it,Who owns the work?,Laptop
+103,BOA-004,1 · Remember it,Boats,Remember it,Coolant,Phone in hand
+104,EQP-004,1 · Remember it,Heavy Equipment,Remember it,Fuel in September,Take a picture
+105,REN-008,1 · Remember it,Renovations,Remember it,The tile check,Phone in hand
+106,SAL-004,1 · Remember it,Sales,Remember it,What's in the sample kit?,Take a picture
+107,DEA-004,1 · Remember it,Deals,Remember it,The seller's story,Phone in hand
+108,AIP-004,1 · Remember it,AI Power Users,Remember it,"Switching AIs, same records",Two monitors
+109,REN-009,1 · Remember it,Renovations,Remember it,Contractor site rules,Phone in hand
+110,FAM-005,1 · Remember it,Estate Records,Remember it,The bill nobody mails,Take a picture
+111,LAN-004,1 · Remember it,Rental Property,Remember it,The filter swap,Phone in hand
+112,BIZ-010,1 · Remember it,Business Process,Remember it,Where should the ad send people?,Two monitors
+113,COL-004,1 · Remember it,Collections,Remember it,What's off-site?,Phone in hand
+114,STA-010,1 · Remember it,Business Startup,Remember it,The camera warranty,Take a picture
+115,HOA-004,1 · Remember it,HOA & Boards,Remember it,Fence height,Phone in hand
+116,STU-010,1 · Remember it,Students,Remember it,Grades so far,Laptop
+117,VEH-004,1 · Remember it,RVs,Remember it,Tire pressure and lug nuts,Phone in hand
+118,HOB-004,1 · Remember it,Gardening,Remember it,The garlic,Phone in hand
+119,INV-010,1 · Remember it,Home Inventory,Remember it,"What's left off, and why",Phone in hand
+120,HOM-010,1 · Remember it,Home Ownership,Remember it,For the insurance agent,Phone in hand
+121,REN-010,1 · Remember it,Renovations,Remember it,The bathroom's out for a month,Phone in hand
+122,MOV-005,1 · Remember it,Moving,Remember it,School paperwork,Phone in hand
+123,HOA-011,2 · Plans and changes,HOA & Boards,Map it out,The officer handoff,Laptop
+124,MOV-031,2 · Plans and changes,Moving,Change it once,The move slips two weeks,Phone + laptop
+125,STA-031,2 · Plans and changes,Business Startup,Change it once,Moving out of the house,Laptop
+126,BIZ-031,2 · Plans and changes,Business Process,Change it once,A claim gets pulled,Phone + laptop
+127,INV-031,2 · Plans and changes,Home Inventory,Change it once,Moving the chair,Phone in hand
+128,REN-031,2 · Plans and changes,Renovations,Change it once,The subfloor is rotten,Take a picture
+129,HOM-031,2 · Plans and changes,Home Ownership,Change it once,Switching propane companies,Phone in hand
+130,STU-031,2 · Plans and changes,Students,Change it once,Moving tenants into section 4,Laptop
+131,BIZ-011,2 · Plans and changes,Business Process,Map it out,"The campaign, mapped before production",Two monitors
+132,STA-011,2 · Plans and changes,Business Startup,Map it out,"The business, mapped before launch",Laptop
+133,INV-011,2 · Plans and changes,Home Inventory,Map it out,The whole house in one afternoon,Take a picture
+134,HOM-011,2 · Plans and changes,Home Ownership,Map it out,"The garage doors, before calling anyone",Laptop
+135,AGC-031,2 · Plans and changes,Agentic Coding,Change it once,Maya decides the Etsy question,Phone + laptop
+136,STU-011,2 · Plans and changes,Students,Map it out,"The paper, mapped before drafting",Laptop
+137,FRE-031,2 · Plans and changes,Client Projects,Change it once,The sign feedback slips,Phone in hand
+138,BOA-031,2 · Plans and changes,Boats,Change it once,Moving the home port,Laptop
+139,COL-031,2 · Plans and changes,Collections,Change it once,Moving bottles to the cabinet,Phone in hand
+140,REN-011,2 · Plans and changes,Renovations,Map it out,"The whole remodel, before the first bid",Laptop
+141,DEA-031,2 · Plans and changes,Deals,Change it once,Taxes get reassessed,Phone + laptop
+142,WRI-031,2 · Plans and changes,Book Writing,Change it once,Moving the wreck to 1904,Laptop
+143,FAM-031,2 · Plans and changes,Estate Records,Change it once,The older son moves away,Phone in hand
+144,LAN-031,2 · Plans and changes,Rental Property,Change it once,The tenant gives notice,Phone + laptop
+145,EQP-031,2 · Plans and changes,Heavy Equipment,Change it once,The seep becomes a repair,Phone in hand
+146,VEH-031,2 · Plans and changes,RVs,Change it once,Service moves after pickup,Laptop
+147,HOB-031,2 · Plans and changes,Gardening,Change it once,Dropping Brandywine,Phone in hand
+148,SAL-031,2 · Plans and changes,Sales,Change it once,The price goes up,Two monitors
+149,STA-032,2 · Plans and changes,Business Startup,Change it once,Hiring an employee,Laptop
+150,BIZ-032,2 · Plans and changes,Business Process,Change it once,The budget split changes,Two monitors
+151,INV-032,2 · Plans and changes,Home Inventory,Change it once,Selling the bunk bed,Phone in hand
+152,STU-032,2 · Plans and changes,Students,Change it once,Finding the committee minutes,Laptop
+153,REN-032,2 · Plans and changes,Renovations,Change it once,The back wall is an exterior wall,Phone in hand
+154,BIZ-012,2 · Plans and changes,Business Process,Map it out,One record per asset,Two monitors
+155,HOM-032,2 · Plans and changes,Home Ownership,Change it once,A new water heater,Phone in hand
+156,STA-012,2 · Plans and changes,Business Startup,Map it out,"Getting legal, step by step",Laptop
+157,BIZ-033,2 · Plans and changes,Business Process,Change it once,The price changes,Two monitors
+158,HOM-012,2 · Plans and changes,Home Ownership,Map it out,"One spring visit, three jobs",Laptop
+159,INV-033,2 · Plans and changes,Home Inventory,Change it once,A burst pipe in Bedroom 3,Take a picture
+160,STU-012,2 · Plans and changes,Students,Map it out,The last ten days,Laptop
+161,AGC-011,2 · Plans and changes,Agentic Coding,Map it out,"The sprint, mapped before a single prompt",Two monitors
+162,STA-033,2 · Plans and changes,Business Startup,Change it once,Electing S corp next year,Laptop
+163,STU-033,2 · Plans and changes,Students,Change it once,The deadline moves up,Phone + laptop
+164,HOM-033,2 · Plans and changes,Home Ownership,Change it once,The garage doors get approved,Laptop
+165,DEA-011,2 · Plans and changes,Deals,Map it out,"The underwriting, built before the offer",Two monitors
+166,REN-012,2 · Plans and changes,Renovations,Map it out,Comparing bids the right way,Laptop
+167,HOA-031,2 · Plans and changes,HOA & Boards,Change it once,Paving slips to May,Phone + laptop
+168,BOA-011,2 · Plans and changes,Boats,Map it out,"Spring 2027, before launch",Laptop
+169,SAL-011,2 · Plans and changes,Sales,Map it out,"The territory, planned before calling anyone",Two monitors
+170,FRE-011,2 · Plans and changes,Client Projects,Map it out,"The project, mapped at kickoff",Laptop
+171,BIZ-013,2 · Plans and changes,Business Process,Map it out,The ChatGPT brief,Two monitors
+172,REN-033,2 · Plans and changes,Renovations,Change it once,Choosing the sage vanity,Laptop
+173,BIZ-034,2 · Plans and changes,Business Process,Change it once,A new market,Two monitors
+174,HOB-011,2 · Plans and changes,Gardening,Map it out,"The 2027 season, before ordering seed",Laptop
+175,REN-013,2 · Plans and changes,Renovations,Map it out,Demolition-day checklist,Phone in hand
+176,INV-012,2 · Plans and changes,Home Inventory,Map it out,Filling the gaps,Laptop
+177,REN-034,2 · Plans and changes,Renovations,Change it once,Medicine cabinet instead of a mirror,Phone in hand
+178,LAN-011,2 · Plans and changes,Rental Property,Map it out,"The renewal decision, laid out",Laptop
+179,BIZ-014,2 · Plans and changes,Business Process,Map it out,The review checklist,Two monitors
+180,WRI-011,2 · Plans and changes,Book Writing,Map it out,"The book, mapped before revising",Laptop
+181,INV-014,2 · Plans and changes,Home Inventory,Map it out,Contents vs. the house,Phone in hand
+182,STA-013,2 · Plans and changes,Business Startup,Map it out,The compliance year,Laptop
+183,BIZ-035,2 · Plans and changes,Business Process,Change it once,A new Brand Lead,Two monitors
+184,HOM-013,2 · Plans and changes,Home Ownership,Map it out,Sorting out the old records,Laptop
+185,REN-035,2 · Plans and changes,Renovations,Change it once,The inspection fails,Phone + laptop
+186,STU-013,2 · Plans and changes,Students,Map it out,The research question to the thesis,Laptop
+187,HOM-035,2 · Plans and changes,Home Ownership,Change it once,The septic gets pumped,Phone in hand
+188,STA-034,2 · Plans and changes,Business Startup,Change it once,Changing banks,Laptop
+189,AGC-032,2 · Plans and changes,Agentic Coding,Change it once,A class price changes,Two monitors
+190,HOM-034,2 · Plans and changes,Home Ownership,Change it once,A new HVAC company,Laptop
+191,COL-032,2 · Plans and changes,Collections,Change it once,Closing a locker,Phone in hand
+192,STU-034,2 · Plans and changes,Students,Change it once,Dropping a section,Laptop
+193,DEA-032,2 · Plans and changes,Deals,Change it once,The lender caps the loan,Two monitors
+194,STA-014,2 · Plans and changes,Business Startup,Map it out,Year-end close,Laptop
+195,FAM-032,2 · Plans and changes,Estate Records,Change it once,Moving the fireproof box,Take a picture
+196,HOM-014,2 · Plans and changes,Home Ownership,Map it out,The maintenance year,Laptop
+197,HOB-032,2 · Plans and changes,Gardening,Change it once,A late frost,Phone in hand
+198,STU-014,2 · Plans and changes,Students,Map it out,The source plan,Laptop
+199,MOV-032,2 · Plans and changes,Moving,Change it once,The house sells fast,Phone + laptop
+200,STA-035,2 · Plans and changes,Business Startup,Change it once,Raising the half-day rate,Laptop
+201,SAL-032,2 · Plans and changes,Sales,Change it once,Lead time doubles,Phone + laptop
+202,FAM-011,2 · Plans and changes,Estate Records,Map it out,"Building the whole record, before starting",Laptop
+203,BIZ-015,2 · Plans and changes,Business Process,Map it out,Onboarding an agency,Two monitors
+204,STU-035,2 · Plans and changes,Students,Change it once,Ochoa's page is wrong,Laptop
+205,BIZ-036,2 · Plans and changes,Business Process,Change it once,Dropping Google AI,Two monitors
+206,BOA-032,2 · Plans and changes,Boats,Change it once,A longer season,Laptop
+207,STA-036,2 · Plans and changes,Business Startup,Change it once,Losing a monthly client,Phone in hand
+208,FRE-032,2 · Plans and changes,Client Projects,Change it once,Instagram templates approved,Laptop
+209,INV-036,2 · Plans and changes,Home Inventory,Change it once,Replacing the washer,Phone in hand
+210,VEH-011,2 · Plans and changes,RVs,Map it out,"The 2027 season, start to finish",Laptop
+211,REN-036,2 · Plans and changes,Renovations,Change it once,Tile delayed a week,Phone + laptop
+212,EQP-032,2 · Plans and changes,Heavy Equipment,Change it once,Moving the machine to another state,Laptop
+213,BIZ-016,2 · Plans and changes,Business Process,Map it out,The product page rewrite,Two monitors
+214,HOA-012,2 · Plans and changes,HOA & Boards,Map it out,"The paving project, start to finish",Laptop
+215,INV-016,2 · Plans and changes,Home Inventory,Map it out,A list for the movers,Phone + laptop
+216,LAN-032,2 · Plans and changes,Rental Property,Change it once,Raising the rent,Laptop
+217,HOM-016,2 · Plans and changes,Home Ownership,Map it out,When the power goes out,Phone in hand
+218,INV-035,2 · Plans and changes,Home Inventory,Change it once,Adding the wine,Laptop
+219,AGC-012,2 · Plans and changes,Agentic Coding,Map it out,Don't start until it's outlined,Two monitors
+220,STA-015,2 · Plans and changes,Business Startup,Map it out,The client process,Laptop
+221,BOA-012,2 · Plans and changes,Boats,Map it out,The last season under warranty,Phone in hand
+222,HOM-015,2 · Plans and changes,Home Ownership,Map it out,Ready for winter,Laptop
+223,DEA-012,2 · Plans and changes,Deals,Map it out,The 45-day plan,Two monitors
+224,STU-015,2 · Plans and changes,Students,Map it out,The final checklist,Laptop
+225,EQP-012,2 · Plans and changes,Heavy Equipment,Map it out,"The seep, planned",Phone in hand
+226,WRI-032,2 · Plans and changes,Book Writing,Change it once,Walter becomes a Navy signalman,Laptop
+227,SAL-012,2 · Plans and changes,Sales,Map it out,The weekly routine,Two monitors
+228,HOM-036,2 · Plans and changes,Home Ownership,Change it once,Selling the house,Laptop
+229,BIZ-037,2 · Plans and changes,Business Process,Change it once,A new product,Two monitors
+230,STU-036,2 · Plans and changes,Students,Change it once,No figure after all,Laptop
+231,BIZ-017,2 · Plans and changes,Business Process,Map it out,"Budget rules, mapped",Two monitors
+232,STA-016,2 · Plans and changes,Business Startup,Map it out,Pricing for 2027,Laptop
+233,REN-017,2 · Plans and changes,Renovations,Map it out,Waterproofing done right,Phone in hand
+234,VEH-032,2 · Plans and changes,RVs,Change it once,Acadia dates change,Laptop
+235,REN-016,2 · Plans and changes,Renovations,Map it out,The finishes still to order,Laptop
+236,STU-016,2 · Plans and changes,Students,Map it out,The timeline of events,Laptop
+237,EQP-011,2 · Plans and changes,Heavy Equipment,Map it out,"The PM program, all of it",Laptop
+238,INV-015,2 · Plans and changes,Home Inventory,Map it out,The proof we have,Laptop
+239,WRI-012,2 · Plans and changes,Book Writing,Map it out,The revision plan,Laptop
+240,FRE-012,2 · Plans and changes,Client Projects,Map it out,The change process,Laptop
+241,COL-012,2 · Plans and changes,Collections,Map it out,Cellar housekeeping for 2027,Laptop
+242,REN-015,2 · Plans and changes,Renovations,Map it out,"Tile, from layout to grout",Laptop
+243,FAM-012,2 · Plans and changes,Estate Records,Map it out,The family walkthrough,Laptop
+244,HOB-012,2 · Plans and changes,Gardening,Map it out,The tomato plan,Laptop
+245,INV-034,2 · Plans and changes,Home Inventory,Change it once,Redoing the office built-ins,Laptop
+246,HOA-032,2 · Plans and changes,HOA & Boards,Change it once,Switching pool vendors,Laptop
+247,MOV-012,2 · Plans and changes,Moving,Map it out,The declutter roadmap,Laptop
+248,LAN-012,2 · Plans and changes,Rental Property,Map it out,The turnover checklist,Laptop
+249,VEH-012,2 · Plans and changes,RVs,Map it out,Plan my spring,Laptop
+250,MOV-011,2 · Plans and changes,Moving,Map it out,The whole move on one page,Laptop
+251,COL-011,2 · Plans and changes,Collections,Map it out,Getting the cellar into records,Laptop
+252,STA-037,2 · Plans and changes,Business Startup,Change it once,A new accountant,Laptop
+253,INV-037,2 · Plans and changes,Home Inventory,Change it once,Moving house,Laptop
+254,HOM-037,2 · Plans and changes,Home Ownership,Change it once,Changing insurers,Laptop
+255,REN-037,2 · Plans and changes,Renovations,Change it once,Adding heated floors back,Laptop
+256,STU-037,2 · Plans and changes,Students,Change it once,The thesis needs 'faster' defined,Laptop
+257,REN-014,2 · Plans and changes,Renovations,Map it out,"The schedule, end to end",Laptop
+258,STA-017,2 · Plans and changes,Business Startup,Map it out,The startup budget,Laptop
+259,INV-017,2 · Plans and changes,Home Inventory,Map it out,Room by room for an adjuster,Laptop
+260,HOM-017,2 · Plans and changes,Home Ownership,Map it out,The well and the water,Laptop
+261,INV-013,2 · Plans and changes,Home Inventory,Map it out,Questions for the agent,Laptop
+262,STU-017,2 · Plans and changes,Students,Map it out,"Chicago style, once",Laptop
+263,COL-041,3 · The bigger payoff,Collections,Connect the dots,Value vs. protection,Laptop
+264,DEA-021,3 · The bigger payoff,Deals,Stay on course,A different deal on the market,Phone in hand
+265,SAL-051,3 · The bigger payoff,Sales,Check the work,The Cobblestone quote,Two monitors
+266,STA-051,3 · The bigger payoff,Business Startup,Check the work,A proposal before it goes out,Laptop
+267,BIZ-051,3 · The bigger payoff,Business Process,Check the work,The draft ad copy,Two monitors
+268,INV-051,3 · The bigger payoff,Home Inventory,Check the work,The adjuster's list,Laptop
+269,HOM-051,3 · The bigger payoff,Home Ownership,Check the work,The septic invoice,Take a picture
+270,REN-051,3 · The bigger payoff,Renovations,Check the work,Change order 3,Laptop
+271,BIZ-041,3 · The bigger payoff,Business Process,Connect the dots,"All our campaigns, ranked",Two monitors
+272,STU-051,3 · The bigger payoff,Students,Check the work,My draft paragraph against the sources,Laptop
+273,BIZ-021,3 · The bigger payoff,Business Process,Stay on course,The TikTok trend,Phone in hand
+274,INV-041,3 · The bigger payoff,Home Inventory,Connect the dots,How much of this is a guess?,Laptop
+275,STA-021,3 · The bigger payoff,Business Startup,Stay on course,Logo redesign,Phone in hand
+276,REN-041,3 · The bigger payoff,Renovations,Connect the dots,The budget gap,Laptop
+277,INV-021,3 · The bigger payoff,Home Inventory,Stay on course,Art market research,Phone in hand
+278,STA-041,3 · The bigger payoff,Business Startup,Connect the dots,Where my time goes,Laptop
+279,HOM-021,3 · The bigger payoff,Home Ownership,Stay on course,Smart opener features,Phone in hand
+280,STU-041,3 · The bigger payoff,Students,Connect the dots,The number and its catch,Laptop
+281,REN-021,3 · The bigger payoff,Renovations,Stay on course,"Heated floors, again",Phone in hand
+282,HOM-041,3 · The bigger payoff,Home Ownership,Connect the dots,What you inherited vs. what you know,Laptop
+283,AGC-051,3 · The bigger payoff,Agentic Coding,Check the work,Cursor's build report vs. the sprint,Two monitors
+284,STU-021,3 · The bigger payoff,Students,Stay on course,"A new topic, three weeks out",Laptop
+285,MOV-051,3 · The bigger payoff,Moving,Check the work,The movers' final bill,Phone in hand
+286,WRI-051,3 · The bigger payoff,Book Writing,Check the work,A drafted scene,Laptop
+287,VEH-051,3 · The bigger payoff,RVs,Check the work,The dealer's work order,Take a picture
+288,FAM-051,3 · The bigger payoff,Estate Records,Check the work,The daughter's notes,Laptop
+289,BIZ-052,3 · The bigger payoff,Business Process,Check the work,The ChatGPT ad mockup,Two monitors
+290,EQP-051,3 · The bigger payoff,Heavy Equipment,Check the work,The dealer's seep invoice,Laptop
+291,BIZ-042,3 · The bigger payoff,Business Process,Connect the dots,"Specs flopped, then worked",Two monitors
+292,BOA-051,3 · The bigger payoff,Boats,Check the work,The yard's spring invoice,Laptop
+293,HOM-042,3 · The bigger payoff,Home Ownership,Connect the dots,A winter outage,Phone in hand
+294,FRE-051,3 · The bigger payoff,Client Projects,Check the work,The final invoice,Laptop
+295,BIZ-022,3 · The bigger payoff,Business Process,Stay on course,The sensational creator video,Two monitors
+296,STA-052,3 · The bigger payoff,Business Startup,Check the work,A client invoice,Laptop
+297,INV-022,3 · The bigger payoff,Home Inventory,Stay on course,Photographing every book,Take a picture
+298,HOM-052,3 · The bigger payoff,Home Ownership,Check the work,This year's well test,Laptop
+299,STA-022,3 · The bigger payoff,Business Startup,Stay on course,Gear shopping,Phone in hand
+300,STU-052,3 · The bigger payoff,Students,Check the work,The bibliography draft,Laptop
+301,HOM-022,3 · The bigger payoff,Home Ownership,Stay on course,Solar panels before the septic,Phone in hand
+302,STA-042,3 · The bigger payoff,Business Startup,Connect the dots,Pace vs. goal,Laptop
+303,REN-022,3 · The bigger payoff,Renovations,Stay on course,Curbless after all?,Phone in hand
+304,LAN-051,3 · The bigger payoff,Rental Property,Check the work,The garage door invoice,Laptop
+305,BIZ-053,3 · The bigger payoff,Business Process,Check the work,The size page draft,Two monitors
+306,STU-042,3 · The bigger payoff,Students,Connect the dots,The word count math,Laptop
+307,INV-053,3 · The bigger payoff,Home Inventory,Check the work,The mover's inventory,Phone in hand
+308,REN-052,3 · The bigger payoff,Renovations,Check the work,The second payment request,Laptop
+309,HOM-053,3 · The bigger payoff,Home Ownership,Check the work,The propane bill,Take a picture
+310,HOA-051,3 · The bigger payoff,HOA & Boards,Check the work,The paving notice,Laptop
+311,BIZ-043,3 · The bigger payoff,Business Process,Connect the dots,The discount's hidden cost,Two monitors
+312,STU-022,3 · The bigger payoff,Students,Stay on course,Reading one more book,Laptop
+313,AGC-041,3 · The bigger payoff,Agentic Coding,Connect the dots,Decisions that don't reach the work,Two monitors
+314,STA-053,3 · The bigger payoff,Business Startup,Check the work,The accountant's estimate,Laptop
+315,DEA-051,3 · The bigger payoff,Deals,Check the work,The broker's pro forma,Two monitors
+316,INV-052,3 · The bigger payoff,Home Inventory,Check the work,The renewal declarations,Laptop
+317,SAL-041,3 · The bigger payoff,Sales,Connect the dots,"Fast deal, slow deal",Two monitors
+318,STU-053,3 · The bigger payoff,Students,Check the work,A quote check,Laptop
+319,BIZ-023,3 · The bigger payoff,Business Process,Stay on course,Discount temptation,Two monitors
+320,STA-043,3 · The bigger payoff,Business Startup,Connect the dots,Ads vs. referrals,Laptop
+321,INV-023,3 · The bigger payoff,Home Inventory,Stay on course,Redecorating the Great Room,Phone in hand
+322,HOM-043,3 · The bigger payoff,Home Ownership,Connect the dots,Everything overdue,Laptop
+323,STA-023,3 · The bigger payoff,Business Startup,Stay on course,S corp research,Phone in hand
+324,STU-043,3 · The bigger payoff,Students,Connect the dots,The counterargument chain,Laptop
+325,HOM-023,3 · The bigger payoff,Home Ownership,Stay on course,Shopping for a new softener,Phone in hand
+326,BOA-041,3 · The bigger payoff,Boats,Connect the dots,"Fewer gallons, bigger bill",Laptop
+327,REN-023,3 · The bigger payoff,Renovations,Stay on course,"Handmade tile, again",Phone in hand
+328,FRE-041,3 · The bigger payoff,Client Projects,Connect the dots,Where the hours went,Laptop
+329,BIZ-054,3 · The bigger payoff,Business Process,Check the work,The Reels cut,Two monitors
+330,HOB-051,3 · The bigger payoff,Gardening,Check the work,The seed cart,Laptop
+331,REN-054,3 · The bigger payoff,Renovations,Check the work,The tile delivery slip,Take a picture
+332,HOB-041,3 · The bigger payoff,Gardening,Connect the dots,The seed you're about to buy twice,Laptop
+333,BIZ-044,3 · The bigger payoff,Business Process,Connect the dots,Engagement vs. trust,Two monitors
+334,HOA-041,3 · The bigger payoff,HOA & Boards,Connect the dots,Reserves after the road,Laptop
+335,BIZ-024,3 · The bigger payoff,Business Process,Stay on course,Redesigning the logo,Two monitors
+336,LAN-041,3 · The bigger payoff,Rental Property,Connect the dots,What a turnover really costs,Laptop
+337,STA-024,3 · The bigger payoff,Business Startup,Stay on course,Trademark rabbit hole,Phone in hand
+338,REN-053,3 · The bigger payoff,Renovations,Check the work,The final invoice,Laptop
+339,INV-024,3 · The bigger payoff,Home Inventory,Stay on course,Shoe-by-shoe,Phone in hand
+340,REN-043,3 · The bigger payoff,Renovations,Connect the dots,Everything that waits on demolition,Laptop
+341,HOM-024,3 · The bigger payoff,Home Ownership,Stay on course,Roof materials,Phone in hand
+342,REN-042,3 · The bigger payoff,Renovations,Connect the dots,The owner allowance is almost gone,Laptop
+343,BIZ-055,3 · The bigger payoff,Business Process,Check the work,The weekly report,Two monitors
+344,STU-023,3 · The bigger payoff,Students,Stay on course,Formatting the title page,Laptop
+345,REN-024,3 · The bigger payoff,Renovations,Stay on course,Mirror research instead of the vanity,Phone in hand
+346,STA-054,3 · The bigger payoff,Business Startup,Check the work,The business card statement,Laptop
+347,INV-055,3 · The bigger payoff,Home Inventory,Check the work,The repair quote,Phone in hand
+348,HOM-054,3 · The bigger payoff,Home Ownership,Check the work,The spring HVAC invoice,Laptop
+349,REN-055,3 · The bigger payoff,Renovations,Check the work,The shower head before ordering,Phone in hand
+350,STU-054,3 · The bigger payoff,Students,Check the work,The AI-use note,Laptop
+351,AGC-021,3 · The bigger payoff,Agentic Coding,Stay on course,Switching frameworks mid-sprint,Two monitors
+352,STA-044,3 · The bigger payoff,Business Startup,Connect the dots,The underpriced brand kit,Laptop
+353,BOA-021,3 · The bigger payoff,Boats,Stay on course,"A bigger boat, already?",Phone in hand
+354,HOM-044,3 · The bigger payoff,Home Ownership,Connect the dots,The downspout keeps coming off,Laptop
+355,COL-021,3 · The bigger payoff,Collections,Stay on course,Auction browsing,Phone in hand
+356,STU-044,3 · The bigger payoff,Students,Connect the dots,How the thesis changed,Laptop
+357,DEA-041,3 · The bigger payoff,Deals,Connect the dots,Price vs. value,Two monitors
+358,VEH-041,3 · The bigger payoff,RVs,Connect the dots,The squeak that slipped through,Laptop
+359,EQP-021,3 · The bigger payoff,Heavy Equipment,Stay on course,A second machine,Phone in hand
+360,INV-043,3 · The bigger payoff,Home Inventory,Connect the dots,The limit vs. the list,Laptop
+361,HOA-021,3 · The bigger payoff,HOA & Boards,Stay on course,The holiday lights debate,Phone in hand
+362,STU-024,3 · The bigger payoff,Students,Stay on course,Rewriting the thesis again,Laptop
+363,MOV-021,3 · The bigger payoff,Moving,Stay on course,Soccer leagues before a place to live,Phone in hand
+364,STA-055,3 · The bigger payoff,Business Startup,Check the work,A client contract edit,Laptop
+365,LAN-021,3 · The bigger payoff,Rental Property,Stay on course,Redecorating the rental,Phone in hand
+366,HOM-055,3 · The bigger payoff,Home Ownership,Check the work,The garage door quote,Laptop
+367,VEH-021,3 · The bigger payoff,RVs,Stay on course,A bigger Airstream,Phone in hand
+368,STU-055,3 · The bigger payoff,Students,Check the work,The footnotes,Laptop
+369,SAL-021,3 · The bigger payoff,Sales,Stay on course,Researching every roaster's Instagram,Phone in hand
+370,INV-044,3 · The bigger payoff,Home Inventory,Connect the dots,What the deductible means for small losses,Laptop
+371,BIZ-045,3 · The bigger payoff,Business Process,Connect the dots,What changed a decision,Two monitors
+372,FRE-021,3 · The bigger payoff,Client Projects,Stay on course,Website mockups nobody asked for,Laptop
+373,BIZ-025,3 · The bigger payoff,Business Process,Stay on course,"Microsoft, more budget?",Two monitors
+374,MOV-041,3 · The bigger payoff,Moving,Connect the dots,The housing budget doesn't fit,Laptop
+375,INV-025,3 · The bigger payoff,Home Inventory,Stay on course,Wine valuations,Phone in hand
+376,HOB-021,3 · The bigger payoff,Gardening,Stay on course,The catalog rabbit hole,Laptop
+377,HOM-025,3 · The bigger payoff,Home Ownership,Stay on course,Barn renovation dreams,Phone in hand
+378,COL-051,3 · The bigger payoff,Collections,Check the work,The locker statement,Laptop
+379,REN-025,3 · The bigger payoff,Renovations,Stay on course,Paint colors,Phone in hand
+380,INV-054,3 · The bigger payoff,Home Inventory,Check the work,The appraisal report,Laptop
+381,BIZ-056,3 · The bigger payoff,Business Process,Check the work,The product page,Two monitors
+382,EQP-041,3 · The bigger payoff,Heavy Equipment,Connect the dots,"Same circuit, twice",Laptop
+383,HOM-056,3 · The bigger payoff,Home Ownership,Check the work,The generator service ticket,Take a picture
+384,STA-045,3 · The bigger payoff,Business Startup,Connect the dots,Booked but not done,Laptop
+385,INV-045,3 · The bigger payoff,Home Inventory,Connect the dots,The renewal raised one number,Laptop
+386,HOM-045,3 · The bigger payoff,Home Ownership,Connect the dots,One trip for the HVAC tech,Laptop
+387,REN-045,3 · The bigger payoff,Renovations,Connect the dots,"Three different ""after"" dates",Laptop
+388,STU-045,3 · The bigger payoff,Students,Connect the dots,What's unchecked,Laptop
+389,REN-044,3 · The bigger payoff,Renovations,Connect the dots,The vanity deadline and the finish week,Laptop
+390,STA-025,3 · The bigger payoff,Business Startup,Stay on course,Website tweaks,Laptop
+391,FAM-021,3 · The bigger payoff,Estate Records,Stay on course,The scanner rabbit hole,Laptop
+392,INV-042,3 · The bigger payoff,Home Inventory,Connect the dots,The biggest guesses,Laptop
+393,WRI-041,3 · The bigger payoff,Book Writing,Connect the dots,What did we already fix?,Laptop
+394,STU-025,3 · The bigger payoff,Students,Stay on course,Down a research rabbit hole,Laptop
+395,FAM-041,3 · The bigger payoff,Estate Records,Connect the dots,It all runs through one person,Laptop
+396,STA-056,3 · The bigger payoff,Business Startup,Check the work,The insurance renewal,Laptop
+397,INV-056,3 · The bigger payoff,Home Inventory,Check the work,The claim form,Laptop
+398,WRI-021,3 · The bigger payoff,Book Writing,Stay on course,"A sequel, already",Laptop
+399,REN-056,3 · The bigger payoff,Renovations,Check the work,The electrician's plan,Laptop
+400,STU-056,3 · The bigger payoff,Students,Check the work,The peer reviewer's comments,Laptop
