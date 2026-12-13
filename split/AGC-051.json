@@ -1,0 +1,214 @@
+{
+  "id": "AGC-051",
+  "item": "Fernwood Studio",
+  "link": "prosimulo.ai/website-relaunch",
+  "title": "Cursor's build report vs. the sprint",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "The agent says done. Done against what?",
+      "h2": "Script 1's three checks.",
+      "body": [
+        "No page at $65, the blue-rim mug, and a check that fails on a hard-coded price."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save Script 1's acceptance checks."
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "One price file for session pages, the calendar, the cart and the shop.",
+              "No page shows $65. The mug check stays open until the price is confirmed."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The report"
+          ],
+          [
+            "user",
+            "Check this build report against Script 1's acceptance checks."
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "If it doesn't mention the mug, that check is still open."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Script 1 is saved.",
+      "h2": "One price file, three checks.",
+      "body": [
+        "The report has to name each check, including the mug."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Script 1"
+          ],
+          [
+            "user",
+            "One data file is the only source of prices for session pages, the calendar, the cart and the shop."
+          ],
+          [
+            "user",
+            "No page shows $65. The mug must match the spreadsheet. A hard-coded test price must fail the check."
+          ]
+        ],
+        [
+          [
+            "user",
+            "The blue-rim mug price is still waiting on a confirmation."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "The build report is in.",
+      "h2": "Check it against Script 1.",
+      "body": [
+        "Done only counts if the report names the checks."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Script 1"
+          ],
+          [
+            "user",
+            "Acceptance: no $65, the mug, and a failing hard-coded price."
+          ]
+        ],
+        [
+          [
+            "doc",
+            "SCRIPT 1 REPORT",
+            [
+              "Cursor's build report",
+              "Script 1"
+            ]
+          ],
+          [
+            "user",
+            "Cursor's report for Script 1."
+          ]
+        ]
+      ],
+      "label": "The report arrives"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Check the report.",
+      "h2": "The mug check may still be open.",
+      "body": [
+        "If the report doesn't mention the mug, that check isn't done."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SCRIPT 1 REPORT",
+            [
+              "Cursor's build report",
+              "Script 1"
+            ]
+          ],
+          [
+            "user",
+            "Cursor's report for Script 1."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check this build report against Script 1's acceptance checks."
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Script 1's acceptance checks: no page shows $65; the blue-rim mug matches the spreadsheet once Theo confirms which price is right; the check fails when a test price is hard-coded.\nThe report should say the price data file is now the only source for session pages, the calendar, the cart and the shop, and show the check failing on a hard-coded test price.\nIf it doesn't mention the mug, that check is still open."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "What do I tell Cursor?",
+      "h2": "Report each check.",
+      "body": [
+        "No $65, the mug once the price is confirmed, and the hard-coded failure."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The check"
+          ],
+          [
+            "user",
+            "Check this build report against Script 1's acceptance checks."
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "If it doesn't mention the mug, that check is still open."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What do I tell Cursor?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Report each acceptance check separately: no page shows $65; the blue-rim mug price, once Theo confirms $40 or $42; and the check failing on a hard-coded test price.\nReport back in chat so Claude can save the results."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

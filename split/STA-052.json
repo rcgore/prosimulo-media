@@ -1,0 +1,164 @@
+{
+  "id": "STA-052",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "A client invoice",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Invoice ready. Did you add the extra images?",
+      "h2": "Six extras, and no charge.",
+      "body": [
+        "Extras are $25 each. Six of them would be $150."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the price for extra images."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Extra edited images are $25 each.",
+              "A half day includes up to 15 edited images, at $650."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What do we charge for extra images?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "$25 per extra edited image."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The price list is saved.",
+      "h2": "Extras are $25.",
+      "body": [
+        "A half day is $650 and includes up to 15 edited images."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The price list"
+          ],
+          [
+            "user",
+            "Extra edited images are $25 each."
+          ],
+          [
+            "user",
+            "A half day, up to 15 edited images, is $650."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "The invoice is ready.",
+      "h2": "Six extras, no charge.",
+      "body": [
+        "Cove's shoot had six extras. The draft doesn't bill them."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "INVOICE",
+            [
+              "6 extra images",
+              "No charge"
+            ]
+          ],
+          [
+            "user",
+            "Invoice: 6 extra images, no charge."
+          ]
+        ]
+      ],
+      "label": "The invoice"
+    },
+    {
+      "template": "Laptop",
+      "h1": "What do extras cost?",
+      "h2": "Six would be $150.",
+      "body": [
+        "Cove's shoot had six extras at $25."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What do we charge for extra images?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "$25 per extra edited image.\nSix extras would be $150.\nCove's shoot had six extras at $25."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "How many images in a half day?",
+      "h2": "Up to 15.",
+      "body": [
+        "The six extras sit on top of that."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How many images in a half day?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Up to 15 edited images."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

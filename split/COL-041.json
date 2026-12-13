@@ -1,0 +1,156 @@
+{
+  "id": "COL-041",
+  "item": "Wine Collection",
+  "link": "prosimulo.ai/wine-cellar",
+  "title": "Value vs. protection",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "$333,000 of wine. How much is protected?",
+      "h2": "Estimated, and not scheduled.",
+      "body": [
+        "Save the insurance note, then ask how the cellar's value sits against it."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save how the wine is insured to Wine Collection."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "Covered only under the homeowners general personal property limit.",
+              "Not scheduled. The Home Furnishings inventory excludes it."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Compare the cellar's value with how it's insured."
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "Estimated at about $333,375, with $140,370 of it in the two off-site lockers."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Bottles on one side.",
+      "h2": "The insurance note on the other.",
+      "body": [
+        "Racks, a cabinet, and two off-site lockers, saved as they were bought."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Compare the cellar's value with how it's insured."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Value against the coverage.",
+      "h2": "Asked across the records.",
+      "body": [
+        "One question: the estimate, the lockers, and how the wine is insured."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Compare the cellar's value with how it's insured."
+          ]
+        ]
+      ],
+      "label": "The question"
+    },
+    {
+      "template": "Laptop",
+      "h1": "About $333,375 estimated.",
+      "h2": "Not a scheduled policy.",
+      "body": [
+        "A new chat puts the estimate next to the homeowners limit."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Compare the cellar's value with how it's insured."
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "Estimated at about $333,375, with $140,370 of it in the two off-site lockers.\nThe wine is covered only under the homeowners policy's general personal property limit, not scheduled, and the Home Furnishings inventory excludes it."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "How much of it is off-site?",
+      "h2": "124 bottles.",
+      "body": [
+        "About $140,370 of the estimate sits in the two lockers."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Same chat"
+          ],
+          [
+            "user",
+            "How much is off-site?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "124 bottles, about $140,370."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

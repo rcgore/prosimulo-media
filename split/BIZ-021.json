@@ -1,0 +1,208 @@
+{
+  "id": "BIZ-021",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "The TikTok trend",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "A trend is blowing up. Do you jump?",
+      "h2": "Not until you check the plan.",
+      "body": [
+        "Work Trip Ready is $60,000 across three channels. TikTok isn't one of them."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Work Trip Ready plan."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Work Trip Ready: $60,000. Meta Reels $36,000, ChatGPT Ads $15,000, Google AI $9,000.",
+              "TikTok is not in the approved channel list."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Do we jump on this TikTok trend?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "That's still a candidate practice, not approved."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The plan is three channels.",
+      "h2": "$60,000, already approved.",
+      "body": [
+        "Meta Reels, ChatGPT Ads, and Google AI. Nothing else is in the split."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "Work Trip Ready is $60,000: Meta Reels $36,000, ChatGPT Ads $15,000, Google AI $9,000."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The trend is on the phone.",
+      "h2": "Forty messages about jumping.",
+      "body": [
+        "Waypoint 38, a few versions, and every brand already doing it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On the phone"
+          ],
+          [
+            "user",
+            "This TikTok trend is everywhere this week."
+          ],
+          [
+            "user",
+            "Every brand is jumping on it."
+          ],
+          [
+            "user",
+            "We could do one with the Waypoint 38."
+          ],
+          [
+            "user",
+            "Let's shoot a few versions."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ],
+      "label": "The rabbit hole"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Back at the desk.",
+      "h2": "Do we jump on the trend?",
+      "body": [
+        "Only if Northline can take part naturally. It isn't an approved rule."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On the phone"
+          ],
+          [
+            "user",
+            "This TikTok trend is everywhere this week."
+          ],
+          [
+            "user",
+            "Every brand is jumping on it."
+          ],
+          [
+            "user",
+            "We could do one with the Waypoint 38."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Do we jump on this TikTok trend?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Only if Northline can take part naturally and say something meaningful about travel or the product.\nThat's still a candidate practice, not approved.\nStrong platform-native work has kept Northline's voice when it stayed useful, factual and restrained in its claims."
+          ]
+        ]
+      ],
+      "label": "Back on the plan"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Is that an approved rule?",
+      "h2": "No. Still a candidate.",
+      "body": [
+        "The next step is the decision, not another version of the video."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The check"
+          ],
+          [
+            "user",
+            "Do we jump on this TikTok trend?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "That's still a candidate practice, not approved."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is that an approved rule?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "No.\nIt's a candidate practice."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

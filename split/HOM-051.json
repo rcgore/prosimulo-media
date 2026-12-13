@@ -1,0 +1,173 @@
+{
+  "id": "HOM-051",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "The septic invoice",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "The pumper left an invoice.",
+      "h2": "Did they do the right tank?",
+      "body": [
+        "Our tank is 1,000 gallons. The invoice says 1,500."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SEPTIC SYSTEM",
+            [
+              "1,000-gallon concrete tank",
+              "Last pumped August 14, 2023",
+              "$425, Valley Septic"
+            ]
+          ],
+          [
+            "user",
+            "Save the septic system to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "1,000-gallon concrete tank. Lid about 22 ft from the northeast corner.",
+              "Last pumped August 14, 2023 by Valley Septic, $425."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "The invoice"
+          ],
+          [
+            "user",
+            "Check this septic invoice against what we know about our system."
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "It doesn't match: our tank is 1,000 gallons, not 1,500."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "We know the tank.",
+      "h2": "1,000 gallons, $425 last time.",
+      "body": [
+        "Valley Septic pumped it August 14, 2023. The field is behind the barn."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The system"
+          ],
+          [
+            "user",
+            "Septic: 1,000-gallon concrete tank, lid about 22 ft from the northeast corner."
+          ],
+          [
+            "user",
+            "Last pumped August 14, 2023 by Valley Septic, $425."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Take a picture",
+      "h1": "The invoice is in the photo.",
+      "h2": "It says 1,500 gallons.",
+      "body": [
+        "The pumper left it. The tank size is the thing to check."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SEPTIC INVOICE",
+            [
+              "Pumped 1,500-gallon tank",
+              "Left by the pumper"
+            ]
+          ],
+          [
+            "user",
+            "The pumper left this invoice."
+          ]
+        ]
+      ],
+      "label": "The invoice arrives"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Check it against the system.",
+      "h2": "1,000 gallons, not 1,500.",
+      "body": [
+        "Last time, August 14, 2023, Valley Septic charged $425."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check this septic invoice against what we know about our system."
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "It doesn't match: our tank is 1,000 gallons, not 1,500.\nThe last pumping, August 14, 2023 by Valley Septic, was $425."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What do I ask Valley Septic?",
+      "h2": "Which tank, and why 1,500.",
+      "body": [
+        "Ask whether they pumped the 1,000-gallon tank, and why the invoice says 1,500."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Calling them"
+          ],
+          [
+            "user",
+            "What do I ask Valley Septic?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Whether they pumped our 1,000-gallon tank, and why the invoice says 1,500 gallons."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "STA-042",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Pace vs. goal",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "$60,000 goal, $26,000 pace.",
+      "h2": "Seven weeks in.",
+      "body": [
+        "$3,550 received, $2,425 booked. The goal gets reviewed in March."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the pace against the year-one goal."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "$3,550 received in about 7 weeks, plus $2,425 booked.",
+              "Pace about $26,000 a year, against the $60,000 goal. Reviewed in March."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "How does our revenue pace compare with the year-one goal?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "$3,550 received in about 7 weeks, plus $2,425 booked: a pace of about $26,000 a year, against the $60,000 goal."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Received, booked, the goal.",
+      "h2": "All on the laptop.",
+      "body": [
+        "Seven weeks of invoices next to a $60,000 year."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "How does our revenue pace compare with the year-one goal?"
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "How does the pace look?",
+      "h2": "Against $60,000.",
+      "body": [
+        "Received and booked, then the year-one goal."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "How does our revenue pace compare with the year-one goal?"
+          ]
+        ]
+      ],
+      "label": "The question"
+    },
+    {
+      "template": "Laptop",
+      "h1": "$3,550 in. $2,425 booked.",
+      "h2": "About a $26,000 pace.",
+      "body": [
+        "Noted as typical for a first quarter. Reviewed in March."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How does our revenue pace compare with the year-one goal?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "$3,550 received in about 7 weeks, plus $2,425 booked: a pace of about $26,000 a year, against the $60,000 goal.\nYou noted that's typical for a first quarter, and the goal gets reviewed in March."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "What's booked?",
+      "h2": "$2,425, not in yet.",
+      "body": [
+        "The pace counts it. The bank account doesn't, yet."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's booked?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "$2,425."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

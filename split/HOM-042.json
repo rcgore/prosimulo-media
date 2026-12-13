@@ -1,0 +1,160 @@
+{
+  "id": "HOM-042",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "A winter outage",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "A summer outage and a winter one",
+      "h2": "are different problems.",
+      "body": [
+        "August used about 30 gallons with no heating. January adds the furnace."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save what runs on propane in an outage."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Generator, water heater, range and furnace all run on propane.",
+              "August: 14 hours, about 30 gallons, no heating. October fill left the tank at 80%."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Our last outage was in August. What runs on propane, and what would be different in a January outage?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "In January, the furnace would be drawing from the same tank at the same time."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The last outage was August.",
+      "h2": "What changes in January?",
+      "body": [
+        "A phone question, with the power out and the furnace in mind."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The outage"
+          ],
+          [
+            "user",
+            "Our last outage was in August. What runs on propane, and what would be different in a January outage?"
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The furnace joins in.",
+      "h2": "The tank was left at 80%.",
+      "body": [
+        "August used about 30 gallons with no heating. January adds the furnace."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The outage"
+          ],
+          [
+            "user",
+            "Our last outage was in August. What runs on propane, and what would be different in a January outage?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The generator, the water heater and the range all run on propane, and so does the furnace.\nIn August, 14 hours used about 30 gallons with no heating.\nIn January, the furnace would be drawing from the same tank at the same time.\nThe October fill left it at 80%, and the calendar says watch the level in January and February."
+          ]
+        ]
+      ],
+      "label": "The question"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Watch the level.",
+      "h2": "January and February.",
+      "body": [
+        "Same chat: the tank was left at 80% in October."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Same chat"
+          ],
+          [
+            "user",
+            "What should we watch this winter?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The propane level in January and February, as the calendar says, and the generator's Wednesday self-test."
+          ]
+        ]
+      ],
+      "label": "Same chat"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "This winter, two things.",
+      "h2": "The level, and the self-test.",
+      "body": [
+        "January and February for the propane. Wednesday for the generator."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "This winter"
+          ],
+          [
+            "user",
+            "Watch the propane level in January and February."
+          ],
+          [
+            "user",
+            "And the generator's Wednesday self-test."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

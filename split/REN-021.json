@@ -1,0 +1,176 @@
+{
+  "id": "REN-021",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Heated floors, again",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "You already said no to heated floors.",
+      "h2": "You're reading about them again.",
+      "body": [
+        "About $1,150 extra. Revisit only if demolition leaves room."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the decision against a heated floor."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "No electric radiant floor. About $1,150 extra, including a dedicated circuit.",
+              "Revisit only if the budget has room after demolition."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Why did we say no to the heated floor, and when were we going to revisit it?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "About $1,150 extra, including a dedicated circuit, and the existing heat register keeps the small room warm."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The no is already saved.",
+      "h2": "About $1,150, and a circuit.",
+      "body": [
+        "The existing heat register keeps the small room warm."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "No electric radiant floor. About $1,150 extra, including a dedicated circuit."
+          ],
+          [
+            "user",
+            "Revisit only if the budget has room after demolition."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Radiant mats, again.",
+      "h2": "Still reading reviews.",
+      "body": [
+        "A 5 by 8 bathroom, mat or cable, and a smart thermostat."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Radiant mats"
+          ],
+          [
+            "user",
+            "Can you compare radiant floor mats for a 5 x 8 bathroom?"
+          ],
+          [
+            "user",
+            "Mat or loose cable? Which one heats more evenly?"
+          ],
+          [
+            "user",
+            "Do they all need a smart thermostat?"
+          ],
+          [
+            "user",
+            "Let's keep comparing. I'm still reading reviews."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ],
+      "label": "The rabbit hole"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Why did we say no?",
+      "h2": "And when do we revisit?",
+      "body": [
+        "After demolition, and only if the budget has room."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Why did we say no to the heated floor, and when were we going to revisit it?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "About $1,150 extra, including a dedicated circuit, and the existing heat register keeps the small room warm.\nThe plan was to revisit it only if the budget has room after demolition."
+          ]
+        ]
+      ],
+      "label": "Back on the plan"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "So what's next?",
+      "h2": "Demolition on December 7.",
+      "body": [
+        "That's when the subfloor gets checked."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "So what's next?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Demolition on December 7, when the subfloor gets checked."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "WRI-051",
+  "item": "The Lighthouse Keeper's Daughter — Series Bible",
+  "link": "prosimulo.ai/series-bible",
+  "title": "A drafted scene",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The new scene reads great. Is it consistent?",
+      "h2": "Hand, lamp, and her age.",
+      "body": [
+        "In 1909 she is 24, left-handed, and the light is still kerosene."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the continuity rules for the scene."
+          ],
+          [
+            "review",
+            "Ready to save to The Lighthouse Keeper's Daughter — Series Bible",
+            [
+              "Nora writes with her left hand.",
+              "Gull Rock burns kerosene until spring 1911. In 1909 she is 24."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Check this scene against the bible."
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "Three problems. Nora is left-handed."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The rules are already saved.",
+      "h2": "Left hand. Kerosene. Age 24.",
+      "body": [
+        "No electric light at Gull Rock until spring 1911."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The bible"
+          ],
+          [
+            "user",
+            "Nora writes with her left hand."
+          ],
+          [
+            "user",
+            "Gull Rock burns kerosene until spring 1911. In 1909 she is 24."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "The scene is attached.",
+      "h2": "Right-handed, electric, 1909.",
+      "body": [
+        "That's the draft to hold against the bible."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SCENE DRAFT",
+            [
+              "Nora writes right-handed",
+              "Under electric light",
+              "The year is 1909"
+            ]
+          ],
+          [
+            "user",
+            "The new scene."
+          ]
+        ]
+      ],
+      "label": "The scene arrives"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Check it against the bible.",
+      "h2": "Three problems.",
+      "body": [
+        "Left hand, kerosene until 1911, and she is 24 in 1909."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check this scene against the bible."
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "Three problems. Nora is left-handed.\nThere's no electric light at Gull Rock until spring 1911; in 1909 it's kerosene.\nAnd in 1909 she's 24."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "What would she use?",
+      "h2": "A kerosene lamp.",
+      "body": [
+        "Her left hand, and no electric light."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What would she use?"
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "A kerosene lamp, with her left hand."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": "REN-014",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "The schedule, end to end",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A five-week remodel is twenty steps.",
+      "h2": "Each one waits on the last.",
+      "body": [
+        "Save the final schedule, then ask for it from demolition to the glass door."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Demo, rough-in, inspections, membrane, tile, finish, final."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Demolition December 7 (dumpster December 4); rough-in December 8–11; inspections December 14.",
+              "Tile December 17–23. Finish January 4–8. Glass door about January 12."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Walk me through the schedule from demolition to the glass door."
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The glass door is templated after the tile cures and installed about January 12."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Demo through the glass door.",
+      "h2": "The order is still in the chat.",
+      "body": [
+        "What waits on what is packed into one planning line."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Demo, rough-in, inspections, membrane, tile, finish, final."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Save only the final schedule.",
+      "h2": "Then the work can start.",
+      "body": [
+        "One record: demolition December 7 through the glass door about January 12."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the remodel schedule to Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Demolition December 7 (dumpster December 4); rough-in December 8–11; inspections December 14.",
+              "Tile December 17–23. Finish January 4–8. Glass door about January 12."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ],
+      "label": "Saving it"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Demolition to the glass door.",
+      "h2": "The dates are still there.",
+      "body": [
+        "A new chat walks the same order, including the holiday break."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Walk me through the schedule from demolition to the glass door."
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Demolition December 7 (dumpster December 4); rough plumbing and electrical December 8–11; inspections December 14; membrane December 15–16 with a 24-hour flood test; wall and floor tile December 17–23; holiday break; fixtures, vanity, toilet, lighting and paint January 4–8; final inspection January 11.\nThe glass door is templated after the tile cures and installed about January 12."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Ask for the order on site.",
+      "h2": "The dates come back.",
+      "body": [
+        "From the dumpster on December 4 to the glass door about January 12."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On site"
+          ],
+          [
+            "user",
+            "Walk me through the schedule from demolition to the glass door."
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Demolition December 7 (dumpster December 4); rough plumbing and electrical December 8–11; inspections December 14; membrane December 15–16 with a 24-hour flood test; wall and floor tile December 17–23; holiday break; fixtures, vanity, toilet, lighting and paint January 4–8; final inspection January 11."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

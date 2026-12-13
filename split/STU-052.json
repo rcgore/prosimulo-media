@@ -1,0 +1,163 @@
+{
+  "id": "STU-052",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The bibliography draft",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Eleven entries. Did you list twelve?",
+      "h2": "Reyes was dropped.",
+      "body": [
+        "Morrow, Hale, Brandt, Ochoa, and the primary sources. Not Reyes."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the source list."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "11 sources after dropping Reyes. Primary 7, secondary 4.",
+              "Reyes is interesting background but doesn't support the thesis."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Does my bibliography match my source list?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Reyes was dropped."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The source list is saved.",
+      "h2": "Eleven, after Reyes.",
+      "body": [
+        "Seven primary, four secondary, and the paper is near the page limit."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The sources"
+          ],
+          [
+            "user",
+            "11 sources: two extension reports, two interviews, two Gazette issues, the photo file, Morrow, Hale, Brandt, Ochoa."
+          ],
+          [
+            "user",
+            "Reyes was dropped. It doesn't support the thesis."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "The bibliography draft is in.",
+      "h2": "Count the entries.",
+      "body": [
+        "The question is whether it matches the eleven."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "BIBLIOGRAPHY",
+            [
+              "Draft bibliography"
+            ]
+          ],
+          [
+            "user",
+            "My bibliography draft."
+          ]
+        ]
+      ],
+      "label": "The draft arrives"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Does it match the source list?",
+      "h2": "Eleven, and no Reyes.",
+      "body": [
+        "Two extension reports, two interviews, two Gazette issues, the photo file."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Does my bibliography match my source list?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "It should have 11 entries: Morrow, Hale, Brandt, Ochoa, the two extension reports, the two interviews, the two Gazette issues and the photo file.\nReyes was dropped."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Why no Reyes?",
+      "h2": "It doesn't support the thesis.",
+      "body": [
+        "Interesting background, and the paper is near the page limit."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Why no Reyes?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Didn't support the thesis; near the page limit."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

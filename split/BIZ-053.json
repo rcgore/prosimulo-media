@@ -1,0 +1,212 @@
+{
+  "id": "BIZ-053",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "The size page draft",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "The size page says 'fits every airline.'",
+      "h2": "The records say never.",
+      "body": [
+        "21.7 × 14.0 × 9.0 inches, including wheels and handles."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the carry-on size rule."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "21.7 × 14.0 × 9.0 inches, including wheels and handles.",
+              "Never claim Waypoint 38 is accepted by every airline."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The draft"
+          ],
+          [
+            "user",
+            "Check this size page against our records."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Never claim every airline accepts it."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "The size rule is saved.",
+      "h2": "Dimensions, not every airline.",
+      "body": [
+        "Requirements vary by airline, aircraft, route and fare."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The size rule"
+          ],
+          [
+            "user",
+            "21.7 × 14.0 × 9.0 inches, including wheels and handles."
+          ],
+          [
+            "user",
+            "Never claim it is accepted by every airline."
+          ]
+        ],
+        [
+          [
+            "user",
+            "Carry-on requirements vary by airline, aircraft, route and fare."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "The size page is up.",
+      "h2": "One line to check.",
+      "body": [
+        "It says the bag fits every airline."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The size rule"
+          ],
+          [
+            "user",
+            "Never claim every airline accepts it."
+          ]
+        ],
+        [
+          [
+            "doc",
+            "SIZE PAGE",
+            [
+              "fits every airline"
+            ]
+          ],
+          [
+            "user",
+            "The size page draft."
+          ]
+        ]
+      ],
+      "label": "The draft arrives"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Check the page against the records.",
+      "h2": "Use the exact dimensions.",
+      "body": [
+        "And say that requirements vary. Never say every airline."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SIZE PAGE",
+            [
+              "fits every airline"
+            ]
+          ],
+          [
+            "user",
+            "The size page draft."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check this size page against our records."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Use the exact dimensions, 21.7 × 14.0 × 9.0 inches including wheels and handles, with the note that requirements vary by airline, aircraft, route and fare.\nNever claim every airline accepts it."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "What does the size include?",
+      "h2": "Wheels and handles.",
+      "body": [
+        "21.7 × 14.0 × 9.0 inches, with both included."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The check"
+          ],
+          [
+            "user",
+            "Check this size page against our records."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Never claim every airline accepts it."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What does the size include?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Wheels and handles."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

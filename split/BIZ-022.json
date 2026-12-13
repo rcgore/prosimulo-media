@@ -1,0 +1,220 @@
+{
+  "id": "BIZ-022",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "The sensational creator video",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "It got more engagement. It also got more doubt.",
+      "h2": "Can we run it?",
+      "body": [
+        "The decision was not to scale it. Performance doesn't override the claim rules."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the decision on the sensational video."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Do not scale the sensational durability video. Decision: rejected.",
+              "Airport-proof, baggage-handler-proof and indestructible won't be used."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "The sensational creator video got more engagement. Can we run it?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "No."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "The decision is saved.",
+      "h2": "Don't scale it.",
+      "body": [
+        "Engagement doesn't override Durable, Not Indestructible."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Performance does not override the durability rules."
+          ],
+          [
+            "user",
+            "Airport-proof, baggage-handler-proof and indestructible will not be used. Decision: rejected."
+          ]
+        ],
+        [
+          [
+            "user",
+            "The sensational cut drew more doubt along with the engagement."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The video went viral.",
+      "h2": "Everyone's sharing it.",
+      "body": [
+        "More engagement than the factual cut, and a push to make more."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The video"
+          ],
+          [
+            "user",
+            "The creator video went viral."
+          ],
+          [
+            "user",
+            "Way more engagement than the factual cut."
+          ],
+          [
+            "user",
+            "Everyone's sharing it."
+          ],
+          [
+            "user",
+            "Let's get a few more like it."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ],
+      "label": "The rabbit hole"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Back at the desk.",
+      "h2": "Can we run the viral cut?",
+      "body": [
+        "More engagement, more questioning of the claim, weaker trust."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The video"
+          ],
+          [
+            "user",
+            "The creator video went viral."
+          ],
+          [
+            "user",
+            "Way more engagement than the factual cut."
+          ],
+          [
+            "user",
+            "Everyone's sharing it."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "The sensational creator video got more engagement. Can we run it?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "No.\nThe sensational version won more engagement but drew more questioning of the claim and weaker trust feedback.\nThe decision was not to scale it: performance doesn't override Durable, Not Indestructible, and airport-proof, baggage-handler-proof or indestructible implications won't be used."
+          ]
+        ]
+      ],
+      "label": "Back on the plan"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Can we test it again?",
+      "h2": "No. The decision stands.",
+      "body": [
+        "Scaling it was rejected. Those claims won't be adopted."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "The sensational creator video got more engagement. Can we run it?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The decision was not to scale it: performance doesn't override Durable, Not Indestructible, and airport-proof, baggage-handler-proof or indestructible implications won't be used."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Can we test it again?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "No.\nScaling it was rejected; those claims won't be adopted."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

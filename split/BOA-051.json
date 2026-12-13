@@ -1,0 +1,164 @@
+{
+  "id": "BOA-051",
+  "item": "Cool Change",
+  "link": "prosimulo.ai/sabre-45",
+  "title": "The yard's spring invoice",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The spring bill lists work you didn't ask for.",
+      "h2": "Coolant, and bottom paint.",
+      "body": [
+        "The coolant is due in May 2027. The bottom was repainted in October 2025."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save what's due this spring."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "Volvo coolant service due May 2027, 24 months after May 30, 2025.",
+              "Bottom fully repainted October 9, 2025. Inspect antifouling each year."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Check this invoice against what's due."
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "The coolant service matches: it's due May 2027, 24 months after May 30, 2025."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The spring plan is saved.",
+      "h2": "So is the 2025 bottom paint.",
+      "body": [
+        "Inspect antifouling each year. The 2026 inspection records no repaint."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "Book the Volvo two-year coolant service for May 2027."
+          ],
+          [
+            "user",
+            "Bottom fully repainted October 9, 2025. Inspect antifouling each year and renew as needed."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "The yard's invoice is in.",
+      "h2": "Coolant service, bottom paint.",
+      "body": [
+        "One of those is on the plan. The other needs a reason."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SPRING INVOICE",
+            [
+              "Coolant service",
+              "Bottom paint"
+            ]
+          ],
+          [
+            "user",
+            "The yard's spring invoice came in."
+          ]
+        ]
+      ],
+      "label": "The invoice arrives"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Check it against the plan.",
+      "h2": "Coolant matches. Paint doesn't.",
+      "body": [
+        "A full repaint on October 9, 2025, and no repaint in the 2026 inspection."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check this invoice against what's due."
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "The coolant service matches: it's due May 2027, 24 months after May 30, 2025.\nBottom paint doesn't match anything due: the bottom was fully repainted October 9, 2025, the schedule is to inspect antifouling each year and renew as needed, and the September 30, 2026 inspection records no repaint."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "What do I ask the yard?",
+      "h2": "Why the paint, and both engines.",
+      "body": [
+        "What they found, and whether the coolant covers both Volvo D6-440s."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What do I ask the yard?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "Why the bottom needs paint after a full repaint in October 2025, and what they found that calls for it.\nAnd confirm the coolant work covers both Volvo D6-440 engines, as in 2025."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "VEH-051",
+  "item": "Flying Cloud",
+  "link": "prosimulo.ai/airstream",
+  "title": "The dealer's work order",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "The service write-up should list",
+      "h2": "what you asked for.",
+      "body": [
+        "Window gasket, frame sealant, and an anode due at this service."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SERVICE NOTES",
+            [
+              "Annual service, April 6, 2027",
+              "Inspect the front window gasket",
+              "Check the frame sealant",
+              "Anode due at this service"
+            ]
+          ],
+          [
+            "user",
+            "Save what we asked the dealer to check."
+          ],
+          [
+            "review",
+            "Ready to save to Flying Cloud",
+            [
+              "Annual service April 6, 2027. Inspect the front window gasket and the frame sealant.",
+              "Water heater anode is due. The drawer latch is a part to order."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Flying Cloud"
+          ],
+          [
+            "tag",
+            "The work order"
+          ],
+          [
+            "user",
+            "Does the work order cover everything we wanted checked?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "Not all of it."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What we asked for is saved.",
+      "h2": "Window, anode, and the latch.",
+      "body": [
+        "The drawer latch is a part to order, not a dealer line."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The appointment"
+          ],
+          [
+            "user",
+            "Booked April 6, 2027, and asked them to inspect the front window gasket."
+          ],
+          [
+            "user",
+            "They'll check the frame sealant too. The anode is due. The drawer latch is ours to order."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Take a picture",
+      "h1": "The work order is the photo.",
+      "h2": "Annual service, tire rotation.",
+      "body": [
+        "The window, the sealant and the anode aren't on it."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "WORK ORDER",
+            [
+              "Annual service",
+              "Tire rotation"
+            ]
+          ],
+          [
+            "user",
+            "The dealer's work order came in."
+          ]
+        ]
+      ],
+      "label": "The work order"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Does it cover everything?",
+      "h2": "Not all of it.",
+      "body": [
+        "Gasket, frame sealant, and the anode are still missing from the write-up."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Does the work order cover everything we wanted checked?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "Not all of it.\nYou asked the dealer to inspect the front window gasket, and they said they'd check the frame sealant too.\nThe water heater anode is due for replacement at this service.\nThe drawer latch is a part you're ordering yourself."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Anything else to add?",
+      "h2": "The awning arm squeak.",
+      "body": [
+        "It was never logged. The follow-up stays at the desk."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Anything else to add?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "The awning arm squeak.\nIt was never logged."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

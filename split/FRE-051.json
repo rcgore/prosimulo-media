@@ -1,0 +1,163 @@
+{
+  "id": "FRE-051",
+  "item": "Client — Cedar & Pine Bakery Rebrand",
+  "link": "prosimulo.ai/cedar-pine",
+  "title": "The final invoice",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Before you send the invoice, check it.",
+      "h2": "The draft says $3,400.",
+      "body": [
+        "The balance on record is $4,400, with $1,000 in approved changes."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the fee, the changes and the balance."
+          ],
+          [
+            "review",
+            "Ready to save to Client — Cedar & Pine Bakery Rebrand",
+            [
+              "50% deposit $3,400. The rest, plus approved changes, due on completion.",
+              "Approved changes $1,000. Balance on completion $4,400."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Check this invoice against the fee, the changes and the deposit."
+          ],
+          [
+            "got",
+            "Retrieved from Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "ai",
+            "It's short."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The terms are saved.",
+      "h2": "So are the changes.",
+      "body": [
+        "Seventh label $350. Menu board $650. Approved total $1,000."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The terms"
+          ],
+          [
+            "user",
+            "50% deposit, $3,400, to start. The rest plus approved changes due on completion."
+          ],
+          [
+            "user",
+            "Approved changes: 7th label $350, menu board $650. Balance $4,400."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "The draft invoice is ready.",
+      "h2": "It shows a $3,400 balance.",
+      "body": [
+        "That's the remaining half of the fee, without the changes."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "DRAFT INVOICE",
+            [
+              "$3,400 balance"
+            ]
+          ],
+          [
+            "user",
+            "Here's my draft invoice."
+          ]
+        ]
+      ],
+      "label": "The draft"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Check it against the terms.",
+      "h2": "It's short.",
+      "body": [
+        "$4,400 is the balance: $3,400 plus the label and the menu board."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check this invoice against the fee, the changes and the deposit."
+          ],
+          [
+            "got",
+            "Retrieved from Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "ai",
+            "It's short.\nThe balance is $4,400: the remaining $3,400 of the $6,800 fee plus $350 for the seventh label and $650 for the menu board."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What's missing?",
+      "h2": "The $1,000 in changes.",
+      "body": [
+        "Don't send it until the approved changes are on it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before sending"
+          ],
+          [
+            "user",
+            "What's missing?"
+          ],
+          [
+            "got",
+            "Retrieved from Client — Cedar & Pine Bakery Rebrand"
+          ],
+          [
+            "ai",
+            "The $1,000 in approved changes."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

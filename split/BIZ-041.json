@@ -1,0 +1,202 @@
+{
+  "id": "BIZ-041",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "All our campaigns, ranked",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Eleven campaigns. Which ones actually worked?",
+      "h2": "30-Second Pack leads.",
+      "body": [
+        "Rank them by results. The lowest CAC is a separate question."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the campaign results to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "30-Second Pack leads by ROAS at 8.88.",
+              "Engineered Details is last at 3.03."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Rank all our campaigns by results."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "By ROAS:\n30-Second Pack 8.88;\nFive Days 8.30;\nRepair, Don't Replace 6.14;\nAirport to Meeting 6.09;\nGive Better Travel 6.06;\nWhy 21.7 × 14 × 9? 5.81;\nChatGPT Ads 5.10;\nBuilt for the Long Haul 4.94;\nGoogle AI 4.49;\nMicrosoft 4.44;\nEngineered Details 3.03."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Eleven results, side by side.",
+      "h2": "Which ones worked?",
+      "body": [
+        "Saved as they happened. The ranking is the question."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The results"
+          ],
+          [
+            "user",
+            "30-Second Pack, Five Days, Repair Don't Replace, Airport to Meeting, Give Better Travel."
+          ],
+          [
+            "user",
+            "Why 21.7 × 14 × 9?, ChatGPT Ads, Built for the Long Haul, Google AI, Microsoft, Engineered Details."
+          ]
+        ],
+        [
+          [
+            "user",
+            "Rank all our campaigns by results."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Rank them by results.",
+      "h2": "Asked from the desk.",
+      "body": [
+        "One question across every campaign result on file."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The results"
+          ],
+          [
+            "user",
+            "Eleven campaign results are saved."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Rank all our campaigns by results."
+          ]
+        ]
+      ],
+      "label": "The question"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "30-Second Pack leads.",
+      "h2": "Engineered Details is last.",
+      "body": [
+        "8.88 down to 3.03, by ROAS."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Rank all our campaigns by results."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Rank all our campaigns by results."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "By ROAS:\n30-Second Pack 8.88;\nFive Days 8.30;\nRepair, Don't Replace 6.14;\nAirport to Meeting 6.09;\nGive Better Travel 6.06;\nWhy 21.7 × 14 × 9? 5.81;\nChatGPT Ads 5.10;\nBuilt for the Long Haul 4.94;\nGoogle AI 4.49;\nMicrosoft 4.44;\nEngineered Details 3.03."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Lowest CAC?",
+      "h2": "30-Second Pack, $46.15.",
+      "body": [
+        "The same campaign that leads on ROAS."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The ranking"
+          ],
+          [
+            "user",
+            "Rank all our campaigns by results."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "By ROAS:\n30-Second Pack 8.88;\nFive Days 8.30;\nRepair, Don't Replace 6.14;\nAirport to Meeting 6.09;\nGive Better Travel 6.06;\nWhy 21.7 × 14 × 9? 5.81;\nChatGPT Ads 5.10;\nBuilt for the Long Haul 4.94;\nGoogle AI 4.49;\nMicrosoft 4.44;\nEngineered Details 3.03."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Lowest CAC?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "30-Second Pack, $46.15."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

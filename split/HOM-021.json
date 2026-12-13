@@ -1,0 +1,172 @@
+{
+  "id": "HOM-021",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "Smart opener features",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "An hour comparing smart openers",
+      "h2": "for doors not yet approved.",
+      "body": [
+        "The garage project is a $9,750 plan. Nothing is purchased."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save where the garage door project stands."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Preliminary budget $9,750. Nothing purchased or authorized.",
+              "Before quotes: electrical, framing and headroom, door and opener specs, permits."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where is the garage door project actually at?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Planning only."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Nothing is authorized.",
+      "h2": "A $9,750 planning budget.",
+      "body": [
+        "No contractor, no accepted estimate, no equipment bought."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "Garage doors and smart openers: preliminary budget $9,750. Nothing is purchased or authorized."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Opener apps, for an hour.",
+      "h2": "The doors aren't approved.",
+      "body": [
+        "Belt drive, battery backup, and smartphone control."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Comparing openers"
+          ],
+          [
+            "user",
+            "Which opener app works best from a phone?"
+          ],
+          [
+            "user",
+            "Belt drives are the quiet ones, right?"
+          ],
+          [
+            "user",
+            "Battery backup seems worth having."
+          ],
+          [
+            "user",
+            "Let's keep comparing. Smartphone control is a must."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ],
+      "label": "The rabbit hole"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Where is the project, actually?",
+      "h2": "Planning only.",
+      "body": [
+        "Verify electrical, framing, headroom, specs and permits before quotes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where is the garage door project actually at?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Planning only.\nIt's a preliminary $9,750 budget; no contractor is selected, no estimate is accepted, nothing is purchased or authorized.\nBefore quotes, verify the electrical needs, the framing and headroom, the door and opener specs, and permits."
+          ]
+        ]
+      ],
+      "label": "Back on the plan"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What do we check first?",
+      "h2": "Electrical, then framing.",
+      "body": [
+        "The wiring route, then the garage framing and headroom."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What do we check first?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The electrical requirements and wiring route, then the garage framing and headroom."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "STA-041",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Where my time goes",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "You work 70 hours. How many are billable?",
+      "h2": "October was 38 of 92.",
+      "body": [
+        "November 1–20 was 44 of 71. Dockside came out to about $53 an hour."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the hours against the clients."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "October: 92 hours, 38 billable. November 1–20: 71 hours, 44 billable.",
+              "Dockside brand kit: about 34 hours for $1,800, about $53 an hour."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Look at time, revenue and clients. Where's my time going?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "October: 92 hours, 38 billable, 54 on admin, setup and marketing."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Hours, revenue, clients.",
+      "h2": "All on the laptop.",
+      "body": [
+        "Two months of time tracking, next to what each job paid."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "Look at time, revenue and clients. Where's my time going?"
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Where is the time going?",
+      "h2": "Asked across the records.",
+      "body": [
+        "October, November, and the Dockside brand kit."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "Look at time, revenue and clients. Where's my time going?"
+          ]
+        ]
+      ],
+      "label": "The question"
+    },
+    {
+      "template": "Laptop",
+      "h1": "October: 38 of 92 billable.",
+      "h2": "November: 44 of 71.",
+      "body": [
+        "Dockside took about 34 hours for $1,800, under the $75 target."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Look at time, revenue and clients. Where's my time going?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "October: 92 hours, 38 billable, 54 on admin, setup and marketing.\nNovember 1–20: 71 hours, 44 billable, 27 admin.\nThe Dockside brand kit took about 34 hours for $1,800, about $53 an hour, under your $75 target."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Billable share in November?",
+      "h2": "44 of 71 hours.",
+      "body": [
+        "The rest of those 71 hours was admin."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Billable share in November?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "44 of 71 hours."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

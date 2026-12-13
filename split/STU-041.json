@@ -1,0 +1,156 @@
+{
+  "id": "STU-041",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The number and its catch",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A great statistic with a footnote",
+      "h2": "you'd rather ignore.",
+      "body": [
+        "14.8% to 72.1%, and 1939 counts strip cropping too."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the adoption numbers and the caveat."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "1936: 61 of 412, 14.8%. 1939: 287 of 398, 72.1%.",
+              "1939 also counts strip cropping, and fewer farms were surveyed."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What are the adoption numbers, and what's the catch?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "1936: 61 of 412 farms, 14.8%, used contour methods."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Two reports, and a caveat.",
+      "h2": "Asked at the desk.",
+      "body": [
+        "The 1936 and 1939 extension reports, plus the note on the comparison."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "What are the adoption numbers, and what's the catch?"
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "What are the numbers?",
+      "h2": "And what's the catch?",
+      "body": [
+        "The rate and the caveat only make sense together."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "What are the adoption numbers, and what's the catch?"
+          ]
+        ]
+      ],
+      "label": "The question"
+    },
+    {
+      "template": "Laptop",
+      "h1": "14.8% to 72.1%.",
+      "h2": "Useful, but not exact.",
+      "body": [
+        "Farms surveyed fell from 412 to 398, and 1939 counts strip cropping."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What are the adoption numbers, and what's the catch?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "1936: 61 of 412 farms, 14.8%, used contour methods.\n1939: 287 of 398, 72.1%, used contour or strip methods, roughly a fivefold rise in share.\nThe catch: 1939 counts strip cropping too, and the farms surveyed fell from 412 to 398, so the comparison is useful but not exact."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Which year counts strip cropping?",
+      "h2": "1939.",
+      "body": [
+        "That's why the comparison needs the footnote."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which year counts strip cropping?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "1939."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}
