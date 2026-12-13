@@ -58,6 +58,9 @@ def check(st, pk):
             errs.append(f"slide {i}: a save needs the review card (Confirm / Edit / Cancel) on the same slide")
         if len(s.get("h1", "")) > 48 or len(s.get("h2", "")) > 48: errs.append(f"slide {i}: headline line over 48 characters")
         if sum(len(b) for b in s.get("body", [])) > 130: errs.append(f"slide {i}: body over 130 characters")
+    import re as _re
+    if _re.search(r"&[a-zA-Z]+;|&#\d+;|<[a-zA-Z/]", json.dumps(st, ensure_ascii=False)):
+        errs.append("contains HTML (e.g. &nbsp; or a tag): write plain text")
     if sl and t_of(sl[0]) and not any(it[0] == "review" for scr in sl[0].get("screens", []) for it in scr):
         errs.append("slide 1: the hook shows the whole story, including the review card")
     return [f"{sid}: {x}" for x in errs]
