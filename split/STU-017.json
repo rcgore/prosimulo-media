@@ -1,0 +1,168 @@
+{
+  "id": "STU-017",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "Chicago style, once",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Footnotes have rules. Save them once.",
+      "h2": "Full note, then a short one.",
+      "body": [
+        "Save the Chicago note rules, then ask how a short note works."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Full note first, short note after."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Full note the first time. After that: author, short title and page.",
+              "Footnotes, not parenthetical citations. 23 so far."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "How do short notes work in Chicago style?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Footnotes, not parenthetical citations. You have 23 so far."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Full note first.",
+      "h2": "Short note after that.",
+      "body": [
+        "Author, short title and page, and footnotes rather than parentheses."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Full note first, short note after."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Save the note rules once.",
+      "h2": "Twenty-three footnotes so far.",
+      "body": [
+        "The first citation is a full note. Later ones stay short."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Chicago note rules to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Full note the first time. After that: author, short title and page.",
+              "Footnotes, not parenthetical citations. 23 so far."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ],
+      "label": "Saving it"
+    },
+    {
+      "template": "Laptop",
+      "h1": "How do short notes work?",
+      "h2": "The rule is still there.",
+      "body": [
+        "A new chat answers from the saved note plan, not a style website."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How do short notes work in Chicago style?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "The first time you cite a source, give a full note. After that, a short note: author, short title and page.\nFootnotes, not parenthetical citations. You have 23 so far."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Twenty-three footnotes so far.",
+      "h2": "The rule doesn't change.",
+      "body": [
+        "After the first full note: author, short title and page."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "While drafting"
+          ],
+          [
+            "user",
+            "How do short notes work in Chicago style?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "The first time you cite a source, give a full note. After that, a short note: author, short title and page."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

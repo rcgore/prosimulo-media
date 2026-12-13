@@ -1,0 +1,214 @@
+{
+  "id": "BIZ-052",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "The ChatGPT ad mockup",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "The mockup looks just like a ChatGPT answer.",
+      "h2": "The rules say it can't.",
+      "body": [
+        "A square business-travel image, with the title in its own field."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the ChatGPT ad rules."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Creative must stay distinguishable from ChatGPT's own interface and voice.",
+              "Title: \"Organize every work trip.\""
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The mockup"
+          ],
+          [
+            "user",
+            "Does this mockup follow our ChatGPT ad rules?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "It can't look like ChatGPT's own interface or voice."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "The ad rules are saved.",
+      "h2": "Don't imitate the interface.",
+      "body": [
+        "Square image, title and copy in separate fields."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The rules"
+          ],
+          [
+            "user",
+            "ChatGPT ads must stay distinguishable from ChatGPT's own interface and voice."
+          ],
+          [
+            "user",
+            "Use a square business-travel image. Don't imitate the ChatGPT UI."
+          ]
+        ],
+        [
+          [
+            "user",
+            "Approved title: \"Organize every work trip.\""
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "The mockup is on the desk.",
+      "h2": "It looks like the product.",
+      "body": [
+        "That's the thing the rules exist to catch."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The rules"
+          ],
+          [
+            "user",
+            "It can't look like ChatGPT's own interface or voice."
+          ]
+        ],
+        [
+          [
+            "doc",
+            "AD MOCKUP",
+            [
+              "Looks like a ChatGPT answer",
+              "Mockup.png"
+            ]
+          ],
+          [
+            "user",
+            "The ChatGPT ad mockup."
+          ]
+        ]
+      ],
+      "label": "The mockup arrives"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Does the mockup follow the rules?",
+      "h2": "Two things to check.",
+      "body": [
+        "Interface, and a square image with the title in its own field."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "AD MOCKUP",
+            [
+              "Looks like a ChatGPT answer",
+              "Mockup.png"
+            ]
+          ],
+          [
+            "user",
+            "The ChatGPT ad mockup."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Does this mockup follow our ChatGPT ad rules?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Check two things.\nIt can't look like ChatGPT's own interface or voice.\nThe approved pattern is a square business-travel image with the title and copy in separate fields, per WTR-02."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "What title is approved?",
+      "h2": "Organize every work trip.",
+      "body": [
+        "The title sits in its own field, not inside a fake answer."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The check"
+          ],
+          [
+            "user",
+            "Does this mockup follow our ChatGPT ad rules?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The approved pattern is a square business-travel image with the title and copy in separate fields, per WTR-02."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What title is approved?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "\"Organize every work trip.\""
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

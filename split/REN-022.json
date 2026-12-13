@@ -1,0 +1,176 @@
+{
+  "id": "REN-022",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Curbless after all?",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "A design video makes you rethink",
+      "h2": "a decision that cost money.",
+      "body": [
+        "Curbless meant lowering the joists, about $2,800 extra."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save why the shower base isn't curbless."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Low-profile curbed base, AX-6030-L. Curbless was ruled out.",
+              "Curbless meant lowering the joists, quoted at about $2,800 extra."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Remind me why we didn't go curbless."
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "A curbless shower would have required lowering the joists, quoted at about $2,800 extra."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The base is already chosen.",
+      "h2": "Low curb, not curbless.",
+      "body": [
+        "AX-6030-L. The curbless tiled pan was ruled out."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Low-profile curbed shower base, AX-6030-L."
+          ],
+          [
+            "user",
+            "Curbless would mean lowering the joists, about $2,800 extra."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Curbless, again.",
+      "h2": "A 60 by 30, from a video.",
+      "body": [
+        "Linear drain or a regular one, and more ideas."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A design video"
+          ],
+          [
+            "user",
+            "Just watched a video on curbless showers. So clean."
+          ],
+          [
+            "user",
+            "How do they keep the water in without a curb?"
+          ],
+          [
+            "user",
+            "Linear drain or a regular one?"
+          ],
+          [
+            "user",
+            "Show me more curbless ideas for a 60 x 30 shower."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ],
+      "label": "The rabbit hole"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Why didn't we go curbless?",
+      "h2": "About $2,800 in joists.",
+      "body": [
+        "The low-profile curbed base is AX-6030-L."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Remind me why we didn't go curbless."
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "A curbless shower would have required lowering the joists, quoted at about $2,800 extra.\nYou chose the low-profile curbed base, AX-6030-L."
+          ]
+        ]
+      ],
+      "label": "Back on the plan"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Is the base ordered?",
+      "h2": "Chosen. Not ordered yet.",
+      "body": [
+        "Confirm the drain side with the contractor before ordering it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is the base ordered?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "It's chosen.\nStill open: confirm the drain side with the contractor before ordering it."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

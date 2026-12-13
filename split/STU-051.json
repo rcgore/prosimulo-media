@@ -1,0 +1,163 @@
+{
+  "id": "STU-051",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "My draft paragraph against the sources",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "You wrote it. Now check the facts in it.",
+      "h2": "The paragraph says 15% to 75%.",
+      "body": [
+        "1936 was 14.8%. 1939 was 72.1%, not 75%."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the adoption numbers."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "1936: 61 of 412 farms, 14.8%, contour methods.",
+              "1939: 287 of 398, 72.1%, contour or strip. The comparison needs a footnote."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Check the numbers in my paragraph against my sources."
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "1939 was 72.1%, not 75%."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The sources are saved.",
+      "h2": "14.8% and 72.1%.",
+      "body": [
+        "1939 counts strip cropping too, so the comparison needs a footnote."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The sources"
+          ],
+          [
+            "user",
+            "1936: 61 of 412 farms, 14.8%, contour methods."
+          ],
+          [
+            "user",
+            "1939: 287 of 398 farms, 72.1%, contour or strip methods."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "The paragraph is attached.",
+      "h2": "Adoption rose from 15% to 75%.",
+      "body": [
+        "That's the sentence to check against the extension reports."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "DRAFT PARAGRAPH",
+            [
+              "Adoption rose from 15% to 75%."
+            ]
+          ],
+          [
+            "user",
+            "Adoption rose from 15% to 75%."
+          ]
+        ]
+      ],
+      "label": "The draft arrives"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Check the paragraph.",
+      "h2": "One number is off.",
+      "body": [
+        "15% rounds from 14.8%. 75% does not match 72.1%."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check the numbers in my paragraph against my sources."
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "One number is off. 1936 was 14.8%, which rounds to 15%.\n1939 was 72.1%, not 75%.\nAnd 1939 counts contour or strip methods, so it needs the footnote."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "What about 1936?",
+      "h2": "14.8%: 61 of 412 farms.",
+      "body": [
+        "That one rounds. 1939 is the number to change."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What about 1936?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "14.8%: 61 of 412 farms."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

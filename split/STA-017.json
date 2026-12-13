@@ -1,0 +1,168 @@
+{
+  "id": "STA-017",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "The startup budget",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Ten thousand to start a business.",
+      "h2": "Where did it go?",
+      "body": [
+        "Save the budget by category, then ask how spending did against it."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Budget by category."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Budget $9,500. Equipment $5,723 against $5,800, $77 under.",
+              "Total spending through November 20 is about $9,093."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "How did we do against the startup budget?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Equipment $5,723 against $5,800, $77 under."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "A budget, by category.",
+      "h2": "Still only in the chat.",
+      "body": [
+        "Equipment, formation, insurance, the site, marketing and software."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Budget by category."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Save the final budget.",
+      "h2": "Then you can check it.",
+      "body": [
+        "One record: $9,500 budgeted, about $9,093 spent through November 20."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the startup budget to Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Budget $9,500. Equipment $5,723 against $5,800, $77 under.",
+              "Total spending through November 20 is about $9,093."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ],
+      "label": "Saving it"
+    },
+    {
+      "template": "Laptop",
+      "h1": "How did the budget do?",
+      "h2": "Category by category.",
+      "body": [
+        "A new chat puts equipment $77 under and insurance exactly on."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How did we do against the startup budget?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Budget $9,500.\nEquipment $5,723 against $5,800, $77 under.\nFormation and legal $575 against $900.\nInsurance $650, exactly on.\nWebsite $298 against $450.\nMarketing $709 against $1,000.\nSoftware is about $270 so far against $700 for the year.\nTotal spending through November 20 is about $9,093, including items beyond the budget like professional fees and supplies."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "About $9,093 through November 20.",
+      "h2": "Against a $9,500 budget.",
+      "body": [
+        "Software is about $270 so far, against $700 for the year."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Later"
+          ],
+          [
+            "user",
+            "How did we do against the startup budget?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Software is about $270 so far against $700 for the year."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

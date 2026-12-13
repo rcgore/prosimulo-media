@@ -1,0 +1,176 @@
+{
+  "id": "STA-021",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Logo redesign",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Three months in, redesigning your own logo.",
+      "h2": "The goal gets reviewed in March.",
+      "body": [
+        "Received $3,550. Booked $2,425. The pace is about $26,000."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the year-one goal check."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "$3,550 received October 1 to November 20, plus $2,425 booked.",
+              "Pace about $26,000 against a $60,000 year-one goal. Reviewed in March."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Am I on track?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Not yet for the $60,000 year-one goal. $3,550 received from October 1 to November 20, plus $2,425 booked, puts the pace around $26,000."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The logo feels dated.",
+      "h2": "A rope, or a lighthouse.",
+      "body": [
+        "The wordmark, tonight, and maybe both. Forty messages in."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The logo"
+          ],
+          [
+            "user",
+            "The logo feels dated already."
+          ],
+          [
+            "user",
+            "A rope. Or a small lighthouse."
+          ],
+          [
+            "user",
+            "I could redraw the wordmark tonight."
+          ],
+          [
+            "user",
+            "Just looking. Maybe both."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ],
+      "label": "The rabbit hole"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Am I on track?",
+      "h2": "Asked from the laptop.",
+      "body": [
+        "The logo chat is still open. The question is the year-one goal."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The logo"
+          ],
+          [
+            "user",
+            "Just looking. Maybe both."
+          ],
+          [
+            "user",
+            "Am I on track?"
+          ]
+        ]
+      ],
+      "label": "The turn"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Not yet for $60,000.",
+      "h2": "The pace is about $26,000.",
+      "body": [
+        "November: 44 of 71 hours billable. Two proposals out, $1,800."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Am I on track?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Not yet for the $60,000 year-one goal. $3,550 received from October 1 to November 20, plus $2,425 booked, puts the pace around $26,000.\nIn November through the 20th, 44 of 71 hours were billable.\nClients came from the chamber mixer (2), referrals (2) and the website (1). Two proposals are out, $1,800 in total."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "What's the biggest open lead?",
+      "h2": "Seaside Grill, $1,150.",
+      "body": [
+        "Menu photos. The goal itself gets reviewed in March."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's the biggest open lead?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Seaside Grill, $1,150 for menu photos."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

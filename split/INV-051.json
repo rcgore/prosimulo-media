@@ -1,0 +1,164 @@
+{
+  "id": "INV-051",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "The adjuster's list",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The adjuster sends their list.",
+      "h2": "Did they miss anything?",
+      "body": [
+        "The Great Room rug is $7,500, with an August 2026 receipt."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Great Room rug receipt to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Large neutral area rug, $7,500, Cliffside Rug Co., August 2026.",
+              "Receipt photo saved as Rug-Receipt.jpg."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Check the adjuster's Great Room list against ours."
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Our Great Room list has 15 items, $67,700."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The rug is on our list.",
+      "h2": "$7,500, with a receipt.",
+      "body": [
+        "Cliffside Rug Co., August 2026. The photo is Rug-Receipt.jpg."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The receipt"
+          ],
+          [
+            "user",
+            "Large light beige area rug in the Great Room, $7,500, Cliffside Rug Co., August 2026."
+          ],
+          [
+            "user",
+            "Receipt photo: Rug-Receipt.jpg."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Their list just arrived.",
+      "h2": "It's in the email.",
+      "body": [
+        "The adjuster's Great Room list, and the rug isn't on it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Email"
+          ],
+          [
+            "user",
+            "The adjuster's Great Room list came in."
+          ],
+          [
+            "user",
+            "Great Room list without the rug."
+          ]
+        ]
+      ],
+      "label": "The list arrives"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Check their list against ours.",
+      "h2": "The rug is missing.",
+      "body": [
+        "Fifteen items, $67,700. Their list leaves out the $7,500 rug."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check the adjuster's Great Room list against ours."
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Our Great Room list has 15 items, $67,700.\nThe adjuster's list leaves out the large neutral area rug, $7,500, and we have the August 2026 receipt from Cliffside Rug Co."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What do I send them?",
+      "h2": "The rug, and the receipt.",
+      "body": [
+        "Send the rug record and Rug-Receipt.jpg."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What do I send the adjuster?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The rug record and the receipt, Rug-Receipt.jpg."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

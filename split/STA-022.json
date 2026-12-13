@@ -1,0 +1,172 @@
+{
+  "id": "STA-022",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Gear shopping",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "One more lens will fix everything.",
+      "h2": "$77 is what's left.",
+      "body": [
+        "Equipment landed at $5,723. One strobe is still being watched."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the equipment total."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Equipment $5,723, $77 under the $5,800 budget.",
+              "One strobe misfired twice at Cove. New trigger batteries fixed it so far."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's left in the equipment budget, and what's open with the gear?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Equipment came in at $5,723, $77 under the $5,800 budget."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The gear total is saved.",
+      "h2": "$77 under the $5,800.",
+      "body": [
+        "Camera, lenses, lighting, and the tabletop. The budget is spent."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The gear"
+          ],
+          [
+            "user",
+            "Equipment: camera, lenses, lighting, tabletop and backdrops, $5,723."
+          ],
+          [
+            "user",
+            "$77 under the $5,800 budget."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "One more lens.",
+      "h2": "A 50mm, or the tilt-shift.",
+      "body": [
+        "Bottle shots, and maybe both. Just looking."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Lens shopping"
+          ],
+          [
+            "user",
+            "One more lens will fix the bottle shots."
+          ],
+          [
+            "user",
+            "A 50mm. Or that tilt-shift."
+          ],
+          [
+            "user",
+            "Maybe both. Just looking."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ],
+      "label": "The rabbit hole"
+    },
+    {
+      "template": "Laptop",
+      "h1": "What's left, and what's open?",
+      "h2": "$77, and one strobe.",
+      "body": [
+        "It misfired twice at Cove. Watch it at the next shoot."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's left in the equipment budget, and what's open with the gear?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Equipment came in at $5,723, $77 under the $5,800 budget.\nOne strobe misfired twice at the Cove shoot; new trigger batteries fixed it so far.\nWatch it at the next shoot before a warranty claim."
+          ]
+        ]
+      ],
+      "label": "Back on the plan"
+    },
+    {
+      "template": "Laptop",
+      "h1": "When does the camera warranty end?",
+      "h2": "September 25, 2027.",
+      "body": [
+        "The strobe gets one more shoot before a warranty claim."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "When does the camera warranty end?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "September 25, 2027."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

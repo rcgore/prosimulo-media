@@ -1,0 +1,168 @@
+{
+  "id": "INV-017",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "Room by room for an adjuster",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "After a loss, the adjuster asks",
+      "h2": "for one room at a time.",
+      "body": [
+        "Save each room with its photo, then ask what that photo shows."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "For any room: items, values, which photo."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "One photo, Dining Room1.png, with 12 items, $19,400.",
+              "Chairs $4,500, table $3,500, chandelier $3,000, sideboard $2,500."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Which photos show the dining room, and what's in them?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "One photo, Dining Room1.png, with 12 items, $19,400: the mauve upholstered chairs ($4,500), table ($3,500), circular chandelier ($3,000, likely part of the house), sideboard ($2,500), rug ($1,800), end chair ($1,200), abstract artwork ($1,000), mirror ($800) and smaller decor."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "One room, one photo.",
+      "h2": "The dining room is the example.",
+      "body": [
+        "Items, values, and which photo they came from."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "For any room: items, values, which photo."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Save the dining room.",
+      "h2": "Photo, items, values.",
+      "body": [
+        "Dining Room1.png: 12 items, $19,400, including the chandelier."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the dining room to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "One photo, Dining Room1.png, with 12 items, $19,400.",
+              "Chairs $4,500, table $3,500, chandelier $3,000, sideboard $2,500."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ],
+      "label": "Saving it"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Which photo, and what's in it?",
+      "h2": "Twelve items, one file.",
+      "body": [
+        "A new chat names Dining Room1.png and the $19,400 in it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which photos show the dining room, and what's in them?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "One photo, Dining Room1.png, with 12 items, $19,400: the mauve upholstered chairs ($4,500), table ($3,500), circular chandelier ($3,000, likely part of the house), sideboard ($2,500), rug ($1,800), end chair ($1,200), abstract artwork ($1,000), mirror ($800) and smaller decor."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "The chandelier may be the house.",
+      "h2": "The rest is contents.",
+      "body": [
+        "The circular chandelier is $3,000, and likely part of the house."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "For the adjuster"
+          ],
+          [
+            "user",
+            "Which photos show the dining room, and what's in them?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "One photo, Dining Room1.png, with 12 items, $19,400: the mauve upholstered chairs ($4,500), table ($3,500), circular chandelier ($3,000, likely part of the house), sideboard ($2,500), rug ($1,800), end chair ($1,200), abstract artwork ($1,000), mirror ($800) and smaller decor."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

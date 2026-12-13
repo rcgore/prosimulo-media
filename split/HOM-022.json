@@ -1,0 +1,176 @@
+{
+  "id": "HOM-022",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "Solar panels before the septic",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "You're researching solar.",
+      "h2": "The septic is four months overdue.",
+      "body": [
+        "Two things are overdue: the septic pumping, and the August well test."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save what's overdue on the house."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Schedule the septic pumping. Send the 2026 well water sample.",
+              "Septic was due by August 2026. The well test wasn't done in August 2026."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's actually overdue on the house right now?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Two things: the septic pumping, due by August 2026 with none on file, and the annual well test, which wasn't done in August 2026."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The list is already saved.",
+      "h2": "Septic, then the well.",
+      "body": [
+        "Also on it: the propane safety check, and the softener in spring."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The list"
+          ],
+          [
+            "user",
+            "Schedule the septic pumping. Send the 2026 well water sample."
+          ],
+          [
+            "user",
+            "Ask about the propane tank's safety check. Softener service in spring."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The chat is pricing solar.",
+      "h2": "Panels, quotes, a battery.",
+      "body": [
+        "An hour on solar while the septic date has already passed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Solar quotes"
+          ],
+          [
+            "user",
+            "How many panels would we need?"
+          ],
+          [
+            "user",
+            "What should a solar quote include?"
+          ],
+          [
+            "user",
+            "Is a home battery worth adding?"
+          ],
+          [
+            "user",
+            "Let's keep comparing panels."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ],
+      "label": "The rabbit hole"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What's actually overdue?",
+      "h2": "Septic, and the well test.",
+      "body": [
+        "The pumping was due by August 2026. The well test wasn't done."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's actually overdue on the house right now?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Two things: the septic pumping, due by August 2026 with none on file, and the annual well test, which wasn't done in August 2026."
+          ]
+        ]
+      ],
+      "label": "Back on the plan"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Which one first?",
+      "h2": "Both are on the list.",
+      "body": [
+        "The septic was due by August 2026. The well test is every August."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which one first?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Both are on the owner's list.\nThe septic was due by August 2026; the well test is normally done every August."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "REN-051",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Change order 3",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The contractor sends a change order.",
+      "h2": "Is it what you agreed?",
+      "body": [
+        "The rate is $85 a square foot, estimated up to $900, with photos first."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the subfloor allowance."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Subfloor near the toilet: $85 per square foot, estimated up to $900.",
+              "Not approved in advance. Decide at demolition, with photos."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Check this change order against what we agreed."
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The rate matches: 14 square feet at $85 is $1,190."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "$85 a square foot.",
+      "h2": "Estimated up to $900.",
+      "body": [
+        "Not approved ahead of time. Photos at demolition, then a decision."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The allowance"
+          ],
+          [
+            "user",
+            "If the subfloor near the toilet is damaged, Brookside replaces it at $85 per square foot, estimated up to $900."
+          ],
+          [
+            "user",
+            "Not approved in advance. Decide at demolition, with photos."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Change order 3 just landed.",
+      "h2": "14 square feet, $1,190.",
+      "body": [
+        "It's in the email, above the $900 estimate."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Email"
+          ],
+          [
+            "user",
+            "The change order came in."
+          ],
+          [
+            "user",
+            "Subfloor, 14 sq ft, $1,190."
+          ]
+        ]
+      ],
+      "label": "The order arrives"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Check it against the allowance.",
+      "h2": "Rate yes. Approval no.",
+      "body": [
+        "Above $900, and it was not approved before the work."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check this change order against what we agreed."
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The rate matches: 14 square feet at $85 is $1,190.\nBut that's above the estimated $900, and the repair wasn't approved in advance: it needs photos, the square footage and a written change order signed before the work."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What do I ask Brookside for?",
+      "h2": "Photos, and the measurement.",
+      "body": [
+        "The allowance wants the photos and the measured square footage."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Calling them"
+          ],
+          [
+            "user",
+            "What do I ask Brookside for?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The photos and the measured square footage, as the allowance requires."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

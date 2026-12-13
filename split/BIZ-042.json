@@ -1,0 +1,206 @@
+{
+  "id": "BIZ-042",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "Specs flopped, then worked",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Same idea, opposite results.",
+      "h2": "Features, then a fit question.",
+      "body": [
+        "3.03 ROAS when the specs led. 5.81 when they answered whether it fits."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the two specs campaigns side by side."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Engineered Details: $135.48 CAC, 3.03 ROAS. Led with features.",
+              "Why 21.7 × 14 × 9?: $70.59 CAC, 5.81 ROAS. Tied specs to fit."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Engineered Details flopped but 'Why 21.7 × 14 × 9?' worked. Why?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Specs work when they resolve a real decision."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Two campaigns, one idea.",
+      "h2": "The desk is where they meet.",
+      "body": [
+        "Engineered Details, then Why 21.7 × 14 × 9?"
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The campaigns"
+          ],
+          [
+            "user",
+            "Engineered Details led with features."
+          ],
+          [
+            "user",
+            "Why 21.7 × 14 × 9? asked whether it fits."
+          ]
+        ],
+        [
+          [
+            "user",
+            "Engineered Details flopped but 'Why 21.7 × 14 × 9?' worked. Why?"
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Why did one work?",
+      "h2": "Asked across both results.",
+      "body": [
+        "CAC and ROAS are already on the two campaign records."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The results"
+          ],
+          [
+            "user",
+            "Engineered Details: $135.48 CAC, 3.03 ROAS."
+          ],
+          [
+            "user",
+            "Why 21.7 × 14 × 9?: $70.59 CAC, 5.81 ROAS."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Engineered Details flopped but 'Why 21.7 × 14 × 9?' worked. Why?"
+          ]
+        ]
+      ],
+      "label": "The question"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Features, without the why.",
+      "h2": "Then specs that answered fit.",
+      "body": [
+        "A candidate practice, not a rule yet."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Engineered Details flopped but 'Why 21.7 × 14 × 9?' worked. Why?"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Engineered Details flopped but 'Why 21.7 × 14 × 9?' worked. Why?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Engineered Details led with features and didn't explain quickly enough why they mattered: $135.48 CAC, 3.03 ROAS.\nWhy 21.7 × 14 × 9? tied the specs to a real purchase question, whether it fits: $70.59 CAC, 5.81 ROAS.\nSpecs work when they resolve a real decision."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Is that a rule now?",
+      "h2": "Still a candidate.",
+      "body": [
+        "Specs when they resolve a real decision."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The finding"
+          ],
+          [
+            "user",
+            "Engineered Details flopped but 'Why 21.7 × 14 × 9?' worked. Why?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Specs work when they resolve a real decision."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is that a rule now?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "A candidate practice: specs when they resolve a real decision."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

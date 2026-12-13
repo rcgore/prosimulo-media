@@ -1,0 +1,214 @@
+{
+  "id": "BIZ-051",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "The draft ad copy",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "The copy draft says 'impact-proof.'",
+      "h2": "Lifetime warranty is in there too.",
+      "body": [
+        "Both phrases are already on the do-not-say list."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the approved claims to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Unsupported: impact-proof. Say impact-resistant shell.",
+              "No lifetime warranty. It's a 10-year limited warranty."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The draft"
+          ],
+          [
+            "user",
+            "Check this copy against our approved claims."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Both phrases fail."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "The claims are already saved.",
+      "h2": "Impact, and the warranty.",
+      "body": [
+        "Impact-resistant shell is approved. Lifetime language is not."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The claims"
+          ],
+          [
+            "user",
+            "Approved: impact-resistant shell, durable construction, designed for repeated travel."
+          ],
+          [
+            "user",
+            "Unsupported: impact-proof."
+          ]
+        ],
+        [
+          [
+            "user",
+            "WTR-04: no \"lifetime warranty.\" Use the 10-year limited warranty."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "The draft is on the other screen.",
+      "h2": "Two phrases to check.",
+      "body": [
+        "Impact-proof shell. Lifetime warranty."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The claims"
+          ],
+          [
+            "user",
+            "Say \"impact-resistant shell,\" not \"impact-proof.\""
+          ]
+        ],
+        [
+          [
+            "doc",
+            "COPY DRAFT",
+            [
+              "Impact-proof shell.",
+              "Lifetime warranty."
+            ]
+          ],
+          [
+            "user",
+            "The copy draft."
+          ]
+        ]
+      ],
+      "label": "The draft arrives"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Check it against the claims.",
+      "h2": "Both phrases fail.",
+      "body": [
+        "The replacement lines are impact-resistant shell and a 10-year limited warranty."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "COPY DRAFT",
+            [
+              "Impact-proof shell.",
+              "Lifetime warranty."
+            ]
+          ],
+          [
+            "user",
+            "The copy draft."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check this copy against our approved claims."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Both phrases fail.\n\"Impact-proof\" is on the unsupported list; say \"impact-resistant shell.\"\n\"Lifetime warranty\" isn't allowed: it's a 10-year limited warranty, and WTR-04 bans lifetime language."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "What can we say?",
+      "h2": "Two approved lines.",
+      "body": [
+        "Impact-resistant shell, and a 10-year limited warranty."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The check"
+          ],
+          [
+            "user",
+            "Check this copy against our approved claims."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "\"Impact-proof\" is on the unsupported list; say \"impact-resistant shell.\""
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What can we say?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "\"Impact-resistant shell\" and \"10-year limited warranty.\""
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": "INV-013",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "Questions for the agent",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Renewal is a once-a-year chance",
+      "h2": "to ask the right questions.",
+      "body": [
+        "Save the questions before January 1, then ask for the list back."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final list of what to ask before January 1."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Which items count as contents, starting with the verify item.",
+              "The artwork, the unscheduled wine, and a claim like the 2025 Game Room leak."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What did we want to ask the insurer before the renewal?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Four questions before the January 1 renewal: which items count as contents and which as part of the house, starting with the 'verify' item; whether the appraised artwork needs anything more than the appraisal; what records they'd want for the unscheduled wine; and what the contents limit and deductible mean for a claim like the 2025 Game Room leak."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Four questions, not a guess.",
+      "h2": "Before the January 1 renewal.",
+      "body": [
+        "Contents, the artwork, the wine, and a claim like the Game Room leak."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Final list of what to ask before January 1."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Save the question list.",
+      "h2": "The agent gives the answers.",
+      "body": [
+        "Questions only. Nothing here tells you what the coverage should be."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the questions for the insurer to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Which items count as contents, starting with the verify item.",
+              "The artwork, the unscheduled wine, and a claim like the 2025 Game Room leak."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ],
+      "label": "Saving it"
+    },
+    {
+      "template": "Laptop",
+      "h1": "What did we want to ask?",
+      "h2": "The list is at the desk.",
+      "body": [
+        "A new chat brings back all four questions before the renewal."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did we want to ask the insurer before the renewal?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Four questions before the January 1 renewal: which items count as contents and which as part of the house, starting with the 'verify' item; whether the appraised artwork needs anything more than the appraisal; what records they'd want for the unscheduled wine; and what the contents limit and deductible mean for a claim like the 2025 Game Room leak."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The list, on the way there.",
+      "h2": "Four questions, still the same.",
+      "body": [
+        "Open it before the renewal meeting, not from memory."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On the way"
+          ],
+          [
+            "user",
+            "What did we want to ask the insurer before the renewal?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Four questions before the January 1 renewal: which items count as contents and which as part of the house, starting with the 'verify' item; whether the appraised artwork needs anything more than the appraisal; what records they'd want for the unscheduled wine; and what the contents limit and deductible mean for a claim like the 2025 Game Room leak."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

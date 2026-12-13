@@ -1,0 +1,208 @@
+{
+  "id": "DEA-021",
+  "item": "Deal — Elm Street 12-Unit Garden Apartments",
+  "link": "prosimulo.ai/elm-street",
+  "title": "A different deal on the market",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Browsing another listing",
+      "h2": "while this counter sits.",
+      "body": [
+        "Save where Elm Street stands, then ask before chasing another listing."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save where the Elm Street deal stands."
+          ],
+          [
+            "review",
+            "Ready to save to Deal — Elm Street 12-Unit Garden Apartments",
+            [
+              "Offer $1,985,000. Seller counter $2,075,000.",
+              "Response to the counter not yet decided."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Deal — Elm Street 12-Unit Garden Apartments"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where does the Elm Street deal stand?"
+          ],
+          [
+            "got",
+            "Retrieved from Deal — Elm Street 12-Unit Garden Apartments"
+          ],
+          [
+            "ai",
+            "Our offer is $1,985,000 and the seller countered at $2,075,000."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The counter is still open.",
+      "h2": "Elm Street is the deal.",
+      "body": [
+        "Offer $1,985,000. The seller countered at $2,075,000."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The deal"
+          ],
+          [
+            "user",
+            "Our offer is $1,985,000 and the seller countered at $2,075,000."
+          ],
+          [
+            "user",
+            "The response to the counter is not yet decided."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Another listing, by text.",
+      "h2": "The counter can wait.",
+      "body": [
+        "A different block, newer looking, and forty messages about it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A text"
+          ],
+          [
+            "user",
+            "Been browsing another listing all evening."
+          ],
+          [
+            "user",
+            "Different block. It looks newer."
+          ],
+          [
+            "user",
+            "Maybe we set Elm Street aside."
+          ],
+          [
+            "user",
+            "Just looking. The counter can wait."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ],
+      "label": "The rabbit hole"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Back at the desk.",
+      "h2": "Where does Elm Street stand?",
+      "body": [
+        "The other listing stays on one screen. The deal is on the other."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A text"
+          ],
+          [
+            "user",
+            "Been browsing another listing all evening."
+          ],
+          [
+            "user",
+            "Different block. It looks newer."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where does the Elm Street deal stand?"
+          ],
+          [
+            "got",
+            "Retrieved from Deal — Elm Street 12-Unit Garden Apartments"
+          ],
+          [
+            "ai",
+            "Our offer is $1,985,000 and the seller countered at $2,075,000.\nOpen: how the county reassesses after a sale, the lender term sheet (coverage of 0.98x on base NOI suggests a smaller loan), pending documents, and our response to the counter."
+          ]
+        ]
+      ],
+      "label": "Back on the deal"
+    },
+    {
+      "template": "Two monitors",
+      "h1": "How far apart?",
+      "h2": "Ninety thousand.",
+      "body": [
+        "The midpoint on record is $2,030,000. The counter is still open."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The deal"
+          ],
+          [
+            "user",
+            "Where does the Elm Street deal stand?"
+          ],
+          [
+            "got",
+            "Retrieved from Deal — Elm Street 12-Unit Garden Apartments"
+          ],
+          [
+            "ai",
+            "Our offer is $1,985,000 and the seller countered at $2,075,000."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How far apart?"
+          ],
+          [
+            "got",
+            "Retrieved from Deal — Elm Street 12-Unit Garden Apartments"
+          ],
+          [
+            "ai",
+            "$90,000.\nThe midpoint is $2,030,000."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

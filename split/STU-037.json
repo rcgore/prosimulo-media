@@ -1,0 +1,164 @@
+{
+  "id": "STU-037",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The thesis needs 'faster' defined",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "One word, defined with numbers.",
+      "h2": "Two records, one review.",
+      "body": [
+        "Define 'faster' with the adoption numbers. The rate and the footnote confirm together."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Define 'faster' with the adoption numbers."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "1936: 61 of 412 farms, 14.8%, contour methods. 1939: 287 of 398, 72.1%.",
+              "1939 also counts strip cropping, and fewer farms were surveyed."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Which numbers define 'faster,' and what's their caveat?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "1936: 61 of 412 farms, 14.8%, used contour methods."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "'Faster' needs the figures.",
+      "h2": "The thesis left it loose.",
+      "body": [
+        "The change is one line: define 'faster' with the adoption numbers."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Define 'faster' with the adoption numbers."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "The rate and the footnote.",
+      "h2": "Decided at the desk.",
+      "body": [
+        "Both records update together. Nothing is kept until you confirm."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Define 'faster' with the adoption numbers."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "1936: 61 of 412 farms, 14.8%, contour methods. 1939: 287 of 398, 72.1%.",
+              "1939 also counts strip cropping, and fewer farms were surveyed."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ],
+      "label": "The change"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Which numbers define 'faster'?",
+      "h2": "And what's the caveat?",
+      "body": [
+        "A new chat answers from the saved rate and the note."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which numbers define 'faster,' and what's their caveat?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "1936: 61 of 412 farms, 14.8%, used contour methods.\n1939: 287 of 398, 72.1%, used contour or strip methods.\nThe catch: 1939 also counts strip cropping, and fewer farms were surveyed, so it needs a footnote."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "One word. Two records.",
+      "h2": "The footnote stays with them.",
+      "body": [
+        "1939 also counts strip cropping, and fewer farms were surveyed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "After the update"
+          ],
+          [
+            "user",
+            "Which numbers define 'faster,' and what's their caveat?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "The catch: 1939 also counts strip cropping, and fewer farms were surveyed, so it needs a footnote."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

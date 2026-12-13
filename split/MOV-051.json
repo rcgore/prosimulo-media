@@ -1,0 +1,165 @@
+{
+  "id": "MOV-051",
+  "item": "Family Move — Spring 2027",
+  "link": "prosimulo.ai/family-move",
+  "title": "The movers' final bill",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "At delivery, the mover hands you a bill.",
+      "h2": "Is it the number you agreed to?",
+      "body": [
+        "The balance on record is $8,400. The bill adds $425 for stairs."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the movers' balance due."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Balance due at delivery: $8,950 + $350 − $900 deposit = $8,400.",
+              "Added items need a written addendum before moving day."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ],
+          [
+            "tag",
+            "At delivery"
+          ],
+          [
+            "user",
+            "Here's the movers' final bill. Does it match what we agreed?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "The agreement was $8,950 binding plus $350 full value protection, minus the $900 deposit: $8,400 due at delivery."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The bill is in hand.",
+      "h2": "$425 for extra stairs.",
+      "body": [
+        "Handed over at delivery, on top of the binding price."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At delivery"
+          ],
+          [
+            "user",
+            "The movers' final bill."
+          ],
+          [
+            "user",
+            "$8,950 + $350 + $425 extra stairs."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Take a picture",
+      "h1": "Photograph the bill.",
+      "h2": "Stairs are the extra line.",
+      "body": [
+        "$8,950 binding, $350 protection, and $425 for stairs."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FINAL BILL",
+            [
+              "$8,950 binding",
+              "$350 full value protection",
+              "$425 extra stairs"
+            ]
+          ],
+          [
+            "user",
+            "The movers' final bill."
+          ]
+        ]
+      ],
+      "label": "The bill"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Does it match?",
+      "h2": "The stairs charge isn't in it.",
+      "body": [
+        "Nothing gets added beyond the walkthrough without an addendum."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Here's the movers' final bill. Does it match what we agreed?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "No.\nThe agreement was $8,950 binding plus $350 full value protection, minus the $900 deposit: $8,400 due at delivery.\nThe $425 for stairs isn't in it, and nothing can be added beyond the walkthrough inventory without a written addendum before moving day."
+          ]
+        ]
+      ],
+      "label": "The check"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What do I say to Buckeye?",
+      "h2": "The balance is $8,400.",
+      "body": [
+        "No addendum was signed. The binding price covers the walkthrough."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the door"
+          ],
+          [
+            "user",
+            "What do I say to Buckeye?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "That the binding price covers the walkthrough inventory, that no addendum was signed, and that the balance on record is $8,400."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

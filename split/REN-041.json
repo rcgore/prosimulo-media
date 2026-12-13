@@ -1,0 +1,156 @@
+{
+  "id": "REN-041",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "The budget gap",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Every remodel budget looks fine",
+      "h2": "until you add what's not bought yet.",
+      "body": [
+        "Committed $27,751.70 of $28,000, and projected $3,000–$3,600 over."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save where the remodel budget stands."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Committed $27,751.70 of the $28,000. Projected $3,000–$3,600 over.",
+              "White vanity saves $250. Contingency is $1,000."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "We're over budget. What are my options, and what else is coming due?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "You've committed $27,751.70 of the $28,000 and are projected to finish $3,000–$3,600 over."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Over budget.",
+      "h2": "The gap is at the desk.",
+      "body": [
+        "The running total, the allowances, and what is still unbought."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "We're over budget. What are my options, and what else is coming due?"
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "What are the options?",
+      "h2": "And what else is coming.",
+      "body": [
+        "Asked across the cost records, not from the last receipt."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "We're over budget. What are my options, and what else is coming due?"
+          ]
+        ]
+      ],
+      "label": "The question"
+    },
+    {
+      "template": "Laptop",
+      "h1": "$27,751.70 committed.",
+      "h2": "Projected $3,000–$3,600 over.",
+      "body": [
+        "The white vanity saves $250. The contingency is $1,000."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "We're over budget. What are my options, and what else is coming due?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "You've committed $27,751.70 of the $28,000 and are projected to finish $3,000–$3,600 over.\nOptions on record: the white vanity (saves $250), a framed mirror over the cabinet, the $1,000 contingency, and accepting the rest."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Which one saves the most?",
+      "h2": "Two amounts are on record.",
+      "body": [
+        "The vanity saves $250. The contingency is $1,000."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which one saves the most?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The records list amounts for only two: the white vanity saves $250, and the contingency is $1,000."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

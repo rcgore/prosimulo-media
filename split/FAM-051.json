@@ -1,0 +1,164 @@
+{
+  "id": "FAM-051",
+  "item": "Family Records",
+  "link": "prosimulo.ai/family-records",
+  "title": "The daughter's notes",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "After the family walkthrough,",
+      "h2": "everyone remembers it differently.",
+      "body": [
+        "The deed is in the fireproof box. The first call is not the bank."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save where the deed is, and who to call first."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records",
+            [
+              "Original deed: fireproof box, home office closet, top shelf. Copy with the attorney.",
+              "First call is the older son, then Henley & Ross."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "My daughter wrote this after our walkthrough. Does it match our records?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "Two mismatches."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The deed's place is saved.",
+      "h2": "So is who to call first.",
+      "body": [
+        "Office closet, top shelf. Older son, then Henley & Ross."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The records"
+          ],
+          [
+            "user",
+            "Original deed in the fireproof box, home office closet, top shelf."
+          ],
+          [
+            "user",
+            "Call the older son first, then Henley & Ross."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Take a picture",
+      "h1": "Her notes, in the photo.",
+      "h2": "Bank box, and call the bank.",
+      "body": [
+        "Handwritten after the walkthrough. Two lines to check."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "WALKTHROUGH NOTES",
+            [
+              "Deed in the bank box.",
+              "Call the bank first."
+            ]
+          ],
+          [
+            "user",
+            "My daughter's notes from the walkthrough."
+          ]
+        ]
+      ],
+      "label": "The notes"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Do her notes match?",
+      "h2": "Two things don't.",
+      "body": [
+        "The deed isn't in the bank box, and the bank isn't the first call."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "My daughter wrote this after our walkthrough. Does it match our records?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "Two mismatches.\nThe deed is in the fireproof box in the home office closet, not the bank box; a copy is with the attorney.\nAnd the first call is the older son, then Henley & Ross, not the bank."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "What should she change?",
+      "h2": "The deed, and the first call.",
+      "body": [
+        "Fireproof box, top shelf. Older brother, then Henley & Ross."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What should she change?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "\"Deed: fireproof box, office closet, top shelf.\"\nAnd \"Call first: our older brother, then Henley & Ross.\""
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

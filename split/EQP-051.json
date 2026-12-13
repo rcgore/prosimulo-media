@@ -1,0 +1,165 @@
+{
+  "id": "EQP-051",
+  "item": "Heavy Machinery - D5 Dozer",
+  "link": "prosimulo.ai/d5-dozer",
+  "title": "The dealer's seep invoice",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The dealer billed the seep repair.",
+      "h2": "Should it be covered?",
+      "body": [
+        "Hydraulics are covered. Wear and abrasion are not. June was $980."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the protection plan and the June hose."
+          ],
+          [
+            "review",
+            "Ready to save to Heavy Machinery - D5 Dozer",
+            [
+              "Hydraulics covered, no deductible, through February 28, 2029 or 4,000 hours.",
+              "Wear and abrasion are excluded. June hose was abrasion, $980."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Check this invoice against our protection plan and the June repair."
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "The plan covers hydraulics with no deductible, but excludes wear and abrasion."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The plan is saved.",
+      "h2": "So is the June hose.",
+      "body": [
+        "No deductible on hydraulics. Abrasion was customer pay."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "Powertrain, hydraulics and technology. No repair deductible. Wear items are excluded."
+          ],
+          [
+            "user",
+            "June: left blade-angle hose, abrasion, $980, customer pay."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "The seep invoice is in.",
+      "h2": "Hose and fitting, $1,240.",
+      "body": [
+        "Customer pay, and the question is whether this one is abrasion too."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SEEP INVOICE",
+            [
+              "Hose and fitting",
+              "$1,240",
+              "Customer pay"
+            ]
+          ],
+          [
+            "user",
+            "The dealer's seep invoice came in."
+          ]
+        ]
+      ],
+      "label": "The invoice arrives"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Check it against the plan.",
+      "h2": "Covered, or a wear item?",
+      "body": [
+        "June was abrasion. This invoice still has to show which one it is."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check this invoice against our protection plan and the June repair."
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "The plan covers hydraulics with no deductible, but excludes wear and abrasion.\nThe June hose was paid, $980, because it was abrasion.\nAsk the dealer to show whether this is a covered hydraulic failure or a wear item before paying $1,240."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "What did June cost?",
+      "h2": "$980, customer pay.",
+      "body": [
+        "Abrasion. That's the comparison for this $1,240."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did June cost?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "$980, customer pay, for abrasion."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

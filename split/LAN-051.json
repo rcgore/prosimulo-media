@@ -1,0 +1,164 @@
+{
+  "id": "LAN-051",
+  "item": "Maple Street House",
+  "link": "prosimulo.ai/maple-street",
+  "title": "The garage door invoice",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The phone quote was $240.",
+      "h2": "The invoice says something else.",
+      "body": [
+        "Overhead Door Pros, October 21, 2026. The invoice is $385."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the garage door quote."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "Overhead Door Pros replaced the spring October 21, 2026.",
+              "Quoted $240 on the phone. No invoice was on file."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Does this garage door invoice match what we were told?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "No. Overhead Door Pros quoted $240 on the phone for the spring replacement, October 21, 2026."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The repair is saved.",
+      "h2": "Quoted $240. No invoice.",
+      "body": [
+        "Broken spring, replaced October 21, marked done."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The repair"
+          ],
+          [
+            "user",
+            "Garage door spring replaced October 21, 2026 by Overhead Door Pros."
+          ],
+          [
+            "user",
+            "Quoted $240 on the phone. No invoice on file."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The invoice just arrived.",
+      "h2": "It's in the email.",
+      "body": [
+        "$385, against a $240 phone quote."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Email"
+          ],
+          [
+            "user",
+            "The garage door invoice came in."
+          ],
+          [
+            "user",
+            "$385."
+          ]
+        ]
+      ],
+      "label": "The invoice arrives"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Does it match the quote?",
+      "h2": "Quoted $240. Invoiced $385.",
+      "body": [
+        "There was no invoice on file before this one."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Does this garage door invoice match what we were told?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "No. Overhead Door Pros quoted $240 on the phone for the spring replacement, October 21, 2026.\nThe invoice is $385, and there was no invoice on file before this."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What do I ask them?",
+      "h2": "Why $385, not $240.",
+      "body": [
+        "The phone quote was $240 for the spring replacement."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Calling them"
+          ],
+          [
+            "user",
+            "What do I ask them?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "Why the invoice is $385 when the phone quote was $240."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

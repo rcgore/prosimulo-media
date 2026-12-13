@@ -1,0 +1,156 @@
+{
+  "id": "HOM-041",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "What you inherited vs. what you know",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "You bought the house and the records.",
+      "h2": "How much of that can you trust?",
+      "body": [
+        "About 100 imported records are still unchecked. Yours from 2026 hold."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save what we can rely on in the house records."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Rely on the 2026 records, the 2023 septic pumping, and the 2025 well test.",
+              "About 100 imported records from September 2026 are not checked yet."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Compare the imported history with our own records. What can we rely on, and what's still open from the old system?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Not yet: about 100 records imported in September 2026."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Two sets of records.",
+      "h2": "Only one is yours.",
+      "body": [
+        "The import came with the house in September 2026."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Compare the imported history with our own records. What can we rely on, and what's still open from the old system?"
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "What can we rely on?",
+      "h2": "And what's still open?",
+      "body": [
+        "Vendors, file names, and eight older issues that came over open."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Compare the imported history with our own records. What can we rely on, and what's still open from the old system?"
+          ]
+        ]
+      ],
+      "label": "The question"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Your own records hold.",
+      "h2": "The import is still open.",
+      "body": [
+        "33 of 58 named vendors don't match, and eight issues are still open."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Compare the imported history with our own records. What can we rely on, and what's still open from the old system?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Rely on: the owner's own records from 2026 and the 2023 septic and 2025 well records.\nNot yet: about 100 records imported in September 2026.\nOf those that name a vendor, 33 of 58 list one that doesn't match the system, and many attached file names don't match either.\nEight older issues came over still open, and a 2024 appliance repair can't be linked to its problem."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Where do we start?",
+      "h2": "Open issues, one system at a time.",
+      "body": [
+        "Match each record to its invoice. The owner's records win a conflict."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where do we start?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "With the open issues, one system at a time, matching each record to its original invoice.\nThe owner's records win any conflict."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

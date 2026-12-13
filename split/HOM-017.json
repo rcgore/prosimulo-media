@@ -1,0 +1,168 @@
+{
+  "id": "HOM-017",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "The well and the water",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "On a well, you're the water company.",
+      "h2": "Write the system down.",
+      "body": [
+        "Save the well, the softener and the yearly test, then ask what's due."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Well, pump, pressure tank, softener, yearly test."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Drilled well, about 320 feet, 40 feet east of the house. Pump and 44-gallon tank.",
+              "Tested every August. 2025 clean except for iron. The 2026 test isn't done."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Walk me through our water system and what's due on it."
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The well is tested every August; 2025 was clean except for iron, and the 2026 test isn't done."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Well, pump, tank, softener.",
+      "h2": "And a test every August.",
+      "body": [
+        "The whole water system is still a list in one planning chat."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Well, pump, pressure tank, softener, yearly test."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Save the water system.",
+      "h2": "Including what's due.",
+      "body": [
+        "About 320 feet deep, a 2020 softener, and a 2026 test still not done."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the well and the water to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Drilled well, about 320 feet, 40 feet east of the house. Pump and 44-gallon tank.",
+              "Tested every August. 2025 clean except for iron. The 2026 test isn't done."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ],
+      "label": "Saving it"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Walk the system, and what's due.",
+      "h2": "The 2026 test isn't done.",
+      "body": [
+        "A new chat starts at the well and ends on the missed August test."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Walk me through our water system and what's due on it."
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "A drilled well, about 320 feet deep, 40 feet east of the house, with a 1 hp submersible pump and a 44-gallon pressure tank in the basement utility room, set at 40/60 psi.\nA softener (2020) uses about two 40-pound bags of salt a month.\nThe well is tested every August; 2025 was clean except for iron, and the 2026 test isn't done."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Salt, and a test each August.",
+      "h2": "2026 is still open.",
+      "body": [
+        "The softener uses about two 40-pound bags of salt a month."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Later"
+          ],
+          [
+            "user",
+            "Walk me through our water system and what's due on it."
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "A softener (2020) uses about two 40-pound bags of salt a month."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

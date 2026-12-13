@@ -1,0 +1,184 @@
+{
+  "id": "INV-022",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "Photographing every book",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "You started photographing book spines",
+      "h2": "one by one.",
+      "body": [
+        "Counting the books is step 3. The closet cabinetry is step 1."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "BOOK SPINES",
+            [
+              "Office bookcase",
+              "Shelf by shelf"
+            ]
+          ],
+          [
+            "user",
+            "Save the plan for strengthening the inventory."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Step 1: close-ups and paperwork for closet cabinetry, wine racking, office cabinetry, shoes.",
+              "Counting books is step 3, with shoes, handbags and glassware."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is cataloging books on our plan, or is there something bigger first?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Counting the books is step 3, with the shoes, handbags and glassware."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The plan has an order.",
+      "h2": "Books are not first.",
+      "body": [
+        "Close-ups and paperwork for the four biggest low-confidence items come first."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "Step 1 is close-ups and paperwork for the closet cabinetry, wine racking, office cabinetry and shoes."
+          ],
+          [
+            "user",
+            "Counting books is step 3, with the shoes, handbags and glassware."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "One spine at a time.",
+      "h2": "Halfway down the second shelf.",
+      "body": [
+        "Titles, editions, and the bedroom bookcase after this one."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The shelves"
+          ],
+          [
+            "user",
+            "Photographing every book spine in the office. Shelf by shelf."
+          ],
+          [
+            "user",
+            "Should I log the titles too? Maybe editions."
+          ],
+          [
+            "user",
+            "Halfway through the second shelf."
+          ],
+          [
+            "user",
+            "Might do the bedroom bookcase next."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ],
+      "label": "The rabbit hole"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Are the books first?",
+      "h2": "No. They're step 3.",
+      "body": [
+        "Closet cabinetry, wine racking, office cabinetry, then the shoes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is cataloging books on our plan, or is there something bigger first?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Counting the books is step 3, with the shoes, handbags and glassware.\nStep 1 comes first: close-ups and paperwork for the four biggest low-confidence items, the closet cabinetry, wine racking, office cabinetry and shoe collection."
+          ]
+        ]
+      ],
+      "label": "Back on the plan"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Which item is first?",
+      "h2": "The closet cabinetry.",
+      "body": [
+        "$24,000, and the confidence on it is low."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which item is first?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The closet cabinetry, $24,000, low confidence."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

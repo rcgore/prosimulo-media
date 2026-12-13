@@ -1,0 +1,160 @@
+{
+  "id": "HOM-052",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "This year's well test",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "New lab results. Better or worse than last year?",
+      "h2": "Hold them against August 2025.",
+      "body": [
+        "Last year: coliform absent, nitrate 3.1, iron 0.4. Compare each line."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save last year's well test."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "August 2025: coliform absent, nitrate 3.1 mg/L, hardness 14 grains.",
+              "Iron 0.4 mg/L, above the 0.3 guideline. The well is tested every August."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Compare these results with last year's."
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Compare each line, especially iron and coliform."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "August 2025 is the benchmark.",
+      "h2": "Iron was already over 0.3.",
+      "body": [
+        "Coliform absent, nitrate 3.1 mg/L, hardness 14 grains per gallon."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Last year's test"
+          ],
+          [
+            "user",
+            "August 2025: total coliform absent; nitrate 3.1 mg/L; hardness 14 grains per gallon."
+          ],
+          [
+            "user",
+            "Iron 0.4 mg/L, above the 0.3 guideline."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The new results just arrived.",
+      "h2": "They're in the email.",
+      "body": [
+        "The lab file is the thing to set next to last August."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Email"
+          ],
+          [
+            "user",
+            "The new lab results came in."
+          ]
+        ]
+      ],
+      "label": "The results arrive"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Compare them with last year.",
+      "h2": "Line by line.",
+      "body": [
+        "Iron and coliform are the lines to look at first."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Compare these results with last year's."
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Last year's benchmarks: total coliform absent; nitrate 3.1 mg/L (limit 10); hardness 14 grains per gallon; iron 0.4 mg/L, above the 0.3 guideline.\nCompare each line, especially iron and coliform."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "When was this test due?",
+      "h2": "Every August.",
+      "body": [
+        "The 2026 test was overdue."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "When was this test due?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "In August; the well is tested every August, and the 2026 test was overdue."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

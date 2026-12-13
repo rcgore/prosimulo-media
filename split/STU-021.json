@@ -1,0 +1,172 @@
+{
+  "id": "STU-021",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "A new topic, three weeks out",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Suddenly the WPA murals look more interesting.",
+      "h2": "Three weeks left.",
+      "body": [
+        "The Dust Bowl won because the library has the extension archive."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save why the topic is the Dust Bowl."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Dust Bowl, narrowed from the Southern Plains to one county.",
+              "Lakeview County, because the library has the extension archive."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Why did I pick the Dust Bowl?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Of three ideas, the Dust Bowl won because the college library has the Lakeview County Extension archive."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The topic is already set.",
+      "h2": "One county, not the Plains.",
+      "body": [
+        "Lakeview County, so the primary sources can carry the argument."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The topic"
+          ],
+          [
+            "user",
+            "Topic approved: the Dust Bowl, narrowed to one county."
+          ],
+          [
+            "user",
+            "The library has the Lakeview County Extension archive."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The murals look better than soil.",
+      "h2": "Three weeks left.",
+      "body": [
+        "Post office art, and a thought that there's still time to switch."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The murals"
+          ],
+          [
+            "user",
+            "The WPA murals look more interesting than soil."
+          ],
+          [
+            "user",
+            "Post office art. Three weeks left."
+          ],
+          [
+            "user",
+            "Maybe there's still time to switch topics."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ],
+      "label": "The rabbit hole"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Why the Dust Bowl?",
+      "h2": "The archive is in the library.",
+      "body": [
+        "The other two ideas are still on the record."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Why did I pick the Dust Bowl?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Of three ideas, the Dust Bowl won because the college library has the Lakeview County Extension archive.\nThe professor then suggested narrowing from the whole Southern Plains to one county."
+          ]
+        ]
+      ],
+      "label": "Back on the plan"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What were the others?",
+      "h2": "Murals, and a flood.",
+      "body": [
+        "WPA post office murals, and the 1937 Ohio River flood."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What were the others?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "WPA post office murals and the 1937 Ohio River flood."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

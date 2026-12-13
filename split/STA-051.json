@@ -1,0 +1,164 @@
+{
+  "id": "STA-051",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "A proposal before it goes out",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The proposal says $1,800",
+      "h2": "for a brand kit. December 28.",
+      "body": [
+        "The new price starts January 1. A January 5 proposal would be new."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the brand-kit price decision."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Brand kits go from $1,800 to $2,400 for new clients on January 1, 2027.",
+              "Proposals already out stay at $1,800."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Check this proposal against our pricing."
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "It doesn't match."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Brand kits rise January 1.",
+      "h2": "Old proposals stay at $1,800.",
+      "body": [
+        "New clients are $2,400 from January 1, 2027. Proposals already out are honored."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The price"
+          ],
+          [
+            "user",
+            "Raise the brand kit from $1,800 to $2,400 for new clients from January 1, 2027."
+          ],
+          [
+            "user",
+            "Existing proposals stay at $1,800."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "A proposal dated January 5.",
+      "h2": "Brand kit still at $1,800.",
+      "body": [
+        "The draft is ready to go out at the old price."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "PROPOSAL",
+            [
+              "Dated January 5",
+              "Brand kit $1,800"
+            ]
+          ],
+          [
+            "user",
+            "Proposal for January 5. Brand kit listed at $1,800."
+          ]
+        ]
+      ],
+      "label": "The work arrives"
+    },
+    {
+      "template": "Laptop",
+      "h1": "It doesn't match.",
+      "h2": "January 5 would be new.",
+      "body": [
+        "Only proposals already out keep $1,800."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check this proposal against our pricing."
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "It doesn't match.\nFrom January 1, brand kits are $2,400 for new clients.\nOnly proposals already out keep $1,800, and a proposal dated January 5 would be new."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Which proposals keep $1,800?",
+      "h2": "Only those already out.",
+      "body": [
+        "Anything dated after January 1 is a new proposal."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which proposals keep $1,800?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Only those already out before January 1."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}

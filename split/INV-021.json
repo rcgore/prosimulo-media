@@ -1,0 +1,172 @@
+{
+  "id": "INV-021",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "Art market research",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "An evening researching",
+      "h2": "what similar paintings sell for.",
+      "body": [
+        "The painting already has a $35,000 appraisal from September 2026."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the artwork appraisal to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Framed abstract artwork: $35,000 replacement value.",
+              "Independent appraiser, September 2026, for insurance."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Do we already have a value for the painting?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Yes: $35,000 replacement value, from an independent fine-art appraiser in September 2026, for insurance purposes."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The appraisal is already saved.",
+      "h2": "$35,000, September 2026.",
+      "body": [
+        "Replacement value, for insurance, from an independent appraiser."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The appraisal"
+          ],
+          [
+            "user",
+            "The framed abstract artwork is appraised at $35,000 replacement value, September 2026."
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Auction prices, all evening.",
+      "h2": "Green and neutral ones.",
+      "body": [
+        "Three more sites, and a thought of tracking every similar sale."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Auction sites"
+          ],
+          [
+            "user",
+            "Been looking up what abstract paintings like ours sell for."
+          ],
+          [
+            "user",
+            "Green and neutral ones especially. The auction results are all over the place."
+          ],
+          [
+            "user",
+            "Found three more auction sites. Saving the links."
+          ],
+          [
+            "user",
+            "Maybe track every sale that looks similar?"
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ],
+      "label": "The rabbit hole"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Do we already have a value?",
+      "h2": "Yes. $35,000.",
+      "body": [
+        "September 2026, for insurance. The auction tabs can close."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Do we already have a value for the painting?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Yes: $35,000 replacement value, from an independent fine-art appraiser in September 2026, for insurance purposes."
+          ]
+        ]
+      ],
+      "label": "Back on the plan"
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What's next on the plan?",
+      "h2": "Close-ups, and paperwork.",
+      "body": [
+        "The four biggest low-confidence items come before more research."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "So what's next on the plan?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Close-ups and paperwork for the four biggest low-confidence items."
+          ]
+        ]
+      ],
+      "label": "The next step"
+    }
+  ]
+}

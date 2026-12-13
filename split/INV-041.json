@@ -1,0 +1,160 @@
+{
+  "id": "INV-041",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "How much of this is a guess?",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Your inventory says $328,000.",
+      "h2": "How much could you prove?",
+      "body": [
+        "Five values have real proof. About $155,000 is low confidence."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save where the inventory has proof."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Five values have proof: the appraisal, the rug receipt, the sofa, the armchairs, the new chair.",
+              "About 76 low-confidence items are worth about $155,000."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "How much of our inventory is backed by proof, and how much is estimated?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Five values have real proof: the appraised artwork, the rug receipt, the sofa and armchair prices and the new chair."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Proof on one side.",
+      "h2": "Estimates on the other.",
+      "body": [
+        "An appraisal, a rug receipt, and a lot of values taken from photos."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "The appraisal, the rug receipt, the sofa, the armchairs and the new chair have prices on file."
+          ],
+          [
+            "user",
+            "How much of our inventory is backed by proof, and how much is estimated?"
+          ]
+        ]
+      ],
+      "label": "The situation"
+    },
+    {
+      "template": "Laptop",
+      "h1": "How much is a guess?",
+      "h2": "Asked across the records.",
+      "body": [
+        "Proof, medium confidence, and the low-confidence pile."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "How much of our inventory is backed by proof, and how much is estimated?"
+          ]
+        ]
+      ],
+      "label": "The question"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Five values have proof.",
+      "h2": "About $155,000 is low.",
+      "body": [
+        "Everything else was estimated from photos."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How much of our inventory is backed by proof, and how much is estimated?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Five values have real proof: the appraised artwork, the rug receipt, the sofa and armchair prices and the new chair.\nAbout 100 are medium confidence and 76 are low, worth about $155,000.\nEverything except the proven items is estimated from photos."
+          ]
+        ]
+      ],
+      "label": "A new chat"
+    },
+    {
+      "template": "Laptop",
+      "h1": "Which one matters most?",
+      "h2": "Four items, $85,000.",
+      "body": [
+        "Step 1 of the plan: the four largest low-confidence items."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which one matters most?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The four largest low-confidence items, $85,000 together: step 1 of the plan."
+          ]
+        ]
+      ],
+      "label": "The payoff"
+    }
+  ]
+}
