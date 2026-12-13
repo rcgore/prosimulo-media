@@ -198,7 +198,7 @@ Approved December 13, 2026 for the next rebuild of the stories. Where it conflic
 4. **Take a picture.** Any photo save: a label, a receipt, a delivery ticket, a permit card, a place. The background stays the same (a phone photographing papers on a table); the chat shows the actual photo.
 5. **Laptop.** Sit-down work for people without an office setup: students, writers, freelancers, homeowners doing totals, plans and comparisons.
 
-**Choosing:** choose by the storyline, slide by slide, never by silo. A story can switch templates between slides (for example laptop → take a picture → phone in hand). Pick the place where that slide's moment really happens. Each story's picks are in `review/slide-templates.csv`: use them as written; do not change a pick while building a story.
+**Choosing:** choose by the storyline, slide by slide, never by silo. A story can switch templates between slides (for example laptop → take a picture → phone in hand). Pick the place where that slide's moment really happens. Each story's picks are in `review/slide-templates.csv`, locked by the founder on December 13, 2026 after a story-by-story check of slides 2–5: use them as written; do not change a pick while building a story.
 
 ---
 
