@@ -1,0 +1,210 @@
+{
+  "id": "AIP-004",
+  "item": "Fernwood Studio",
+  "link": "prosimulo.ai/website-relaunch",
+  "title": "Hit your usage limit?",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Hit your usage limit?",
+      "h2": "Your project doesn't wait.",
+      "body": [
+        "Open another AI. Your saved records are already there."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "First AI"
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Open item: Stripe access",
+              "For Theo, by November 30. Checkout testing waits on it."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ],
+          [
+            "tag",
+            "You've reached your usage limit"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Another AI"
+          ],
+          [
+            "user",
+            "I'm picking this up in a different AI. Where did we leave this?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Decided: extend the existing site, one page per class session, launch January 18\nChanged: brief v1 superseded; prices rose November 1\nStill open, soonest first: Stripe access, the Makers Guild listing, 9 of 24 photos"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Mid-project. Mid-sentence.",
+      "h2": "The usage limit hits.",
+      "body": [
+        "The class pages and the January calendar were half done."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Fernwood relaunch plan"
+          ],
+          [
+            "user",
+            "Let's finish the class session pages and check the January calendar."
+          ],
+          [
+            "tag",
+            "You've reached your usage limit"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the open items as they come up.",
+      "h2": "Nothing is saved until you say so.",
+      "body": [
+        "Who owns it, when it's due, and what waits on it."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Stripe access item to Fernwood Studio."
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Open item: Stripe access",
+              "For Theo, by November 30. Checkout testing waits on it."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Another AI",
+      "h1": "Open another AI. Just ask.",
+      "h2": "Decided, changed, still open.",
+      "body": [
+        "A different AI reads the same records."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "First AI"
+          ],
+          [
+            "tag",
+            "You've reached your usage limit"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Another AI"
+          ],
+          [
+            "user",
+            "I'm picking this up in a different AI. Where did we leave this?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Decided: extend the existing site, one page per class session, launch January 18\nChanged: brief v1 superseded; prices rose November 1\nStill open, soonest first: Stripe access, the Makers Guild listing, 9 of 24 photos"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "Your AI can change.",
+      "h2": "Your records stay with you.",
+      "body": [
+        "Stripe access is first on the list, in any AI."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "First AI"
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Open item: Stripe access",
+              "For Theo, by November 30. Checkout testing waits on it."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Another AI"
+          ],
+          [
+            "user",
+            "I'm picking this up in a different AI. Where did we leave this?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Still open, soonest first: Stripe access, the Makers Guild listing, 9 of 24 photos"
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "id": "AIP-001",
+  "item": "Newsletter Launch Plan",
+  "link": "prosimulo.ai/newsletter-plan",
+  "title": "Why MailHarbor?",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "You picked the platform in a casual chat.",
+      "h2": "Will you remember why?",
+      "body": [
+        "Save the decision and the reason. Ask again months later."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "January"
+          ],
+          [
+            "user",
+            "Let's go with MailHarbor. Paid subscriptions are built in, so no migrating if we add a paid tier."
+          ],
+          [
+            "review",
+            "Ready to save to Newsletter Launch Plan",
+            [
+              "Decision: MailHarbor, built-in paid subscriptions",
+              "Ruled out: SimpleSend (no paid tier), Letterbox (most expensive)"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Newsletter Launch Plan"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Why did we pick MailHarbor, and when do we decide on a paid tier?"
+          ],
+          [
+            "got",
+            "Retrieved from Newsletter Launch Plan"
+          ],
+          [
+            "ai",
+            "MailHarbor: built-in paid subscriptions keep a paid tier open without migrating later.\nPaid tier: decide by March 31, after two months of launch data."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Three platforms. One afternoon.",
+      "h2": "The reasons live in one chat.",
+      "body": [
+        "SimpleSend can't do paid. Letterbox costs too much."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Choosing a platform"
+          ],
+          [
+            "user",
+            "Let's go with MailHarbor. Paid subscriptions are built in, so no migrating if we add a paid tier."
+          ],
+          [
+            "user",
+            "SimpleSend can't do paid; Letterbox costs too much."
+          ],
+          [
+            "user",
+            "Free until launch, then $29 a month, $49 above 2,500 subscribers."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the why, not just the what.",
+      "h2": "Nothing is saved until you say so.",
+      "body": [
+        "The decision, what was ruled out, and the cost."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the platform decision and the cost to Newsletter Launch Plan."
+          ],
+          [
+            "review",
+            "Ready to save to Newsletter Launch Plan",
+            [
+              "Decision: MailHarbor. Built-in paid subscriptions keep the paid-tier option open",
+              "Ruled out: SimpleSend (no paid tier), Letterbox (most expensive)",
+              "Expense: free until launch, $29/month from February, $49 above 2,500 subscribers"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Newsletter Launch Plan"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Months later",
+      "h1": "The paid-tier question comes back.",
+      "h2": "So does the reason.",
+      "body": [
+        "A new chat, months after the decision."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Launch data"
+          ],
+          [
+            "user",
+            "Two months of launch numbers are in. Time to think about a paid tier."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Why did we pick MailHarbor, and when do we decide on a paid tier?"
+          ],
+          [
+            "got",
+            "Retrieved from Newsletter Launch Plan"
+          ],
+          [
+            "ai",
+            "MailHarbor: built-in paid subscriptions keep a paid tier open without migrating later. You ruled out SimpleSend (no paid tier) and Letterbox (most expensive).\n$29/month from launch, $49 above 2,500 subscribers.\nPaid tier: decide by March 31, after two months of launch data."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The why outlived the chat.",
+      "h2": "Decide the paid tier with it.",
+      "body": [
+        "Saved once in a casual chat. Recalled when it mattered."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "January"
+          ],
+          [
+            "review",
+            "Ready to save to Newsletter Launch Plan",
+            [
+              "Decision: MailHarbor, built-in paid subscriptions",
+              "Ruled out: SimpleSend, Letterbox"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Newsletter Launch Plan"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "Why did we pick MailHarbor, and when do we decide on a paid tier?"
+          ],
+          [
+            "got",
+            "Retrieved from Newsletter Launch Plan"
+          ],
+          [
+            "ai",
+            "Paid tier: decide by March 31, after two months of launch data."
+          ]
+        ]
+      ]
+    }
+  ]
+}

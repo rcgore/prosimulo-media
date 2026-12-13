@@ -1,0 +1,230 @@
+{
+  "id": "AIP-003",
+  "item": "Fernwood Studio",
+  "link": "prosimulo.ai/website-relaunch",
+  "title": "Chat got summarized?",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Chat got summarized?",
+      "h2": "The details didn't make it.",
+      "body": [
+        "What you saved and confirmed comes back in a fresh chat."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Fernwood relaunch plan"
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Decision: launch January 18",
+              "Reason: nothing goes live during the December 5–14 sale. Build from Site brief v2."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ],
+          [
+            "tag",
+            "This conversation was summarized"
+          ],
+          [
+            "user",
+            "What colors did we pick for the calendar?"
+          ],
+          [
+            "ai",
+            "I don't have the specific calendar colors from earlier in our conversation. Could you remind me?"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Fresh chat"
+          ],
+          [
+            "user",
+            "What did we decide, and what's still open?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Decided: extend the existing site, one page per class session, launch January 18\nChanged: brief v1 superseded; prices rose November 1\nStill open: Stripe access, 9 of 24 photos, newsletter name\nLost: the calendar colors, the one detail never saved"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "A long planning chat.",
+      "h2": "Then it got summarized.",
+      "body": [
+        "Earlier messages were condensed. Some details did not make it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Fernwood relaunch plan"
+          ],
+          [
+            "user",
+            "Okay, so for the calendar: soft clay color for wheel classes, sage for kids, ochre for glaze night."
+          ],
+          [
+            "tag",
+            "This conversation was summarized"
+          ],
+          [
+            "user",
+            "What colors did we pick for the calendar?"
+          ],
+          [
+            "ai",
+            "I don't have the specific calendar colors from earlier in our conversation. Could you remind me?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the decisions as you go.",
+      "h2": "Nothing is saved until you say so.",
+      "body": [
+        "The launch date and the reason, checked before they are kept."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the launch decision to Fernwood Studio."
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Decision: launch January 18",
+              "Reason: nothing goes live during the December 5–14 sale. Build from Site brief v2."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A fresh chat",
+      "h1": "Start a fresh chat. Just ask.",
+      "h2": "Decided, changed, still open.",
+      "body": [
+        "The saved records come back. The summary doesn't matter."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Old chat · summarized"
+          ],
+          [
+            "user",
+            "What colors did we pick for the calendar?"
+          ],
+          [
+            "ai",
+            "I don't have the specific calendar colors from earlier in our conversation. Could you remind me?"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Fresh chat"
+          ],
+          [
+            "user",
+            "What did we decide, and what's still open?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Decided: extend the existing site, one page per class session, launch January 18\nChanged: brief v1 superseded; prices rose November 1\nStill open: Stripe access, 9 of 24 photos, newsletter name\nLost: the calendar colors, the one detail never saved"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "Only one detail was lost.",
+      "h2": "The one that was never saved.",
+      "body": [
+        "Save what matters. Confirm it. Ask in any chat."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Fernwood relaunch plan"
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Decision: launch January 18",
+              "Reason: nothing goes live during the December 5–14 sale. Build from Site brief v2."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Fresh chat"
+          ],
+          [
+            "user",
+            "What did we decide, and what's still open?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Decided: extend the existing site, one page per class session, launch January 18\nChanged: brief v1 superseded; prices rose November 1\nStill open: Stripe access, 9 of 24 photos, newsletter name\nLost: the calendar colors, the one detail never saved"
+          ]
+        ]
+      ]
+    }
+  ]
+}
