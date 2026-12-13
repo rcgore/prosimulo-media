@@ -10,15 +10,19 @@
   "cy": 540,
   "slides": [
     {
-      "a": "The plan is saved.",
-      "b": "The counter is still open.",
+      "a": "Did we reply<br>to the seller?<div style=\"position:absolute;top:calc(100% + 16px);left:40px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:38px;line-height:1;padding:9px 18px;border-radius:999px;letter-spacing:0;white-space:nowrap\">Saving it</div>",
+      "b": "<span style=\"font-size:46px;font-weight:700\">Save the plan before you wander.</span>",
+      "hfs": 96,
+      "ph_top": 470,
+      "scale": 1.32,
+      "cy": 420,
       "step": 1,
       "title": "Elm Street",
       "fs": 52,
       "screen": "<div style=\"align-self:flex-start;max-width:985px;color:#1d1d1f\"><span style=\"color:#8E8E93;font-size:32px\">Saved November 20, 2026</span><br><b>Status summary</b><br><br>Where the deal stands: our offer $1,985,000; seller counter $2,075,000.<br><br>Open items: how the county reassesses after a sale; the lender term sheet (70% LTV requested, but coverage at 0.98x on base NOI suggests a smaller loan); documents still pending; response to the counter not yet decided.</div>"
     },
     {
-      "a": "Down the rabbit hole.",
+      "a": "Down the rabbit hole.<div style=\"position:absolute;top:calc(100% + 16px);left:40px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:38px;line-height:1;padding:9px 18px;border-radius:999px;letter-spacing:0;white-space:nowrap\">40 messages later</div>",
       "b": "Another listing.",
       "step": 2,
       "title": "Another listing",
@@ -26,7 +30,7 @@
       "screen": "<div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Been browsing another listing all evening.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Different block. It looks newer.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Maybe we set Elm Street aside.</div><div style=\"align-self:flex-end;max-width:900px;background:#2f6fde;color:#fff;border-radius:50px;padding:30px 42px\">Just looking. The counter can wait.</div><div style=\"align-self:center;color:#8E8E93;font-size:32px\">… 40 messages later</div>"
     },
     {
-      "a": "Are we still on plan?",
+      "a": "Are we still on plan?<div style=\"position:absolute;top:calc(100% + 16px);left:40px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:38px;line-height:1;padding:9px 18px;border-radius:999px;letter-spacing:0;white-space:nowrap\">A new chat</div>",
       "b": "Where does Elm Street stand?",
       "step": 2,
       "title": "New chat",
@@ -35,7 +39,7 @@
       "hfs": 46
     },
     {
-      "a": "Back on track.",
+      "a": "Back on track.<div style=\"position:absolute;top:calc(100% + 16px);left:40px;z-index:6;background:#F2A900;color:#123A5A;font-weight:700;font-size:38px;line-height:1;padding:9px 18px;border-radius:999px;letter-spacing:0;white-space:nowrap\">Back on track</div>",
       "b": "How far apart?",
       "step": 3,
       "title": "New chat",

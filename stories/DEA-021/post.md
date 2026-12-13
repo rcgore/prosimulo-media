@@ -2,6 +2,10 @@
 
 ## Long (LinkedIn, Facebook, Instagram)
 
+➡️ 𝗗𝗶𝗱 𝘄𝗲 𝗿𝗲𝗽𝗹𝘆 𝘁𝗼 𝘁𝗵𝗲 𝘀𝗲𝗹𝗹𝗲𝗿?
+
+ProSimulo saves what matters from your AI chats, so a new chat can find it years later.
+
 Browsing another listing while this one's counter sits.
 
 🧭 Save the plan. Ask if you're still on it.
@@ -25,8 +29,9 @@ prosimulo.ai/elm-street
 
 ## Threads
 
-Browsing another listing while this one's counter sits.
-🧭 Save the plan. Ask if you're still on it. Save the plan once. When a long chat wanders, ask whether you're still on it; the answer comes from the plan, not from the last ten messages.
+➡️ 𝗗𝗶𝗱 𝘄𝗲 𝗿𝗲𝗽𝗹𝘆 𝘁𝗼 𝘁𝗵𝗲 𝘀𝗲𝗹𝗹𝗲𝗿?
+ProSimulo saves what matters from your AI chats, so a new chat can find it years later.
+🧭 Save the plan. Ask if you're still on it. Save the plan once. When a chat wanders, ask if you're still on it.
 In our Elm Street example, a new chat brought back the offer and the counter, still open.
 Send this to your partner.
 Instructional only, not investment advice.
@@ -35,7 +40,7 @@ prosimulo.ai/elm-street
 
 ## X and Bluesky
 
-Browsing another listing while this one's counter sits.
+➡️ 𝗗𝗶𝗱 𝘄𝗲 𝗿𝗲𝗽𝗹𝘆 𝘁𝗼 𝘁𝗵𝗲 𝘀𝗲𝗹𝗹𝗲𝗿?
 🧭 Save the plan. Ask if you're still on it.
 In our Elm Street example, undecided.
 Send this to your partner.

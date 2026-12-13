@@ -2,9 +2,11 @@
 
 ## Long (LinkedIn, Facebook, Instagram)
 
-If you were gone tomorrow, could anyone in your family find the deed to the house?
+➡️ 𝗖𝗼𝘂𝗹𝗱 𝘆𝗼𝘂𝗿 𝗸𝗶𝗱𝘀 𝗳𝗶𝗻𝗱 𝘁𝗵𝗲 𝗱𝗲𝗲𝗱?
 
-📸 Snap it. Confirm it. Forget it.
+ProSimulo saves what matters from your AI chats, so a new chat can find it years later.
+
+📸 Take a picture. Confirm it. Forget it.
 
 When something important arrives, send it to your AI and say save it. It pulls out what matters and drafts the record. You add anything else in your own words. Nothing is saved until you confirm.
 
@@ -22,8 +24,9 @@ prosimulo.ai/family-records
 
 ## Threads
 
-If you were gone tomorrow, could anyone in your family find the deed to the house?
-📸 Snap it. Confirm it. Forget it. Snap the fireproof box, send the photo to your AI and say save it; nothing is saved until you confirm.
+➡️ 𝗖𝗼𝘂𝗹𝗱 𝘆𝗼𝘂𝗿 𝗸𝗶𝗱𝘀 𝗳𝗶𝗻𝗱 𝘁𝗵𝗲 𝗱𝗲𝗲𝗱?
+ProSimulo saves what matters from your AI chats, so a new chat can find it years later.
+📸 Take a picture. Confirm it. Forget it. Take a picture of the fireproof box, send the photo to your AI and say save it; nothing is saved until you confirm.
 In our Family Records example, a new chat years later brought back where the deed is and where the original wills are.
 Send this to your siblings.
 ProSimulo gives your AI a memory you control.
@@ -31,8 +34,8 @@ prosimulo.ai/family-records
 
 ## X and Bluesky
 
-If you were gone tomorrow, could anyone in your family find the deed to the house?
-📸 Snap it. Confirm it. Forget it.
+➡️ 𝗖𝗼𝘂𝗹𝗱 𝘆𝗼𝘂𝗿 𝗸𝗶𝗱𝘀 𝗳𝗶𝗻𝗱 𝘁𝗵𝗲 𝗱𝗲𝗲𝗱?
+📸 Take a picture. Confirm it. Forget it.
 In our Family Records example, a new chat had the answer.
 Send this to your siblings.
 ProSimulo gives your AI a memory you control.
