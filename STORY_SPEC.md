@@ -179,6 +179,29 @@ The last slide is always the standard close (slide 5; slide 4 in Map it out). Th
 
 ---
 
+## 3b. Split layout and the five picture templates (founder, December 13, 2026)
+
+Approved December 13, 2026 for the next rebuild of the stories. Where it conflicts with section 3, this section wins for rebuilt stories.
+
+**The slide (1080×1350, 5 slides):**
+- **Left panel (navy #0B1F33), the same on every slide:** the ProSimulo logo; "Your AI. Your data. Your way." under it; the slide's headline in white with its second line in steel blue; one or two lines of body text. On slides 1 and 5, add "A database you can talk to." in bold brand yellow (#F2A900) directly above "Save → Confirm → Recall". At the bottom: "AI forgets. Don't let it." and prosimulo.ai with the slide number (n/5).
+- **Right side:** a real photo, one of the five templates below, with the chat shown on its screen or screens.
+- **Chat screens:** the chat fills each screen and follows the device's own edges and angle. On the phone-in-hand photo the phone is straightened so the screen is upright. Text never sits under a finger: it wraps around the fingertip.
+- **Every save slide** shows the review card with Confirm / Edit / Cancel, then "Saved to [Item]".
+
+**The five slide jobs:** 1 the hook (the whole story at a glance: save, Confirm, later recall); 2 the situation; 3 the save, or the turn (the news, the document arriving, the rabbit hole); 4 the later question in a new chat; 5 the payoff or next step.
+
+**The five picture templates:**
+1. **Phone in hand.** A moment away from a desk: a quick question, a note in the car, at the store, in the yard, on site; the rabbit hole on the phone; the next step at the end.
+2. **Two monitors.** Office desk work: an earlier chat on one screen and a new chat on the other, a document beside the records, or two AIs side by side.
+3. **Phone + laptop.** Saved on the phone, used on the laptop. Use it where the story's point is that the same records reach every device, most often on slide 1.
+4. **Take a picture.** Any photo save: a label, a receipt, a delivery ticket, a permit card, a place. The background stays the same (a phone photographing papers on a table); the chat shows the actual photo.
+5. **Laptop.** Sit-down work for people without an office setup: students, writers, freelancers, homeowners doing totals, plans and comparisons.
+
+**Choosing:** choose by the storyline, slide by slide, never by silo. A story can switch templates between slides (for example laptop → take a picture → phone in hand). Pick the place where that slide's moment really happens. Each story's picks are in `review/slide-templates.csv`: use them as written; do not change a pick while building a story.
+
+---
+
 ## 4. Post text (founder-approved format, BIZ-001 style)
 
 Every post ends with the same two lines:
