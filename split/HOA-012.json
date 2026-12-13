@@ -1,0 +1,180 @@
+{
+  "id": "HOA-012",
+  "item": "Oak Hollow HOA Board",
+  "link": "prosimulo.ai/oak-hollow",
+  "title": "The paving project, start to finish",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A dozen steps before the first truck.",
+      "h2": "From signers to the walk-through.",
+      "body": [
+        "Signature cards, owner notice, then one section at a time."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Final plan from signers to final walk-through."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "January 2027: update the bank signature cards",
+              "April: one section at a time, then a final walk-through"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What has to happen before and during the paving, and by when?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "January 2027: update the bank signature cards so two current officers can sign the $158,850 completion payment.\nBy early March: send owners the section map and dates, at least 30 days before work."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The steps",
+      "h1": "Signers, notice, then the work.",
+      "h2": "Mapped before it's scheduled.",
+      "body": [
+        "January cards, a March letter, April work, then the walk-through."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The steps"
+          ],
+          [
+            "user",
+            "Final plan from signers to final walk-through."
+          ],
+          [
+            "user",
+            "Two current officers have to sign the completion payment."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the plan",
+      "h1": "Save the final paving plan.",
+      "h2": "One record, start to finish.",
+      "body": [
+        "The completion payment needs two current officers to sign."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the plan"
+          ],
+          [
+            "user",
+            "Final plan from signers to final walk-through."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "January 2027: update the bank signature cards",
+              "April: one section at a time, then a final walk-through"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "At the desk",
+      "h1": "Before and during the paving.",
+      "h2": "Asked at the desk.",
+      "body": [
+        "The steps come back with their months, from January through the warranty."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "What has to happen before and during the paving, and by when?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "January 2027: update the bank signature cards so two current officers can sign the $158,850 completion payment.\nBy early March: send owners the section map and dates, at least 30 days before work.\nApril: one of four sections at a time for about three weeks, with access kept for every home.\nOn completion: a final walk-through with Valley Paving before the balance is paid from reserves.\nAfterward: file the 5-year warranty on the surface and curbs in the shared drive."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The finish",
+      "h1": "Walk-through, then the warranty.",
+      "h2": "Still the same desk plan.",
+      "body": [
+        "The balance waits on the walk-through. Then the five-year warranty is filed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The finish"
+          ],
+          [
+            "user",
+            "What has to happen before and during the paving, and by when?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "On completion: a final walk-through with Valley Paving before the balance is paid from reserves.\nAfterward: file the 5-year warranty on the surface and curbs in the shared drive."
+          ]
+        ]
+      ]
+    }
+  ]
+}

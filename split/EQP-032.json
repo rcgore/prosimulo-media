@@ -1,0 +1,172 @@
+{
+  "id": "EQP-032",
+  "item": "D5 Dozer",
+  "link": "prosimulo.ai/d5-dozer",
+  "title": "Moving the machine to another state",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Move the yard, move the paperwork.",
+      "h2": "The records disagree on home.",
+      "body": [
+        "Calera and Purcellville can't both be the home base."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Moving the dozer to a new yard."
+          ],
+          [
+            "review",
+            "Ready to save to D5 Dozer",
+            [
+              "Purchase record: Calera, Oklahoma",
+              "November 2026: the yard near Purcellville, Virginia"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to D5 Dozer"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where do our records say the dozer lives?"
+          ],
+          [
+            "got",
+            "Retrieved from D5 Dozer"
+          ],
+          [
+            "ai",
+            "They disagree.\nThe purchase record says home base is Calera, Oklahoma.\nThe November 2026 location record says the owner's yard near Purcellville, Virginia, with jobs across Loudoun, Fauquier and Frederick counties."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Two home bases",
+      "h1": "Two records, two home bases.",
+      "h2": "Calera, or Purcellville.",
+      "body": [
+        "The purchase record and the November location record don't match."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Two home bases"
+          ],
+          [
+            "user",
+            "The purchase record says home base is Calera, Oklahoma."
+          ],
+          [
+            "user",
+            "The November 2026 record says the yard near Purcellville, Virginia."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The move",
+      "h1": "Moving the dozer to a new yard.",
+      "h2": "Said away from the desk.",
+      "body": [
+        "The move is when the two location records have to agree."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The move"
+          ],
+          [
+            "user",
+            "Moving the dozer to a new yard."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Where do the records say it lives?",
+      "h2": "They don't agree.",
+      "body": [
+        "Oklahoma in the purchase record, Virginia in the November location."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "Where do our records say the dozer lives?"
+          ],
+          [
+            "got",
+            "Retrieved from D5 Dozer"
+          ],
+          [
+            "ai",
+            "They disagree.\nThe purchase record says home base is Calera, Oklahoma.\nThe November 2026 location record says the owner's yard near Purcellville, Virginia, with jobs across Loudoun, Fauquier and Frederick counties.\nRecords to update: Purchase and Delivery and Equipment yard and work area."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Updated together",
+      "h1": "Both location records updated.",
+      "h2": "One home base.",
+      "body": [
+        "Purchase and Delivery, and the yard record, saved together."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Updated together"
+          ],
+          [
+            "user",
+            "Moving the dozer to a new yard."
+          ],
+          [
+            "review",
+            "Ready to save to D5 Dozer",
+            [
+              "Purchase record: Calera, Oklahoma",
+              "November 2026: the yard near Purcellville, Virginia"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to D5 Dozer"
+          ]
+        ]
+      ]
+    }
+  ]
+}

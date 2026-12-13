@@ -1,0 +1,182 @@
+{
+  "id": "INV-016",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "A list for the movers",
+  "slides": [
+    {
+      "template": "Phone + laptop",
+      "h1": "Your inventory is the packing list.",
+      "h2": "Room by room, without built-ins.",
+      "body": [
+        "About 160 movable items, and the house keeps the rest."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Contents only, room by room."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "About 160 movable items, built-ins left out",
+              "Lights, cabinetry, and blinds stay with the house"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Give me a room-by-room list for the movers, without the built-ins."
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "About 160 movable items, room by room, with the built-ins left out."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Contents only",
+      "h1": "Contents only, room by room.",
+      "h2": "The built-ins stay behind.",
+      "body": [
+        "Lights, cabinetry, and blinds are part of the house."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Contents only"
+          ],
+          [
+            "user",
+            "Contents only, room by room."
+          ],
+          [
+            "user",
+            "Light fixtures, built-in cabinetry, and blinds stay with the house."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the list",
+      "h1": "Save the list for the movers.",
+      "h2": "One plan, rooms separated.",
+      "body": [
+        "Great Room, dining room, and office are the examples on the record."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the list"
+          ],
+          [
+            "user",
+            "Contents only, room by room."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "About 160 movable items, built-ins left out",
+              "Lights, cabinetry, and blinds stay with the house"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "A list without the built-ins.",
+      "h2": "Asked when it's time to pack.",
+      "body": [
+        "The movers' list comes back room by room."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "Give me a room-by-room list for the movers, without the built-ins."
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "About 160 movable items, room by room, with the built-ins left out.\nExamples: Great Room, the sofa, armchairs, rug, artwork, bar stools and coffee table; Dining Room, the table, chairs, sideboard, rug and mirror; Office, the desk, chairs, lounge chair and display.\nLight fixtures, built-in cabinetry and blinds stay with the house.\nClassification to verify with your insurer."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What stays",
+      "h1": "What goes, and what stays.",
+      "h2": "Verify which pieces are contents.",
+      "body": [
+        "The record says to check that classification with the insurer."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What stays"
+          ],
+          [
+            "user",
+            "Give me a room-by-room list for the movers, without the built-ins."
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Light fixtures, built-in cabinetry and blinds stay with the house.\nClassification to verify with your insurer."
+          ]
+        ]
+      ]
+    }
+  ]
+}

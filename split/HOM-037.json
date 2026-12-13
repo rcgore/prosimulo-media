@@ -1,0 +1,180 @@
+{
+  "id": "HOM-037",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "Changing insurers",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A new insurer asks the same questions.",
+      "h2": "Most of the answers are already saved.",
+      "body": [
+        "Construction, the panel, the generator, and how far the station is."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Shopping homeowners insurance."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Construction, windows, panel, generator, and the station",
+              "Uncertain: the 2016 roof date and the imported open issues"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What would a new insurer ask that our records answer, and what's uncertain?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The records answer: construction, foundation, windows (2011), heat and AC, the 200-amp panel with a transfer switch, the 22 kW generator, no hydrant and a station 2.5 miles away, and the current coverage."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The questions",
+      "h1": "Shopping homeowners insurance.",
+      "h2": "The questions repeat.",
+      "body": [
+        "Windows from 2011, a 200-amp panel, and a transfer switch."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The questions"
+          ],
+          [
+            "user",
+            "Shopping homeowners insurance."
+          ],
+          [
+            "user",
+            "There is no hydrant, and the station is 2.5 miles away."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Which record",
+      "h1": "Which record answers them?",
+      "h2": "Sorted out at the desk.",
+      "body": [
+        "Insurance and resale details is the one to update."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Which record"
+          ],
+          [
+            "user",
+            "Shopping homeowners insurance."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Construction, windows, panel, generator, and the station",
+              "Uncertain: the 2016 roof date and the imported open issues"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What can we answer?",
+      "h2": "And what's still uncertain?",
+      "body": [
+        "The 2016 roof date and the imported open issues are the gaps."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "What would a new insurer ask that our records answer, and what's uncertain?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The records answer: construction, foundation, windows (2011), heat and AC, the 200-amp panel with a transfer switch, the 22 kW generator, no hydrant and a station 2.5 miles away, and the current coverage.\nUncertain: the 2016 roof date and the imported history's open issues.\nRecords to update: Insurance and resale details."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "While shopping",
+      "h1": "Asked away from the desk.",
+      "h2": "The same questions, the saved answers.",
+      "body": [
+        "No hydrant, and a station 2.5 miles away, already in the record."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "While shopping"
+          ],
+          [
+            "user",
+            "What would a new insurer ask that our records answer, and what's uncertain?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Uncertain: the 2016 roof date and the imported history's open issues.\nRecords to update: Insurance and resale details."
+          ]
+        ]
+      ]
+    }
+  ]
+}

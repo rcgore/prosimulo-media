@@ -1,0 +1,180 @@
+{
+  "id": "WRI-032",
+  "item": "Series Bible",
+  "link": "prosimulo.ai/series-bible",
+  "title": "Walter becomes a Navy signalman",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A new backstory touches his scenes.",
+      "h2": "Walter is already a signalman.",
+      "body": [
+        "Chapters 15, 16, and 21, plus the 1912 inquiry."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Giving Walter the signalman backstory."
+          ],
+          [
+            "review",
+            "Ready to save to Series Bible",
+            [
+              "Character — Walter Grange, former Navy signalman",
+              "Open — Walter's backstory too thin"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Series Bible"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which chapters would a Walter backstory change touch?"
+          ],
+          [
+            "got",
+            "Retrieved from Series Bible"
+          ],
+          [
+            "ai",
+            "He's already a former Navy signalman in the bible.\nHe's in chapter 15 (arrives 1909), chapter 16 (asleep on watch, 1910) and chapter 21 (transferred, 1912), plus the 1912 inquiry.\nThe open note puts the new scene in chapter 15 or 17."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Already in the bible",
+      "h1": "Giving Walter that backstory.",
+      "h2": "The bible already has him.",
+      "body": [
+        "He arrives in 1909, sleeps on watch in 1910, and transfers in 1912."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Already in the bible"
+          ],
+          [
+            "user",
+            "Giving Walter the signalman backstory."
+          ],
+          [
+            "user",
+            "He's already a former Navy signalman in the bible."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the change",
+      "h1": "Decided at the desk.",
+      "h2": "Two records, one backstory.",
+      "body": [
+        "Walter Grange, and the note that the backstory is too thin."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the change"
+          ],
+          [
+            "user",
+            "Giving Walter the signalman backstory."
+          ],
+          [
+            "review",
+            "Ready to save to Series Bible",
+            [
+              "Character — Walter Grange, former Navy signalman",
+              "Open — Walter's backstory too thin"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Series Bible"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Which chapters does it touch?",
+      "h2": "Asked after the decision.",
+      "body": [
+        "The open note puts a new scene in chapter 15 or 17."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "Which chapters would a Walter backstory change touch?"
+          ],
+          [
+            "got",
+            "Retrieved from Series Bible"
+          ],
+          [
+            "ai",
+            "He's already a former Navy signalman in the bible.\nHe's in chapter 15 (arrives 1909), chapter 16 (asleep on watch, 1910) and chapter 21 (transferred, 1912), plus the 1912 inquiry.\nThe open note puts the new scene in chapter 15 or 17.\nRecords to update: Character — Walter Grange and Open — Walter's backstory too thin."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Where the scene goes",
+      "h1": "Chapter 15 or 17.",
+      "h2": "The thin-backstory note closes.",
+      "body": [
+        "The character record and the open note update together."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Where the scene goes"
+          ],
+          [
+            "user",
+            "Which chapters would a Walter backstory change touch?"
+          ],
+          [
+            "got",
+            "Retrieved from Series Bible"
+          ],
+          [
+            "ai",
+            "The open note puts the new scene in chapter 15 or 17.\nRecords to update: Character — Walter Grange and Open — Walter's backstory too thin."
+          ]
+        ]
+      ]
+    }
+  ]
+}

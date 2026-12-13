@@ -1,0 +1,180 @@
+{
+  "id": "EQP-012",
+  "item": "D5 Dozer",
+  "link": "prosimulo.ai/d5-dozer",
+  "title": "The seep, planned",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Before you call the dealer.",
+      "h2": "Know what to ask about the seep.",
+      "body": [
+        "Photograph it, pull the earlier repairs, then ask what's covered."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Final: inspect, photograph, ask what's covered, decide."
+          ],
+          [
+            "review",
+            "Ready to save to D5 Dozer",
+            [
+              "Photograph the connection at each walkaround",
+              "Ask whether the fitting is hydraulics coverage or a wear item"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to D5 Dozer"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's our plan for the seep, and what do we ask the dealer about coverage?"
+          ],
+          [
+            "got",
+            "Retrieved from D5 Dozer"
+          ],
+          [
+            "ai",
+            "Photograph the connection at each walkaround and note any change.\nBefore the dealer visit, pull the June hose repair ($980) and the 2024 right blade-lift seep, fixed under warranty."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "October 4",
+      "h1": "Inspect, photograph, then ask.",
+      "h2": "The seep found October 4.",
+      "body": [
+        "The June hose repair was $980. The 2024 seep was warranty."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "October 4"
+          ],
+          [
+            "user",
+            "Final: inspect, photograph, ask what's covered, decide."
+          ],
+          [
+            "user",
+            "The June hose repair was $980, and the 2024 seep was fixed under warranty."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the plan",
+      "h1": "Save the seep plan.",
+      "h2": "Five steps, in order.",
+      "body": [
+        "A written estimate before any work, and the invoice the same day."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the plan"
+          ],
+          [
+            "user",
+            "Final: inspect, photograph, ask what's covered, decide."
+          ],
+          [
+            "review",
+            "Ready to save to D5 Dozer",
+            [
+              "Photograph the connection at each walkaround",
+              "Ask whether the fitting is hydraulics coverage or a wear item"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to D5 Dozer"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What do we ask about coverage?",
+      "h2": "The plan, in a new chat.",
+      "body": [
+        "Hydraulics coverage or a wear item. The plan excludes wear."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "What's our plan for the seep, and what do we ask the dealer about coverage?"
+          ],
+          [
+            "got",
+            "Retrieved from D5 Dozer"
+          ],
+          [
+            "ai",
+            "Photograph the connection at each walkaround and note any change.\nBefore the dealer visit, pull the June hose repair ($980) and the 2024 right blade-lift seep, fixed under warranty.\nAsk the dealer whether the connection and fitting fall under the Cat Equipment Protection Plan's hydraulics coverage or are a wear item; the plan excludes wear, abrasion and routine maintenance.\nGet a written estimate before any work.\nSave the repair and invoice the same day."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "At the desk",
+      "h1": "The plan stays at the desk.",
+      "h2": "Estimate before any work.",
+      "body": [
+        "Walkaround photos, the two earlier repairs, then the coverage question."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "What's our plan for the seep, and what do we ask the dealer about coverage?"
+          ],
+          [
+            "got",
+            "Retrieved from D5 Dozer"
+          ],
+          [
+            "ai",
+            "Photograph the connection at each walkaround and note any change.\nBefore the dealer visit, pull the June hose repair ($980) and the 2024 right blade-lift seep, fixed under warranty.\nAsk the dealer whether the connection and fitting fall under the Cat Equipment Protection Plan's hydraulics coverage or are a wear item; the plan excludes wear, abrasion and routine maintenance.\nGet a written estimate before any work.\nSave the repair and invoice the same day."
+          ]
+        ]
+      ]
+    }
+  ]
+}

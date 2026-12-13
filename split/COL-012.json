@@ -1,0 +1,180 @@
+{
+  "id": "COL-012",
+  "item": "Wine Collection",
+  "link": "prosimulo.ai/wine-cellar",
+  "title": "Cellar housekeeping for 2027",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A cellar needs a yearly checkup.",
+      "h2": "Like a house, on a list.",
+      "body": [
+        "Past-window bottles, the drink-soon cabinet, and both lockers."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Final: past-window, drink-soon, lockers, insurer questions."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "13 past-window Chardonnays out of the main racks",
+              "7 bottles closing by 2028 move to the upper cabinet"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's on our cellar plan for 2027?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "Move the 13 past-window Chardonnays out of the main racks and decide what to do with them.\nMove the 7 bottles closing by 2028 to the upper cabinet so they're opened in time.\nReview both off-site lockers and bring home anything in its window."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The year",
+      "h1": "Past-window, drink-soon, lockers.",
+      "h2": "The year's housekeeping.",
+      "body": [
+        "Thirteen Chardonnays are past their window."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The year"
+          ],
+          [
+            "user",
+            "Final: past-window, drink-soon, lockers, insurer questions."
+          ],
+          [
+            "user",
+            "Thirteen Chardonnays are past their window."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the plan",
+      "h1": "Save the 2027 cellar plan.",
+      "h2": "Five steps, one record.",
+      "body": [
+        "Seven bottles closing by 2028 move to the upper cabinet."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the plan"
+          ],
+          [
+            "user",
+            "Final: past-window, drink-soon, lockers, insurer questions."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "13 past-window Chardonnays out of the main racks",
+              "7 bottles closing by 2028 move to the upper cabinet"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What's on the cellar plan?",
+      "h2": "A new chat, the whole year.",
+      "body": [
+        "The racks, the cabinet, the lockers, then a note when a bottle is opened."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "What's on our cellar plan for 2027?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "Move the 13 past-window Chardonnays out of the main racks and decide what to do with them.\nMove the 7 bottles closing by 2028 to the upper cabinet so they're opened in time.\nReview both off-site lockers and bring home anything in its window.\nAsk the insurer what records they'd want for the wine, since it isn't scheduled.\nAdd a tasting note whenever a bottle is opened."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The open questions",
+      "h1": "The plan asks the insurer.",
+      "h2": "The wine isn't scheduled.",
+      "body": [
+        "What records they'd want, plus a tasting note when a bottle is opened."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The open questions"
+          ],
+          [
+            "user",
+            "What's on our cellar plan for 2027?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "Move the 13 past-window Chardonnays out of the main racks and decide what to do with them.\nMove the 7 bottles closing by 2028 to the upper cabinet so they're opened in time.\nReview both off-site lockers and bring home anything in its window.\nAsk the insurer what records they'd want for the wine, since it isn't scheduled.\nAdd a tasting note whenever a bottle is opened."
+          ]
+        ]
+      ]
+    }
+  ]
+}

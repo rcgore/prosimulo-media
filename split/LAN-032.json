@@ -1,0 +1,180 @@
+{
+  "id": "LAN-032",
+  "item": "Maple Street House",
+  "link": "prosimulo.ai/maple-street",
+  "title": "Raising the rent",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A new rent changes more than the lease.",
+      "h2": "History, dates, and the decision.",
+      "body": [
+        "A higher rent at renewal touches three records. No new figure is saved yet."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "We're offering renewal at a higher rent."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "Rent history and the open renewal decision",
+              "A new 12-month term from March 1, 2027"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the rent changes at renewal, which records and dates change?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "The rent history, the lease dates (a new 12-month term from March 1, 2027) and the renewal decision.\nIf the deposit is raised to match the rent, the deposit record too."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The renewal",
+      "h1": "Renewal at a higher rent.",
+      "h2": "The lease is only one record.",
+      "body": [
+        "A new 12-month term would start March 1, 2027."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The renewal"
+          ],
+          [
+            "user",
+            "We're offering renewal at a higher rent."
+          ],
+          [
+            "user",
+            "A new term would run 12 months from March 1, 2027."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Which records",
+      "h1": "Which dates move with the rent?",
+      "h2": "Sorted out at the desk.",
+      "body": [
+        "Rent history, the renewal decision, and a new lease record."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Which records"
+          ],
+          [
+            "user",
+            "We're offering renewal at a higher rent."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "Rent history and the open renewal decision",
+              "A new 12-month term from March 1, 2027"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "If the rent changes at renewal.",
+      "h2": "Which records change?",
+      "body": [
+        "The history, the term, and the open renewal decision."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "If the rent changes at renewal, which records and dates change?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "The rent history, the lease dates (a new 12-month term from March 1, 2027) and the renewal decision.\nIf the deposit is raised to match the rent, the deposit record too.\nRecords to update: Rent history, Open — renewal decision, and a new lease record."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The new term",
+      "h1": "March 1, 2027, a new term.",
+      "h2": "Three records, one change.",
+      "body": [
+        "The deposit record joins them only if the deposit is raised to match."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The new term"
+          ],
+          [
+            "user",
+            "If the rent changes at renewal, which records and dates change?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "If the deposit is raised to match the rent, the deposit record too.\nRecords to update: Rent history, Open — renewal decision, and a new lease record."
+          ]
+        ]
+      ]
+    }
+  ]
+}

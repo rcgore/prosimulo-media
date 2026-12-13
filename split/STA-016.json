@@ -1,0 +1,180 @@
+{
+  "id": "STA-016",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Pricing for 2027",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Raising prices is easier with a plan.",
+      "h2": "New clients, January 1.",
+      "body": [
+        "Logo and brand kits go from $1,800 to $2,400."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Brand kit to $2,400; existing proposals honored."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Logo and brand kits from $1,800 to $2,400 on January 1",
+              "Proposals already out keep the old price"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's changing in pricing on January 1?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Logo and brand kits go from $1,800 to $2,400 for new clients on January 1. Proposals already out keep the old price.\nWhy: the Dockside kit took about 34 hours, about $53 an hour against a $75 target."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Two prices",
+      "h1": "Brand kits to $2,400.",
+      "h2": "Proposals already out keep $1,800.",
+      "body": [
+        "The Dockside kit took about 34 hours."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Two prices"
+          ],
+          [
+            "user",
+            "Brand kit to $2,400; existing proposals honored."
+          ],
+          [
+            "user",
+            "Dockside took about 34 hours, about $53 an hour against a $75 target."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the plan",
+      "h1": "Save the 2027 prices.",
+      "h2": "One record, two prices.",
+      "body": [
+        "New clients on January 1. Anything already proposed stays put."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the plan"
+          ],
+          [
+            "user",
+            "Brand kit to $2,400; existing proposals honored."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Logo and brand kits from $1,800 to $2,400 on January 1",
+              "Proposals already out keep the old price"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What changes on January 1?",
+      "h2": "A new chat, the same plan.",
+      "body": [
+        "The new price, and why the old one ran short of the target."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "What's changing in pricing on January 1?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Logo and brand kits go from $1,800 to $2,400 for new clients on January 1. Proposals already out keep the old price.\nWhy: the Dockside kit took about 34 hours, about $53 an hour against a $75 target."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Why it changed",
+      "h1": "About $53 an hour, not $75.",
+      "h2": "That's why the kit price moves.",
+      "body": [
+        "The Dockside hours are saved with the new price."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Why it changed"
+          ],
+          [
+            "user",
+            "What's changing in pricing on January 1?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Logo and brand kits go from $1,800 to $2,400 for new clients on January 1. Proposals already out keep the old price.\nWhy: the Dockside kit took about 34 hours, about $53 an hour against a $75 target."
+          ]
+        ]
+      ]
+    }
+  ]
+}

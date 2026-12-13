@@ -1,0 +1,246 @@
+{
+  "id": "BIZ-037",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "A new product",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "A new bag joins the line.",
+      "h2": "Its claims follow rules already saved.",
+      "body": [
+        "Product Marketing checks the facts. The brand lead owns the voice."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Launching a new backpack."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Product Marketing verifies capabilities; the brand lead owns voice",
+              "Durability support covers the Waypoint 38 shell only"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What rules would a new product's claims need to follow?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Product Marketing verifies capabilities, dimensions and warranty language; the Brand Lead owns voice and standards.\nClaims are checked against current product records.\nNew major claims need VP Marketing approval."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Before the claims",
+      "h1": "Launching a new backpack.",
+      "h2": "The claim rules come first.",
+      "body": [
+        "Today's durability support covers the Waypoint 38 shell only."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before the claims"
+          ],
+          [
+            "user",
+            "Launching a new backpack."
+          ],
+          [
+            "user",
+            "Claims are checked against current product records."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "What the rules say"
+          ],
+          [
+            "user",
+            "New major claims need VP Marketing approval."
+          ],
+          [
+            "user",
+            "Durability support today covers the Waypoint 38 shell only."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The planning chat",
+      "h1": "Decided in the planning chat.",
+      "h2": "The rules, then the records.",
+      "body": [
+        "New major claims still need VP Marketing approval."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "What rules would a new product's claims need to follow?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Product Marketing verifies capabilities, dimensions and warranty language; the Brand Lead owns voice and standards.\nClaims are checked against current product records.\nNew major claims need VP Marketing approval.\nToday's durability support covers the Waypoint 38 shell only."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The planning chat"
+          ],
+          [
+            "user",
+            "Launching a new backpack."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Product Marketing verifies capabilities; the brand lead owns voice",
+              "Durability support covers the Waypoint 38 shell only"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "Which rules would its claims follow?",
+      "h2": "Asked again, in a new chat.",
+      "body": [
+        "Capabilities, dimensions, and warranty language get checked first."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "Launching a new backpack."
+          ],
+          [
+            "user",
+            "Claims are checked against current product records."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "What rules would a new product's claims need to follow?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Product Marketing verifies capabilities, dimensions and warranty language; the Brand Lead owns voice and standards.\nClaims are checked against current product records.\nNew major claims need VP Marketing approval.\nToday's durability support covers the Waypoint 38 shell only."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Updated together",
+      "h1": "Two records updated together.",
+      "h2": "The product fact and the support.",
+      "body": [
+        "The shell's durability support does not cover the new bag by itself."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Claims are checked against current product records."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Updated together"
+          ],
+          [
+            "user",
+            "Launching a new backpack."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Product Marketing verifies capabilities; the brand lead owns voice",
+              "Durability support covers the Waypoint 38 shell only"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    }
+  ]
+}

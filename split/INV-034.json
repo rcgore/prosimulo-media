@@ -1,0 +1,180 @@
+{
+  "id": "INV-034",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "Redoing the office built-ins",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "New built-ins change the house record.",
+      "h2": "Not just the office.",
+      "body": [
+        "The cabinetry is $20,000 and likely part of the house."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "We're replacing the office cabinetry."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Office cabinetry, $20,000, likely part of the house",
+              "Office — custom dark wood cabinetry and shelving"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we replace the office built-ins, what records change, and is it contents or house?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The office cabinetry and shelving is valued at $20,000, low confidence, and recorded as likely part of the house, not contents.\nIt's on step 1 of the plan for close-ups and paperwork."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The office",
+      "h1": "We're replacing the office cabinetry.",
+      "h2": "It may not be contents.",
+      "body": [
+        "Low confidence, and it's on step 1 for close-ups and paperwork."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The office"
+          ],
+          [
+            "user",
+            "We're replacing the office cabinetry."
+          ],
+          [
+            "user",
+            "It's valued at $20,000, low confidence, likely part of the house."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Which record",
+      "h1": "Contents, or the house?",
+      "h2": "Sorted out at the desk.",
+      "body": [
+        "One record: the custom dark wood cabinetry and shelving."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Which record"
+          ],
+          [
+            "user",
+            "We're replacing the office cabinetry."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Office cabinetry, $20,000, likely part of the house",
+              "Office — custom dark wood cabinetry and shelving"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What records change?",
+      "h2": "And which side is it on?",
+      "body": [
+        "The office record, filed on the house side."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "If we replace the office built-ins, what records change, and is it contents or house?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The office cabinetry and shelving is valued at $20,000, low confidence, and recorded as likely part of the house, not contents.\nIt's on step 1 of the plan for close-ups and paperwork.\nRecords to update: Office — custom dark wood cabinetry and shelving.\nClassification to verify with your insurer."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "House or contents",
+      "h1": "The record says likely the house.",
+      "h2": "Close-ups are step 1.",
+      "body": [
+        "Paperwork and photos come before the new built-ins."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "House or contents"
+          ],
+          [
+            "user",
+            "If we replace the office built-ins, what records change, and is it contents or house?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Records to update: Office — custom dark wood cabinetry and shelving.\nClassification to verify with your insurer."
+          ]
+        ]
+      ]
+    }
+  ]
+}

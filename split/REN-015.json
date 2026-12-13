@@ -1,0 +1,180 @@
+{
+  "id": "REN-015",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Tile, from layout to grout",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Tile is a dozen small decisions.",
+      "h2": "Write them down once.",
+      "body": [
+        "Walls, floor, niche, and grout, already chosen."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "3 x 12 stacked vertical, floor centered on the door, warm gray grout."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Walls: 3 x 12 glossy white, stacked vertically",
+              "Floor: 12 x 24, centered on the doorway"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did we decide about tile, layout and grout?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Walls: 3 x 12 glossy white, stacked vertically.\nFloor: 12 x 24 matte gray porcelain, straight lay, centered on the doorway so the cuts fall under the vanity and at the curb.\nNiche: 2-inch hexagon marble mosaic."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The choices",
+      "h1": "Stacked vertical, centered on the door.",
+      "h2": "Warm gray grout.",
+      "body": [
+        "The cuts fall under the vanity and at the curb."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The choices"
+          ],
+          [
+            "user",
+            "3 x 12 stacked vertical, floor centered on the door, warm gray grout."
+          ],
+          [
+            "user",
+            "The niche is a 2-inch hexagon marble mosaic."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the plan",
+      "h1": "Save the tile decisions.",
+      "h2": "Layout and grout together.",
+      "body": [
+        "Glossy white walls, matte gray floor, marble hexagon in the niche."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the plan"
+          ],
+          [
+            "user",
+            "3 x 12 stacked vertical, floor centered on the door, warm gray grout."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Walls: 3 x 12 glossy white, stacked vertically",
+              "Floor: 12 x 24, centered on the doorway"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Tile, layout, and grout.",
+      "h2": "A new chat, the decisions.",
+      "body": [
+        "What was chosen, not the rounds it took to choose it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "What did we decide about tile, layout and grout?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Walls: 3 x 12 glossy white, stacked vertically.\nFloor: 12 x 24 matte gray porcelain, straight lay, centered on the doorway so the cuts fall under the vanity and at the curb.\nNiche: 2-inch hexagon marble mosaic.\nGrout: light warm gray, sanded on the floor and unsanded for the 1/16-inch wall joints."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The grout",
+      "h1": "Sanded on the floor.",
+      "h2": "Unsanded on the wall joints.",
+      "body": [
+        "Light warm gray grout, and 1/16-inch joints on the walls."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The grout"
+          ],
+          [
+            "user",
+            "What did we decide about tile, layout and grout?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Niche: 2-inch hexagon marble mosaic.\nGrout: light warm gray, sanded on the floor and unsanded for the 1/16-inch wall joints."
+          ]
+        ]
+      ]
+    }
+  ]
+}

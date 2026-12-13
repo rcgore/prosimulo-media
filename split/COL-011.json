@@ -1,0 +1,180 @@
+{
+  "id": "COL-011",
+  "item": "Wine Collection",
+  "link": "prosimulo.ai/wine-cellar",
+  "title": "Getting the cellar into records",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A thousand bottles, one afternoon.",
+      "h2": "Count, value, and the regions.",
+      "body": [
+        "1,005 on hand, mostly France, the United States, and Italy."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Plan: one record per bottle, with rack, window and value."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "1,005 bottles, about $333,375 estimated",
+              "$220,630 paid; France, the United States, and Italy lead"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Describe the cellar in a sentence: count, value and regions."
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "1,005 bottles on hand across 412 wines, estimated at about $333,375 against $220,630 paid: mostly France (389), the United States (220) and Italy (204), led by Bordeaux, California, Tuscany and Burgundy."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "One record each",
+      "h1": "One record per bottle.",
+      "h2": "Rack, window, and value.",
+      "body": [
+        "The plan for getting the cellar into records."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "One record each"
+          ],
+          [
+            "user",
+            "Plan: one record per bottle, with rack, window and value."
+          ],
+          [
+            "user",
+            "1,005 bottles on hand, across 412 wines."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the overview",
+      "h1": "Save the cellar in one line.",
+      "h2": "Count, cost, and estimate.",
+      "body": [
+        "About $333,375 estimated, against $220,630 paid."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the overview"
+          ],
+          [
+            "user",
+            "Plan: one record per bottle, with rack, window and value."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "1,005 bottles, about $333,375 estimated",
+              "$220,630 paid; France, the United States, and Italy lead"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "The cellar in a sentence.",
+      "h2": "A new chat, the overview.",
+      "body": [
+        "412 wines, and the regions that lead the racks."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "Describe the cellar in a sentence: count, value and regions."
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "1,005 bottles on hand across 412 wines, estimated at about $333,375 against $220,630 paid: mostly France (389), the United States (220) and Italy (204), led by Bordeaux, California, Tuscany and Burgundy."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The regions",
+      "h1": "Bordeaux, California, Tuscany.",
+      "h2": "Then Burgundy.",
+      "body": [
+        "The same sentence, whenever the overview is needed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The regions"
+          ],
+          [
+            "user",
+            "Describe the cellar in a sentence: count, value and regions."
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "1,005 bottles on hand across 412 wines, estimated at about $333,375 against $220,630 paid: mostly France (389), the United States (220) and Italy (204), led by Bordeaux, California, Tuscany and Burgundy."
+          ]
+        ]
+      ]
+    }
+  ]
+}

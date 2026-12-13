@@ -1,0 +1,180 @@
+{
+  "id": "STU-016",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The timeline of events",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "1935 to 1939 in one place.",
+      "h2": "Dust storms to the 1939 report.",
+      "body": [
+        "The paper's events, saved in order before the draft uses them."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Key events in order."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Spring 1935 dust storms through the April 1936 Gazette editorial",
+              "1937 district vote, 1938 adoption, 1939 report at 72%"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Give me the timeline of key events in order."
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Spring 1935: dust storms. 1936: the demonstration farm opens, and in April the Gazette editorial opposes federal programs."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "In order",
+      "h1": "Key events, in order.",
+      "h2": "One timeline for the draft.",
+      "body": [
+        "The demonstration farm, the Gazette editorial, then the district vote."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In order"
+          ],
+          [
+            "user",
+            "Key events in order."
+          ],
+          [
+            "user",
+            "Spring 1935 dust storms open the timeline."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the note",
+      "h1": "Save the timeline.",
+      "h2": "One note, five years.",
+      "body": [
+        "1935 dust storms through the 1939 report of 72% adoption."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the note"
+          ],
+          [
+            "user",
+            "Key events in order."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Spring 1935 dust storms through the April 1936 Gazette editorial",
+              "1937 district vote, 1938 adoption, 1939 report at 72%"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "The events, in order.",
+      "h2": "A new chat for the draft.",
+      "body": [
+        "Spring 1935 through the March 1937 vote, then 1938 and 1939."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "Give me the timeline of key events in order."
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Spring 1935: dust storms. 1936: the demonstration farm opens, and in April the Gazette editorial opposes federal programs.\nMarch 1937: the conservation district vote. 1938: many tenant farms adopt. 1939: the extension report shows 72% adoption."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "While drafting",
+      "h1": "Used at the desk, while drafting.",
+      "h2": "The same timeline.",
+      "body": [
+        "72% adoption in the 1939 extension report is the last mark."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "While drafting"
+          ],
+          [
+            "user",
+            "Give me the timeline of key events in order."
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Spring 1935: dust storms. 1936: the demonstration farm opens, and in April the Gazette editorial opposes federal programs.\nMarch 1937: the conservation district vote. 1938: many tenant farms adopt. 1939: the extension report shows 72% adoption."
+          ]
+        ]
+      ]
+    }
+  ]
+}

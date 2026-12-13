@@ -1,0 +1,246 @@
+{
+  "id": "AGC-012",
+  "item": "Fernwood Studio",
+  "link": "prosimulo.ai/website-relaunch",
+  "title": "Don't start until it's outlined",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Don't start until it's outlined.",
+      "h2": "Four ready, two still blocked.",
+      "body": [
+        "Script 1 goes first. Nothing starts from the first draft."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Is every script outlined?"
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Scripts 1–4 ready; Script 1 goes first",
+              "Script 5 blocked on Maya; Script 6 blocked on the accountant"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is every script in the sprint ready to hand to Cursor, or is anything blocked?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Four of six are ready.\nScripts 1–4 each have a goal and acceptance checks and don't depend on anything else; Script 1 goes first."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The outline",
+      "h1": "Is every script outlined?",
+      "h2": "The sprint, before anyone builds.",
+      "body": [
+        "Six scripts, and only four have a goal and acceptance checks."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The outline"
+          ],
+          [
+            "user",
+            "Is every script outlined?"
+          ],
+          [
+            "user",
+            "Scripts 1 to 4 each have a prompt and acceptance checks."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "What's blocked"
+          ],
+          [
+            "user",
+            "Script 1 goes first."
+          ],
+          [
+            "user",
+            "Script 5 waits on Maya, and Script 6 waits on the accountant."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving the sprint",
+      "h1": "Save the seven records.",
+      "h2": "Roadmap plus each script.",
+      "body": [
+        "Script 5 waits on Maya. Script 6 waits on the accountant."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The final"
+          ],
+          [
+            "user",
+            "Scripts 1 to 4 each have a prompt and acceptance checks."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Saving the sprint"
+          ],
+          [
+            "user",
+            "Is every script outlined?"
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Scripts 1–4 ready; Script 1 goes first",
+              "Script 5 blocked on Maya; Script 6 blocked on the accountant"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "Ready to hand off, or blocked?",
+      "h2": "Four of six are ready.",
+      "body": [
+        "Staging is the only place to build until December 15."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "Is every script outlined?"
+          ],
+          [
+            "user",
+            "Scripts 1 to 4 each have a prompt and acceptance checks."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "Is every script in the sprint ready to hand to Cursor, or is anything blocked?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Four of six are ready.\nScripts 1–4 each have a goal and acceptance checks and don't depend on anything else; Script 1 goes first.\nTwo are blocked: Script 5 (Etsy overlap) waits on Maya's choice between splitting the pieces and removing Etsy listings by hand, and Script 6 (pickup tax) waits on the accountant.\nBuild on staging only until December 15."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Still blocked",
+      "h1": "Build on staging until December 15.",
+      "h2": "The blocked two stay blocked.",
+      "body": [
+        "Etsy overlap waits on Maya. Pickup tax waits on the accountant."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saved"
+          ],
+          [
+            "user",
+            "Is every script outlined?"
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Scripts 1–4 ready; Script 1 goes first",
+              "Script 5 blocked on Maya; Script 6 blocked on the accountant"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Still blocked"
+          ],
+          [
+            "user",
+            "Is every script in the sprint ready to hand to Cursor, or is anything blocked?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Two are blocked: Script 5 (Etsy overlap) waits on Maya's choice between splitting the pieces and removing Etsy listings by hand, and Script 6 (pickup tax) waits on the accountant.\nBuild on staging only until December 15."
+          ]
+        ]
+      ]
+    }
+  ]
+}

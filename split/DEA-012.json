@@ -1,0 +1,246 @@
+{
+  "id": "DEA-012",
+  "item": "Deal — Elm Street 12-Unit Garden Apartments",
+  "link": "prosimulo.ai/elm-street",
+  "title": "The 45-day plan",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Due diligence is 45 days.",
+      "h2": "Plan all 45 before day one.",
+      "body": [
+        "Inspection through the utility bills, in one saved list."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Final due diligence plan."
+          ],
+          [
+            "review",
+            "Ready to save to Deal — Elm Street 12-Unit Garden Apartments",
+            [
+              "Inspection, Phase I, every lease, and estoppels",
+              "Survey, title, insurance quote, violations, and utility bills"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Deal — Elm Street 12-Unit Garden Apartments"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's the due diligence plan, step by step?"
+          ],
+          [
+            "got",
+            "Retrieved from Deal — Elm Street 12-Unit Garden Apartments"
+          ],
+          [
+            "ai",
+            "For the 45 days under contract: building inspection, Phase I environmental, review every lease, tenant estoppels, survey, title search, final insurance quote, municipal violations search, and verify the utility bills."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Under contract",
+      "h1": "The final due diligence plan.",
+      "h2": "Forty-five days, one list.",
+      "body": [
+        "Leases, estoppels, survey, title, and a violations search."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Under contract"
+          ],
+          [
+            "user",
+            "Final due diligence plan."
+          ],
+          [
+            "user",
+            "The 45 days under contract have to be one list."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "On the list"
+          ],
+          [
+            "user",
+            "Inspection, Phase I, and every lease."
+          ],
+          [
+            "user",
+            "Survey, title, and the utility bills."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving the plan",
+      "h1": "Save the 45-day plan.",
+      "h2": "One record under contract.",
+      "body": [
+        "The insurance quote and the utility bills are on the list too."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The final"
+          ],
+          [
+            "user",
+            "The 45 days under contract have to be one list."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Saving the plan"
+          ],
+          [
+            "user",
+            "Final due diligence plan."
+          ],
+          [
+            "review",
+            "Ready to save to Deal — Elm Street 12-Unit Garden Apartments",
+            [
+              "Inspection, Phase I, every lease, and estoppels",
+              "Survey, title, insurance quote, violations, and utility bills"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Deal — Elm Street 12-Unit Garden Apartments"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "Step by step, all 45 days.",
+      "h2": "A new chat reads the plan.",
+      "body": [
+        "The order comes from the record, not from the planning thread."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "Final due diligence plan."
+          ],
+          [
+            "user",
+            "The 45 days under contract have to be one list."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "What's the due diligence plan, step by step?"
+          ],
+          [
+            "got",
+            "Retrieved from Deal — Elm Street 12-Unit Garden Apartments"
+          ],
+          [
+            "ai",
+            "For the 45 days under contract: building inspection, Phase I environmental, review every lease, tenant estoppels, survey, title search, final insurance quote, municipal violations search, and verify the utility bills."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The whole list",
+      "h1": "Title, survey, and the bills.",
+      "h2": "Still one list.",
+      "body": [
+        "Every step of the 45 days is the same record."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saved"
+          ],
+          [
+            "user",
+            "Final due diligence plan."
+          ],
+          [
+            "review",
+            "Ready to save to Deal — Elm Street 12-Unit Garden Apartments",
+            [
+              "Inspection, Phase I, every lease, and estoppels",
+              "Survey, title, insurance quote, violations, and utility bills"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Deal — Elm Street 12-Unit Garden Apartments"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The whole list"
+          ],
+          [
+            "user",
+            "What's the due diligence plan, step by step?"
+          ],
+          [
+            "got",
+            "Retrieved from Deal — Elm Street 12-Unit Garden Apartments"
+          ],
+          [
+            "ai",
+            "For the 45 days under contract: building inspection, Phase I environmental, review every lease, tenant estoppels, survey, title search, final insurance quote, municipal violations search, and verify the utility bills."
+          ]
+        ]
+      ]
+    }
+  ]
+}

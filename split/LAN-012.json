@@ -1,0 +1,180 @@
+{
+  "id": "LAN-012",
+  "item": "Maple Street House",
+  "link": "prosimulo.ai/maple-street",
+  "title": "The turnover checklist",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A checklist shortens the empty month.",
+      "h2": "Eight steps from last February.",
+      "body": [
+        "Walkthrough to the next move-in, in the order it went."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Final checklist from last February's turnover."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "Move-out photos, deposit within 30 days, a new lock code",
+              "Paint, clean, linens, detectors, list furnished, signed notes"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the tenant leaves February 28, what's the turnover plan?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "Eight steps: (1) move-out walkthrough against the move-in inventory, with photos; (2) itemized deposit return within 30 days; (3) change the lock code; (4) repaint as needed, deep clean, carpet clean; (5) replace worn housewares and linens, new mattress protectors; (6) test the detectors, new batteries; (7) list furnished, with photos; (8) move-in walkthrough with signed condition notes."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Last February",
+      "h1": "From last February's turnover.",
+      "h2": "The list, not the memory.",
+      "body": [
+        "Photos at move-out, the deposit within 30 days, then a new lock code."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Last February"
+          ],
+          [
+            "user",
+            "Final checklist from last February's turnover."
+          ],
+          [
+            "user",
+            "The lock code gets changed, and it is never stored here."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the checklist",
+      "h1": "Save the turnover checklist.",
+      "h2": "Eight steps, one record.",
+      "body": [
+        "Paint, clean, linens, detectors, then list it furnished."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the checklist"
+          ],
+          [
+            "user",
+            "Final checklist from last February's turnover."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "Move-out photos, deposit within 30 days, a new lock code",
+              "Paint, clean, linens, detectors, list furnished, signed notes"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "If they leave February 28.",
+      "h2": "What's the turnover plan?",
+      "body": [
+        "A new chat returns all eight steps from the last time."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "If the tenant leaves February 28, what's the turnover plan?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "Eight steps: (1) move-out walkthrough against the move-in inventory, with photos; (2) itemized deposit return within 30 days; (3) change the lock code; (4) repaint as needed, deep clean, carpet clean; (5) replace worn housewares and linens, new mattress protectors; (6) test the detectors, new batteries; (7) list furnished, with photos; (8) move-in walkthrough with signed condition notes."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Move-in",
+      "h1": "New code, never stored here.",
+      "h2": "Then the move-in notes.",
+      "body": [
+        "Detectors get new batteries. The condition notes get signed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Move-in"
+          ],
+          [
+            "user",
+            "If the tenant leaves February 28, what's the turnover plan?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "Eight steps: (1) move-out walkthrough against the move-in inventory, with photos; (2) itemized deposit return within 30 days; (3) change the lock code; (4) repaint as needed, deep clean, carpet clean; (5) replace worn housewares and linens, new mattress protectors; (6) test the detectors, new batteries; (7) list furnished, with photos; (8) move-in walkthrough with signed condition notes."
+          ]
+        ]
+      ]
+    }
+  ]
+}

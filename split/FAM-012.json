@@ -1,0 +1,180 @@
+{
+  "id": "FAM-012",
+  "item": "Family Records",
+  "link": "prosimulo.ai/family-records",
+  "title": "The family walkthrough",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The kids don't know where it is.",
+      "h2": "Walk them through on December 27.",
+      "body": [
+        "Box, cabinet, binder, bank box, then who to call."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Final: all three, December 27, box first, then the cabinet, then the bank box."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records",
+            [
+              "Box, file cabinet, green binder, then the bank box",
+              "No account numbers, IDs, passwords, alarm code, or combination"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "We're walking the kids through on December 27. What's the order, and what do we not hand over?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "Not handed over or written down: account numbers, ID numbers, passwords, the alarm code and the box combination, which stays with the older son."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "December 27",
+      "h1": "All three, home for the holidays.",
+      "h2": "Box first, then the cabinet.",
+      "body": [
+        "Sunday, December 27, when they're in the house."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "December 27"
+          ],
+          [
+            "user",
+            "Final: all three, December 27, box first, then the cabinet, then the bank box."
+          ],
+          [
+            "user",
+            "The combination stays with the older son."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the plan",
+      "h1": "Save the walkthrough.",
+      "h2": "The order, and what stays back.",
+      "body": [
+        "Account numbers, IDs, passwords, and codes are not handed over."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the plan"
+          ],
+          [
+            "user",
+            "Final: all three, December 27, box first, then the cabinet, then the bank box."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records",
+            [
+              "Box, file cabinet, green binder, then the bank box",
+              "No account numbers, IDs, passwords, alarm code, or combination"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The order",
+      "h1": "December 27, in order.",
+      "h2": "And what we don't hand over.",
+      "body": [
+        "The combination stays with the older son, as it does now."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The order"
+          ],
+          [
+            "user",
+            "We're walking the kids through on December 27. What's the order, and what do we not hand over?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "Order: (1) the fireproof box, office closet, top shelf; (2) the file cabinet, drawer by drawer; (3) the green binder; (4) the safe deposit box and where its two keys are; (5) who to call first; (6) how to ask about this Item from their phones.\nNot handed over or written down: account numbers, ID numbers, passwords, the alarm code and the box combination, which stays with the older son."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "On their phones",
+      "h1": "From their own phones.",
+      "h2": "The same order, the same limits.",
+      "body": [
+        "They can ask this Item. They don't get the numbers or the codes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On their phones"
+          ],
+          [
+            "user",
+            "We're walking the kids through on December 27. What's the order, and what do we not hand over?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "Order: (1) the fireproof box, office closet, top shelf; (2) the file cabinet, drawer by drawer; (3) the green binder; (4) the safe deposit box and where its two keys are; (5) who to call first; (6) how to ask about this Item from their phones.\nNot handed over or written down: account numbers, ID numbers, passwords, the alarm code and the box combination, which stays with the older son."
+          ]
+        ]
+      ]
+    }
+  ]
+}

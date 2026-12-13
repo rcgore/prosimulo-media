@@ -1,0 +1,180 @@
+{
+  "id": "REN-016",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "The finishes still to order",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Four finishes can still delay the job.",
+      "h2": "Order them by December 10.",
+      "body": [
+        "Each one has to match a valve, a vanity, or a height."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Shower head, faucet, light, accessories by December 10."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Shower set SH-2W-BN has to work with valve SV-220-BN",
+              "Order by December 10 for the January 4 finish work"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What do we still have to order, by when, and what does each have to match?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "By December 10, for the January 4 finish work: the shower head and hand shower set SH-2W-BN, which has to work with the SV-220-BN valve; the faucet VF-4C-BN, which fits either vanity; the vanity light VL-3L-BN, centered at about 78 inches; and the accessory set AC-SET-BN, with blocking added at rough-in."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Still to order",
+      "h1": "Shower, faucet, light, accessories.",
+      "h2": "The last four to order.",
+      "body": [
+        "Finish work is January 4, so the order date is December 10."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Still to order"
+          ],
+          [
+            "user",
+            "Shower head, faucet, light, accessories by December 10."
+          ],
+          [
+            "user",
+            "The faucet has to fit either vanity."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the list",
+      "h1": "Save what's still to order.",
+      "h2": "One list, with what each matches.",
+      "body": [
+        "The shower set has to work with the SV-220-BN valve."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the list"
+          ],
+          [
+            "user",
+            "Shower head, faucet, light, accessories by December 10."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Shower set SH-2W-BN has to work with valve SV-220-BN",
+              "Order by December 10 for the January 4 finish work"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What do we still have to order?",
+      "h2": "And what must it match?",
+      "body": [
+        "A new chat returns the four finishes and their constraints."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "What do we still have to order, by when, and what does each have to match?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "By December 10, for the January 4 finish work: the shower head and hand shower set SH-2W-BN, which has to work with the SV-220-BN valve; the faucet VF-4C-BN, which fits either vanity; the vanity light VL-3L-BN, centered at about 78 inches; and the accessory set AC-SET-BN, with blocking added at rough-in."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Same chat",
+      "h1": "Same desk, same list.",
+      "h2": "Ordering from the plan.",
+      "body": [
+        "The faucet fits either vanity. The light centers near 78 inches."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Same chat"
+          ],
+          [
+            "user",
+            "What do we still have to order, by when, and what does each have to match?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "By December 10, for the January 4 finish work: the shower head and hand shower set SH-2W-BN, which has to work with the SV-220-BN valve; the faucet VF-4C-BN, which fits either vanity; the vanity light VL-3L-BN, centered at about 78 inches; and the accessory set AC-SET-BN, with blocking added at rough-in."
+          ]
+        ]
+      ]
+    }
+  ]
+}

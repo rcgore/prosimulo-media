@@ -1,0 +1,180 @@
+{
+  "id": "HOM-016",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "When the power goes out",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The storm knocks the power out.",
+      "h2": "What still runs in the house?",
+      "body": [
+        "The generator plan was saved before the lights went out."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Map what happens in an outage."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "22 kW generator starts on its own and carries the house",
+              "August 18: about 14 hours, roughly 30 gallons of propane"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the power goes out, what keeps running and how did the last outage go?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The 22 kW propane generator starts automatically through the transfer switch and carries the whole house.\nIn the August 18 storm, the power was out about 14 hours; it started within 15 seconds and used roughly 30 gallons of propane."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Before an outage",
+      "h1": "Map an outage before one happens.",
+      "h2": "Generator, tank, last storm.",
+      "body": [
+        "It carries the whole house and shares the propane tank."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before an outage"
+          ],
+          [
+            "user",
+            "Map what happens in an outage."
+          ],
+          [
+            "user",
+            "The generator shares the 500-gallon tank with the water heater and range."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the plan",
+      "h1": "Save the outage plan.",
+      "h2": "One record for a dark house.",
+      "body": [
+        "August 18 was about 14 hours and roughly 30 gallons of propane."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the plan"
+          ],
+          [
+            "user",
+            "Map what happens in an outage."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "22 kW generator starts on its own and carries the house",
+              "August 18: about 14 hours, roughly 30 gallons of propane"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Power's out",
+      "h1": "The power is out.",
+      "h2": "Ask from the house, not the desk.",
+      "body": [
+        "What keeps running, and how the last outage went."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Power's out"
+          ],
+          [
+            "user",
+            "If the power goes out, what keeps running and how did the last outage go?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The 22 kW propane generator starts automatically through the transfer switch and carries the whole house.\nIn the August 18 storm, the power was out about 14 hours; it started within 15 seconds and used roughly 30 gallons of propane.\nIt draws from the same 500-gallon tank as the water heater and range."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "What still runs",
+      "h1": "What still runs.",
+      "h2": "Same outage, same answer.",
+      "body": [
+        "The generator, the transfer switch, and the shared propane tank."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What still runs"
+          ],
+          [
+            "user",
+            "If the power goes out, what keeps running and how did the last outage go?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The 22 kW propane generator starts automatically through the transfer switch and carries the whole house.\nIn the August 18 storm, the power was out about 14 hours; it started within 15 seconds and used roughly 30 gallons of propane.\nIt draws from the same 500-gallon tank as the water heater and range."
+          ]
+        ]
+      ]
+    }
+  ]
+}

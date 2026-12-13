@@ -1,0 +1,172 @@
+{
+  "id": "VEH-032",
+  "item": "Airstream Flying Cloud 25",
+  "link": "prosimulo.ai/airstream",
+  "title": "Acadia dates change",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "One campground change moves the trip.",
+      "h2": "Acadia shifts to June 21–28.",
+      "body": [
+        "The deposit, the drive rule, and the season roadmap all feel it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Acadia moves to June 21–28."
+          ],
+          [
+            "review",
+            "Ready to save to Airstream Flying Cloud 25",
+            [
+              "$120 deposit paid; the balance is due on arrival",
+              "Reservation, trip ideas, and the 2027 season roadmap"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Airstream Flying Cloud 25"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If Acadia moves a week, what else changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Airstream Flying Cloud 25"
+          ],
+          [
+            "ai",
+            "The reservation has a $120 deposit paid; the balance is due on arrival.\nThe drive is still planned by your 300-mile-a-day rule.\nThe mid-May shakedown stays before it."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Before the change",
+      "h1": "A $120 deposit is already paid.",
+      "h2": "The balance is due on arrival.",
+      "body": [
+        "The drive stays on the 300-mile-a-day rule."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before the change"
+          ],
+          [
+            "user",
+            "The reservation has a $120 deposit paid."
+          ],
+          [
+            "user",
+            "The mid-May shakedown stays ahead of the trip."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The new dates",
+      "h1": "Acadia moves to June 21–28.",
+      "h2": "The change, away from the desk.",
+      "body": [
+        "A week later, and the mid-May shakedown still stays in front."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The new dates"
+          ],
+          [
+            "user",
+            "Acadia moves to June 21–28."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "If Acadia moves a week.",
+      "h2": "What else changes?",
+      "body": [
+        "The reservation, the trip ideas, and the 2027 roadmap."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "If Acadia moves a week, what else changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Airstream Flying Cloud 25"
+          ],
+          [
+            "ai",
+            "The reservation has a $120 deposit paid; the balance is due on arrival.\nThe drive is still planned by your 300-mile-a-day rule.\nThe mid-May shakedown stays before it.\nRecords to update: 2027 reservation — Acadia, 2027 trip ideas and Plan — 2027 season roadmap."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Updated together",
+      "h1": "Three records updated.",
+      "h2": "The week moves. The rule doesn't.",
+      "body": [
+        "The 300-mile day and the mid-May shakedown stay as they were."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Updated together"
+          ],
+          [
+            "user",
+            "Acadia moves to June 21–28."
+          ],
+          [
+            "review",
+            "Ready to save to Airstream Flying Cloud 25",
+            [
+              "$120 deposit paid; the balance is due on arrival",
+              "Reservation, trip ideas, and the 2027 season roadmap"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Airstream Flying Cloud 25"
+          ]
+        ]
+      ]
+    }
+  ]
+}

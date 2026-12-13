@@ -1,0 +1,180 @@
+{
+  "id": "INV-035",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "Adding the wine",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The wine was left off on purpose.",
+      "h2": "What if that changes?",
+      "body": [
+        "Adding it touches the house record and the inventory plan."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Thinking about adding the wine collection."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Wine is excluded and isn't scheduled",
+              "Racking $23,000 and cooling $5,000, recorded with the house"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we add the wine, what's affected in our records?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The wine is excluded from this inventory and isn't scheduled on the policy.\nThe cellar's racking ($23,000) and cooling unit ($5,000) are recorded as likely part of the house."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Left off",
+      "h1": "Thinking about adding the wine.",
+      "h2": "It was excluded on purpose.",
+      "body": [
+        "It isn't scheduled, and the racking is recorded with the house."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Left off"
+          ],
+          [
+            "user",
+            "Thinking about adding the wine collection."
+          ],
+          [
+            "user",
+            "The racking is $23,000 and the cooling unit is $5,000, both with the house."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Which records",
+      "h1": "Which records leave the wine out?",
+      "h2": "Sorted out at the desk.",
+      "body": [
+        "The house record, and the plan that leaves wine out."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Which records"
+          ],
+          [
+            "user",
+            "Thinking about adding the wine collection."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Wine is excluded and isn't scheduled",
+              "Racking $23,000 and cooling $5,000, recorded with the house"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "If we add the wine.",
+      "h2": "What's affected?",
+      "body": [
+        "The racking and the cooling unit are already on the house side."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "If we add the wine, what's affected in our records?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The wine is excluded from this inventory and isn't scheduled on the policy.\nThe cellar's racking ($23,000) and cooling unit ($5,000) are recorded as likely part of the house.\nRecords to update: House location, features and insurance (wine not scheduled) and Plan — strengthen the inventory, which leaves wine out.\nClassification to verify with your insurer."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Where it sits",
+      "h1": "The records say where it sits.",
+      "h2": "The classification is still open.",
+      "body": [
+        "Wine stays unscheduled until that's checked with the insurer."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Where it sits"
+          ],
+          [
+            "user",
+            "If we add the wine, what's affected in our records?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Records to update: House location, features and insurance (wine not scheduled) and Plan — strengthen the inventory, which leaves wine out.\nClassification to verify with your insurer."
+          ]
+        ]
+      ]
+    }
+  ]
+}

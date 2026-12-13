@@ -1,0 +1,180 @@
+{
+  "id": "REN-037",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Adding heated floors back",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Heated floors are back on the table.",
+      "h2": "The subfloor can take them.",
+      "body": [
+        "About $1,150, and the saved decision said when to revisit."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Subfloor was fine. Can we add heated floors?"
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "About $1,150, including a dedicated circuit",
+              "Decision — no heated floor, and the running cost total"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we add the heated floor back, what would it cost and touch?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "About $1,150, including a dedicated circuit.\nThe decision said revisit only if the budget has room after demolition, and the project is projected $3,000–$3,600 over.\nAny change in scope is a written change order before work starts."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The old no",
+      "h1": "The subfloor was fine.",
+      "h2": "The saved decision said no.",
+      "body": [
+        "Revisit only if the budget has room after demolition."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The old no"
+          ],
+          [
+            "user",
+            "Subfloor was fine. Can we add heated floors?"
+          ],
+          [
+            "user",
+            "Any change in scope is a written change order before work starts."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Which records",
+      "h1": "What would it cost and touch?",
+      "h2": "Worked out at the desk.",
+      "body": [
+        "The no-heated-floor decision and the running cost total."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Which records"
+          ],
+          [
+            "user",
+            "Subfloor was fine. Can we add heated floors?"
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "About $1,150, including a dedicated circuit",
+              "Decision — no heated floor, and the running cost total"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "If we add it back.",
+      "h2": "Cost, and which records.",
+      "body": [
+        "The project is projected $3,000 to $3,600 over."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "If we add the heated floor back, what would it cost and touch?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "About $1,150, including a dedicated circuit.\nThe decision said revisit only if the budget has room after demolition, and the project is projected $3,000–$3,600 over.\nAny change in scope is a written change order before work starts.\nRecords to update: Decision — no heated floor and Running cost total."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Before the work",
+      "h1": "A written change order first.",
+      "h2": "Before any of the work.",
+      "body": [
+        "Two records: the decision, and the running cost total."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before the work"
+          ],
+          [
+            "user",
+            "If we add the heated floor back, what would it cost and touch?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Any change in scope is a written change order before work starts.\nRecords to update: Decision — no heated floor and Running cost total."
+          ]
+        ]
+      ]
+    }
+  ]
+}

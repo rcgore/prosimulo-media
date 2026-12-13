@@ -1,0 +1,180 @@
+{
+  "id": "MOV-012",
+  "item": "Family Move — Spring 2027",
+  "link": "prosimulo.ai/family-move",
+  "title": "The declutter roadmap",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "One room a weekend, not the house.",
+      "h2": "Garage first, then a sell list.",
+      "body": [
+        "January 9 through February 20, with about $900 to sell."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Garage and basement first, then one room a weekend."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Garage January 9–10; basement January 16–17",
+              "Sell list about $900: snowblower, bunks, patio set, sofa"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's January 12. Which room is this weekend, and what's on the sell list?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "January 16–17 is the basement; the garage was January 9–10.\nThen one room a weekend through February 20.\nTo sell: the snowblower ($350), bunk beds ($200), patio set ($200) and old sofa ($150), about $900."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The weekends",
+      "h1": "Garage, then the basement.",
+      "h2": "Then one room a weekend.",
+      "body": [
+        "Clothes, toys, dishes, books, and spare bedding are the donations."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The weekends"
+          ],
+          [
+            "user",
+            "Garage and basement first, then one room a weekend."
+          ],
+          [
+            "user",
+            "The garage weekend is January 9–10. The basement is January 16–17."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the plan",
+      "h1": "Save the declutter plan.",
+      "h2": "Schedule, sell list, donate list.",
+      "body": [
+        "Four records, from the weekends through February 20."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the plan"
+          ],
+          [
+            "user",
+            "Garage and basement first, then one room a weekend."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Garage January 9–10; basement January 16–17",
+              "Sell list about $900: snowblower, bunks, patio set, sofa"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "January 12",
+      "h1": "January 12, at the desk.",
+      "h2": "Which room is this weekend?",
+      "body": [
+        "The basement is January 16. The garage weekend already passed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "January 12"
+          ],
+          [
+            "user",
+            "It's January 12. Which room is this weekend, and what's on the sell list?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "January 16–17 is the basement; the garage was January 9–10.\nThen one room a weekend through February 20.\nTo sell: the snowblower ($350), bunk beds ($200), patio set ($200) and old sofa ($150), about $900.\nOutgrown clothes, toys, extra dishes, books and spare bedding go to the thrift store."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The sell list",
+      "h1": "The basement, and the sell list.",
+      "h2": "Same sitting.",
+      "body": [
+        "Snowblower, bunk beds, patio set, and the old sofa."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The sell list"
+          ],
+          [
+            "user",
+            "It's January 12. Which room is this weekend, and what's on the sell list?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "January 16–17 is the basement; the garage was January 9–10.\nThen one room a weekend through February 20.\nTo sell: the snowblower ($350), bunk beds ($200), patio set ($200) and old sofa ($150), about $900.\nOutgrown clothes, toys, extra dishes, books and spare bedding go to the thrift store."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": "BIZ-016",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "The product page rewrite",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "The product page is the ad's last step.",
+      "h2": "Save what it is allowed to say.",
+      "body": [
+        "The headline, the callouts, and what has to come off."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "What WTR-06 requires."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Headline: Designed for repeated travel.",
+              "Remove Weather Resistant, Impact Protection, and undefined comparisons"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What does the product page rewrite need?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Headline: \"Designed for repeated travel.\" Supported callouts: impact-resistant polycarbonate shell, replaceable wheel assemblies, and selected serviceable handle and hardware parts."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The rules",
+      "h1": "What WTR-06 will allow.",
+      "h2": "Written before the draft.",
+      "body": [
+        "Supported claims stay. Undefined comparisons come off."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The rules"
+          ],
+          [
+            "user",
+            "What WTR-06 requires."
+          ],
+          [
+            "user",
+            "The headline is Designed for repeated travel."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "What comes off"
+          ],
+          [
+            "user",
+            "Weather Resistant and Impact Protection come off the page."
+          ],
+          [
+            "user",
+            "The Waypoint 38 page is the pattern."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving the rewrite",
+      "h1": "Save only the final rewrite.",
+      "h2": "One record for the page.",
+      "body": [
+        "The Waypoint 38 page is the pattern this one follows."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The final"
+          ],
+          [
+            "user",
+            "The headline is Designed for repeated travel."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Saving the rewrite"
+          ],
+          [
+            "user",
+            "What WTR-06 requires."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Headline: Designed for repeated travel.",
+              "Remove Weather Resistant, Impact Protection, and undefined comparisons"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "What does the rewrite need?",
+      "h2": "Asked in a new chat.",
+      "body": [
+        "The headline and the callouts come back without the planning thread."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "What WTR-06 requires."
+          ],
+          [
+            "user",
+            "The headline is Designed for repeated travel."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "What does the product page rewrite need?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Headline: \"Designed for repeated travel.\" Supported callouts: impact-resistant polycarbonate shell, replaceable wheel assemblies, and selected serviceable handle and hardware parts.\nRemove \"Weather Resistant,\" \"Impact Protection\" and undefined comparisons.\nThe approved Waypoint 38 page set the pattern: specifications, warranty and serviceability that support the ad's claims."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "What stays",
+      "h1": "Designed for repeated travel.",
+      "h2": "Nothing the page can't support.",
+      "body": [
+        "Weather Resistant and Impact Protection stay off the page."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saved"
+          ],
+          [
+            "user",
+            "What WTR-06 requires."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Headline: Designed for repeated travel.",
+              "Remove Weather Resistant, Impact Protection, and undefined comparisons"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "What stays"
+          ],
+          [
+            "user",
+            "What does the product page rewrite need?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Remove \"Weather Resistant,\" \"Impact Protection\" and undefined comparisons.\nThe approved Waypoint 38 page set the pattern: specifications, warranty and serviceability that support the ad's claims."
+          ]
+        ]
+      ]
+    }
+  ]
+}

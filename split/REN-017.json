@@ -1,0 +1,180 @@
+{
+  "id": "REN-017",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Waterproofing done right",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The part you never see matters most.",
+      "h2": "Membrane, lap, then a flood test.",
+      "body": [
+        "Cement board, preformed corners, niche and window wrapped."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Membrane over cement board, lapped onto the base, flood test."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Sheet membrane over cement board, lapped onto the base",
+              "24-hour flood test before tile, December 15–16"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How is the shower being waterproofed, and when?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "A sheet membrane over cement board on all the shower walls, lapped onto the base flange, with preformed corners and the niche and window return wrapped, then a 24-hour flood test before tile."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The hidden work",
+      "h1": "Membrane over cement board.",
+      "h2": "Lapped onto the base.",
+      "body": [
+        "Then a 24-hour flood test before any tile."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The hidden work"
+          ],
+          [
+            "user",
+            "Membrane over cement board, lapped onto the base, flood test."
+          ],
+          [
+            "user",
+            "Preformed corners, and the niche and window return, get wrapped."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the plan",
+      "h1": "Save the waterproofing plan.",
+      "h2": "One record for the hidden work.",
+      "body": [
+        "Scheduled December 15–16, with tile December 17–23."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the plan"
+          ],
+          [
+            "user",
+            "Membrane over cement board, lapped onto the base, flood test."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Sheet membrane over cement board, lapped onto the base",
+              "24-hour flood test before tile, December 15–16"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "How is the shower waterproofed?",
+      "h2": "And when?",
+      "body": [
+        "The membrane, the laps, and the flood test come back together."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "How is the shower being waterproofed, and when?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "A sheet membrane over cement board on all the shower walls, lapped onto the base flange, with preformed corners and the niche and window return wrapped, then a 24-hour flood test before tile.\nIt's scheduled for December 15–16, with tile December 17–23."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Then the tile",
+      "h1": "Flood test, then tile.",
+      "h2": "December 15, then December 17.",
+      "body": [
+        "The dates stay attached to the method."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Then the tile"
+          ],
+          [
+            "user",
+            "How is the shower being waterproofed, and when?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "A sheet membrane over cement board on all the shower walls, lapped onto the base flange, with preformed corners and the niche and window return wrapped, then a 24-hour flood test before tile.\nIt's scheduled for December 15–16, with tile December 17–23."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": "SAL-012",
+  "item": "Mid-Atlantic Coffee Roasters — Prospect List",
+  "link": "prosimulo.ai/coffee-prospects",
+  "title": "The weekly routine",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "A pipeline is a habit.",
+      "h2": "Monday plan, Friday update.",
+      "body": [
+        "Five touches, then every status and next step."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Monday: plan five touches. Friday: update every status."
+          ],
+          [
+            "review",
+            "Ready to save to Mid-Atlantic Coffee Roasters — Prospect List",
+            [
+              "Monday: five touches. Friday: status and next step.",
+              "This week: Ridgeback, Brandywine, and Shenandoah Valley"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Mid-Atlantic Coffee Roasters — Prospect List"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's my weekly routine, and what's on it this week?"
+          ],
+          [
+            "got",
+            "Retrieved from Mid-Atlantic Coffee Roasters — Prospect List"
+          ],
+          [
+            "ai",
+            "Monday: review the list and plan five prospect touches.\nFriday: update each prospect's status and next step."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The habit",
+      "h1": "Monday, plan five touches.",
+      "h2": "Friday, update every status.",
+      "body": [
+        "The week is a routine, saved before the week starts."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The habit"
+          ],
+          [
+            "user",
+            "Monday: plan five touches. Friday: update every status."
+          ],
+          [
+            "user",
+            "Five prospect touches on Monday, statuses on Friday."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "This week"
+          ],
+          [
+            "user",
+            "Ridgeback's follow-up is overdue."
+          ],
+          [
+            "user",
+            "Shenandoah Valley is the largest prospect not yet contacted."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving the routine",
+      "h1": "Save the weekly routine.",
+      "h2": "One record for the habit.",
+      "body": [
+        "This week names Ridgeback, Brandywine, and Shenandoah Valley."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The final"
+          ],
+          [
+            "user",
+            "Five prospect touches on Monday, statuses on Friday."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Saving the routine"
+          ],
+          [
+            "user",
+            "Monday: plan five touches. Friday: update every status."
+          ],
+          [
+            "review",
+            "Ready to save to Mid-Atlantic Coffee Roasters — Prospect List",
+            [
+              "Monday: five touches. Friday: status and next step.",
+              "This week: Ridgeback, Brandywine, and Shenandoah Valley"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Mid-Atlantic Coffee Roasters — Prospect List"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "At the desk",
+      "h1": "What's on the routine this week?",
+      "h2": "Planned at the desk, not on a call.",
+      "body": [
+        "The plan names the calls. This chat is the list."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "Monday: plan five touches. Friday: update every status."
+          ],
+          [
+            "user",
+            "Five prospect touches on Monday, statuses on Friday."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "What's my weekly routine, and what's on it this week?"
+          ],
+          [
+            "got",
+            "Retrieved from Mid-Atlantic Coffee Roasters — Prospect List"
+          ],
+          [
+            "ai",
+            "Monday: review the list and plan five prospect touches.\nFriday: update each prospect's status and next step.\nThis week: the overdue Ridgeback follow-up, a phone call to Brandywine, and Shenandoah Valley, the largest prospect not yet contacted."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "This week",
+      "h1": "Ridgeback is overdue.",
+      "h2": "Shenandoah Valley, not contacted.",
+      "body": [
+        "Still the desk. The calls happen later, from the list."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saved"
+          ],
+          [
+            "user",
+            "Monday: plan five touches. Friday: update every status."
+          ],
+          [
+            "review",
+            "Ready to save to Mid-Atlantic Coffee Roasters — Prospect List",
+            [
+              "Monday: five touches. Friday: status and next step.",
+              "This week: Ridgeback, Brandywine, and Shenandoah Valley"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Mid-Atlantic Coffee Roasters — Prospect List"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "This week"
+          ],
+          [
+            "user",
+            "What's my weekly routine, and what's on it this week?"
+          ],
+          [
+            "got",
+            "Retrieved from Mid-Atlantic Coffee Roasters — Prospect List"
+          ],
+          [
+            "ai",
+            "Friday: update each prospect's status and next step.\nThis week: the overdue Ridgeback follow-up, a phone call to Brandywine, and Shenandoah Valley, the largest prospect not yet contacted."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "FRE-012",
+  "item": "Cedar & Pine",
+  "link": "prosimulo.ai/cedar-pine",
+  "title": "The change process",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Scope changes stay written down.",
+      "h2": "Quote, approval, then the work.",
+      "body": [
+        "The 7th label and the menu board already went through it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Written request, quote, approval from the money approver."
+          ],
+          [
+            "review",
+            "Ready to save to Cedar & Pine",
+            [
+              "Written quote, email approval, then the work",
+              "7th label $350 and menu board $650 approved; templates pending"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cedar & Pine"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How do changes work, and what's been requested so far?"
+          ],
+          [
+            "got",
+            "Retrieved from Cedar & Pine"
+          ],
+          [
+            "ai",
+            "Anything out of scope gets a written quote; work starts only after the client approves by email; approved changes are billed with the final balance."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The rule",
+      "h1": "Written request, then a quote.",
+      "h2": "Approval from whoever pays.",
+      "body": [
+        "Work starts only after the client approves by email."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The rule"
+          ],
+          [
+            "user",
+            "Written request, quote, approval from the money approver."
+          ],
+          [
+            "user",
+            "Approved changes are billed with the final balance."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the process",
+      "h1": "Save the change process.",
+      "h2": "The rule, and what's come in.",
+      "body": [
+        "A logo tweak was absorbed. The $900 templates are still pending."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the process"
+          ],
+          [
+            "user",
+            "Written request, quote, approval from the money approver."
+          ],
+          [
+            "review",
+            "Ready to save to Cedar & Pine",
+            [
+              "Written quote, email approval, then the work",
+              "7th label $350 and menu board $650 approved; templates pending"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cedar & Pine"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "How do changes work so far?",
+      "h2": "A new chat, both halves.",
+      "body": [
+        "The rule first, then the label, the menu board, and what's pending."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A new chat"
+          ],
+          [
+            "user",
+            "How do changes work, and what's been requested so far?"
+          ],
+          [
+            "got",
+            "Retrieved from Cedar & Pine"
+          ],
+          [
+            "ai",
+            "Anything out of scope gets a written quote; work starts only after the client approves by email; approved changes are billed with the final balance.\nSo far: the 7th label, $350, and the menu board, $650, approved. A logo tweak was absorbed. Website and photography were referred out. The $900 Instagram templates are pending."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What's pending",
+      "h1": "The $900 templates are pending.",
+      "h2": "Two changes are already approved.",
+      "body": [
+        "The 7th label was $350. The menu board was $650."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What's pending"
+          ],
+          [
+            "user",
+            "How do changes work, and what's been requested so far?"
+          ],
+          [
+            "got",
+            "Retrieved from Cedar & Pine"
+          ],
+          [
+            "ai",
+            "Anything out of scope gets a written quote; work starts only after the client approves by email; approved changes are billed with the final balance.\nSo far: the 7th label, $350, and the menu board, $650, approved. A logo tweak was absorbed. Website and photography were referred out. The $900 Instagram templates are pending."
+          ]
+        ]
+      ]
+    }
+  ]
+}

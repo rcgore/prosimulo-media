@@ -1,0 +1,180 @@
+{
+  "id": "BOA-012",
+  "item": "Cool Change",
+  "link": "prosimulo.ai/sabre-45",
+  "title": "The last season under warranty",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The warranty ends in June 2028.",
+      "h2": "2027 is the last covered season.",
+      "body": [
+        "Log faults as they happen, and have the repeats checked."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving it"
+          ],
+          [
+            "user",
+            "Final: list everything to check before June 2028."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "IPS and hull warranties run through June 2028",
+              "Log faults, fall dealer inspection, and the port cabin AC"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did we plan to check before the warranty ends?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "The Volvo IPS and hull warranties run through June 2028, so 2027 is the last full season covered.\nNote that the Seakeeper's own warranty ended June 1, 2025."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The last season",
+      "h1": "Everything to check before June 2028.",
+      "h2": "Listed while a season remains.",
+      "body": [
+        "The IPS and hull warranties run out together."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The last season"
+          ],
+          [
+            "user",
+            "Final: list everything to check before June 2028."
+          ],
+          [
+            "user",
+            "2027 is the last full season the IPS and hull warranties cover."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the plan",
+      "h1": "Save the warranty plan.",
+      "h2": "One list for the last season.",
+      "body": [
+        "A dealer inspection at the 2027 fall service, and the port cabin AC."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the plan"
+          ],
+          [
+            "user",
+            "Final: list everything to check before June 2028."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "IPS and hull warranties run through June 2028",
+              "Log faults, fall dealer inspection, and the port cabin AC"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "At the desk",
+      "h1": "What did we plan to check?",
+      "h2": "Asked at the desk.",
+      "body": [
+        "The plan is the record, read back in a new chat."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "What did we plan to check before the warranty ends?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "The Volvo IPS and hull warranties run through June 2028, so 2027 is the last full season covered.\nThe plan: log any intermittent fault the day it happens; ask the Volvo dealer for a full inspection at the 2027 fall service; have the repeats checked (the 2025 IPS steering fault and the 2024 Seakeeper alarm); and close or confirm the port cabin AC issue.\nNote that the Seakeeper's own warranty ended June 1, 2025."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Already ended",
+      "h1": "The Seakeeper warranty already ended.",
+      "h2": "June 1, 2025.",
+      "body": [
+        "The IPS and hull coverage is what this season can still use."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Already ended"
+          ],
+          [
+            "user",
+            "What did we plan to check before the warranty ends?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "The plan: log any intermittent fault the day it happens; ask the Volvo dealer for a full inspection at the 2027 fall service; have the repeats checked (the 2025 IPS steering fault and the 2024 Seakeeper alarm); and close or confirm the port cabin AC issue.\nNote that the Seakeeper's own warranty ended June 1, 2025."
+          ]
+        ]
+      ]
+    }
+  ]
+}
