@@ -1,0 +1,168 @@
+{
+  "id": "HOB-051",
+  "item": "Vegetable Garden Log",
+  "link": "prosimulo.ai/vegetable-garden",
+  "title": "The seed cart",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Check your cart before you click buy.",
+      "h2": "Four of five are in the fridge.",
+      "body": [
+        "Sungold, Juliet, Celebrity and Cherokee Purple are leftover seed."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the 2027 seed order and the leftover seed in the fridge."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "Order by February 1: Sungold, Juliet, Celebrity, Cherokee Purple",
+              "Brandywine is the decision still open",
+              "Those four are already leftover seed in the fridge"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Check this seed cart against what I already have and what I planned."
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "Four of the five are already in the fridge as leftover seed: Sungold, Juliet, Celebrity and Cherokee Purple."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The order and the leftovers.",
+      "h2": "Both saved in November.",
+      "body": [
+        "Order by February 1. Tomato seed usually stays good 4 or more years."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The seed records"
+          ],
+          [
+            "user",
+            "The order lists Sungold, Juliet, Celebrity and Cherokee Purple, and a decision on Brandywine."
+          ],
+          [
+            "user",
+            "Leftover seed of those four is in the fridge. Tomato seed usually keeps 4 or more years."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The cart",
+      "h1": "Five tomatoes in the cart.",
+      "h2": "Brandywine is still the open call.",
+      "body": [
+        "Keeping Brandywine is the decision still open."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SEED CART",
+            [
+              "Sungold",
+              "Juliet",
+              "Celebrity",
+              "Cherokee Purple",
+              "Brandywine"
+            ]
+          ],
+          [
+            "user",
+            "Here's my seed cart before I click buy."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The check",
+      "h1": "Check the cart against the fridge.",
+      "h2": "Four are leftover seed.",
+      "body": [
+        "Remove the four you already have, unless you want fresh seed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check this seed cart against what I already have and what I planned."
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "Four of the five are already in the fridge as leftover seed: Sungold, Juliet, Celebrity and Cherokee Purple.\nOnly Brandywine is new, and keeping it is the decision still open."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The next step",
+      "h1": "What do I remove?",
+      "h2": "The four already in the fridge.",
+      "body": [
+        "Brandywine stays a decision. The other four are leftover seed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What do I remove?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "The four you already have, unless you want fresh seed."
+          ]
+        ]
+      ]
+    }
+  ]
+}

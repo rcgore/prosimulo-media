@@ -1,0 +1,169 @@
+{
+  "id": "HOB-041",
+  "item": "Vegetable Garden Log",
+  "link": "prosimulo.ai/vegetable-garden",
+  "title": "The seed you're about to buy twice",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Half the seed order is already in your fridge.",
+      "h2": "Only Brandywine is new.",
+      "body": [
+        "Four varieties are leftover seed. The order lists them again."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the seed order beside the leftover seed."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "Order note: Sungold, Juliet, Celebrity, Cherokee Purple",
+              "Leftover seed of all four is in the fridge",
+              "Tomato seed keeps 4 or more years"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Compare my seed order with what I already have."
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "Your order note lists Sungold, Juliet, Celebrity and Cherokee Purple, but leftover seed for all four is already in the fridge, and tomato seed keeps 4+ years."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The records",
+      "h1": "The order note and the fridge.",
+      "h2": "Same four varieties.",
+      "body": [
+        "Sungold, Juliet, Celebrity, Cherokee Purple. Peppers may still be needed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "The order note lists Sungold, Juliet, Celebrity and Cherokee Purple."
+          ],
+          [
+            "user",
+            "Leftover seed for all four is in the fridge, and tomato seed keeps 4 or more years."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The question",
+      "h1": "Compare the order with the fridge.",
+      "h2": "All four are already there.",
+      "body": [
+        "By the note, only a Brandywine packet, if kept, and peppers."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Compare my seed order with what I already have."
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "Your order note lists Sungold, Juliet, Celebrity and Cherokee Purple, but leftover seed for all four is already in the fridge, and tomato seed keeps 4+ years.\nBy your own note, only a Brandywine packet (if kept) and peppers may be needed."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What's left to buy?",
+      "h2": "Brandywine, if kept, and peppers.",
+      "body": [
+        "Tomato seed keeps 4 or more years. The four packets are in the fridge."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "So what's left to buy?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "Brandywine, if you keep it, and peppers."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "February 1 is the order date.",
+      "h2": "The fridge changes the list.",
+      "body": [
+        "Leftover seed first. Then Brandywine, if kept, and peppers."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "So what's left to buy?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "Brandywine, if you keep it, and peppers."
+          ]
+        ]
+      ]
+    }
+  ]
+}

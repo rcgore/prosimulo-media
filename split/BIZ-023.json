@@ -1,0 +1,215 @@
+{
+  "id": "BIZ-023",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "Discount temptation",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "The 20% discount looked great.",
+      "h2": "The decision says not always.",
+      "body": [
+        "The 72-hour test looked strong. Always-on discounting was turned down."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the performance plan and the discount decision."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Guideposts: CAC at or under $85, ROAS at least 3.5",
+              "No always-on discounting",
+              "Genuine promotions stay available, selectively"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "The 20% discount looked great. Was it?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Short-term, yes: the 72-hour test raised conversion, lowered CAC and showed strong ROAS."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The plan",
+      "h1": "CAC and ROAS are the plan.",
+      "h2": "CAC and ROAS, together.",
+      "body": [
+        "Use the two numbers together, not one at a time."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "Primary guideposts: CAC at or under $85, and ROAS at least 3.5."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "How to use them"
+          ],
+          [
+            "user",
+            "Use CAC and ROAS together, rather than optimizing on either one alone."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The rabbit hole",
+      "h1": "The discount chat runs on.",
+      "h2": "The discount chat saves nothing.",
+      "body": [
+        "Conversion jumped. The chat wants the 20% offer all season."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Holiday discount"
+          ],
+          [
+            "user",
+            "That 20% test was amazing."
+          ],
+          [
+            "user",
+            "Conversion jumped."
+          ]
+        ],
+        [
+          [
+            "user",
+            "Let's run it all season."
+          ],
+          [
+            "user",
+            "Maybe make it the default offer from now on."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Still on plan",
+      "h1": "Was the 20% discount great?",
+      "h2": "Short-term, yes.",
+      "body": [
+        "Contribution analysis showed much less than the top-line ROAS."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The test"
+          ],
+          [
+            "user",
+            "The 72-hour test raised conversion and showed strong ROAS."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "The 20% discount looked great. Was it?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Short-term, yes: the 72-hour test raised conversion, lowered CAC and showed strong ROAS."
+          ],
+          [
+            "ai",
+            "But internal contribution analysis showed much less improvement than the top-line ROAS."
+          ],
+          [
+            "ai",
+            "The decision: no always-on discounting; genuine promotions stay available selectively."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The next step",
+      "h1": "So no more promotions?",
+      "h2": "Genuine ones, selectively.",
+      "body": [
+        "The next step is the saved decision, not the holiday chat."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "No always-on discounting."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "So no more promotions?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Genuine promotions stay available, selectively."
+          ]
+        ]
+      ]
+    }
+  ]
+}

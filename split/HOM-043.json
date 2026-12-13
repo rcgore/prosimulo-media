@@ -1,0 +1,169 @@
+{
+  "id": "HOM-043",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "Everything overdue",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The overdue things don't make noise.",
+      "h2": "Septic, and the well test.",
+      "body": [
+        "A flame sensor, a propane check and a softener service are still open too."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save what's overdue and what's still open on the house."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Septic pumping due by August 2026",
+              "2026 well test not done",
+              "Flame sensor $95, propane safety check, spring softener service"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What's overdue or open on the house right now?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Overdue: the septic pumping (due by August 2026) and the 2026 well test."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The records",
+      "h1": "A year of house records.",
+      "h2": "Overdue, and still open.",
+      "body": [
+        "Septic was due by August 2026. The 2026 well test is not done."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Septic pumping was due by August 2026. The 2026 well test isn't done."
+          ],
+          [
+            "user",
+            "Still open: the flame sensor, the propane safety check, the spring softener service."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The question",
+      "h1": "What's overdue or open?",
+      "h2": "The quiet jobs.",
+      "body": [
+        "Eight older issues from the imported history are still open too."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's overdue or open on the house right now?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Overdue: the septic pumping (due by August 2026) and the 2026 well test.\nOpen: the furnace flame sensor ($95), the propane tank safety check, the spring softener service, and eight older issues from the imported history, including the drainage issue."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Which can we book this week?",
+      "h2": "The septic and the well sample.",
+      "body": [
+        "The county lab sends the well test kit."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which can we book this week?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The septic pumping and the well water sample; the county lab sends the test kit."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Two bookings, then the rest.",
+      "h2": "The list outlived the chat.",
+      "body": [
+        "Septic pumping and the well sample are the ones to book."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Which can we book this week?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The septic pumping and the well water sample; the county lab sends the test kit."
+          ]
+        ]
+      ]
+    }
+  ]
+}

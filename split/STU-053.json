@@ -1,0 +1,165 @@
+{
+  "id": "STU-053",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "A quote check",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The quote in your draft vs. the book.",
+      "h2": "Hale, page 112, still to check.",
+      "body": [
+        "You saved the line. It is still marked to check against the original."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the Hale quote and the note to check it."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "\"Contour plowing spread by demonstration, not decree.\"",
+              "Hale, The Conservation Years (2015), page 112",
+              "Still to check against the original"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Does this Hale quote match what I saved?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "You saved: \"Contour plowing spread by demonstration, not decree,\" Hale, page 112."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The source record is saved.",
+      "h2": "Page 112, still unchecked.",
+      "body": [
+        "Hale, The Conservation Years, 2015. It supports demonstration farms."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The source"
+          ],
+          [
+            "user",
+            "Saved quote: \"Contour plowing spread by demonstration, not decree.\""
+          ],
+          [
+            "user",
+            "Hale, page 112. It is in the paper for the demonstration farms. Still to check."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "The draft quote",
+      "h1": "Take a picture of the draft quote.",
+      "h2": "Then check it against Hale.",
+      "body": [
+        "The line on the page should match what was saved."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "DRAFT QUOTE",
+            [
+              "Contour plowing spread by demonstration, not decree.",
+              "Hale, page 112"
+            ]
+          ],
+          [
+            "user",
+            "The draft quote."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The check",
+      "h1": "Does this quote match?",
+      "h2": "Saved, and still unchecked.",
+      "body": [
+        "\"Contour plowing spread by demonstration, not decree,\" page 112."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Does this Hale quote match what I saved?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "You saved: \"Contour plowing spread by demonstration, not decree,\" Hale, page 112.\nIt's still marked to check against the original."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The next step",
+      "h1": "When do I check it?",
+      "h2": "December 8, per the plan.",
+      "body": [
+        "The quote check is on the plan. The book is still the original."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "When do I check it?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "December 8, per your plan."
+          ]
+        ]
+      ]
+    }
+  ]
+}

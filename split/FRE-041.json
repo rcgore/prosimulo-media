@@ -1,0 +1,169 @@
+{
+  "id": "FRE-041",
+  "item": "Cedar & Pine",
+  "link": "prosimulo.ai/cedar-pine",
+  "title": "Where the hours went",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Over the estimate by 13 hours. Which part?",
+      "h2": "Labels, then the logo.",
+      "body": [
+        "Core scope was estimated at 75 hours and is likely to finish near 85."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the time logs and the estimate they get checked against."
+          ],
+          [
+            "review",
+            "Ready to save to Cedar & Pine",
+            [
+              "Core scope estimated at 75 hours",
+              "Labels 31 hours, logo 22",
+              "Meetings and email took 8"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cedar & Pine"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Look at the hours. Where did we go over, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from Cedar & Pine"
+          ],
+          [
+            "ai",
+            "Core scope was estimated at 75 hours; it's at 81 so far, 73 without communication, and likely to finish around 85."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The records",
+      "h1": "Months of time logs.",
+      "h2": "Saved as the work happened.",
+      "body": [
+        "Discovery, logo, palette, labels, menu board, sign, and meetings."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Core scope was estimated at 75 hours. It's at 81 so far, 73 without communication."
+          ],
+          [
+            "user",
+            "Labels took 31 hours over two rounds. The logo took 22."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The question",
+      "h1": "Where did the hours go?",
+      "h2": "Labels 31, logo 22.",
+      "body": [
+        "The lesson on the logs: test small sizes in round 1."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Look at the hours. Where did we go over, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from Cedar & Pine"
+          ],
+          [
+            "ai",
+            "Core scope was estimated at 75 hours; it's at 81 so far, 73 without communication, and likely to finish around 85.\nLabels took 31 hours over two rounds and the logo 22. Your lesson: testing small sizes in round 1 would likely have saved a round on both.\nMeetings and email took 8."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What took longest?",
+      "h2": "The labels, 31 hours.",
+      "body": [
+        "Two rounds. Meetings and email took 8."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What took longest?"
+          ],
+          [
+            "got",
+            "Retrieved from Cedar & Pine"
+          ],
+          [
+            "ai",
+            "Labels: 31 hours."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The lesson is in the logs.",
+      "h2": "Test small sizes in round 1.",
+      "body": [
+        "Core scope is at 81 hours so far, 73 without communication."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Look at the hours. Where did we go over, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from Cedar & Pine"
+          ],
+          [
+            "ai",
+            "Core scope was estimated at 75 hours; it's at 81 so far, 73 without communication, and likely to finish around 85.\nLabels took 31 hours over two rounds and the logo 22. Your lesson: testing small sizes in round 1 would likely have saved a round on both."
+          ]
+        ]
+      ]
+    }
+  ]
+}

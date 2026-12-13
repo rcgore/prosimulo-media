@@ -1,0 +1,169 @@
+{
+  "id": "STU-043",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The counterargument chain",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Your strongest opponent and your answer.",
+      "h2": "Three sources, and a reply.",
+      "body": [
+        "Ochoa on wheat prices, Interview 22, and an April 1936 editorial."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the sources that work against the thesis, and the reply."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Ochoa: wheat prices after 1937",
+              "Interview 22: a farmer who waited until 1938",
+              "April 1936 Gazette editorial opposing federal programs"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What evidence works against my thesis, and what's my reply?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Against: Ochoa's argument that wheat prices after 1937 drove recovery; Interview 22, a farmer who didn't adopt until 1938 because of cost and his landlord; and the April 1936 Gazette editorial opposing federal programs."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The records",
+      "h1": "The counterargument sources.",
+      "h2": "Saved before section 4.",
+      "body": [
+        "Findings, quotes and the section 4 outline are separate records."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Ochoa, Interview 22 and the April 1936 editorial are the sources against the thesis."
+          ],
+          [
+            "user",
+            "The reply uses the adoption years, the tenant lag and the 1937 vote, 212 to 41."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The question",
+      "h1": "What works against the thesis?",
+      "h2": "And what answers it?",
+      "body": [
+        "Most adoption came before the price rise. Tenants lagged, then followed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What evidence works against my thesis, and what's my reply?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Against: Ochoa's argument that wheat prices after 1937 drove recovery; Interview 22, a farmer who didn't adopt until 1938 because of cost and his landlord; and the April 1936 Gazette editorial opposing federal programs.\nYour reply: most adoption came 1936–1938, before the price rise; tenants lagged about two years but followed; and the county voted 212 to 41 for a conservation district in 1937."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Which source is strongest?",
+      "h2": "Ochoa, on wheat prices.",
+      "body": [
+        "The reply is in the records: most adoption came in 1936 to 1938."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which source is strongest against me?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Ochoa, on wheat prices."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The chain outlived the outline.",
+      "h2": "Section 4 can start from it.",
+      "body": [
+        "Against, then the reply, recalled in a new chat."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What evidence works against my thesis, and what's my reply?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Against: Ochoa's argument that wheat prices after 1937 drove recovery; Interview 22, a farmer who didn't adopt until 1938 because of cost and his landlord; and the April 1936 Gazette editorial opposing federal programs.\nYour reply: most adoption came 1936–1938, before the price rise; tenants lagged about two years but followed; and the county voted 212 to 41 for a conservation district in 1937."
+          ]
+        ]
+      ]
+    }
+  ]
+}

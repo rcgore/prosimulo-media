@@ -1,0 +1,181 @@
+{
+  "id": "STA-023",
+  "item": "Harbor Lane Studio",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "S corp research",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Reading about S corps at midnight.",
+      "h2": "Year one was already decided.",
+      "body": [
+        "No S corporation election for year one. Revisit it next fall."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the accountant's decision on an S corporation."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio",
+            [
+              "No S corporation election for year one",
+              "Revisit when profit is expected to pass about $50,000",
+              "November check-in: revisit next fall"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What did the accountant say about an S corp?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "No S corporation election for year one."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The plan",
+      "h1": "The decision is saved.",
+      "h2": "No S corp in year one.",
+      "body": [
+        "The November check-in said to revisit it next fall."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "On the accountant's advice: no S corporation election for year one."
+          ],
+          [
+            "user",
+            "Revisit when annual profit is expected to pass about $50,000."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The rabbit hole",
+      "h1": "Payroll, a separate return.",
+      "h2": "Forty messages on S corps.",
+      "body": [
+        "People online say year one is the time. The saved decision says otherwise."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "S corps"
+          ],
+          [
+            "user",
+            "Reading about S corps at midnight."
+          ],
+          [
+            "user",
+            "Payroll. A separate return."
+          ],
+          [
+            "user",
+            "People online say year one is the time."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Still on plan",
+      "h1": "What the accountant said.",
+      "h2": "Not for year one.",
+      "body": [
+        "Revisit when profit is expected to pass about $50,000."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did the accountant say about an S corp?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "No S corporation election for year one."
+          ],
+          [
+            "ai",
+            "Revisit when annual profit is expected to pass about $50,000, when payroll tax savings may outweigh the added cost."
+          ],
+          [
+            "ai",
+            "At the November check-in: revisit it next fall."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The next step",
+      "h1": "What's profit now?",
+      "h2": "A small loss expected for 2026.",
+      "body": [
+        "The accountant expects a small loss. The election waits."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's profit now?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "The accountant expects a small loss for 2026."
+          ]
+        ]
+      ]
+    }
+  ]
+}

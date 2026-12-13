@@ -1,0 +1,165 @@
+{
+  "id": "REN-052",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "The second payment request",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "An invoice arrives. Has the condition been met?",
+      "h2": "Not until both inspections pass.",
+      "body": [
+        "The second payment is 40%, $9,840, and the inspections are December 14."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the payment schedule and the rough-in inspection date."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Contract $24,600 with Brookside",
+              "40% after both rough-in inspections: $9,840",
+              "Inspections requested for December 14"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Brookside wants the second payment. Is it due yet?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Only after both rough-in inspections pass."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The contract is already saved.",
+      "h2": "40% after both inspections.",
+      "body": [
+        "Rough-in inspections are requested for December 14. The payment is $9,840."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The contract"
+          ],
+          [
+            "user",
+            "Brookside's contract is $24,600. The second payment is 40%, $9,840."
+          ],
+          [
+            "user",
+            "It is due after both rough-in inspections. They're requested for December 14."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The invoice arrives",
+      "h1": "The second payment request.",
+      "h2": "$9,840, on the phone.",
+      "body": [
+        "Brookside sent the progress invoice. The inspections are still December 14."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Email"
+          ],
+          [
+            "user",
+            "The second payment request."
+          ],
+          [
+            "user",
+            "40% progress payment, $9,840."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The check",
+      "h1": "Is the second payment due yet?",
+      "h2": "Only after both inspections.",
+      "body": [
+        "They're requested for December 14. The payment is 40%, $9,840."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Brookside wants the second payment. Is it due yet?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Only after both rough-in inspections pass.\nThey're requested for December 14; the second payment is 40%, $9,840."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The next step",
+      "h1": "What happens after that?",
+      "h2": "Membrane, then tile.",
+      "body": [
+        "The membrane is December 15–16. Tile runs December 17–23."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What happens after that?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The membrane December 15–16 and tile December 17–23."
+          ]
+        ]
+      ]
+    }
+  ]
+}

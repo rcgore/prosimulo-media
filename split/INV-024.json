@@ -1,0 +1,177 @@
+{
+  "id": "INV-024",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "Shoe-by-shoe",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Counting every pair of shoes in the closet.",
+      "h2": "The plan starts with photos.",
+      "body": [
+        "Close-ups and any paperwork first. A count of the shoes is step 3."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the shoe collection and what the plan asks for first."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Shoe collection, $18,000, low confidence",
+              "Pair count can't be read from the photo",
+              "Close-up photos and paperwork in step 1"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What does the plan say to do about the closet collections?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Close-up photos and any paperwork for the shoe collection ($18,000, low confidence) in step 1, and a count of the shoes and handbags in step 3."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The plan",
+      "h1": "$18,000, low confidence.",
+      "h2": "The pair count isn't known.",
+      "body": [
+        "The photo can't establish brands, sizes, dates or values."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Master closet"
+          ],
+          [
+            "user",
+            "The shoe collection is $18,000, low confidence. The pair count isn't established."
+          ],
+          [
+            "user",
+            "Step 1 is close-up photos and any paperwork. A count of shoes and handbags is step 3."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The rabbit hole",
+      "h1": "Shelf by shelf, starting over.",
+      "h2": "Colors, too?",
+      "body": [
+        "Heels, then sandals, then flats. Lost count on the second shelf."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Shoes"
+          ],
+          [
+            "user",
+            "Going shelf by shelf in the closet, listing every pair."
+          ],
+          [
+            "user",
+            "Heels first, then sandals, then flats."
+          ],
+          [
+            "user",
+            "Lost count on the second shelf. Starting over."
+          ],
+          [
+            "user",
+            "Should I add colors too?"
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Still on plan",
+      "h1": "What does the plan say?",
+      "h2": "Photos first, count in step 3.",
+      "body": [
+        "The shoe collection is $18,000, low confidence."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What does the plan say to do about the closet collections?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Close-up photos and any paperwork for the shoe collection ($18,000, low confidence) in step 1, and a count of the shoes and handbags in step 3."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The next step",
+      "h1": "What else is in that step?",
+      "h2": "Handbags, books, glassware.",
+      "body": [
+        "All three have counts that were never verified."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What else is in that step?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Handbags, books and glassware, all with counts never verified."
+          ]
+        ]
+      ]
+    }
+  ]
+}

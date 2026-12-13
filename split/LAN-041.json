@@ -1,0 +1,169 @@
+{
+  "id": "LAN-041",
+  "item": "Maple Street House",
+  "link": "prosimulo.ai/maple-street",
+  "title": "What a turnover really costs",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A vacancy month isn't just one month of rent.",
+      "h2": "About $3,608 in all.",
+      "body": [
+        "Work, lost rent for February, and a few replacements."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the turnover bills and the empty month together."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "$1,775 of work, $310 covered by the deposit",
+              "About $2,025 of lost rent for February",
+              "About $3,608 in all"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What did the last turnover cost us in total, counting vacancy?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "$1,775 of work (repaint $1,200, deep clean $350, carpet $180, blind $45), with $310 covered by the deposit: $1,465 out of pocket.\nAbout $2,025 of lost rent for February."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The records",
+      "h1": "Turnover bills, plus an empty month.",
+      "h2": "Saved as separate records.",
+      "body": [
+        "Repaint, deep clean, carpet, a blind, housewares, and February's rent."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Repaint $1,200, deep clean $350, carpet $180, blind $45."
+          ],
+          [
+            "user",
+            "February was vacant. Housewares and mattress protectors were $118."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The question",
+      "h1": "What did the turnover cost?",
+      "h2": "About $3,608, vacancy included.",
+      "body": [
+        "$1,465 of work out of pocket, and about $2,025 of lost rent."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did the last turnover cost us in total, counting vacancy?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "$1,775 of work (repaint $1,200, deep clean $350, carpet $180, blind $45), with $310 covered by the deposit: $1,465 out of pocket.\nAbout $2,025 of lost rent for February.\nPlus $118 for housewares and mattress protectors.\nAbout $3,608 in all."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "How much of that was vacancy?",
+      "h2": "More than the work itself.",
+      "body": [
+        "About $2,025 of lost rent for February."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How much of that was vacancy?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "About $2,025, more than the turnover work itself."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The empty month cost more.",
+      "h2": "More than the paint and the clean.",
+      "body": [
+        "$310 of the work was covered by the deposit."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What did the last turnover cost us in total, counting vacancy?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "$1,775 of work (repaint $1,200, deep clean $350, carpet $180, blind $45), with $310 covered by the deposit: $1,465 out of pocket.\nAbout $2,025 of lost rent for February."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "INV-055",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "The repair quote",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The dryer repair quote is $480. Should it be?",
+      "h2": "The store plan runs to 2029.",
+      "body": [
+        "Both machines are covered through March 2029."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the washer and dryer warranties before the quote."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "LG pair, March 2024, $2,300",
+              "Manufacturer warranty ended March 2025",
+              "5-year store plan covers both through March 2029"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Is the dryer still under the store plan?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Yes. The 5-year store protection plan covers both the washer and dryer through March 2029."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The protection plan is saved.",
+      "h2": "Washer and dryer, bought March 2024.",
+      "body": [
+        "The manufacturer warranty ended March 2025. The store plan did not."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "Washer and dryer bought March 2024. The 1-year manufacturer warranty ended March 2025."
+          ],
+          [
+            "user",
+            "A 5-year store protection plan covers both machines through March 2029."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The quote arrives",
+      "h1": "The quote arrived by email.",
+      "h2": "$480, on the phone.",
+      "body": [
+        "The question is whether the dryer is still on the store plan."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Email"
+          ],
+          [
+            "user",
+            "The dryer repair quote came in."
+          ],
+          [
+            "user",
+            "The quote is $480."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The check",
+      "h1": "Is the dryer still covered?",
+      "h2": "Yes, through March 2029.",
+      "body": [
+        "The 5-year store plan covers the washer and the dryer."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is the dryer still under the store plan?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Yes. The 5-year store protection plan covers both the washer and dryer through March 2029.\nThe manufacturer's warranty ended March 2025."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The next step",
+      "h1": "What do I need for the claim?",
+      "h2": "The purchase record.",
+      "body": [
+        "LG pair, March 2024, $2,300, and the store plan."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What do I need for the claim?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The purchase record: LG pair, March 2024, $2,300, and the store plan."
+          ]
+        ]
+      ]
+    }
+  ]
+}

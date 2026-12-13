@@ -1,0 +1,169 @@
+{
+  "id": "REN-043",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Everything that waits on demolition",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Some answers only come when the walls open.",
+      "h2": "Six of them are listed.",
+      "body": [
+        "Subfloor, the niche wall, a cabinet bay, the drain, the outlet, blocking."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the decisions that wait on demolition day."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Subfloor at the toilet",
+              "Whether the back wall is exterior, for the niche",
+              "Drain location, GFCI position, accessory blocking"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Which decisions are waiting on demolition?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Six: the subfloor at the toilet, whether the back wall is exterior (the niche), an empty stud bay for a medicine cabinet, the drain location, the GFCI outlet position and the accessory blocking."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The records",
+      "h1": "Saved before the walls open.",
+      "h2": "The demolition-day list.",
+      "body": [
+        "The heated floor was to be revisited only after demolition too."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Six decisions wait on demolition, including the subfloor at the toilet and the niche wall."
+          ],
+          [
+            "user",
+            "The heated floor was to be revisited only after demolition too."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The question",
+      "h1": "Which decisions wait on demo?",
+      "h2": "Six, plus the heated floor.",
+      "body": [
+        "The niche only if the back wall is not exterior."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which decisions are waiting on demolition?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Six: the subfloor at the toilet, whether the back wall is exterior (the niche), an empty stud bay for a medicine cabinet, the drain location, the GFCI outlet position and the accessory blocking.\nThe heated floor was to be revisited only after demolition too."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What do we need that day?",
+      "h2": "Photos, footage, in writing.",
+      "body": [
+        "Square footage before any subfloor repair, as a written change order."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What do we need from the contractor that day?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Photos and the square footage before any subfloor repair, as a written change order."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Nothing is guessed early.",
+      "h2": "The list is the demolition plan.",
+      "body": [
+        "Photos and the square footage, before anyone repairs the subfloor."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What do we need from the contractor that day?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Photos and the square footage before any subfloor repair, as a written change order."
+          ]
+        ]
+      ]
+    }
+  ]
+}

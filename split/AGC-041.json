@@ -1,0 +1,223 @@
+{
+  "id": "AGC-041",
+  "item": "Fernwood Studio",
+  "link": "prosimulo.ai/website-relaunch",
+  "title": "Decisions that don't reach the work",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Agents keep shipping old decisions.",
+      "h2": "You already decided against them.",
+      "body": [
+        "Hand-typed text keeps undoing decisions that are already on record."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the checks and the decisions they keep finding undone."
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "$65 wheel price flagged three times",
+              "Gift cards came back after November 9",
+              "A mug shows $40 on staging and $42 in the spreadsheet"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Look across every check and review. Is anything going wrong more than once?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Yes.\nDecisions keep getting undone by text someone typed by hand."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The records",
+      "h1": "Months of checks, saved.",
+      "h2": "The same misses come back.",
+      "body": [
+        "Copy checks, a checkout review, and the shop pages on staging."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The checks"
+          ],
+          [
+            "user",
+            "Session copy, homepage copy, the checkout review and the shop pages are all saved."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The decisions"
+          ],
+          [
+            "user",
+            "Gift cards wait until after launch."
+          ],
+          [
+            "user",
+            "Script 1 is one price source."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The question",
+      "h1": "Anything wrong more than once?",
+      "h2": "Yes. Text typed by hand.",
+      "body": [
+        "The $65 wheel price was flagged three times. Gift cards came back too."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Across every check"
+          ],
+          [
+            "user",
+            "November 18, November 22, and the November 28 review are saved."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Look across every check and review. Is anything going wrong more than once?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Yes.\nDecisions keep getting undone by text someone typed by hand.\nThe old $65 wheel price was flagged three times (the November 18 copy check, the November 22 check and Grok's November 28 review, which called it the third time).\nGift cards, deferred November 9, showed up on the homepage draft and as a checkout field.\nAnd a mug shows $40 on staging but $42 in the spreadsheet."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "Which do we fix first?",
+      "h2": "The price, with Script 1.",
+      "body": [
+        "One data file becomes the only source of prices."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The repeated misses"
+          ],
+          [
+            "user",
+            "The mug still shows $40 on staging and $42 in the spreadsheet."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which of these do we fix first?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "The price problem, with Script 1: one data file becomes the only source of prices, and the build fails on any other price, so $65 can't come back.\nThe mug needs Theo to confirm $40 or $42 first."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The mug still needs a price.",
+      "h2": "Theo confirms $40 or $42.",
+      "body": [
+        "The repeated misses are saved. A new chat names the first fix."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the checks and the decision to read prices from one file."
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Script 1: one data file is the only source of prices",
+              "The mug needs Theo to confirm $40 or $42"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Which of these do we fix first?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "The price problem, with Script 1: one data file becomes the only source of prices, and the build fails on any other price, so $65 can't come back.\nThe mug needs Theo to confirm $40 or $42 first."
+          ]
+        ]
+      ]
+    }
+  ]
+}

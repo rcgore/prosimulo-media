@@ -1,0 +1,169 @@
+{
+  "id": "STU-042",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The word count math",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "You think you have room. Do the math.",
+      "h2": "About 60 words over the guide.",
+      "body": [
+        "Section 4 and the conclusion would put the draft past 3,000 words."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the length target and the word count for each drafted section."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "About 2,410 words drafted",
+              "Section 4 planned at 450, conclusion at 200",
+              "Guide: about 3,000 words for 10 pages"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Will section 4 and the conclusion fit?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Not quite.\nYou have about 2,410 words."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Two sections are still open.",
+      "h2": "The counts are already saved.",
+      "body": [
+        "Introduction through section 3 are drafted. Section 4 and the conclusion are not."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Section 4 and the conclusion are still open."
+          ],
+          [
+            "user",
+            "About 2,410 words are drafted, with 450 and 200 still planned."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The question",
+      "h1": "Will the last two parts fit?",
+      "h2": "Not quite.",
+      "body": [
+        "Adding the planned words makes about 3,060, roughly 60 over."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Will section 4 and the conclusion fit?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Not quite.\nYou have about 2,410 words.\nAdding the planned 450 for section 4 and 200 for the conclusion makes about 3,060, roughly 60 over the 3,000-word guide for 10 pages."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What's the guide?",
+      "h2": "About 3,000 words for 10 pages.",
+      "body": [
+        "The length target is its own record, separate from the draft counts."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's the guide?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "About 3,000 words for 10 pages."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Know this before section 4.",
+      "h2": "The math outlived the chat.",
+      "body": [
+        "Saved as separate records. Asked again in a new chat."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Will section 4 and the conclusion fit?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Not quite.\nYou have about 2,410 words.\nAdding the planned 450 for section 4 and 200 for the conclusion makes about 3,060, roughly 60 over the 3,000-word guide for 10 pages."
+          ]
+        ]
+      ]
+    }
+  ]
+}

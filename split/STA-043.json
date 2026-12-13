@@ -1,0 +1,169 @@
+{
+  "id": "STA-043",
+  "item": "Harbor Lane Studio",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Ads vs. referrals",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "You paid for ads.",
+      "h2": "Clients came from somewhere else.",
+      "body": [
+        "$300 went to local ads. No client is traced to them."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the marketing spend and where the five clients came from."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio",
+            [
+              "$709 on marketing: cards $214, chamber $195, ads $300",
+              "Chamber two clients, referrals two, website one",
+              "No client traced to the ads"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Compare what we spent on marketing with where clients came from."
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "$709 on marketing: $214 on cards and samples, $195 on the chamber and $300 on local ads."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The records",
+      "h1": "Marketing spend, then sources.",
+      "h2": "$709 across three lines.",
+      "body": [
+        "Cards and samples $214, the chamber $195, local ads $300."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "Marketing so far: $214 on cards and samples, $195 on the chamber, $300 on local ads."
+          ],
+          [
+            "user",
+            "Five clients: Saltmarsh, Dockside, Pier 9, Harborview Dental, Cove Candle."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The question",
+      "h1": "Who actually showed up?",
+      "h2": "Chamber, referrals, the website.",
+      "body": [
+        "Five clients. None of them traced to the ads."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Compare what we spent on marketing with where clients came from."
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "$709 on marketing: $214 on cards and samples, $195 on the chamber and $300 on local ads.\nThe chamber brought two clients, referrals two and the website one.\nNo client is traced to the ads."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Cheapest source?",
+      "h2": "Referrals, no cost on record.",
+      "body": [
+        "The ads are the line with spend and no client attached."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Cheapest source?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "Referrals, with no cost on record."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The ads didn't bring a client.",
+      "h2": "The sources did.",
+      "body": [
+        "Chamber two, referrals two, the website one."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Compare what we spent on marketing with where clients came from."
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "$709 on marketing: $214 on cards and samples, $195 on the chamber and $300 on local ads.\nThe chamber brought two clients, referrals two and the website one.\nNo client is traced to the ads."
+          ]
+        ]
+      ]
+    }
+  ]
+}

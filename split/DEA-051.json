@@ -1,0 +1,203 @@
+{
+  "id": "DEA-051",
+  "item": "Elm Street",
+  "link": "prosimulo.ai/elm-street",
+  "title": "The broker's pro forma",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "The broker's pro forma looks great.",
+      "h2": "Check it.",
+      "body": [
+        "Expenses at 32% and NOI of $121,000 are lighter than the underwriting."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the underwriting the pro forma has to be checked against."
+          ],
+          [
+            "review",
+            "Ready to save to Elm Street",
+            [
+              "Expenses at 42% of EGI, $74,884",
+              "NOI $103,412",
+              "Seller's trailing 12 months: 38%, no management fee"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Elm Street"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Check the broker's pro forma against our underwriting."
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "It's lighter than ours.\nWe underwrote expenses at 42% of EGI, $74,884, for NOI of $103,412."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "Our underwriting is saved.",
+      "h2": "Expenses at 42% of income.",
+      "body": [
+        "NOI $103,412. The seller's trailing 12 months showed 38%."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Our underwriting"
+          ],
+          [
+            "user",
+            "Effective gross income $178,296. Expenses $74,884. NOI $103,412."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The seller's numbers"
+          ],
+          [
+            "user",
+            "Trailing 12 months: expenses 38% of collections, no management fee."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The pro forma arrives",
+      "h1": "A pro forma just arrived.",
+      "h2": "32% expenses, NOI $121,000.",
+      "body": [
+        "The broker's numbers sit beside the saved underwriting."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On the desk"
+          ],
+          [
+            "user",
+            "We underwrote expenses at 42% of effective gross income."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "From the broker"
+          ],
+          [
+            "user",
+            "The broker sent a pro forma."
+          ],
+          [
+            "user",
+            "Expenses 32%, NOI $121,000."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The check",
+      "h1": "Check it against ours.",
+      "h2": "It's lighter than ours.",
+      "body": [
+        "We used 42% of effective gross income, $74,884 of expenses."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Side by side"
+          ],
+          [
+            "user",
+            "The broker shows 32% and NOI of $121,000."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Check the broker's pro forma against our underwriting."
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "It's lighter than ours.\nWe underwrote expenses at 42% of EGI, $74,884, for NOI of $103,412.\nEven the seller's own trailing 12 months showed 38%, with no management fee.\n32% and $121,000 don't match either."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The next step",
+      "h1": "What did the seller show?",
+      "h2": "38%, and no management fee.",
+      "body": [
+        "32% and $121,000 don't match the seller's trailing 12 months either."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The trailing 12 months"
+          ],
+          [
+            "user",
+            "Rent collected $181,200. Expenses $68,856."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did the seller show?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "38% expenses, with no management fee."
+          ]
+        ]
+      ]
+    }
+  ]
+}

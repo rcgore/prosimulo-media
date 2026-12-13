@@ -1,0 +1,177 @@
+{
+  "id": "STA-024",
+  "item": "Harbor Lane Studio",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Trademark rabbit hole",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "An hour on trademark law.",
+      "h2": "The decision is still open.",
+      "body": [
+        "About $350 per class in government fees, plus attorney time. Decide by March 2027."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the open trademark question and the deadline."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio",
+            [
+              "Name and logo, photography and design class",
+              "About $350 per class in government fees, plus attorney time",
+              "Decide by March 2027"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Where did we leave the trademark question?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "Undecided. Whether to file a federal trademark for the name and logo in the photography and design class: about $350 per class in government fees plus attorney time."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The plan",
+      "h1": "The open item is saved.",
+      "h2": "Decide by March 2027.",
+      "body": [
+        "The September name search found no conflicts in photography or design."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The open item"
+          ],
+          [
+            "user",
+            "Whether to file a federal trademark for the name and logo is still undecided."
+          ],
+          [
+            "user",
+            "About $350 per class in government fees, plus attorney time. Decide by March 2027."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The rabbit hole",
+      "h1": "Classes, specimens, office actions.",
+      "h2": "Forty messages, still undecided.",
+      "body": [
+        "The chat wants to file this week. The record says March 2027."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Trademarks"
+          ],
+          [
+            "user",
+            "An hour into trademark law."
+          ],
+          [
+            "user",
+            "Classes, specimens, office actions."
+          ],
+          [
+            "user",
+            "Maybe I file the name this week."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Still on plan",
+      "h1": "Where did we leave the trademark?",
+      "h2": "Undecided, until March 2027.",
+      "body": [
+        "No conflicts in photography or design as of the September search."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where did we leave the trademark question?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "Undecided. Whether to file a federal trademark for the name and logo in the photography and design class: about $350 per class in government fees plus attorney time."
+          ],
+          [
+            "ai",
+            "Decide by March 2027. The September name search found no conflicts in photography or design."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The next step",
+      "h1": "Any conflicts found?",
+      "h2": "None in photography or design.",
+      "body": [
+        "The filing question stays open until March 2027."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Any conflicts found?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "None in photography or design."
+          ]
+        ]
+      ]
+    }
+  ]
+}

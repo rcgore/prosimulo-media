@@ -1,0 +1,165 @@
+{
+  "id": "INV-052",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "The renewal declarations",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Read the declarations page.",
+      "h2": "Against what you expected.",
+      "body": [
+        "The page shows $900,000. The notice kept contents at $1,100,000."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the renewal notice before the declarations page arrives."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Contents stays at $1,100,000",
+              "Dwelling $2,300,000",
+              "Deductible $2,500, premium $5,750"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "Does this declarations page match our renewal notice?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "No. The renewal notice keeps contents coverage at $1,100,000; the declarations page shows $900,000."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The renewal notice is saved.",
+      "h2": "Contents stays at $1,100,000.",
+      "body": [
+        "Dwelling $2,300,000. Deductible $2,500. Premium $5,750."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The notice"
+          ],
+          [
+            "user",
+            "The renewal starts January 1, 2027. Dwelling rises to $2,300,000."
+          ],
+          [
+            "user",
+            "Contents stays at $1,100,000. Deductible $2,500. Premium $5,750."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The page arrives",
+      "h1": "The declarations just arrived.",
+      "h2": "Contents shows $900,000.",
+      "body": [
+        "The page came in by email. The notice is the record to check."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Email"
+          ],
+          [
+            "user",
+            "The declarations page came in."
+          ],
+          [
+            "user",
+            "Contents $900,000."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The check",
+      "h1": "Does the page match the notice?",
+      "h2": "Contents doesn't.",
+      "body": [
+        "The notice keeps contents at $1,100,000. The page shows $900,000."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Does this declarations page match our renewal notice?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "No. The renewal notice keeps contents coverage at $1,100,000; the declarations page shows $900,000.\nThe notice's other numbers: dwelling $2,300,000, deductible $2,500, premium $5,750."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The next step",
+      "h1": "What do I ask the insurer?",
+      "h2": "Why does contents show $900,000?",
+      "body": [
+        "The renewal notice says contents stays at $1,100,000."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What do I ask the insurer?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Why the declarations show $900,000 when the renewal notice says contents stays at $1,100,000."
+          ]
+        ]
+      ]
+    }
+  ]
+}

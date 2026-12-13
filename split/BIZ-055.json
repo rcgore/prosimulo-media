@@ -1,0 +1,207 @@
+{
+  "id": "BIZ-055",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "The weekly report",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "CAC is $91. ROAS is 3.8.",
+      "h2": "The rules say what that means.",
+      "body": [
+        "CAC is over $85. ROAS is at or above 3.5."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the CAC and ROAS guideposts before the weekly report."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "CAC at or under $85",
+              "ROAS at least 3.5",
+              "Over on CAC and still at the ROAS guidepost: investigate before adding spend"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "What do our rules say to do at these numbers?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Both met: continue.\nCAC over $85 with ROAS at 3.5 or more: investigate before adding spend."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The decision",
+      "h1": "Four cases, already saved.",
+      "h2": "CAC and ROAS, four cases.",
+      "body": [
+        "Continue, investigate, or stop, depending on the pair of numbers."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The guideposts"
+          ],
+          [
+            "user",
+            "CAC at or under $85 and ROAS at least 3.5 means continue."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The other cases"
+          ],
+          [
+            "user",
+            "CAC over $85 with ROAS still at 3.5 or more: investigate before adding spend."
+          ],
+          [
+            "user",
+            "Both missed: reduce or stop that execution or channel."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The report arrives",
+      "h1": "The weekly report is in.",
+      "h2": "$91 and 3.8, side by side.",
+      "body": [
+        "Two numbers on one screen. The rules on the other."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The rules"
+          ],
+          [
+            "user",
+            "The four cases are saved. CAC guidepost is $85. ROAS guidepost is 3.5."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "This week"
+          ],
+          [
+            "user",
+            "The weekly report."
+          ],
+          [
+            "user",
+            "CAC $91. ROAS 3.8."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The check",
+      "h1": "What do the rules say here?",
+      "h2": "Read the case that matches.",
+      "body": [
+        "CAC over $85 with ROAS at 3.5 or more is one of the saved cases."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "This week's numbers"
+          ],
+          [
+            "user",
+            "CAC is $91. ROAS is 3.8."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What do our rules say to do at these numbers?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Both met: continue.\nCAC over $85 with ROAS at 3.5 or more: investigate before adding spend.\nCAC at or under $85 with ROAS under 3.5: investigate order value, mix, discounts, returns and attribution."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The next step",
+      "h1": "What's the CAC guidepost?",
+      "h2": "$85.",
+      "body": [
+        "The report is the work. The guidepost is the decision."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The guidepost"
+          ],
+          [
+            "user",
+            "ROAS guidepost is 3.5. CAC guidepost is the other number."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's the CAC guidepost?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "$85."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "REN-024",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Mirror research instead of the vanity",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "An evening comparing mirrors.",
+      "h2": "The vanity is two days late.",
+      "body": [
+        "It's December 3. The vanity choice was due December 1."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the open vanity choice and the December 1 deadline."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "VN-24W: white, doors, $640, about 2 weeks",
+              "VN-24G: sage, three drawers, $890, about 5 weeks",
+              "Decide by December 1 for the January 4 finish"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Later · new chat"
+          ],
+          [
+            "user",
+            "It's December 3. Which decision is holding things up?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The vanity."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The plan",
+      "h1": "The vanity choice is still open.",
+      "h2": "It was due December 1.",
+      "body": [
+        "White, doors, $640. Sage, three drawers, $890."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The vanity"
+          ],
+          [
+            "user",
+            "Still open: VN-24W, white, doors, $640, or VN-24G, sage, drawers, $890."
+          ],
+          [
+            "user",
+            "The sage one needed ordering by December 1 for the January 4 finish work."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The rabbit hole",
+      "h1": "Round, arched, or framed.",
+      "h2": "Forty messages on mirrors.",
+      "body": [
+        "The vanity decision is the one holding the finish work."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Mirror styles"
+          ],
+          [
+            "user",
+            "Round mirror or a rectangle?"
+          ],
+          [
+            "user",
+            "What about an arched one?"
+          ],
+          [
+            "user",
+            "Framed or frameless?"
+          ],
+          [
+            "user",
+            "Show me a few more mirror styles."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Still on plan",
+      "h1": "Which decision is late?",
+      "h2": "The vanity, due December 1.",
+      "body": [
+        "Sage needed ordering by December 1 for the January 4 finish."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's December 3. Which decision is holding things up?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The vanity.\nIt was due December 1: VN-24W (white, doors, $640, about 2 weeks) or VN-24G (sage, three drawers, $890, about 5 weeks).\nThe sage one needed ordering by December 1 to arrive for the January 4 finish work."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The next step",
+      "h1": "What's the fallback?",
+      "h2": "White, two doors, $640.",
+      "body": [
+        "About two weeks. The sage one was the five-week order."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's the fallback?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "VN-24W: white, two doors, $640, about 2 weeks."
+          ]
+        ]
+      ]
+    }
+  ]
+}
