@@ -1,0 +1,180 @@
+{
+  "id": "MOV-005",
+  "item": "Family Move — Spring 2027",
+  "link": "prosimulo.ai/family-move",
+  "title": "School paperwork",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Enrollment needs papers you packed.",
+      "h2": "What does the district want?",
+      "body": [
+        "Save the list. Add who sends the records."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the list"
+          ],
+          [
+            "user",
+            "Save the school paperwork list to Family Move — Spring 2027."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Proof of residence, birth certificates, report cards, records transfer",
+              "Columbus sends records once Wake County asks. Fall registration opens in March."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ],
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What do we need to register the kids in Raleigh, and when does registration open?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Proof of residence (the lease or contract), each child's birth certificate, the most recent report cards and a records transfer from the Columbus school, which sends records once Wake County asks."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The papers",
+      "h1": "Proof, birth certificates, report cards.",
+      "h2": "Packed weeks ago.",
+      "body": [
+        "The old school sends records once Wake County asks."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The papers"
+          ],
+          [
+            "user",
+            "Wake County needs proof of residence, birth certificates, report cards."
+          ],
+          [
+            "user",
+            "The old school sends records once Wake County asks."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving the list",
+      "h1": "Save the school list.",
+      "h2": "Columbus sends them when asked.",
+      "body": [
+        "Registration for the fall opens in March."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the list"
+          ],
+          [
+            "user",
+            "Save the school paperwork list to Family Move — Spring 2027."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Proof of residence, birth certificates, report cards, records transfer",
+              "Columbus sends records once Wake County asks. Fall registration opens in March."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Months later",
+      "h1": "What do we hand the district?",
+      "h2": "Months after packing.",
+      "body": [
+        "The list is still the one you saved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Months later · new chat"
+          ],
+          [
+            "user",
+            "What do we need to register the kids in Raleigh, and when does registration open?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Proof of residence (the lease or contract), each child's birth certificate, the most recent report cards and a records transfer from the Columbus school, which sends records once Wake County asks."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "What to bring",
+      "h1": "Fall registration opens in March.",
+      "h2": "Have the papers out.",
+      "body": [
+        "Lease or contract, birth certificates, report cards, the transfer."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What do we need to register the kids in Raleigh, and when does registration open?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Registration for the fall term opens in March."
+          ]
+        ]
+      ]
+    }
+  ]
+}

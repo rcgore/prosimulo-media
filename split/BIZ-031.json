@@ -1,0 +1,228 @@
+{
+  "id": "BIZ-031",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "A claim gets pulled",
+  "slides": [
+    {
+      "template": "Phone + laptop",
+      "h1": "Product Marketing pulled one claim.",
+      "h2": "Which assets still say it?",
+      "body": [
+        "Impact-resistant comes out. Confirm every place it appears."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If 'impact-resistant' is pulled, which records and assets mention it?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The Waypoint 38 construction record, the controlled product specification and the impact-resistance claim support all use it.\nWTR-06's supported callouts include \"impact-resistant polycarbonate shell.\""
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The records"
+          ],
+          [
+            "user",
+            "Impact-resistant is pulled. Save the records that change in Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "NLT-005, NLT-189, and NLT-192 use impact-resistant",
+              "Creative review WTR-06: pull the impact-resistant shell callout"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The claim",
+      "h1": "We can't say impact-resistant.",
+      "h2": "The claim just got pulled.",
+      "body": [
+        "Waypoint 38, the spec, and the claim support all use it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The claim"
+          ],
+          [
+            "user",
+            "We can't say 'impact-resistant' anymore."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Where it appears"
+          ],
+          [
+            "user",
+            "The Waypoint 38 construction record, the spec, and the claim support all use it."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "What it touches",
+      "h1": "Which records mention it?",
+      "h2": "The news, on the phone.",
+      "body": [
+        "NLT-005, NLT-189, NLT-192, and the WTR-06 review."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On the phone"
+          ],
+          [
+            "user",
+            "If 'impact-resistant' is pulled, which records and assets mention it?"
+          ],
+          [
+            "ai",
+            "The Waypoint 38 construction record, the controlled product specification and the impact-resistance claim support all use it."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "NLT-005, NLT-189, and NLT-192 use impact-resistant",
+              "Creative review WTR-06: pull the impact-resistant shell callout"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "Where does that claim still appear?",
+      "h2": "NLT-005, 189, 192, and WTR-06.",
+      "body": [
+        "The construction record and the callout."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The claim"
+          ],
+          [
+            "user",
+            "We can't say 'impact-resistant' anymore."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If 'impact-resistant' is pulled, which records and assets mention it?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The Waypoint 38 construction record, the controlled product specification and the impact-resistance claim support all use it.\nWTR-06's supported callouts include \"impact-resistant polycarbonate shell.\"\nRecords to update: NLT-005, NLT-189, NLT-192 and the creative review decision (WTR-06)."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Pull it everywhere",
+      "h1": "Pull the claim from each.",
+      "h2": "Four places still say it.",
+      "body": [
+        "Including the WTR-06 line about an impact-resistant shell."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Impact-resistant is pulled. Save the records that change in Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "NLT-005, NLT-189, and NLT-192 use impact-resistant",
+              "Creative review WTR-06: pull the impact-resistant shell callout"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If 'impact-resistant' is pulled, which records and assets mention it?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The Waypoint 38 construction record, the controlled product specification and the impact-resistance claim support all use it.\nWTR-06's supported callouts include \"impact-resistant polycarbonate shell.\"\nRecords to update: NLT-005, NLT-189, NLT-192 and the creative review decision (WTR-06)."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "id": "BIZ-032",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "The budget split changes",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Meta goes from 60% to 40%.",
+      "h2": "What else moves?",
+      "body": [
+        "One split. The investment decision and the performance plan."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The split"
+          ],
+          [
+            "user",
+            "Cutting Meta to 40%. Save what that changes in Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Campaign investment decision: Meta Reels $36,000, 60%, now 40%",
+              "Performance plan: that split was a starting plan, not a requirement"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the Meta share changes, what decisions and rules are affected?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The investment decision sets Meta Reels at $36,000, 60%, because historical evidence favors demonstration and use-case creative."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The new split",
+      "h1": "Cutting Meta to 40%.",
+      "h2": "Decided in the planning chat.",
+      "body": [
+        "The saved split is Meta Reels at $36,000, 60%."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The planning chat"
+          ],
+          [
+            "user",
+            "Cutting Meta to 40%."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The saved 60%"
+          ],
+          [
+            "user",
+            "The investment decision sets Meta Reels at $36,000, 60%."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "What it touches",
+      "h1": "Which decisions name that split?",
+      "h2": "Still the planning chat.",
+      "body": [
+        "The 60% was a starting plan, not a requirement."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The planning chat"
+          ],
+          [
+            "user",
+            "If the Meta share changes, what decisions and rules are affected?"
+          ],
+          [
+            "ai",
+            "The investment decision sets Meta Reels at $36,000, 60%, because historical evidence favors demonstration and use-case creative.\nThe performance plan calls that split a starting plan, not a requirement; reallocation should follow sustained results.\nRecords to update: the Campaign Investment Decision and the Performance Management Plan."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The split"
+          ],
+          [
+            "user",
+            "Cutting Meta to 40%. Save what that changes in Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Campaign investment decision: Meta Reels $36,000, 60%, now 40%",
+              "Performance plan: that split was a starting plan, not a requirement"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "What rules mention the Meta share?",
+      "h2": "The 60% was a starting plan.",
+      "body": [
+        "Reallocation was supposed to follow sustained results."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The planning chat"
+          ],
+          [
+            "user",
+            "Cutting Meta to 40%."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the Meta share changes, what decisions and rules are affected?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The investment decision sets Meta Reels at $36,000, 60%, because historical evidence favors demonstration and use-case creative.\nThe performance plan calls that split a starting plan, not a requirement; reallocation should follow sustained results.\nRecords to update: the Campaign Investment Decision and the Performance Management Plan."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Both records",
+      "h1": "The decision, and the plan.",
+      "h2": "Both name the 60% split.",
+      "body": [
+        "Meta Reels was $36,000. The new share is 40%."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Cutting Meta to 40%. Save what that changes in Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Campaign investment decision: Meta Reels $36,000, 60%, now 40%",
+              "Performance plan: that split was a starting plan, not a requirement"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the Meta share changes, what decisions and rules are affected?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The investment decision sets Meta Reels at $36,000, 60%, because historical evidence favors demonstration and use-case creative.\nThe performance plan calls that split a starting plan, not a requirement; reallocation should follow sustained results.\nRecords to update: the Campaign Investment Decision and the Performance Management Plan."
+          ]
+        ]
+      ]
+    }
+  ]
+}

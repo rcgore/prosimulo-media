@@ -1,0 +1,180 @@
+{
+  "id": "HOA-004",
+  "item": "Oak Hollow HOA Board",
+  "link": "prosimulo.ai/oak-hollow",
+  "title": "Fence height",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The fence question comes back every spring.",
+      "h2": "What did the board decide?",
+      "body": [
+        "Say the height. Add the front-yard line."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the rule"
+          ],
+          [
+            "user",
+            "Save the fence interpretation to Oak Hollow HOA Board."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "Backyard fences up to 5 feet, black or natural wood",
+              "No front-yard fences. Applied to 3 requests in 2026."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ],
+          [
+            "tag",
+            "Next spring · new chat"
+          ],
+          [
+            "user",
+            "What's our rule on fences?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "Backyard fences up to 5 feet, black or natural wood.\nNo front-yard fences."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The rule",
+      "h1": "Backyard, up to 5 feet.",
+      "h2": "Black or natural wood.",
+      "body": [
+        "No front-yard fences is the line you add."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "A fence request"
+          ],
+          [
+            "user",
+            "Backyard up to 5 ft, black or natural wood."
+          ],
+          [
+            "user",
+            "No front-yard fences."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving it",
+      "h1": "Save the fence interpretation.",
+      "h2": "Applied three times in 2026.",
+      "body": [
+        "Height, color, and no front-yard fences."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the rule"
+          ],
+          [
+            "user",
+            "Save the fence interpretation to Oak Hollow HOA Board."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "Backyard fences up to 5 feet, black or natural wood",
+              "No front-yard fences. Applied to 3 requests in 2026."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Next spring",
+      "h1": "Next spring, a new chat.",
+      "h2": "What's our rule on fences?",
+      "body": [
+        "April 2026 is still the interpretation."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Next spring · new chat"
+          ],
+          [
+            "user",
+            "What's our rule on fences?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "Backyard fences up to 5 feet, black or natural wood.\nNo front-yard fences.\nThe board adopted this interpretation in April 2026 and applied it to three requests this year."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Tell the owner",
+      "h1": "Up to 5 feet in back.",
+      "h2": "No fences in front.",
+      "body": [
+        "Black or natural wood. Three requests this year."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What's our rule on fences?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "Backyard fences up to 5 feet, black or natural wood.\nNo front-yard fences.\nThe board adopted this interpretation in April 2026 and applied it to three requests this year."
+          ]
+        ]
+      ]
+    }
+  ]
+}

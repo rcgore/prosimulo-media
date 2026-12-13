@@ -1,0 +1,228 @@
+{
+  "id": "AGC-031",
+  "item": "Fernwood Studio",
+  "link": "prosimulo.ai/website-relaunch",
+  "title": "Maya decides the Etsy question",
+  "slides": [
+    {
+      "template": "Phone + laptop",
+      "h1": "Maya splits the shop.",
+      "h2": "12 on Etsy, 12 on the site.",
+      "body": [
+        "One decision. The script, the roadmap, and the descriptions."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If Maya splits the pieces, which records and scripts change?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Records that change: the open item on pieces listed on both Etsy and the new shop (resolved by her decision); Script 5, rewritten to build the split; the sprint roadmap, where Script 5 is no longer blocked; brief v2's shop of 24 pieces, which becomes 12; and ChatGPT's product descriptions, which shrink to the 12 on the site."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The records"
+          ],
+          [
+            "user",
+            "Maya splits the pieces, 12 and 12. Save what that changes in Fernwood Studio."
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Open item resolved. Script 5 rewritten: 12 on Etsy, 12 on the site.",
+              "Brief v2's shop of 24 becomes 12. Descriptions shrink to those 12."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Maya's decision",
+      "h1": "12 stay on Etsy.",
+      "h2": "12 move to the site.",
+      "body": [
+        "The brief's shop of 24 becomes 12."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Maya: split the pieces; 12 stay on Etsy, 12 on the site."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The shop"
+          ],
+          [
+            "user",
+            "Brief v2's shop of 24 pieces becomes 12. Etsy stays open until April 18."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "What it touches",
+      "h1": "Which scripts are still blocked?",
+      "h2": "The news, on the phone.",
+      "body": [
+        "Script 5 gets rewritten. Etsy stays open until April 18."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On the phone"
+          ],
+          [
+            "user",
+            "If Maya splits the pieces, which records and scripts change?"
+          ],
+          [
+            "ai",
+            "Records that change: the open item on pieces listed on both Etsy and the new shop (resolved by her decision); Script 5, rewritten to build the split; the sprint roadmap, where Script 5 is no longer blocked; brief v2's shop of 24 pieces, which becomes 12; and ChatGPT's product descriptions, which shrink to the 12 on the site."
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Open item resolved. Script 5 rewritten: 12 on Etsy, 12 on the site.",
+              "Brief v2's shop of 24 becomes 12. Descriptions shrink to those 12."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "What else did Maya's decision change?",
+      "h2": "Script 5, the brief, the copy.",
+      "body": [
+        "The open item, the roadmap, and the product copy."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Maya: split the pieces; 12 stay on Etsy, 12 on the site."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If Maya splits the pieces, which records and scripts change?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Records that change: the open item on pieces listed on both Etsy and the new shop (resolved by her decision); Script 5, rewritten to build the split; the sprint roadmap, where Script 5 is no longer blocked; brief v2's shop of 24 pieces, which becomes 12; and ChatGPT's product descriptions, which shrink to the 12 on the site.\nThe decision to keep Etsy open until April 18 stays as it is."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Unblocked",
+      "h1": "Script 5 is no longer blocked.",
+      "h2": "Five records, one decision.",
+      "body": [
+        "The descriptions shrink to the 12 pieces on the site."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Maya splits the pieces, 12 and 12. Save what that changes in Fernwood Studio."
+          ],
+          [
+            "review",
+            "Ready to save to Fernwood Studio",
+            [
+              "Open item resolved. Script 5 rewritten: 12 on Etsy, 12 on the site.",
+              "Brief v2's shop of 24 becomes 12. Descriptions shrink to those 12."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Fernwood Studio"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If Maya splits the pieces, which records and scripts change?"
+          ],
+          [
+            "got",
+            "Retrieved from Fernwood Studio"
+          ],
+          [
+            "ai",
+            "Records that change: the open item on pieces listed on both Etsy and the new shop (resolved by her decision); Script 5, rewritten to build the split; the sprint roadmap, where Script 5 is no longer blocked; brief v2's shop of 24 pieces, which becomes 12; and ChatGPT's product descriptions, which shrink to the 12 on the site.\nThe decision to keep Etsy open until April 18 stays as it is."
+          ]
+        ]
+      ]
+    }
+  ]
+}

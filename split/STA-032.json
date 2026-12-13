@@ -1,0 +1,192 @@
+{
+  "id": "STA-032",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Hiring an employee",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "First employee.",
+      "h2": "Year one said no employees.",
+      "body": [
+        "Hiring reopens two records that closed the question."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "We're hiring a part-time assistant. Save what that changes in Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Decision: no employees in year one",
+              "Home occupation permit: no employees on site"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did we decide about employees, and what would change?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "No employees in year one; freelance help at $25 an hour, with a 1099 at $600 or more.\nA part-time employee was ruled out for payroll and workers' comp setup.\nThe home permit allows no employees on site."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Hiring",
+      "h1": "Hiring a part-time assistant.",
+      "h2": "Her decision, at the laptop.",
+      "body": [
+        "Freelance was $25 an hour. A 1099 started at $600."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "Hiring a part-time assistant."
+          ],
+          [
+            "user",
+            "Year one said no employees. Freelance help was $25 an hour, with a 1099 at $600 or more."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What it reopens",
+      "h1": "What did we decide about employees?",
+      "h2": "Decided at the laptop.",
+      "body": [
+        "A part-time employee was ruled out. The home permit allows none on site."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "What did we decide about employees, and what would change?"
+          ],
+          [
+            "ai",
+            "No employees in year one; freelance help at $25 an hour, with a 1099 at $600 or more.\nA part-time employee was ruled out for payroll and workers' comp setup.\nThe home permit allows no employees on site.\nRecords to update: Decision — no employees in year one and Home occupation permit."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Decision: no employees in year one",
+              "Home occupation permit: no employees on site"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What would an employee change?",
+      "h2": "Asked again, at the laptop.",
+      "body": [
+        "The year-one decision, and the home occupation permit."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did we decide about employees, and what would change?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "No employees in year one; freelance help at $25 an hour, with a 1099 at $600 or more.\nA part-time employee was ruled out for payroll and workers' comp setup.\nThe home permit allows no employees on site.\nRecords to update: Decision — no employees in year one and Home occupation permit."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Two records",
+      "h1": "The decision, and the permit.",
+      "h2": "Both said no employees.",
+      "body": [
+        "No employees on site, under the home permit."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "We're hiring a part-time assistant. Save what that changes in Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Decision: no employees in year one",
+              "Home occupation permit: no employees on site"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    }
+  ]
+}

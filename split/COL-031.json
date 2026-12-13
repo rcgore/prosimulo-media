@@ -1,0 +1,192 @@
+{
+  "id": "COL-031",
+  "item": "Wine Collection",
+  "link": "prosimulo.ai/wine-cellar",
+  "title": "Moving bottles to the cabinet",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Move the drink-soon whites.",
+      "h2": "Update the bottle records.",
+      "body": [
+        "In the cellar. Four bottles, not six."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the cellar"
+          ],
+          [
+            "user",
+            "Moving the drink-soon whites to the cabinet. Save what that changes in Wine Collection."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "Four 2016 Ramey Hyde Vineyard bottles, rack C4 to the cabinet",
+              "Cellar housekeeping for 2027: cabinet from 34 to 38 bottles"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ],
+          [
+            "tag",
+            "In the cellar · new chat"
+          ],
+          [
+            "user",
+            "If we move the drink-soon bottles to the cabinet, what changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "Only four bottles move: the 2016 Ramey Hyde Vineyard from rack C4.\nThe three 2016 Kistler are already in the upper cabinet."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "At the rack",
+      "h1": "The whites are moving.",
+      "h2": "You're standing at the rack.",
+      "body": [
+        "The 2016 Ramey, rack C4."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the cellar"
+          ],
+          [
+            "user",
+            "Moving the drink-soon whites to the cabinet."
+          ],
+          [
+            "user",
+            "Only the 2016 Ramey from rack C4. The three 2016 Kistler are already in the cabinet."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "What moves",
+      "h1": "What actually moves?",
+      "h2": "Still in the cellar.",
+      "body": [
+        "The Kistler is already in the cabinet. The cabinet goes from 34 to 38."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the cellar"
+          ],
+          [
+            "user",
+            "If we move the drink-soon bottles to the cabinet, what changes?"
+          ],
+          [
+            "ai",
+            "Only four bottles move: the 2016 Ramey Hyde Vineyard from rack C4.\nThe three 2016 Kistler are already in the upper cabinet.\nThe cabinet would go from 34 to 38 bottles."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "Four 2016 Ramey Hyde Vineyard bottles, rack C4 to the cabinet",
+              "Cellar housekeeping for 2027: cabinet from 34 to 38 bottles"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "In the cellar",
+      "h1": "A new chat, in the cellar.",
+      "h2": "Which bottles change racks?",
+      "body": [
+        "Four Ramey records, plus the housekeeping plan."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the cellar · new chat"
+          ],
+          [
+            "user",
+            "If we move the drink-soon bottles to the cabinet, what changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "Only four bottles move: the 2016 Ramey Hyde Vineyard from rack C4.\nThe three 2016 Kistler are already in the upper cabinet.\nThe cabinet would go from 34 to 38 bottles."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The cabinet",
+      "h1": "Five records.",
+      "h2": "Cabinet from 34 to 38.",
+      "body": [
+        "Four 2016 Ramey bottles, and the 2027 housekeeping plan."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the cellar"
+          ],
+          [
+            "user",
+            "Moving the drink-soon whites to the cabinet. Save what that changes in Wine Collection."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "Four 2016 Ramey Hyde Vineyard bottles, rack C4 to the cabinet",
+              "Cellar housekeeping for 2027: cabinet from 34 to 38 bottles"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ]
+        ]
+      ]
+    }
+  ]
+}

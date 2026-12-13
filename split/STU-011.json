@@ -1,0 +1,180 @@
+{
+  "id": "STU-011",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The paper, mapped before drafting",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Good papers are outlined first.",
+      "h2": "Not written in order.",
+      "body": [
+        "Five sections, sources assigned. Save only that."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The outline"
+          ],
+          [
+            "user",
+            "Save the paper outline to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Introduction, sections 1 to 4, and the conclusion",
+              "Sources placed: Interview 14, Hale, Brandt, Morrow, Ochoa, Interview 22"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "Before drafting · new chat"
+          ],
+          [
+            "user",
+            "What's in each section, and which sources go where?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Introduction, about a page: the Interview 14 scene, the 14.8% to 72.1% numbers, the thesis."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The outline",
+      "h1": "Introduction through the conclusion.",
+      "h2": "Sources already placed.",
+      "body": [
+        "The final outline, before a draft starts."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Outlining"
+          ],
+          [
+            "user",
+            "Five sections, sources assigned."
+          ],
+          [
+            "user",
+            "Introduction about a page. Sections through the conclusion, sources assigned."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Confirming it",
+      "h1": "Confirm six outline records.",
+      "h2": "One per section.",
+      "body": [
+        "Nothing gets drafted until this is the version you save."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The outline"
+          ],
+          [
+            "user",
+            "Save the paper outline to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Introduction, sections 1 to 4, and the conclusion",
+              "Sources placed: Interview 14, Hale, Brandt, Morrow, Ochoa, Interview 22"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Before drafting",
+      "h1": "A new chat, before drafting.",
+      "h2": "What's in each section?",
+      "body": [
+        "The outline answers, not the scratch notes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before drafting · new chat"
+          ],
+          [
+            "user",
+            "What's in each section, and which sources go where?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Introduction, about a page: the Interview 14 scene, the 14.8% to 72.1% numbers, the thesis.\nSection 1, demonstration, 2 pages: extension reports, Interview 14, Hale. Section 2, payments, 2 pages: Brandt and Morrow.\nSection 3, local buy-in, 1.5 pages: the 1936 editorial and the 1937 vote. Section 4, markets and tenants, 2 pages: Ochoa and Interview 22. Conclusion, a page."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Then write",
+      "h1": "Then start the draft.",
+      "h2": "Section by section.",
+      "body": [
+        "Introduction, four sections, and a one-page conclusion."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "What's in each section, and which sources go where?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Introduction, about a page: the Interview 14 scene, the 14.8% to 72.1% numbers, the thesis.\nSection 1, demonstration, 2 pages: extension reports, Interview 14, Hale. Section 2, payments, 2 pages: Brandt and Morrow.\nSection 3, local buy-in, 1.5 pages: the 1936 editorial and the 1937 vote. Section 4, markets and tenants, 2 pages: Ochoa and Interview 22. Conclusion, a page."
+          ]
+        ]
+      ]
+    }
+  ]
+}

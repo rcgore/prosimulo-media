@@ -1,0 +1,180 @@
+{
+  "id": "HOM-010",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "For the insurance agent",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The agent asks when the roof went on.",
+      "h2": "Do you know?",
+      "body": [
+        "Save the house details before the call."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the sheet"
+          ],
+          [
+            "user",
+            "Save the insurance details to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Roof: architectural asphalt, replaced 2016, owner's understanding",
+              "200-amp panel with a transfer switch. No hydrant; tanker from 2.5 miles."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "On the phone · new chat"
+          ],
+          [
+            "user",
+            "Our agent wants the roof year, the panel and fire protection. What do we have?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Roof: architectural asphalt shingle, replaced 2016, but that's the owner's understanding; the imported history is unclear."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "For the agent",
+      "h1": "Roof and panel, at the laptop.",
+      "h2": "2016, as far as you know.",
+      "body": [
+        "Fire protection is the line you add."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "Roof 2016, as far as we know; windows 2011."
+          ],
+          [
+            "user",
+            "No hydrant; tanker from the fire department, 2.5 miles."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the sheet",
+      "h1": "Save the sheet for the agent.",
+      "h2": "Roof, panel, and water.",
+      "body": [
+        "No hydrant. A tanker from about 2.5 miles."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the sheet"
+          ],
+          [
+            "user",
+            "Save the insurance details to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Roof: architectural asphalt, replaced 2016, owner's understanding",
+              "200-amp panel with a transfer switch. No hydrant; tanker from 2.5 miles."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The agent asks",
+      "h1": "The agent is on the phone.",
+      "h2": "Roof, panel, fire protection.",
+      "body": [
+        "A new chat, away from the desk."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On the phone · new chat"
+          ],
+          [
+            "user",
+            "Our agent wants the roof year, the panel and fire protection. What do we have?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Roof: architectural asphalt shingle, replaced 2016, but that's the owner's understanding; the imported history is unclear.\nPanel: 200 amps with a transfer switch for the 22 kW generator."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "What you have",
+      "h1": "Roof replaced in 2016.",
+      "h2": "That's your understanding.",
+      "body": [
+        "200-amp panel. No hydrant nearby."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "With the agent"
+          ],
+          [
+            "user",
+            "Our agent wants the roof year, the panel and fire protection. What do we have?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "Fire protection: no hydrant nearby; the volunteer fire department brings water by tanker, and the station is about 2.5 miles away."
+          ]
+        ]
+      ]
+    }
+  ]
+}

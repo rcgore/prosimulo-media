@@ -1,0 +1,194 @@
+{
+  "id": "LAN-031",
+  "item": "Maple Street House",
+  "link": "prosimulo.ai/maple-street",
+  "title": "The tenant gives notice",
+  "slides": [
+    {
+      "template": "Phone + laptop",
+      "h1": "The tenant gave notice.",
+      "h2": "A string of dates follows.",
+      "body": [
+        "December 15. Move-out is February 28."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the tenant moves out February 28, what has to happen and by when?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "Move-out walkthrough February 28 against the move-in inventory, with photos; the deposit back with an itemized list within 30 days; then the turnover: lock code, paint and cleaning, housewares, detectors, a furnished listing and the move-in walkthrough."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "The tenant gave notice for February 28. Save what that changes in Maple Street House."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "Lease 2, the status summary, and the open renewal decision",
+              "Move-out walkthrough February 28. Deposit itemized within 30 days."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Notice",
+      "h1": "Notice, for February 28.",
+      "h2": "Away from the desk.",
+      "body": [
+        "Walkthrough, deposit, then the turnover."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Away from the desk"
+          ],
+          [
+            "user",
+            "It's December 15. The tenant gave notice for February 28."
+          ],
+          [
+            "user",
+            "It's December 15. Move-out is February 28, against the move-in inventory."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What follows",
+      "h1": "What has to happen, and when?",
+      "h2": "Walkthrough, then the turnover.",
+      "body": [
+        "Last time the house sat empty a month, about $2,025."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "If the tenant moves out February 28, what has to happen and by when?"
+          ],
+          [
+            "ai",
+            "Move-out walkthrough February 28 against the move-in inventory, with photos; the deposit back with an itemized list within 30 days; then the turnover: lock code, paint and cleaning, housewares, detectors, a furnished listing and the move-in walkthrough.\nLast time the house sat empty a month, about $2,025."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "Lease 2, the status summary, and the open renewal decision",
+              "Move-out walkthrough February 28. Deposit itemized within 30 days."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What's due if they leave February 28?",
+      "h2": "Walkthrough and the deposit.",
+      "body": [
+        "The lease, the status, and the renewal decision."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the tenant moves out February 28, what has to happen and by when?"
+          ],
+          [
+            "got",
+            "Retrieved from Maple Street House"
+          ],
+          [
+            "ai",
+            "Move-out walkthrough February 28 against the move-in inventory, with photos; the deposit back with an itemized list within 30 days; then the turnover: lock code, paint and cleaning, housewares, detectors, a furnished listing and the move-in walkthrough.\nLast time the house sat empty a month, about $2,025."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Three records",
+      "h1": "Lease, status, and the open renewal.",
+      "h2": "Walkthrough on February 28.",
+      "body": [
+        "Walkthrough on February 28. Deposit itemized within 30 days."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "The tenant gave notice for February 28. Save what that changes in Maple Street House."
+          ],
+          [
+            "review",
+            "Ready to save to Maple Street House",
+            [
+              "Lease 2, the status summary, and the open renewal decision",
+              "Move-out walkthrough February 28. Deposit itemized within 30 days."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Maple Street House"
+          ]
+        ]
+      ]
+    }
+  ]
+}

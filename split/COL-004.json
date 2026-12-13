@@ -1,0 +1,180 @@
+{
+  "id": "COL-004",
+  "item": "Wine Collection",
+  "link": "prosimulo.ai/wine-cellar",
+  "title": "What's off-site?",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Your best bottles may not be home.",
+      "h2": "Two lockers, off-site.",
+      "body": [
+        "Save the count. Add what's actually in them."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the lockers"
+          ],
+          [
+            "user",
+            "Save the off-site lockers to Wine Collection."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "124 bottles. Locker 1 holds 60. Locker 2 holds 64.",
+              "About $140,370, including twelve 2015 Château Margaux in locker 2"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ],
+          [
+            "tag",
+            "Away from the desk · new chat"
+          ],
+          [
+            "user",
+            "What's in the off-site lockers?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "124 bottles, about $140,370."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The count",
+      "h1": "The locker list is a desk total.",
+      "h2": "124 bottles, two lockers.",
+      "body": [
+        "Locker 1 holds 60. Locker 2 holds 64."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "124 bottles in two lockers."
+          ],
+          [
+            "user",
+            "DRC, first growths, Rousseau, Masseto."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving the lockers",
+      "h1": "Save the off-site count.",
+      "h2": "Then name what's in them.",
+      "body": [
+        "DRC, first growths, Rousseau, Masseto, and the rest."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the lockers"
+          ],
+          [
+            "user",
+            "Save the off-site lockers to Wine Collection."
+          ],
+          [
+            "review",
+            "Ready to save to Wine Collection",
+            [
+              "124 bottles. Locker 1 holds 60. Locker 2 holds 64.",
+              "About $140,370, including twelve 2015 Château Margaux in locker 2"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Wine Collection"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Away from the desk",
+      "h1": "Away from the desk.",
+      "h2": "What's in the lockers?",
+      "body": [
+        "A new chat. The count is about $140,370."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Away from the desk · new chat"
+          ],
+          [
+            "user",
+            "What's in the off-site lockers?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "124 bottles, about $140,370.\nLocker 1 has 60 bottles (about $74,725): DRC Échezeaux 2014 and 2017, 2005 and 2010 first growths, Hill of Grace, Grange, Masseto, Rousseau and Vega Sicilia."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "What's off-site",
+      "h1": "124 bottles, off-site.",
+      "h2": "Ask before you assume they're home.",
+      "body": [
+        "Locker 1 about $74,725. Locker 2 about $65,645."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What's in the off-site lockers?"
+          ],
+          [
+            "got",
+            "Retrieved from Wine Collection"
+          ],
+          [
+            "ai",
+            "Locker 2 has 64 (about $65,645), including twelve 2015 Château Margaux."
+          ]
+        ]
+      ]
+    }
+  ]
+}

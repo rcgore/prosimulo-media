@@ -1,0 +1,200 @@
+{
+  "id": "EQP-004",
+  "item": "Heavy Machinery - D5 Dozer",
+  "link": "prosimulo.ai/d5-dozer",
+  "title": "Fuel in September",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Fuel is the cost you feel every week.",
+      "h2": "What did September burn?",
+      "body": [
+        "Snap the ticket. Confirm the hours and the price."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FUEL TICKET",
+            [
+              "September 2026",
+              "78 operating hours",
+              "Meter 1920 to 1998",
+              "Grading and earthmoving"
+            ]
+          ],
+          [
+            "tag",
+            "The ticket"
+          ],
+          [
+            "user",
+            "Save September's fuel ticket to Heavy Machinery - D5 Dozer."
+          ],
+          [
+            "review",
+            "Ready to save to Heavy Machinery - D5 Dozer",
+            [
+              "September 2026: 78 hours, meter 1920 to 1998",
+              "382 gallons at $5.80 a gallon, $2,215.60"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "tag",
+            "Two months later · new chat"
+          ],
+          [
+            "user",
+            "What did we burn in September, and at what price?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "78 hours and 382 gallons at $5.80 a gallon, $2,215.60.\nThat's a burn rate of 4.9 gallons an hour."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "In the cab",
+      "h1": "The ticket is still in the cab.",
+      "h2": "September is written on it.",
+      "body": [
+        "Hours on the ticket. The price is the line you add."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the cab"
+          ],
+          [
+            "user",
+            "September: 78 hours."
+          ],
+          [
+            "user",
+            "$5.80 a gallon."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "The ticket",
+      "h1": "Photograph the fuel ticket.",
+      "h2": "Then add what you paid.",
+      "body": [
+        "78 hours on the photo. 382 gallons at $5.80 in your words."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FUEL TICKET",
+            [
+              "September 2026",
+              "78 operating hours",
+              "Meter 1920 to 1998",
+              "Grading and earthmoving"
+            ]
+          ],
+          [
+            "tag",
+            "The ticket"
+          ],
+          [
+            "user",
+            "Save September's fuel ticket to Heavy Machinery - D5 Dozer."
+          ],
+          [
+            "review",
+            "Ready to save to Heavy Machinery - D5 Dozer",
+            [
+              "September 2026: 78 hours, meter 1920 to 1998",
+              "382 gallons at $5.80 a gallon, $2,215.60"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Heavy Machinery - D5 Dozer"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Two months later",
+      "h1": "Two months later, at the desk.",
+      "h2": "September is one total.",
+      "body": [
+        "A new chat. The burn rate is still there."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Two months later · new chat"
+          ],
+          [
+            "user",
+            "What did we burn in September, and at what price?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "78 hours and 382 gallons at $5.80 a gallon, $2,215.60.\nThat's a burn rate of 4.9 gallons an hour."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The burn rate",
+      "h1": "4.9 gallons an hour.",
+      "h2": "Send it to your partner.",
+      "body": [
+        "78 hours, 382 gallons, $2,215.60."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "What did we burn in September, and at what price?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "78 hours and 382 gallons at $5.80 a gallon, $2,215.60.\nThat's a burn rate of 4.9 gallons an hour."
+          ]
+        ]
+      ]
+    }
+  ]
+}

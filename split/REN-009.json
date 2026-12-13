@@ -1,0 +1,180 @@
+{
+  "id": "REN-009",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Contractor site rules",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Agree the rules before the dumpster.",
+      "h2": "Hours, cleanup, and changes.",
+      "body": [
+        "Say what you agreed. Confirm it for the crew."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the rules"
+          ],
+          [
+            "user",
+            "Save the contractor site rules to Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "8 a.m. to 5 p.m. weekdays, floor protection, dust barrier, daily cleanup",
+              "Dumpster on the left. Changes only by a signed change order."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Before the dumpster · new chat"
+          ],
+          [
+            "user",
+            "What did we agree with the contractor about hours, cleanup and changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Work hours 8 a.m. to 5 p.m. weekdays; floor protection on the stairs and hall; the dumpster on the left side of the driveway; a dust barrier at the bathroom door; daily cleanup."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The agreement",
+      "h1": "8 to 5, weekdays.",
+      "h2": "A dust barrier at the door.",
+      "body": [
+        "The change-order rule is the line you add."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The agreement"
+          ],
+          [
+            "user",
+            "8 to 5 weekdays; floor protection on the stairs; dust barrier."
+          ],
+          [
+            "user",
+            "Changes only by written change order."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving the rules",
+      "h1": "Save the site rules.",
+      "h2": "Both records, one confirm.",
+      "body": [
+        "Hours and cleanup, then how a change gets signed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the rules"
+          ],
+          [
+            "user",
+            "Save the contractor site rules to Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "8 a.m. to 5 p.m. weekdays, floor protection, dust barrier, daily cleanup",
+              "Dumpster on the left. Changes only by a signed change order."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Before the dumpster",
+      "h1": "Before the dumpster arrives.",
+      "h2": "What did we agree?",
+      "body": [
+        "A new chat. The rules are still the ones you saved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before the dumpster · new chat"
+          ],
+          [
+            "user",
+            "What did we agree with the contractor about hours, cleanup and changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Work hours 8 a.m. to 5 p.m. weekdays; floor protection on the stairs and hall; the dumpster on the left side of the driveway; a dust barrier at the bathroom door; daily cleanup."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "What you agreed",
+      "h1": "Changes only in writing.",
+      "h2": "Signed before the work.",
+      "body": [
+        "Hours, protection, the dumpster side, and cleanup."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "For the crew"
+          ],
+          [
+            "user",
+            "What did we agree with the contractor about hours, cleanup and changes?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Day-to-day questions go to the project lead by text; any change in scope or cost has to be a written change order signed by both sides before work starts."
+          ]
+        ]
+      ]
+    }
+  ]
+}

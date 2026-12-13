@@ -1,0 +1,238 @@
+{
+  "id": "SAL-031",
+  "item": "Coffee prospects",
+  "link": "prosimulo.ai/coffee-prospects",
+  "title": "The price goes up",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "New price on the 12 oz bag.",
+      "h2": "$0.58 at 5,000.",
+      "body": [
+        "One list. Every open quote that still uses the old number."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The quotes"
+          ],
+          [
+            "user",
+            "12 oz is going to $0.58 at 5,000. Save what that changes in Coffee prospects."
+          ],
+          [
+            "review",
+            "Ready to save to Coffee prospects",
+            [
+              "Price list for 12 oz printed bags, now $0.58 at 5,000",
+              "Pipeline value, and the Cobblestone pricing note, not yet sent"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Coffee prospects"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If prices change, which open quotes and deals are affected?"
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "At 5,000: Tidewater's quote ($2,750) and Capitol Hill's January reorder, last bought at $0.55.\nCobblestone's 10,000-bag quote is at $0.48; Ironworks and Ridgeback are estimated at 2,000 bags, $0.62."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The new list",
+      "h1": "12 oz is going to $0.58.",
+      "h2": "A desk decision, not a phone call.",
+      "body": [
+        "At 5,000 bags. The old Capitol Hill price was $0.55."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The price list"
+          ],
+          [
+            "user",
+            "12 oz going to $0.58 at 5,000."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "At 5,000"
+          ],
+          [
+            "user",
+            "Tidewater's quote is $2,750. Capitol Hill last bought at $0.55."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Which quotes",
+      "h1": "Which quotes use the old price?",
+      "h2": "Decided in the planning chat.",
+      "body": [
+        "Tidewater, Capitol Hill, Cobblestone, Ironworks, Ridgeback."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The planning chat"
+          ],
+          [
+            "user",
+            "If prices change, which open quotes and deals are affected?"
+          ],
+          [
+            "ai",
+            "At 5,000: Tidewater's quote ($2,750) and Capitol Hill's January reorder, last bought at $0.55.\nCobblestone's 10,000-bag quote is at $0.48; Ironworks and Ridgeback are estimated at 2,000 bags, $0.62.\nRecords to update: Price list — 12 oz printed bags, Pipeline value and Note — Cobblestone pricing not yet sent."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The quotes"
+          ],
+          [
+            "user",
+            "12 oz is going to $0.58 at 5,000. Save what that changes in Coffee prospects."
+          ],
+          [
+            "review",
+            "Ready to save to Coffee prospects",
+            [
+              "Price list for 12 oz printed bags, now $0.58 at 5,000",
+              "Pipeline value, and the Cobblestone pricing note, not yet sent"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Coffee prospects"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "Which open deals does the price hit?",
+      "h2": "Tidewater through Ridgeback.",
+      "body": [
+        "The price list, the pipeline, and the unsent Cobblestone note."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The price list"
+          ],
+          [
+            "user",
+            "12 oz going to $0.58 at 5,000."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If prices change, which open quotes and deals are affected?"
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "At 5,000: Tidewater's quote ($2,750) and Capitol Hill's January reorder, last bought at $0.55.\nCobblestone's 10,000-bag quote is at $0.48; Ironworks and Ridgeback are estimated at 2,000 bags, $0.62.\nRecords to update: Price list — 12 oz printed bags, Pipeline value and Note — Cobblestone pricing not yet sent."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Three records",
+      "h1": "List, pipeline, and that note.",
+      "h2": "The old quotes are stale.",
+      "body": [
+        "Cobblestone's quote is 10,000 bags at $0.48."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "12 oz is going to $0.58 at 5,000. Save what that changes in Coffee prospects."
+          ],
+          [
+            "review",
+            "Ready to save to Coffee prospects",
+            [
+              "Price list for 12 oz printed bags, now $0.58 at 5,000",
+              "Pipeline value, and the Cobblestone pricing note, not yet sent"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Coffee prospects"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If prices change, which open quotes and deals are affected?"
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "At 5,000: Tidewater's quote ($2,750) and Capitol Hill's January reorder, last bought at $0.55.\nCobblestone's 10,000-bag quote is at $0.48; Ironworks and Ridgeback are estimated at 2,000 bags, $0.62.\nRecords to update: Price list — 12 oz printed bags, Pipeline value and Note — Cobblestone pricing not yet sent."
+          ]
+        ]
+      ]
+    }
+  ]
+}

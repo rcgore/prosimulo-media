@@ -1,0 +1,190 @@
+{
+  "id": "INV-011",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "The whole house in one afternoon",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "A home inventory is an afternoon.",
+      "h2": "Not a month of work.",
+      "body": [
+        "One plan, then the photos. Confirm before you start."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "SHOT LIST",
+            [
+              "18 rooms",
+              "One or two photos each",
+              "Values as of today",
+              "After this fall's changes"
+            ]
+          ],
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "Save the whole-house inventory plan to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "About $330,600 across 18 rooms, after this fall's changes",
+              "Great Room $67,700, Master Closet $56,200, Wine Cellar $32,500, Office $30,800"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's everything in the house worth, room by room?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "About $330,600 in replacement value across 18 rooms, after this fall's changes."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The shot list",
+      "h1": "One or two photos a room.",
+      "h2": "Eighteen rooms, values as of today.",
+      "body": [
+        "The final pass, after this fall's changes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The shot list"
+          ],
+          [
+            "user",
+            "Plan: one or two photos per room, 18 rooms, values as of today."
+          ],
+          [
+            "user",
+            "About $330,600 in replacement value across 18 rooms."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Confirming the plan",
+      "h1": "Confirm the inventory plan.",
+      "h2": "One record for the whole house.",
+      "body": [
+        "About $330,600 across 18 rooms."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "Save the whole-house inventory plan to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "About $330,600 across 18 rooms, after this fall's changes",
+              "Great Room $67,700, Master Closet $56,200, Wine Cellar $32,500, Office $30,800"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Room by room",
+      "h1": "What's the house worth?",
+      "h2": "From the plan you saved.",
+      "body": [
+        "Room by room, from the plan you saved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's everything in the house worth, room by room?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "About $330,600 in replacement value across 18 rooms, after this fall's changes.\nThe largest rooms: the Great Room ($67,700), the Master Closet ($56,200), the Wine Cellar ($32,500) and the Office ($30,800).\nAbout $107,800 of it is built-ins and fixtures that are likely part of the house."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The biggest rooms",
+      "h1": "The largest rooms first.",
+      "h2": "Great Room, closet, cellar, office.",
+      "body": [
+        "About $107,800 of it is built-ins and fixtures."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "What's everything in the house worth, room by room?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "About $330,600 in replacement value across 18 rooms, after this fall's changes.\nThe largest rooms: the Great Room ($67,700), the Master Closet ($56,200), the Wine Cellar ($32,500) and the Office ($30,800).\nAbout $107,800 of it is built-ins and fixtures that are likely part of the house."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "INV-031",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "Moving the chair",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "You moved a chair.",
+      "h2": "The inventory still has the old room.",
+      "body": [
+        "One move. The Office and the Great Room both change."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "The leather lounge chair moved to the Office. Save the room records in Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Office: the lounge chair moved here. Value stays $2,200.",
+              "Great Room: the lounge chair moved to the Office."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where's the leather lounge chair now?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "In the Office.\nIt moved from the Great Room seating area in November 2026; its $2,200 value is unchanged."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The chair moved",
+      "h1": "The chair left the Great Room.",
+      "h2": "November 2026, same $2,200.",
+      "body": [
+        "November 2026. The value stays $2,200."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Away from the desk"
+          ],
+          [
+            "user",
+            "The leather lounge chair moved to the Office."
+          ],
+          [
+            "user",
+            "It moved in November 2026. The $2,200 value is unchanged."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Which records",
+      "h1": "Which room totals change?",
+      "h2": "Office and the Great Room.",
+      "body": [
+        "The chair is in the Office now."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Where's the leather lounge chair now?"
+          ],
+          [
+            "ai",
+            "In the Office.\nIt moved from the Great Room seating area in November 2026; its $2,200 value is unchanged.\nRecords to update: the Office and Great Room room totals."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Office: the lounge chair moved here. Value stays $2,200.",
+              "Great Room: the lounge chair moved to the Office."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Where's the lounge chair?",
+      "h2": "Office, not the Great Room.",
+      "body": [
+        "The move is in the records, not in someone's memory."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where's the leather lounge chair now?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "In the Office.\nIt moved from the Great Room seating area in November 2026; its $2,200 value is unchanged.\nRecords to update: the Office and Great Room room totals."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Both rooms",
+      "h1": "Two room records.",
+      "h2": "The value did not change.",
+      "body": [
+        "$2,200, now in the Office, off the Great Room."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "The leather lounge chair moved to the Office. Save the room records in Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Office: the lounge chair moved here. Value stays $2,200.",
+              "Great Room: the lounge chair moved to the Office."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    }
+  ]
+}

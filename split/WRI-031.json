@@ -1,0 +1,192 @@
+{
+  "id": "WRI-031",
+  "item": "Series&nbsp;Bible",
+  "link": "prosimulo.ai/series-bible",
+  "title": "Moving the wreck to 1904",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Change the wreck to 1904.",
+      "h2": "Chapters have to follow.",
+      "body": [
+        "One date. Nora's age, the aftermath, and the bell."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The bible"
+          ],
+          [
+            "user",
+            "What if the wreck moves to 1904? Save what that changes in Series&nbsp;Bible."
+          ],
+          [
+            "review",
+            "Ready to save to Series&nbsp;Bible",
+            [
+              "Timeline for chapters 7 and 8, and Captain Elias Ward",
+              "The ledge, and the open question on the fog signal"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Series&nbsp;Bible"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the wreck moves to 1904, what's affected?"
+          ],
+          [
+            "got",
+            "Retrieved from Series&nbsp;Bible"
+          ],
+          [
+            "ai",
+            "Chapter 7 is set in 1903, and Nora would be 19, not 18.\nChapter 8's aftermath is autumn 1903, and chapter 9 is already 1904."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The date",
+      "h1": "What if the wreck was 1904?",
+      "h2": "A decision, at the desk.",
+      "body": [
+        "Chapter 7 is still set in 1903."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "What if the wreck happened in 1904?"
+          ],
+          [
+            "user",
+            "Chapter 7 is 1903, and Nora would be 19, not 18."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What it touches",
+      "h1": "What does 1904 touch?",
+      "h2": "Decided at the desk.",
+      "body": [
+        "Nora would be 19, not 18. Chapter 9 is already 1904."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "If the wreck moves to 1904, what's affected?"
+          ],
+          [
+            "ai",
+            "Chapter 7 is set in 1903, and Nora would be 19, not 18.\nChapter 8's aftermath is autumn 1903, and chapter 9 is already 1904.\nThe ledge, Ward and chapter 17 all point to the 1903 bell, and the fog signal question is for 1903."
+          ],
+          [
+            "review",
+            "Ready to save to Series&nbsp;Bible",
+            [
+              "Timeline for chapters 7 and 8, and Captain Elias Ward",
+              "The ledge, and the open question on the fog signal"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Series&nbsp;Bible"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What's still pinned to 1903?",
+      "h2": "Nora, the bell, the fog.",
+      "body": [
+        "The ledge, Ward, and the fog-signal question."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the wreck moves to 1904, what's affected?"
+          ],
+          [
+            "got",
+            "Retrieved from Series&nbsp;Bible"
+          ],
+          [
+            "ai",
+            "Chapter 7 is set in 1903, and Nora would be 19, not 18.\nChapter 8's aftermath is autumn 1903, and chapter 9 is already 1904.\nThe ledge, Ward and chapter 17 all point to the 1903 bell, and the fog signal question is for 1903.\nRecords to update: Timeline — Chapters 7 and 8, Character — Captain Elias Ward, Setting — the ledge and Open — confirm fog signal type."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Five records",
+      "h1": "Timeline, Ward, the ledge, the fog.",
+      "h2": "All five follow the date.",
+      "body": [
+        "Chapters 7 and 8, the captain, the setting, and the open question."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "What if the wreck moves to 1904? Save what that changes in Series&nbsp;Bible."
+          ],
+          [
+            "review",
+            "Ready to save to Series&nbsp;Bible",
+            [
+              "Timeline for chapters 7 and 8, and Captain Elias Ward",
+              "The ledge, and the open question on the fog signal"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Series&nbsp;Bible"
+          ]
+        ]
+      ]
+    }
+  ]
+}

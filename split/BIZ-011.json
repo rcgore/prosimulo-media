@@ -1,0 +1,238 @@
+{
+  "id": "BIZ-011",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "The campaign, mapped before production",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Start with the plan, not the creative.",
+      "h2": "Save only the final.",
+      "body": [
+        "$60,000, the guideposts, and six assets. Then confirm."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The final plan"
+          ],
+          [
+            "user",
+            "Save the Work Trip Ready plan to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "$60,000: Meta Reels $36,000, ChatGPT Ads $15,000, Google AI $9,000",
+              "Guideposts CAC ≤ $85 and ROAS ≥ 3.5. Assets WTR-02 through WTR-07."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Before production · new chat"
+          ],
+          [
+            "user",
+            "Walk me through the Work Trip Ready plan: budget, rules and every asset."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Budget: $60,000, starting Meta Reels $36,000, ChatGPT Ads $15,000, Google AI $9,000. Planning assumptions: about 800 orders, $336,000 revenue, $75 CAC and 5.60 ROAS, not guaranteed."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The final plan",
+      "h1": "Meta at 60 percent.",
+      "h2": "The last version of the plan.",
+      "body": [
+        "ChatGPT Ads, Google AI, and the two guideposts."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Final: Meta 60%, guideposts, six assets."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The split"
+          ],
+          [
+            "user",
+            "Guideposts: CAC ≤ $85 and ROAS ≥ 3.5. Six assets, WTR-02 to WTR-07."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Confirming it",
+      "h1": "Confirm eight records.",
+      "h2": "The campaign, then each asset.",
+      "body": [
+        "Nothing starts until this version is the one you save."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Final: Meta 60%, guideposts, six assets."
+          ],
+          [
+            "user",
+            "Guideposts: CAC ≤ $85 and ROAS ≥ 3.5. Six assets, WTR-02 to WTR-07."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The final plan"
+          ],
+          [
+            "user",
+            "Save the Work Trip Ready plan to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "$60,000: Meta Reels $36,000, ChatGPT Ads $15,000, Google AI $9,000",
+              "Guideposts CAC ≤ $85 and ROAS ≥ 3.5. Assets WTR-02 through WTR-07."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Before production",
+      "h1": "A new chat, before production.",
+      "h2": "Budget, rules, every asset.",
+      "body": [
+        "The plan is still the one you confirmed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Final: Meta 60%, guideposts, six assets."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Before production · new chat"
+          ],
+          [
+            "user",
+            "Walk me through the Work Trip Ready plan: budget, rules and every asset."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Budget: $60,000, starting Meta Reels $36,000, ChatGPT Ads $15,000, Google AI $9,000. Planning assumptions: about 800 orders, $336,000 revenue, $75 CAC and 5.60 ROAS, not guaranteed.\nRules: CAC ≤ $85 and ROAS ≥ 3.5; investigate before adding spend when one misses; intervene immediately on any claim or compliance issue."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Then start",
+      "h1": "Final approval waits.",
+      "h2": "On the corrected assets.",
+      "body": [
+        "WTR-02 through WTR-07, each with its own requirements."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saved"
+          ],
+          [
+            "user",
+            "Save the Work Trip Ready plan to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "$60,000: Meta Reels $36,000, ChatGPT Ads $15,000, Google AI $9,000",
+              "Guideposts CAC ≤ $85 and ROAS ≥ 3.5. Assets WTR-02 through WTR-07."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Walk me through the Work Trip Ready plan: budget, rules and every asset."
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Assets: WTR-02 ChatGPT Ads, WTR-03 Google AI, WTR-04 and WTR-05 Meta Reels, WTR-06 product detail, WTR-07 carry-on size. Final approval waits on the corrected assets."
+          ]
+        ]
+      ]
+    }
+  ]
+}

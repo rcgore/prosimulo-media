@@ -1,0 +1,180 @@
+{
+  "id": "VEH-004",
+  "item": "Flying Cloud",
+  "link": "prosimulo.ai/airstream",
+  "title": "Tire pressure and lug nuts",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Two numbers you should not guess.",
+      "h2": "Pressure, and lug torque.",
+      "body": [
+        "Say the pressure. Add the torque."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the specs"
+          ],
+          [
+            "user",
+            "Save the tire specs to Flying Cloud."
+          ],
+          [
+            "review",
+            "Ready to save to Flying Cloud",
+            [
+              "50 psi cold on all four tires, checked before every trip",
+              "Lug nuts at 110 ft-lb. Re-torque after the first 50 miles."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Flying Cloud"
+          ],
+          [
+            "tag",
+            "Before a trip · new chat"
+          ],
+          [
+            "user",
+            "What tire pressure and lug torque do we use?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "50 psi cold on all four tires, checked before every trip."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Before a trip",
+      "h1": "50 psi cold, all four.",
+      "h2": "Checked before every trip.",
+      "body": [
+        "The lug number is the line you add."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before a trip"
+          ],
+          [
+            "user",
+            "50 psi cold on all four, checked before every trip."
+          ],
+          [
+            "user",
+            "Lug nuts at 110 ft-lb. Re-torque after the first 50 miles."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving the specs",
+      "h1": "Save both trailer numbers.",
+      "h2": "110 ft-lb, then a re-torque.",
+      "body": [
+        "Pressure on one record. Torque on the next."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the specs"
+          ],
+          [
+            "user",
+            "Save the tire specs to Flying Cloud."
+          ],
+          [
+            "review",
+            "Ready to save to Flying Cloud",
+            [
+              "50 psi cold on all four tires, checked before every trip",
+              "Lug nuts at 110 ft-lb. Re-torque after the first 50 miles."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Flying Cloud"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The question",
+      "h1": "Before a trip.",
+      "h2": "Pressure and torque?",
+      "body": [
+        "A new chat. Both numbers are still saved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before a trip · new chat"
+          ],
+          [
+            "user",
+            "What tire pressure and lug torque do we use?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "50 psi cold on all four tires, checked before every trip.\nLug nuts at 110 ft-lb, re-torqued after the first 50 miles following any tire or wheel work."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Both numbers",
+      "h1": "50 psi cold.",
+      "h2": "110 ft-lb, then 50 miles.",
+      "body": [
+        "Re-torque after any tire or wheel work."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What tire pressure and lug torque do we use?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "50 psi cold on all four tires, checked before every trip.\nLug nuts at 110 ft-lb, re-torqued after the first 50 miles following any tire or wheel work."
+          ]
+        ]
+      ]
+    }
+  ]
+}

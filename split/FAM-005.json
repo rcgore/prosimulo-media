@@ -1,0 +1,200 @@
+{
+  "id": "FAM-005",
+  "item": "Family Records",
+  "link": "prosimulo.ai/family-records",
+  "title": "The bill nobody mails",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "One tax bill never comes in the mail.",
+      "h2": "Do you know which one?",
+      "body": [
+        "Photograph the July bill. Add the January note."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "TAX BILL",
+            [
+              "Glastonbury real estate",
+              "About $13,140 a year",
+              "About $6,570 on July 1",
+              "About $6,570 on January 1"
+            ]
+          ],
+          [
+            "tag",
+            "The photograph"
+          ],
+          [
+            "user",
+            "Save the property tax bill to Family Records."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records",
+            [
+              "About $13,140 a year, two installments of about $6,570",
+              "Due July 1 and January 1. No bill is mailed for January."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records"
+          ],
+          [
+            "tag",
+            "December 20 · new chat"
+          ],
+          [
+            "user",
+            "It's December 20. Is anything big due on the house soon, and will we get a bill?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "Yes: the second real estate tax installment, about $6,570, due January 1."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "With the bill",
+      "h1": "The bill is in your hand.",
+      "h2": "Two installments, one mailing.",
+      "body": [
+        "January is the one nobody sends."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "With the bill"
+          ],
+          [
+            "user",
+            "Two installments, about $6,570 each, July 1 and January 1."
+          ],
+          [
+            "user",
+            "No separate bill is mailed for January."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "The photograph",
+      "h1": "Photograph the tax bill.",
+      "h2": "Add that January isn't mailed.",
+      "body": [
+        "About $6,570 each, July 1 and January 1."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "TAX BILL",
+            [
+              "Glastonbury real estate",
+              "About $13,140 a year",
+              "About $6,570 on July 1",
+              "About $6,570 on January 1"
+            ]
+          ],
+          [
+            "tag",
+            "The photograph"
+          ],
+          [
+            "user",
+            "Save the property tax bill to Family Records."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records",
+            [
+              "About $13,140 a year, two installments of about $6,570",
+              "Due July 1 and January 1. No bill is mailed for January."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "December 20",
+      "h1": "It's December 20.",
+      "h2": "Bill paying, at the desk.",
+      "body": [
+        "A new chat. Is a bill coming, or not?"
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "December 20 · new chat"
+          ],
+          [
+            "user",
+            "It's December 20. Is anything big due on the house soon, and will we get a bill?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "Yes: the second real estate tax installment, about $6,570, due January 1.\nNo bill is mailed for it, and it's paid by hand to the Town of Glastonbury, not on autopay.\nIt's late after the first business day of February."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Paying it",
+      "h1": "Pay January by hand.",
+      "h2": "Late after early February.",
+      "body": [
+        "About $6,570 to the Town of Glastonbury, not on autopay."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "It's December 20. Is anything big due on the house soon, and will we get a bill?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "Yes: the second real estate tax installment, about $6,570, due January 1.\nNo bill is mailed for it, and it's paid by hand to the Town of Glastonbury, not on autopay.\nIt's late after the first business day of February."
+          ]
+        ]
+      ]
+    }
+  ]
+}

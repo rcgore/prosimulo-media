@@ -1,0 +1,180 @@
+{
+  "id": "REN-011",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "The whole remodel, before the first bid",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Remodels go wrong in the first call.",
+      "h2": "Write it down first.",
+      "body": [
+        "Shower, storage, finishes, budget. Confirm before a bid."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The remodel plan"
+          ],
+          [
+            "user",
+            "Save the remodel plan to Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "5 x 8 hall bath: tub out, 60 x 30 shower, niche, vented fan, brushed nickel",
+              "Budget $28,000. Labor and rough materials up to $24,000. Done before mid-January 2027."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "Before a bid · new chat"
+          ],
+          [
+            "user",
+            "What were we trying to get out of this remodel, and what's the budget?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "A gut remodel of the 5 x 8 upstairs hall bath: tub out, a 60 x 30 walk-in shower with a recessed niche, a properly vented fan, more storage than the old pedestal sink, easy-clean light finishes and brushed nickel throughout, done before mid-January 2027."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The final scope",
+      "h1": "Tub out. Walk-in shower.",
+      "h2": "The final scope, not the first sketch.",
+      "body": [
+        "Niche, vented fan, more storage, brushed nickel."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Final: walk-in shower, niche, vented fan, more storage, brushed nickel."
+          ],
+          [
+            "user",
+            "Budget $28,000: labor and rough materials up to $24,000, fixtures $3,000, contingency $1,000."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Confirming it",
+      "h1": "Confirm the remodel plan.",
+      "h2": "One record, before a bid.",
+      "body": [
+        "$28,000, with the labor cap and the fixture money."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The remodel plan"
+          ],
+          [
+            "user",
+            "Save the remodel plan to Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "5 x 8 hall bath: tub out, 60 x 30 shower, niche, vented fan, brushed nickel",
+              "Budget $28,000. Labor and rough materials up to $24,000. Done before mid-January 2027."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Before the first bid",
+      "h1": "A new chat, before you call.",
+      "h2": "What were we trying to get?",
+      "body": [
+        "The goals and the budget, from the plan."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Before a bid · new chat"
+          ],
+          [
+            "user",
+            "What were we trying to get out of this remodel, and what's the budget?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "A gut remodel of the 5 x 8 upstairs hall bath: tub out, a 60 x 30 walk-in shower with a recessed niche, a properly vented fan, more storage than the old pedestal sink, easy-clean light finishes and brushed nickel throughout, done before mid-January 2027.\nBudget: $28,000, with contractor labor and rough materials up to $24,000, owner fixtures $3,000 and contingency $1,000."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Then call",
+      "h1": "Then ask for bids.",
+      "h2": "Against this, not a phone call.",
+      "body": [
+        "Done before mid-January 2027."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "What were we trying to get out of this remodel, and what's the budget?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "A gut remodel of the 5 x 8 upstairs hall bath: tub out, a 60 x 30 walk-in shower with a recessed niche, a properly vented fan, more storage than the old pedestal sink, easy-clean light finishes and brushed nickel throughout, done before mid-January 2027.\nBudget: $28,000, with contractor labor and rough materials up to $24,000, owner fixtures $3,000 and contingency $1,000."
+          ]
+        ]
+      ]
+    }
+  ]
+}

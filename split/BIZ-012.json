@@ -1,0 +1,238 @@
+{
+  "id": "BIZ-012",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "One record per asset",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Seven assets, seven sets of rules.",
+      "h2": "Keep them apart.",
+      "body": [
+        "One record for the requirements. Confirm it before production."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Asset rules"
+          ],
+          [
+            "user",
+            "Save the asset requirements to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "WTR-02 through WTR-07, each with its own requirements",
+              "No ChatGPT look-alike. No lifetime language. Exact dimensions on WTR-07."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "At the desk · new chat"
+          ],
+          [
+            "user",
+            "What does each asset need before it can be approved?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "WTR-02, ChatGPT Ads: a square business-travel image, no ChatGPT look-alike, separate title and copy, warranty qualified."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The requirements",
+      "h1": "Each asset has its own rules.",
+      "h2": "The final list, at the desk.",
+      "body": [
+        "From the ChatGPT ad through the size card."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Requirements for each asset."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Asset by asset"
+          ],
+          [
+            "user",
+            "WTR-02 needs its own title and copy. WTR-04 is rebuilt with no lifetime language."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Confirming them",
+      "h1": "Confirm the asset record.",
+      "h2": "One list, not seven chats.",
+      "body": [
+        "WTR-02 through WTR-07, each with what it must not say."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Requirements for each asset."
+          ],
+          [
+            "user",
+            "WTR-02 needs its own title and copy. WTR-04 is rebuilt with no lifetime language."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Asset rules"
+          ],
+          [
+            "user",
+            "Save the asset requirements to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "WTR-02 through WTR-07, each with its own requirements",
+              "No ChatGPT look-alike. No lifetime language. Exact dimensions on WTR-07."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The checklist",
+      "h1": "What does each asset need?",
+      "h2": "Before anyone builds it.",
+      "body": [
+        "The checklist, before anyone builds it."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Requirements for each asset."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "At the desk · new chat"
+          ],
+          [
+            "user",
+            "What does each asset need before it can be approved?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "WTR-02, ChatGPT Ads: a square business-travel image, no ChatGPT look-alike, separate title and copy, warranty qualified.\nWTR-03, Google AI: five-day packing as an example, not a promise. WTR-04, Reels: rebuilt with no lifetime language.\nWTR-05, Reels: demonstration first, 9:16, works without sound.\nWTR-06, product detail: controlled durability terms only. WTR-07, size: exact dimensions plus a check-your-airline note."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Before production",
+      "h1": "Next production step.",
+      "h2": "Still at the desk.",
+      "body": [
+        "No lifetime language. No ChatGPT look-alike. Exact dimensions."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saved"
+          ],
+          [
+            "user",
+            "Save the asset requirements to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "WTR-02 through WTR-07, each with its own requirements",
+              "No ChatGPT look-alike. No lifetime language. Exact dimensions on WTR-07."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "What does each asset need before it can be approved?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "WTR-02, ChatGPT Ads: a square business-travel image, no ChatGPT look-alike, separate title and copy, warranty qualified.\nWTR-03, Google AI: five-day packing as an example, not a promise. WTR-04, Reels: rebuilt with no lifetime language.\nWTR-05, Reels: demonstration first, 9:16, works without sound.\nWTR-06, product detail: controlled durability terms only. WTR-07, size: exact dimensions plus a check-your-airline note."
+          ]
+        ]
+      ]
+    }
+  ]
+}

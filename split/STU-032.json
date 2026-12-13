@@ -1,0 +1,192 @@
+{
+  "id": "STU-032",
+  "item": "History&nbsp;210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "Finding the committee minutes",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A new source changes the count.",
+      "h2": "And the open item.",
+      "body": [
+        "The committee minutes. Primary sources, and the bibliography."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The source"
+          ],
+          [
+            "user",
+            "Found the committee minutes. Save what that changes in History&nbsp;210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History&nbsp;210 Research Paper",
+            [
+              "Open primary-source item, closed. The lead is the committee minutes.",
+              "Sources by type: 7 to 8. Bibliography: 11 to 12."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History&nbsp;210 Research Paper"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If I add the committee minutes, what changes?"
+          ],
+          [
+            "got",
+            "Retrieved from History&nbsp;210 Research Paper"
+          ],
+          [
+            "ai",
+            "Primary sources would go from 7 to 8, and the bibliography from 11 to 12.\nIt answers the instructor's request for adoption outside the demonstration townships, and closes that open item."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The minutes",
+      "h1": "Found the committee minutes.",
+      "h2": "Decided at the desk.",
+      "body": [
+        "The instructor asked for adoption outside the demonstration townships."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Found the committee minutes."
+          ],
+          [
+            "user",
+            "It answers the request for adoption outside the demonstration townships."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What it changes",
+      "h1": "What does that source change?",
+      "h2": "Decided at the desk.",
+      "body": [
+        "Primary sources from 7 to 8. Bibliography from 11 to 12."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "If I add the committee minutes, what changes?"
+          ],
+          [
+            "ai",
+            "Primary sources would go from 7 to 8, and the bibliography from 11 to 12.\nIt answers the instructor's request for adoption outside the demonstration townships, and closes that open item.\nRecords to update: Open: one more primary source, Lead for the missing primary source, Sources by type and Open: bibliography."
+          ],
+          [
+            "review",
+            "Ready to save to History&nbsp;210 Research Paper",
+            [
+              "Open primary-source item, closed. The lead is the committee minutes.",
+              "Sources by type: 7 to 8. Bibliography: 11 to 12."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History&nbsp;210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What changes if I add the minutes?",
+      "h2": "From 7 to 8, and 11 to 12.",
+      "body": [
+        "The open item closes. The counts move."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If I add the committee minutes, what changes?"
+          ],
+          [
+            "got",
+            "Retrieved from History&nbsp;210 Research Paper"
+          ],
+          [
+            "ai",
+            "Primary sources would go from 7 to 8, and the bibliography from 11 to 12.\nIt answers the instructor's request for adoption outside the demonstration townships, and closes that open item.\nRecords to update: Open: one more primary source, Lead for the missing primary source, Sources by type and Open: bibliography."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Four records",
+      "h1": "The lead, the counts, the bibliography.",
+      "h2": "The open item closes.",
+      "body": [
+        "It answers the request, and closes that open item."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Found the committee minutes. Save what that changes in History&nbsp;210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History&nbsp;210 Research Paper",
+            [
+              "Open primary-source item, closed. The lead is the committee minutes.",
+              "Sources by type: 7 to 8. Bibliography: 11 to 12."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History&nbsp;210 Research Paper"
+          ]
+        ]
+      ]
+    }
+  ]
+}

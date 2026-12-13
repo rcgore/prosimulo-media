@@ -1,0 +1,192 @@
+{
+  "id": "STU-031",
+  "item": "History&nbsp;210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "Moving tenants into section 4",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "One note moves a whole section.",
+      "h2": "Tenants come out of the footnote.",
+      "body": [
+        "The decision, then the outline. Confirm both."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Tenant farms move into section 4. Save the records that change in History&nbsp;210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History&nbsp;210 Research Paper",
+            [
+              "Decision: tenant farms move from a footnote into section 4",
+              "Outline, section 4: a full subsection, from Interview 22 and the 1939 report"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History&nbsp;210 Research Paper"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "I got feedback that tenant farms need more weight. What did I decide, and what's left before I submit?"
+          ],
+          [
+            "got",
+            "Retrieved from History&nbsp;210 Research Paper"
+          ],
+          [
+            "ai",
+            "You decided to move tenant farms from a footnote into a full subsection of section 4."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The feedback",
+      "h1": "The professor wants more on tenants.",
+      "h2": "At the laptop, before you redraft.",
+      "body": [
+        "A footnote becomes a subsection of section 4."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "Professor wants tenants to get more weight."
+          ],
+          [
+            "user",
+            "You decided to move tenant farms from a footnote into a full subsection of section 4."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The decision",
+      "h1": "What did you decide?",
+      "h2": "The note, on the phone.",
+      "body": [
+        "Interview 22 and the 1939 report move into section 4."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "On the phone"
+          ],
+          [
+            "user",
+            "I got feedback that tenant farms need more weight. What did I decide, and what's left before I submit?"
+          ],
+          [
+            "ai",
+            "You decided to move tenant farms from a footnote into a full subsection of section 4."
+          ],
+          [
+            "review",
+            "Ready to save to History&nbsp;210 Research Paper",
+            [
+              "Decision: tenant farms move from a footnote into section 4",
+              "Outline, section 4: a full subsection, from Interview 22 and the 1939 report"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History&nbsp;210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What did I decide, and what's left?",
+      "h2": "Asked again, at the laptop.",
+      "body": [
+        "The decision is the record, not the comment in the margin."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "I got feedback that tenant farms need more weight. What did I decide, and what's left before I submit?"
+          ],
+          [
+            "got",
+            "Retrieved from History&nbsp;210 Research Paper"
+          ],
+          [
+            "ai",
+            "You decided to move tenant farms from a footnote into a full subsection of section 4.\nInterview 22 and the 1939 report suggest tenants adopted about two years after owners, often because landlords controlled planting.\nAgainst Ochoa, most adoption came in 1936–1938, before the wheat price rise."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Section 4",
+      "h1": "The decision, and section 4.",
+      "h2": "Both records, one note.",
+      "body": [
+        "Tenants adopted about two years after owners."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "Tenant farms move into section 4. Save the records that change in History&nbsp;210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History&nbsp;210 Research Paper",
+            [
+              "Decision: tenant farms move from a footnote into section 4",
+              "Outline, section 4: a full subsection, from Interview 22 and the 1939 report"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History&nbsp;210 Research Paper"
+          ]
+        ]
+      ]
+    }
+  ]
+}

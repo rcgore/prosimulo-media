@@ -1,0 +1,192 @@
+{
+  "id": "FRE-031",
+  "item": "Cedar & Pine",
+  "link": "prosimulo.ai/cedar-pine",
+  "title": "The sign feedback slips",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The client is late.",
+      "h2": "Your deadline isn't.",
+      "body": [
+        "November 28. Still no sign feedback."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "It's November 28 and there's still no sign feedback. Save what that changes in Cedar & Pine."
+          ],
+          [
+            "review",
+            "Ready to save to Cedar & Pine",
+            [
+              "Sign round 1 feedback still pending, expected by November 25",
+              "Risk of a sign-shop delay, and the final delivery week"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cedar & Pine"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Did I get the sign feedback, and what slips if it's late?"
+          ],
+          [
+            "got",
+            "Retrieved from Cedar & Pine"
+          ],
+          [
+            "ai",
+            "Not on record. Feedback was expected by November 25.\nThe sign artwork is due December 4 and final files December 11."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "No feedback yet",
+      "h1": "Feedback was due November 25.",
+      "h2": "Nothing has come in.",
+      "body": [
+        "The artwork is due December 4. Final files, December 11."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "No feedback"
+          ],
+          [
+            "user",
+            "It's November 28. Still no sign feedback."
+          ],
+          [
+            "user",
+            "Feedback was expected by November 25. Sign artwork is due December 4, final files December 11."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What slips",
+      "h1": "What slips if it's late?",
+      "h2": "Replanned at the desk.",
+      "body": [
+        "Without the sign shop's specs by December 1, the wrap-up may slip."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Did I get the sign feedback, and what slips if it's late?"
+          ],
+          [
+            "ai",
+            "Not on record. Feedback was expected by November 25.\nThe sign artwork is due December 4 and final files December 11.\nWithout the sign shop's specs by December 1, the final sign files and the December 11 wrap-up may slip.\nRecords to update: Sign round 1 feedback pending, Risk — sign shop delay and Plan — final delivery week."
+          ],
+          [
+            "review",
+            "Ready to save to Cedar & Pine",
+            [
+              "Sign round 1 feedback still pending, expected by November 25",
+              "Risk of a sign-shop delay, and the final delivery week"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cedar & Pine"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Did the feedback arrive?",
+      "h2": "November 28, still nothing.",
+      "body": [
+        "The dates are the records, not the last email."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Did I get the sign feedback, and what slips if it's late?"
+          ],
+          [
+            "got",
+            "Retrieved from Cedar & Pine"
+          ],
+          [
+            "ai",
+            "Not on record. Feedback was expected by November 25.\nThe sign artwork is due December 4 and final files December 11.\nWithout the sign shop's specs by December 1, the final sign files and the December 11 wrap-up may slip.\nRecords to update: Sign round 1 feedback pending, Risk — sign shop delay and Plan — final delivery week."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The three records",
+      "h1": "The pending round, the risk, the week.",
+      "h2": "Update them together.",
+      "body": [
+        "Sign feedback, the shop delay, and the final delivery week."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "It's November 28 and there's still no sign feedback. Save what that changes in Cedar & Pine."
+          ],
+          [
+            "review",
+            "Ready to save to Cedar & Pine",
+            [
+              "Sign round 1 feedback still pending, expected by November 25",
+              "Risk of a sign-shop delay, and the final delivery week"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cedar & Pine"
+          ]
+        ]
+      ]
+    }
+  ]
+}

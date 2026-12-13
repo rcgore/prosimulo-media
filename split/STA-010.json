@@ -1,0 +1,189 @@
+{
+  "id": "STA-010",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "The camera warranty",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "The camera acts up.",
+      "h2": "Is it still covered?",
+      "body": [
+        "Photograph the receipt. Add the end date."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "CAMERA RECEIPT",
+            [
+              "Camera body",
+              "1-year manufacturer warranty",
+              "Registered online"
+            ]
+          ],
+          [
+            "tag",
+            "Attaching the receipt"
+          ],
+          [
+            "user",
+            "Save the camera warranty to Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Camera body: 1-year manufacturer warranty, registered online",
+              "Coverage through September 25, 2027"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "Away from the desk · new chat"
+          ],
+          [
+            "user",
+            "When does the camera warranty end?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "September 25, 2027.\nIt's a one-year manufacturer warranty, registered online."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The receipt",
+      "h1": "The receipt is on the laptop.",
+      "h2": "Registered online.",
+      "body": [
+        "The end date is the line you add."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the laptop"
+          ],
+          [
+            "user",
+            "Warranty registered online."
+          ],
+          [
+            "user",
+            "Yes, and include when it ends: September 25, 2027."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Attaching it",
+      "h1": "Attach the camera receipt.",
+      "h2": "Through September 25, 2027.",
+      "body": [
+        "A one-year warranty, registered online."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Attaching the receipt"
+          ],
+          [
+            "user",
+            "Save the camera warranty to Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Camera body: 1-year manufacturer warranty, registered online",
+              "Coverage through September 25, 2027"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The camera acts up",
+      "h1": "When does the warranty end?",
+      "h2": "Away from the desk.",
+      "body": [
+        "A new chat. When does the warranty end?"
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Away from the desk · new chat"
+          ],
+          [
+            "user",
+            "When does the camera warranty end?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "September 25, 2027.\nIt's a one-year manufacturer warranty, registered online."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Still covered",
+      "h1": "Covered through September 25, 2027.",
+      "h2": "One year, registered online.",
+      "body": [
+        "Ask from wherever the camera is."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "With the camera"
+          ],
+          [
+            "user",
+            "When does the camera warranty end?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "September 25, 2027.\nIt's a one-year manufacturer warranty, registered online."
+          ]
+        ]
+      ]
+    }
+  ]
+}

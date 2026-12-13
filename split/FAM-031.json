@@ -1,0 +1,192 @@
+{
+  "id": "FAM-031",
+  "item": "Family Records — Where Things Are",
+  "link": "prosimulo.ai/family-records",
+  "title": "The older son moves away",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Your backup executor is moving away.",
+      "h2": "What else names him?",
+      "body": [
+        "Seattle, in March. The records that assume he is close."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Our older son is moving to Seattle in March. Save what that changes in Family Records — Where Things Are."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records — Where Things Are",
+            [
+              "Family contacts, and where to start in an emergency",
+              "The neighbor with the key, who knows to call him"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records — Where Things Are"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the older son moves across the country, which of our records name him or depend on him being close?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records — Where Things Are"
+          ],
+          [
+            "ai",
+            "He's the backup executor and the second-named power of attorney for both of you."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "He's moving",
+      "h1": "He's moving to Seattle.",
+      "h2": "March. He's the backup.",
+      "body": [
+        "March. He is the backup executor."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Away from the desk"
+          ],
+          [
+            "user",
+            "Our older son is moving to Seattle in March."
+          ],
+          [
+            "user",
+            "He's the backup executor and the second-named power of attorney."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What names him",
+      "h1": "Which records assume he's close?",
+      "h2": "The note says call him first.",
+      "body": [
+        "The emergency note says call him first."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "If the older son moves across the country, which of our records name him or depend on him being close?"
+          ],
+          [
+            "ai",
+            "He's the backup executor and the second-named power of attorney for both of you.\nHe knows the fireproof box combination, is the email inactive-account contact and has emergency access to the password manager."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records — Where Things Are",
+            [
+              "Family contacts, and where to start in an emergency",
+              "The neighbor with the key, who knows to call him"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records — Where Things Are"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What still depends on him being nearby?",
+      "h2": "The box, the neighbor, the note.",
+      "body": [
+        "The box, the inactive-account contact, the password manager."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the older son moves across the country, which of our records name him or depend on him being close?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records — Where Things Are"
+          ],
+          [
+            "ai",
+            "He's the backup executor and the second-named power of attorney for both of you.\nHe knows the fireproof box combination, is the email inactive-account contact and has emergency access to the password manager.\nThe emergency note says call him first, the neighbors know to call him, and the family contacts say all three children live within two hours."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Three records",
+      "h1": "Contacts, the emergency note, the neighbor.",
+      "h2": "Three records assume he's close.",
+      "body": [
+        "The family list still says all three children live within two hours."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the desk"
+          ],
+          [
+            "user",
+            "Our older son is moving to Seattle in March. Save what that changes in Family Records — Where Things Are."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records — Where Things Are",
+            [
+              "Family contacts, and where to start in an emergency",
+              "The neighbor with the key, who knows to call him"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records — Where Things Are"
+          ]
+        ]
+      ]
+    }
+  ]
+}

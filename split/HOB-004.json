@@ -1,0 +1,180 @@
+{
+  "id": "HOB-004",
+  "item": "Vegetable Garden Log",
+  "link": "prosimulo.ai/vegetable-garden",
+  "title": "The garlic",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "You planted garlic in October.",
+      "h2": "In June you'll wonder what kind.",
+      "body": [
+        "Say the variety. Add when it comes out."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the planting"
+          ],
+          [
+            "user",
+            "Save the garlic planting to Vegetable Garden Log."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "48 cloves of Music hardneck, bed 6, planted October 24",
+              "6 inches apart, 2 inches deep, straw mulch. Harvest early July 2027."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ],
+          [
+            "tag",
+            "Next June · new chat"
+          ],
+          [
+            "user",
+            "What garlic did I plant, and when do I harvest?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "48 cloves of hardneck garlic, Music, in bed 6, planted October 24, 6 inches apart and 2 inches deep, mulched with straw."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "In the bed",
+      "h1": "48 cloves, Music, bed 6.",
+      "h2": "Hardneck, in the ground.",
+      "body": [
+        "Scapes and harvest are the line you add."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the bed"
+          ],
+          [
+            "user",
+            "48 cloves of hardneck, Music, bed 6."
+          ],
+          [
+            "user",
+            "Scapes June, harvest early July."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Saving the planting",
+      "h1": "Save the garlic.",
+      "h2": "June scapes, early July harvest.",
+      "body": [
+        "Variety, spacing, and the 2027 dates."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Saving the planting"
+          ],
+          [
+            "user",
+            "Save the garlic planting to Vegetable Garden Log."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "48 cloves of Music hardneck, bed 6, planted October 24",
+              "6 inches apart, 2 inches deep, straw mulch. Harvest early July 2027."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "Next June",
+      "h1": "Next June, in the garden.",
+      "h2": "Which garlic, and when?",
+      "body": [
+        "A new chat. Bed 6 is still Music."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Next June · new chat"
+          ],
+          [
+            "user",
+            "What garlic did I plant, and when do I harvest?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "48 cloves of hardneck garlic, Music, in bed 6, planted October 24, 6 inches apart and 2 inches deep, mulched with straw.\nScapes come in June; harvest is early July 2027."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "When it comes out",
+      "h1": "Scapes in June.",
+      "h2": "Harvest in early July 2027.",
+      "body": [
+        "Planted October 24, 6 inches apart, 2 inches deep."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "In the garden"
+          ],
+          [
+            "user",
+            "What garlic did I plant, and when do I harvest?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "48 cloves of hardneck garlic, Music, in bed 6, planted October 24, 6 inches apart and 2 inches deep, mulched with straw.\nScapes come in June; harvest is early July 2027."
+          ]
+        ]
+      ]
+    }
+  ]
+}
