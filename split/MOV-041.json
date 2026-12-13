@@ -1,0 +1,164 @@
+{
+  "id": "MOV-041",
+  "item": "Family Move",
+  "link": "prosimulo.ai/family-move",
+  "title": "The housing budget doesn't fit",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Every moving budget has one line",
+      "h2": "that was a guess.",
+      "body": [
+        "The budget, the listings and the relocation package are saved."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the budget and the rentals we've seen to Family Move."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move",
+            [
+              "Budget, budget status and the rental listings seen",
+              "Open: find a rental in Raleigh. Buckeye storage terms. Relocation package."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Look across our budget and what we've seen. Does anything not add up?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move"
+          ],
+          [
+            "ai",
+            "Yes.\nTemporary housing is budgeted at $2,000, but the rentals you saw cost $2,400–$2,900 a month with two-month minimums: $4,800–$5,800, plus a $300–$500 pet deposit.\nStorage past two weeks adds $285 a month, and the mover line has $200 left."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Housing is a line on the budget.",
+      "h2": "The listings are separate.",
+      "body": [
+        "Storage after two weeks and the mover's leftover are their own records."
+      ],
+      "label": "The records",
+      "screens": [
+        [
+          [
+            "tag",
+            "The budget"
+          ],
+          [
+            "user",
+            "The move budget and the rentals we've seen are both saved."
+          ],
+          [
+            "user",
+            "Buckeye's storage terms and the relocation package are in there too."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Does anything not add up?",
+      "h2": "Budget against what we've seen.",
+      "body": [
+        "The gap is invisible inside any one record."
+      ],
+      "label": "The question",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "I want the budget read against the rentals we actually saw."
+          ],
+          [
+            "user",
+            "Look across our budget and what we've seen. Does anything not add up?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Housing is budgeted at $2,000.",
+      "h2": "Rentals run $2,400 and up.",
+      "body": [
+        "Two-month minimums, a pet deposit, and storage past two weeks."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Look across our budget and what we've seen. Does anything not add up?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move"
+          ],
+          [
+            "ai",
+            "Yes.\nTemporary housing is budgeted at $2,000, but the rentals you saw cost $2,400–$2,900 a month with two-month minimums: $4,800–$5,800, plus a $300–$500 pet deposit.\nStorage past two weeks adds $285 a month, and the mover line has $200 left."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What the records show.",
+      "h2": "The choice stays yours.",
+      "body": [
+        "Deposits and fees still unused, and the June relocation payment."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What would close the gap?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move"
+          ],
+          [
+            "ai",
+            "The records show $1,300 for deposits and fees not yet used, and the $7,500 relocation payment in June.\nThe choice of how to cover it is yours."
+          ]
+        ]
+      ]
+    }
+  ]
+}

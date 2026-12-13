@@ -1,0 +1,179 @@
+{
+  "id": "REN-025",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Paint colors",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Choosing a paint color",
+      "h2": "while the finish deadline passes.",
+      "body": [
+        "Brookside supplies the paint.",
+        "The unordered finishes are due December 10."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the finish order to Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Order the shower head set, faucet, vanity light and accessory set",
+              "Order by December 10 for January 4 finish work"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is paint something we have to choose now?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "No.\nBrookside supplies the paint, a soft warm white satin with a flat white ceiling, and the color code is confirmed at finish.\nWhat's due is the remaining finishes, ordered by December 10."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The plan is the finish order.",
+      "h2": "Paint color is not on it.",
+      "body": [
+        "Four sets, ordered by December 10 for January 4."
+      ],
+      "label": "The plan",
+      "screens": [
+        [
+          [
+            "tag",
+            "Finishes are due"
+          ],
+          [
+            "user",
+            "The open item is the finishes that are chosen and not ordered."
+          ],
+          [
+            "user",
+            "Shower head, faucet, vanity light, accessory set. Due December 10."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Warm white or cool white.",
+      "h2": "How many whites are there?",
+      "body": [
+        "Samples under warm bulbs.",
+        "The December 10 list is not paint."
+      ],
+      "label": "The rabbit hole",
+      "screens": [
+        [
+          [
+            "tag",
+            "Paint colors"
+          ],
+          [
+            "user",
+            "Warm white or cool white for a small bathroom?"
+          ],
+          [
+            "user",
+            "How many whites can there be? Show me more."
+          ],
+          [
+            "user",
+            "Does a white look different under warm bulbs?"
+          ],
+          [
+            "user",
+            "Let's compare a few more samples."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Do we pick paint now?",
+      "h2": "No. Brookside brings it.",
+      "body": [
+        "Soft warm white satin, flat white ceiling.",
+        "The code is confirmed at finish."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is paint something we have to choose now?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "No.\nBrookside supplies the paint, a soft warm white satin with a flat white ceiling, and the color code is confirmed at finish.\nWhat's due is the remaining finishes, ordered by December 10."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What's due December 10?",
+      "h2": "Shower head, faucet, light, accessories.",
+      "body": [
+        "Those four are the open order."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What's on the December 10 list?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "The shower head set, the faucet, the vanity light and the accessory set."
+          ]
+        ]
+      ]
+    }
+  ]
+}

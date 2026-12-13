@@ -1,0 +1,164 @@
+{
+  "id": "REN-044",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "The vanity deadline and the finish week",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A two-day-late decision can cost a week.",
+      "h2": "Can the sage vanity still arrive?",
+      "body": [
+        "Both vanities and the finish week are saved."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the vanity comparison to Upstairs Bathroom Remodel."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Vanity decision still open: VN-24W and the alternative VN-24G",
+              "Finish and final inspection are on the schedule"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's December 3. Can the sage vanity still arrive for finish work?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Not by the plan.\nVN‑24G has about a 5‑week lead time and needed ordering by December 1.\nOrdered December 3, it would arrive about January 7, near the end of the January 4–8 finish week."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Two vanities. One finish week.",
+      "h2": "The decision is still open.",
+      "body": [
+        "The remaining finishes have their own order deadline."
+      ],
+      "label": "The records",
+      "screens": [
+        [
+          [
+            "tag",
+            "The vanity"
+          ],
+          [
+            "user",
+            "The vanity comparison is saved, and the decision is still open."
+          ],
+          [
+            "user",
+            "White VN-24W and sage VN-24G are both on the remodel."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "It's December 3.",
+      "h2": "Can the sage one still arrive?",
+      "body": [
+        "Lead time only matters next to the finish week."
+      ],
+      "label": "The question",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "It's December 3. I need the lead times next to the finish week."
+          ],
+          [
+            "user",
+            "It's December 3. Can the sage vanity still arrive for finish work?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Not by the plan.",
+      "h2": "About January 7.",
+      "body": [
+        "The sage vanity needed ordering by December 1."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's December 3. Can the sage vanity still arrive for finish work?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Not by the plan.\nVN‑24G has about a 5‑week lead time and needed ordering by December 1.\nOrdered December 3, it would arrive about January 7, near the end of the January 4–8 finish week."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The white vanity.",
+      "h2": "About a two-week lead.",
+      "body": [
+        "It can still arrive before January 4."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What about the white one?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "VN‑24W has about a 2‑week lead time, so it can still arrive before January 4."
+          ]
+        ]
+      ]
+    }
+  ]
+}

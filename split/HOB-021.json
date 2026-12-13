@@ -1,0 +1,178 @@
+{
+  "id": "HOB-021",
+  "item": "Vegetable Garden Log",
+  "link": "prosimulo.ai/vegetable-garden",
+  "title": "The catalog rabbit hole",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "An hour reading seed catalogs.",
+      "h2": "Fourteen new varieties in the cart.",
+      "body": [
+        "The saved order is four tomatoes, plus a decision on Brandywine."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the 2027 seed order to Vegetable Garden Log."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "Order by February 1: Sungold, Juliet, Celebrity, Cherokee Purple",
+              "Decide whether to drop Brandywine"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did I actually plan to order, and what do I already have?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "The note lists Sungold, Juliet, Celebrity and Cherokee Purple, plus the Brandywine decision.\nBut leftover seed for those four is already in the fridge."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The plan is a short list.",
+      "h2": "Order it by February 1.",
+      "body": [
+        "Four varieties named.",
+        "One decision still open."
+      ],
+      "label": "The plan",
+      "screens": [
+        [
+          [
+            "tag",
+            "The seed order"
+          ],
+          [
+            "user",
+            "The 2027 seed order is saved."
+          ],
+          [
+            "user",
+            "Sungold, Juliet, Celebrity, Cherokee Purple, and a decision on Brandywine."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Striped, black, tiny.",
+      "h2": "Fourteen kinds in the cart.",
+      "body": [
+        "Exotic tomatoes, all evening.",
+        "The February list is four names."
+      ],
+      "label": "The rabbit hole",
+      "screens": [
+        [
+          [
+            "tag",
+            "Seed catalogs"
+          ],
+          [
+            "user",
+            "Reading about exotic tomatoes all night."
+          ],
+          [
+            "user",
+            "Striped ones. Black ones. Tiny ones."
+          ],
+          [
+            "user",
+            "14 new kinds in the cart so far."
+          ],
+          [
+            "user",
+            "Just looking, really."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What did the plan actually name?",
+      "h2": "Four tomatoes. Seed is in the fridge.",
+      "body": [
+        "Leftover seed for those four is already saved."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did I actually plan to order, and what do I already have?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "The note lists Sungold, Juliet, Celebrity and Cherokee Purple, plus the Brandywine decision.\nBut leftover seed for those four is already in the fridge."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What do I actually need?",
+      "h2": "Maybe Brandywine, and peppers.",
+      "body": [
+        "Only if Brandywine stays on the list."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "So what do I actually need?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "Possibly just a Brandywine packet, if you keep it, and peppers."
+          ]
+        ]
+      ]
+    }
+  ]
+}

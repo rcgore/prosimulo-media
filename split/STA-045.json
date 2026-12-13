@@ -1,0 +1,164 @@
+{
+  "id": "STA-045",
+  "item": "Harbor Lane Studio",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Booked but not done",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Booked work isn't money yet.",
+      "h2": "Four balances are still out.",
+      "body": [
+        "The open jobs, the dates and the payments are saved."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the open jobs and payments to Harbor Lane Studio."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio",
+            [
+              "Clients: Dockside Bakery, Pier 9 Outfitters, Cove Candle Works, Harborview Dental",
+              "Payments received from Dockside and Pier 9, and Cove's open balance"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's booked but not done or not paid?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "Dockside's brand kit: delivery December 4, $900 balance due then.\nPier 9's second half day, November 30, $650.\nCove's $475 balance, due November 25.\nHarborview's December $400.\nTotal $2,425."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Four jobs still open.",
+      "h2": "The deposits are only part of them.",
+      "body": [
+        "Dockside, Pier 9, Cove and Harborview each have their own record."
+      ],
+      "label": "The records",
+      "screens": [
+        [
+          [
+            "tag",
+            "The jobs"
+          ],
+          [
+            "user",
+            "Four client jobs are still open on the studio."
+          ],
+          [
+            "user",
+            "Deposits from Dockside and Pier 9 are saved. Cove's balance is an open record."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What's booked but not paid?",
+      "h2": "Or not done yet.",
+      "body": [
+        "A deposit record and a delivery date live apart until you ask."
+      ],
+      "label": "The question",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "Booked and received are different records. I want them read together."
+          ],
+          [
+            "user",
+            "What's booked but not done or not paid?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Four balances. $2,425.",
+      "h2": "Due from November 25 into December.",
+      "body": [
+        "Dockside December 4, Pier 9 on November 30, Cove, then Harborview."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's booked but not done or not paid?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "Dockside's brand kit: delivery December 4, $900 balance due then.\nPier 9's second half day, November 30, $650.\nCove's $475 balance, due November 25.\nHarborview's December $400.\nTotal $2,425."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What's overdue?",
+      "h2": "Cove's $475, due November 25.",
+      "body": [
+        "The other three are still ahead of their dates."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What's overdue?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio"
+          ],
+          [
+            "ai",
+            "Cove's $475, due November 25."
+          ]
+        ]
+      ]
+    }
+  ]
+}

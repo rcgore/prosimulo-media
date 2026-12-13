@@ -1,0 +1,220 @@
+{
+  "id": "BIZ-025",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "Microsoft, more budget?",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "One good week on a small channel.",
+      "h2": "Is Microsoft ready for more?",
+      "body": [
+        "The spend rule is saved: investigate before increasing spend."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the spend rules to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "CAC over $85 but ROAS at least 3.5: investigate before increasing spend",
+              "Separate sustained channel performance from a short-term variation"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Microsoft: worth more budget yet?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Not yet, by your records.\n$24,000 returned a 4.44 ROAS, above the minimum, but CAC was $95.24, over the $85 guidepost.\nThe lesson calls for more testing before any material budget increase."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "The plan is the spend rule.",
+      "h2": "One week is not a new budget.",
+      "body": [
+        "CAC and ROAS are judged together, not one at a time."
+      ],
+      "label": "The plan",
+      "screens": [
+        [
+          [
+            "tag",
+            "The rules"
+          ],
+          [
+            "user",
+            "The performance rules are saved on Work Trip Ready."
+          ],
+          [
+            "user",
+            "A high ROAS with CAC over $85 means investigate before spending more."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Same sitting"
+          ],
+          [
+            "user",
+            "Reallocation has to distinguish a real channel from one good week."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Great week on Microsoft.",
+      "h2": "The chat is ready to scale it.",
+      "body": [
+        "Small, but working.",
+        "The weekly numbers, pulled up again."
+      ],
+      "label": "The rabbit hole",
+      "screens": [
+        [
+          [
+            "tag",
+            "Scaling Microsoft"
+          ],
+          [
+            "user",
+            "Great week on Microsoft."
+          ],
+          [
+            "user",
+            "It's small, but it's working."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "40 messages later"
+          ],
+          [
+            "user",
+            "Feels ready to scale."
+          ],
+          [
+            "user",
+            "Pulling up the weekly numbers again."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "More budget for Microsoft?",
+      "h2": "Not yet, by the records.",
+      "body": [
+        "ROAS 4.44, above the minimum.",
+        "CAC $95.24, over the $85 guidepost."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "The rabbit hole"
+          ],
+          [
+            "user",
+            "Great week on Microsoft."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Microsoft: worth more budget yet?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Not yet, by your records.\n$24,000 returned a 4.44 ROAS, above the minimum, but CAC was $95.24, over the $85 guidepost.\nThe lesson calls for more testing before any material budget increase."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "What do the rules say?",
+      "h2": "CAC over $85, ROAS at least 3.5.",
+      "body": [
+        "The saved rule: investigate before increasing spend."
+      ],
+      "label": "The next step",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Microsoft: worth more budget yet?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Not yet, by your records.\n$24,000 returned a 4.44 ROAS, above the minimum, but CAC was $95.24, over the $85 guidepost.\nThe lesson calls for more testing before any material budget increase."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What do the rules say?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "CAC over $85 with ROAS ≥ 3.5: investigate before increasing spend."
+          ]
+        ]
+      ]
+    }
+  ]
+}

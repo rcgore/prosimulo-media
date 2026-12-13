@@ -1,0 +1,177 @@
+{
+  "id": "FAM-021",
+  "item": "Family Records — Where Things Are",
+  "link": "prosimulo.ai/family-records",
+  "title": "The scanner rabbit hole",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "You set out to scan the albums",
+      "h2": "and compared scanners instead.",
+      "body": [
+        "The plan already names the scanner, the dpi and the pace."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the album scanning plan to Family Records — Where Things Are."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records — Where Things Are",
+            [
+              "15 albums, 6 done, 9 left. Oldest first, one album a week on Sundays.",
+              "Flatbed scanner at 600 dpi, into the family cloud folder by decade."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records — Where Things Are"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "I've spent an hour on scanner settings. Does our plan already say how we scan?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records — Where Things Are"
+          ],
+          [
+            "ai",
+            "Yes.\nThe plan keeps the same method: a flatbed scanner at 600 dpi, with scans going into the family cloud folder by decade."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The plan is one album a week.",
+      "h2": "The method is already chosen.",
+      "body": [
+        "Names go on the back of each page while people can still identify them."
+      ],
+      "label": "The plan",
+      "screens": [
+        [
+          [
+            "tag",
+            "Nine albums left"
+          ],
+          [
+            "user",
+            "The scanning plan is saved. Fifteen albums, six done, nine left."
+          ],
+          [
+            "user",
+            "Oldest first, Sunday afternoons, flatbed at 600 dpi."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Flatbed or a feeder? 1200 dpi?",
+      "h2": "TIFF or JPEG?",
+      "body": [
+        "An evening of scanner reviews.",
+        "The plan already says 600 dpi."
+      ],
+      "label": "The rabbit hole",
+      "screens": [
+        [
+          [
+            "tag",
+            "Comparing scanners"
+          ],
+          [
+            "user",
+            "Comparing scanners again tonight."
+          ],
+          [
+            "user",
+            "Flatbed, or one with a photo feeder?"
+          ],
+          [
+            "user",
+            "Is 1200 dpi worth it for old prints?"
+          ],
+          [
+            "user",
+            "TIFF or JPEG? The reviews disagree."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Does the plan already say how?",
+      "h2": "Yes. Flatbed, 600 dpi.",
+      "body": [
+        "Scans go into the family cloud folder by decade."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "I've spent an hour on scanner settings. Does our plan already say how we scan?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records — Where Things Are"
+          ],
+          [
+            "ai",
+            "Yes.\nThe plan keeps the same method: a flatbed scanner at 600 dpi, with scans going into the family cloud folder by decade."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What's the next album?",
+      "h2": "The oldest one left.",
+      "body": [
+        "By decade, from the 1940s, Sunday afternoons."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What's the next album?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records — Where Things Are"
+          ],
+          [
+            "ai",
+            "The oldest one left: the plan goes oldest first, by decade, starting with the 1940s, one album a week on Sunday afternoons."
+          ]
+        ]
+      ]
+    }
+  ]
+}

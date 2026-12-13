@@ -1,0 +1,165 @@
+{
+  "id": "STA-055",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "A client contract edit",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The client crossed out the cancellation clause.",
+      "h2": "Check it against the contract.",
+      "body": [
+        "The standard contract is saved, including the 48-hour rule."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the client contract to Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "50% non-refundable deposit; cancellation within 48 hours forfeits it",
+              "Scope, delivery dates, two revision rounds, image license for the client's marketing"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What does our standard contract say about cancellation?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "A 50% non-refundable deposit, and cancelling within 48 hours forfeits it.\nIt also covers scope, delivery dates, two rounds of revisions and an image license for the client's own marketing."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Cancellation is already in it.",
+      "h2": "Two revision rounds are too.",
+      "body": [
+        "A 50% deposit, non-refundable.",
+        "The image license is the client's own marketing."
+      ],
+      "label": "The decision",
+      "screens": [
+        [
+          [
+            "tag",
+            "The contract"
+          ],
+          [
+            "user",
+            "The client contract template is saved, from the attorney."
+          ],
+          [
+            "user",
+            "Cancellation within 48 hours forfeits the deposit. Two rounds of revisions."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "A marked-up contract arrives.",
+      "h2": "The clause is the one to read.",
+      "body": [
+        "The marked-up file is Contract.pdf."
+      ],
+      "label": "The work arrives",
+      "screens": [
+        [
+          [
+            "tag",
+            "The markup"
+          ],
+          [
+            "user",
+            "The client marked up the contract."
+          ],
+          [
+            "user",
+            "The cancellation clause is the one they crossed out."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What the contract says.",
+      "h2": "48 hours forfeits the deposit.",
+      "body": [
+        "Scope, dates, two revision rounds and the image license are in it too."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What does our standard contract say about cancellation?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "A 50% non-refundable deposit, and cancelling within 48 hours forfeits it.\nIt also covers scope, delivery dates, two rounds of revisions and an image license for the client's own marketing."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "How many revision rounds?",
+      "h2": "Two.",
+      "body": [
+        "That number is in the saved contract."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "How many revision rounds?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Two."
+          ]
+        ]
+      ]
+    }
+  ]
+}

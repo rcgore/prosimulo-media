@@ -1,0 +1,162 @@
+{
+  "id": "STA-056",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "The insurance renewal",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Renewal notice. Same limit?",
+      "h2": "Check it against both policies.",
+      "body": [
+        "Liability and equipment are both saved, from October 1, 2026."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save both policies to Harbor Lane Studio LLC."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "General liability, Seaboard Mutual: $1,000,000 per occurrence, $2,000,000 aggregate, $420",
+              "Equipment: camera and lighting gear up to $8,000, $250 deductible"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Compare this renewal with our policies."
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Your policies with Seaboard Mutual: general liability, $1,000,000 per occurrence and $2,000,000 aggregate, $420; equipment, up to $8,000 with a $250 deductible, $230."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Two policies. One insurer.",
+      "h2": "Seaboard Mutual, fictional.",
+      "body": [
+        "Liability $420 a year.",
+        "Equipment deductible $250, limit $8,000."
+      ],
+      "label": "The decision",
+      "screens": [
+        [
+          [
+            "tag",
+            "Both policies"
+          ],
+          [
+            "user",
+            "Both policies are saved, effective October 1, 2026."
+          ],
+          [
+            "user",
+            "Liability renews October 1, 2027. Equipment covers gear on and off premises."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "A renewal arrives.",
+      "h2": "An attachment, not a photo.",
+      "body": [
+        "The notice is the thing to set next to both policies."
+      ],
+      "label": "The work arrives",
+      "screens": [
+        [
+          [
+            "tag",
+            "The renewal"
+          ],
+          [
+            "user",
+            "The renewal notice."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Limits and premiums.",
+      "h2": "Both policies, side by side.",
+      "body": [
+        "Liability $1,000,000 / $2,000,000 at $420.",
+        "Equipment $8,000, deductible $250, $230."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Compare this renewal with our policies."
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Your policies with Seaboard Mutual: general liability, $1,000,000 per occurrence and $2,000,000 aggregate, $420; equipment, up to $8,000 with a $250 deductible, $230."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "When did they start?",
+      "h2": "October 1, 2026.",
+      "body": [
+        "That is the effective date on both."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "When did they start?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "October 1, 2026."
+          ]
+        ]
+      ]
+    }
+  ]
+}

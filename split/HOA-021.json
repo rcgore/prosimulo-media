@@ -1,0 +1,179 @@
+{
+  "id": "HOA-021",
+  "item": "Oak Hollow HOA Board",
+  "link": "prosimulo.ai/oak-hollow",
+  "title": "The holiday lights debate",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Forty minutes on holiday decorations",
+      "h2": "at a board meeting.",
+      "body": [
+        "The 2027 deadlines are saved.",
+        "The lights are not on them."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the 2027 deadlines to Oak Hollow HOA Board."
+          ],
+          [
+            "review",
+            "Ready to save to Oak Hollow HOA Board",
+            [
+              "2027 calendar of deadlines, saved November 12, 2026",
+              "Handoff January 10, parking rule January 12, pool contract by February 15"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Oak Hollow HOA Board"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's actually due before the next meeting?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "This month: review the gate latch bids (due December 1) and BlueWave's renewal quote, due December 15.\nThen the handoff summary for the new officers by January 10 and the parking rule discussion on January 12."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The plan is the calendar.",
+      "h2": "Holiday lights are not on it.",
+      "body": [
+        "January handoff, the parking rule, the pool contract, the insurance."
+      ],
+      "label": "The plan",
+      "screens": [
+        [
+          [
+            "tag",
+            "The deadlines"
+          ],
+          [
+            "user",
+            "The 2027 deadline calendar is saved."
+          ],
+          [
+            "user",
+            "Insurance quote February 1, renewal March 1, road work in April, financial review April 15."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Wreaths, lights, or one big tree.",
+      "h2": "Forty messages on the entrance.",
+      "body": [
+        "White lights, colored lights, a lit tree.",
+        "The calendar is somewhere else."
+      ],
+      "label": "The rabbit hole",
+      "screens": [
+        [
+          [
+            "tag",
+            "Holiday lights"
+          ],
+          [
+            "user",
+            "Ideas for the entrance this holiday season?"
+          ],
+          [
+            "user",
+            "Wreaths? Lights? Both?"
+          ],
+          [
+            "user",
+            "White lights feel classier than colored."
+          ],
+          [
+            "user",
+            "Or one big lit tree?"
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What's due before the meeting?",
+      "h2": "The latch bids and BlueWave.",
+      "body": [
+        "Gate latch bids December 1.",
+        "BlueWave's quote December 15."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's actually due before the next meeting?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "This month: review the gate latch bids (due December 1) and BlueWave's renewal quote, due December 15.\nThen the handoff summary for the new officers by January 10 and the parking rule discussion on January 12."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Which deadline is biggest?",
+      "h2": "The pool contract.",
+      "body": [
+        "Renew BlueWave or rebid, decided by February 15."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "Which one is biggest?"
+          ],
+          [
+            "got",
+            "Retrieved from Oak Hollow HOA Board"
+          ],
+          [
+            "ai",
+            "The pool contract: renew BlueWave or rebid, decided by February 15."
+          ]
+        ]
+      ]
+    }
+  ]
+}

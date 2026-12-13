@@ -1,0 +1,178 @@
+{
+  "id": "HOM-025",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "Barn renovation dreams",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "The barn could be a studio.",
+      "h2": "The well test is still not done.",
+      "body": [
+        "The open list is the well, the septic and the imported history."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the November status to 72 Bellwether Farm Road."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Done: generator serviced, sump pump tested, basement dry after November 12",
+              "Not yet: 2026 water test, septic pumping, reconciling the imported history"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's on our list before any new projects?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The septic pumping, the 2026 well water sample, the propane supplier's tank safety check, the spring softener service, and reconciling the imported history with its open issues."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The plan is what is not done.",
+      "h2": "The barn is not on it.",
+      "body": [
+        "Basement stayed dry after the November 12 storm.",
+        "Propane is filled."
+      ],
+      "label": "The plan",
+      "screens": [
+        [
+          [
+            "tag",
+            "Some done, some not"
+          ],
+          [
+            "user",
+            "November status is saved. Generator, sump pump, propane, outdoor water."
+          ],
+          [
+            "user",
+            "Still open: the 2026 water test, septic pumping, and the imported history."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Big windows and a wood stove.",
+      "h2": "What would insulating it take?",
+      "body": [
+        "An hour sketching a studio.",
+        "The well test is still open."
+      ],
+      "label": "The rabbit hole",
+      "screens": [
+        [
+          [
+            "tag",
+            "The barn"
+          ],
+          [
+            "user",
+            "Could the barn be a studio?"
+          ],
+          [
+            "user",
+            "Big windows and a wood stove, maybe."
+          ],
+          [
+            "user",
+            "What would insulating it take?"
+          ],
+          [
+            "user",
+            "Let's keep sketching. It would be perfect."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What comes before new projects?",
+      "h2": "Septic, well, propane, softener.",
+      "body": [
+        "And reconciling the imported history, including its older open issues."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's on our list before any new projects?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The septic pumping, the 2026 well water sample, the propane supplier's tank safety check, the spring softener service, and reconciling the imported history with its open issues."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Which of those is overdue?",
+      "h2": "The septic, and the 2026 well test.",
+      "body": [
+        "Septic pumping was due by August 2026."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "Which of those is overdue?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "The septic pumping, due by August 2026, and the 2026 well test."
+          ]
+        ]
+      ]
+    }
+  ]
+}

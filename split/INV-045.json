@@ -1,0 +1,165 @@
+{
+  "id": "INV-045",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "The renewal raised one number",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The house coverage went up. The contents didn't.",
+      "h2": "What else stayed the same?",
+      "body": [
+        "The renewal notice and the current policy are both saved."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the renewal notice next to the policy on Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Homeowners policy renewal notice",
+              "Current coverage, and the questions for the insurer before January 1"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What changed at renewal, and what stayed the same?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Changed: dwelling coverage up from $2,200,000 to $2,300,000, and the premium from $5,400 to $5,750.\nUnchanged: contents at $1,100,000, the $2,500 deductible, and the wine still unscheduled."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The notice is one record.",
+      "h2": "The old policy is another.",
+      "body": [
+        "Questions for the insurer are already on a list, before January 1."
+      ],
+      "label": "The records",
+      "screens": [
+        [
+          [
+            "tag",
+            "The renewal"
+          ],
+          [
+            "user",
+            "The renewal notice is saved next to the current policy."
+          ],
+          [
+            "user",
+            "The wine inventory, the artwork appraisal and the settled claim are there too."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What changed at renewal,",
+      "h2": "and what stayed?",
+      "body": [
+        "Dwelling, contents, the deductible and the wine each have a number."
+      ],
+      "label": "The question",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "I want what changed at renewal set next to what did not."
+          ],
+          [
+            "user",
+            "What changed at renewal, and what stayed the same?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Dwelling coverage went up.",
+      "h2": "Contents did not.",
+      "body": [
+        "The premium moved.",
+        "The deductible and the wine did not."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What changed at renewal, and what stayed the same?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Changed: dwelling coverage up from $2,200,000 to $2,300,000, and the premium from $5,400 to $5,750.\nUnchanged: contents at $1,100,000, the $2,500 deductible, and the wine still unscheduled."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Before January 1.",
+      "h2": "Four questions are already listed.",
+      "body": [
+        "The list is the record to take to the insurer."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What do we ask before then?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The four questions on our list, before the January 1 renewal."
+          ]
+        ]
+      ]
+    }
+  ]
+}

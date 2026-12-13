@@ -1,0 +1,179 @@
+{
+  "id": "EQP-021",
+  "item": "Heavy Machinery - D5 Dozer",
+  "link": "prosimulo.ai/d5-dozer",
+  "title": "A second machine",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Shopping for an excavator",
+      "h2": "while the dozer has a seep.",
+      "body": [
+        "The open seep is saved.",
+        "The cause is still not determined."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the open seep to Heavy Machinery - D5 Dozer."
+          ],
+          [
+            "review",
+            "Ready to save to Heavy Machinery - D5 Dozer",
+            [
+              "Light hydraulic oil seep at the left blade angle hose connection, October 4, 2026",
+              "Blade and machine functions remain normal. Cause not yet determined."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's open on the dozer?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "The light hydraulic seep at the left blade-angle hose connection, found October 4 at 2,012.4 hours.\nIt was still there October 8, and no repair is on record."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The seep is the plan.",
+      "h2": "It is still open on the dozer.",
+      "body": [
+        "October 4, left blade angle hose.",
+        "Functions normal."
+      ],
+      "label": "The plan",
+      "screens": [
+        [
+          [
+            "tag",
+            "The seep"
+          ],
+          [
+            "user",
+            "The seep is saved: left blade angle hose connection, October 4."
+          ],
+          [
+            "user",
+            "Functions are normal. Same circuit as the hose we replaced at 1,710 hours."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "A second machine.",
+      "h2": "The dozer can wait, the chat says.",
+      "body": [
+        "Used excavators, a thumb and a coupler, forty messages in."
+      ],
+      "label": "The rabbit hole",
+      "screens": [
+        [
+          [
+            "tag",
+            "Excavator shopping"
+          ],
+          [
+            "user",
+            "Been looking at a mid-size excavator."
+          ],
+          [
+            "user",
+            "A second machine would cover the other jobs."
+          ],
+          [
+            "user",
+            "Used ones, with a thumb and a coupler."
+          ],
+          [
+            "user",
+            "The dozer can wait. Let's keep comparing."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What's actually open?",
+      "h2": "The seep. Still there October 8.",
+      "body": [
+        "Found at 2,012.4 hours.",
+        "No repair is on record."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's open on the dozer?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "The light hydraulic seep at the left blade-angle hose connection, found October 4 at 2,012.4 hours.\nIt was still there October 8, and no repair is on record."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Is anything else open?",
+      "h2": "No. October 8 was clean.",
+      "body": [
+        "The inspection found no new problems."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "Is anything else open?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "No.\nThe October 8 inspection found no new problems."
+          ]
+        ]
+      ]
+    }
+  ]
+}

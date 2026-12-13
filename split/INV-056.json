@@ -1,0 +1,161 @@
+{
+  "id": "INV-056",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "The claim form",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Filling out a claim form from memory",
+      "h2": "is how things get left off.",
+      "body": [
+        "Bedroom 3 is saved, including the chair bought after the photos."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save Bedroom 3, including the new chair, to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Reading chair, $1,100, delivered November 14, 2026. Photo: Bed3-Chair.jpg",
+              "October 3 photo inventory: bed, bookcase, desk, rug, shades and the rest"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Fill in what we have for Bedroom 3, with values and proof."
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Bedroom 3, 11 items, $7,760: the upholstered bed $1,800; the reading chair $1,100 (purchase price, November 14, 2026); desk or vanity $900; bookcase $800; bedding $700; shades $700 (likely part of the house); rug $600; nightstand $500; lamp $250; bookcase contents $250; pillows $160.\nProof: the chair's price and delivery photo; the rest are photo estimates."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Eleven things live in the room.",
+      "h2": "The chair is the one with a receipt.",
+      "body": [
+        "October 3 photos, plus a November 14 delivery."
+      ],
+      "label": "The decision",
+      "screens": [
+        [
+          [
+            "tag",
+            "Bedroom 3"
+          ],
+          [
+            "user",
+            "Bedroom 3 is saved, including the chair that arrived after the photo inventory."
+          ],
+          [
+            "user",
+            "The chair was $1,100 on November 14. The rest is the October 3 overview."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "A blank claim form.",
+      "h2": "Bedroom 3, from the records.",
+      "body": [
+        "Filling it in is desk work, from what was saved."
+      ],
+      "label": "The work arrives",
+      "screens": [
+        [
+          [
+            "tag",
+            "The form"
+          ],
+          [
+            "user",
+            "A blank claim form for Bedroom 3."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Fill in Bedroom 3.",
+      "h2": "11 items, $7,760.",
+      "body": [
+        "The chair's price and delivery photo.",
+        "The rest are photo estimates."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Fill in what we have for Bedroom 3, with values and proof."
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Bedroom 3, 11 items, $7,760: the upholstered bed $1,800; the reading chair $1,100 (purchase price, November 14, 2026); desk or vanity $900; bookcase $800; bedding $700; shades $700 (likely part of the house); rug $600; nightstand $500; lamp $250; bookcase contents $250; pillows $160.\nProof: the chair's price and delivery photo; the rest are photo estimates."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What's missing?",
+      "h2": "Receipts for everything but the chair.",
+      "body": [
+        "The chair is the one purchase with proof."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What's missing?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Receipts for everything but the chair."
+          ]
+        ]
+      ]
+    }
+  ]
+}

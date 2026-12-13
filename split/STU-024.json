@@ -1,0 +1,174 @@
+{
+  "id": "STU-024",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "Rewriting the thesis again",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The thesis was graded 14/15.",
+      "h2": "You're rewriting it.",
+      "body": [
+        "The submitted thesis is saved.",
+        "The grade did not ask for a rewrite."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the submitted thesis to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Submitted November 19, one day early, with the Lakeview County scope",
+              "Three supporting points: demonstration, payments, local buy-in"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did the professor say to fix in the thesis?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Define \"faster\" with the adoption numbers in the introduction, and address tenant farms directly instead of in a footnote.\nGrade: 14/15."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The plan was to submit it.",
+      "h2": "It is already in.",
+      "body": [
+        "One day early, with the comparison the final version added."
+      ],
+      "label": "The plan",
+      "screens": [
+        [
+          [
+            "tag",
+            "Submitted"
+          ],
+          [
+            "user",
+            "The thesis is in. Submitted November 19, a day early."
+          ],
+          [
+            "user",
+            "Lakeview County, and three points: demonstration, payments, local buy-in."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "A 14 out of 15.",
+      "h2": "The chat wants to start over.",
+      "body": [
+        "Drop the word faster, then one more pass on the sentence."
+      ],
+      "label": "The rabbit hole",
+      "screens": [
+        [
+          [
+            "tag",
+            "Rewriting it"
+          ],
+          [
+            "user",
+            "It got a 14 out of 15. I should rewrite it."
+          ],
+          [
+            "user",
+            "Drop the word faster and start over."
+          ],
+          [
+            "user",
+            "One more pass on the sentence."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What did the professor ask?",
+      "h2": "Define faster. Move the tenants.",
+      "body": [
+        "Two fixes, and a grade of 14/15."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What did the professor say to fix in the thesis?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Define \"faster\" with the adoption numbers in the introduction, and address tenant farms directly instead of in a footnote.\nGrade: 14/15."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Did the tenant note get fixed?",
+      "h2": "Decided. Not drafted.",
+      "body": [
+        "Tenants move into section 4.",
+        "That part is not written yet."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "Did I fix the tenant part?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Decided: tenants move into section 4.\nNot drafted yet."
+          ]
+        ]
+      ]
+    }
+  ]
+}

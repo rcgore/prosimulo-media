@@ -1,0 +1,164 @@
+{
+  "id": "EQP-041",
+  "item": "Heavy Machinery - D5 Dozer",
+  "link": "prosimulo.ai/d5-dozer",
+  "title": "Same circuit, twice",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Two problems on the same circuit,",
+      "h2": "four months apart.",
+      "body": [
+        "The blade-hydraulic records are saved across two years."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the blade-hydraulic history to Heavy Machinery - D5 Dozer."
+          ],
+          [
+            "review",
+            "Ready to save to Heavy Machinery - D5 Dozer",
+            [
+              "Right blade-lift seep, November 2024, and the June 2026 hose replacement",
+              "October seep at the left blade-angle hose connection, still open"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Look across the hydraulic records. Is there a pattern?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "Yes: three on the blade hydraulics.\nNovember 2024, a seep at the right blade-lift hose fitting, fixed under warranty at 575 hours.\nJune 2026, the left blade-angle hose replaced for abrasion at 1,710 hours, $980 paid.\nOctober 2026, a seep at the left blade-angle hose connection at 2,012 hours, still open."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Three records. One circuit.",
+      "h2": "Only one of them is closed in my head.",
+      "body": [
+        "The right blade-lift seep, the June hose and the October seep."
+      ],
+      "label": "The records",
+      "screens": [
+        [
+          [
+            "tag",
+            "The hydraulics"
+          ],
+          [
+            "user",
+            "Three blade-hydraulic records are saved, plus the October 8 inspection."
+          ],
+          [
+            "user",
+            "The protection plan and the open seep plan are on the dozer too."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Is there a pattern?",
+      "h2": "Look across the hydraulics.",
+      "body": [
+        "Hours, warranty and what we paid are on different records."
+      ],
+      "label": "The question",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "I want the hydraulic records read as one history, not three repairs."
+          ],
+          [
+            "user",
+            "Look across the hydraulic records. Is there a pattern?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Three on the blade.",
+      "h2": "The October seep is still open.",
+      "body": [
+        "2024 was warranty, June was $980, and October is not diagnosed."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Look across the hydraulic records. Is there a pattern?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "Yes: three on the blade hydraulics.\nNovember 2024, a seep at the right blade-lift hose fitting, fixed under warranty at 575 hours.\nJune 2026, the left blade-angle hose replaced for abrasion at 1,710 hours, $980 paid.\nOctober 2026, a seep at the left blade-angle hose connection at 2,012 hours, still open."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Were they covered?",
+      "h2": "One was. One we paid.",
+      "body": [
+        "The October seep is not diagnosed yet."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "Were they covered?"
+          ],
+          [
+            "got",
+            "Retrieved from Heavy Machinery - D5 Dozer"
+          ],
+          [
+            "ai",
+            "The 2024 seep was. The June hose was paid, $980. The October seep isn't diagnosed."
+          ]
+        ]
+      ]
+    }
+  ]
+}

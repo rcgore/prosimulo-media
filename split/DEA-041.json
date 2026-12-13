@@ -1,0 +1,210 @@
+{
+  "id": "DEA-041",
+  "item": "Elm Street",
+  "link": "prosimulo.ai/elm-street",
+  "title": "Price vs. value",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "The asking price and the income disagree.",
+      "h2": "Set them side by side.",
+      "body": [
+        "Asking, counter, offer and both income values are already saved."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the prices and the income values to Elm Street."
+          ],
+          [
+            "review",
+            "Ready to save to Elm Street",
+            [
+              "Asking, the seller's counter and the offer of $1,985,000",
+              "Base-case NOI value and the value-add scenario"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Elm Street"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Compare the asking, offer and counter with the income-based values."
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "Asking $2,150,000, counter $2,075,000 and offer $1,985,000 are all above the income-based values: about $1,532,000 on base NOI and about $1,910,000 with value-add, both at a 6.75% cap.\nYour offer note says the price relies on per-unit comps, $168,000–$184,000, and on rents reaching market."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Three prices. Two values.",
+      "h2": "Prices here, income there.",
+      "body": [
+        "The listing, the counter, the offer and the income cases are separate records."
+      ],
+      "label": "The records",
+      "screens": [
+        [
+          [
+            "tag",
+            "The prices"
+          ],
+          [
+            "user",
+            "Asking, the counter and our offer are all saved."
+          ],
+          [
+            "user",
+            "So are the income-based values, base case and value-add."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Same sitting"
+          ],
+          [
+            "user",
+            "The offer note says the price leans on per-unit comps and rents reaching market."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Compare price with income.",
+      "h2": "Asking, offer and counter.",
+      "body": [
+        "The per-unit comps and the income values answer different questions."
+      ],
+      "label": "The question",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "I want the prices set next to what the income supports."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Compare the asking, offer and counter with the income-based values."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Every price is above",
+      "h2": "both income values.",
+      "body": [
+        "The offer note relies on per-unit comps and rents reaching market."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "I want the prices set next to what the income supports."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Compare the asking, offer and counter with the income-based values."
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "Asking $2,150,000, counter $2,075,000 and offer $1,985,000 are all above the income-based values: about $1,532,000 on base NOI and about $1,910,000 with value-add, both at a 6.75% cap.\nYour offer note says the price relies on per-unit comps, $168,000–$184,000, and on rents reaching market."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Price per unit at the offer.",
+      "h2": "About $165,400.",
+      "body": [
+        "One number, from the same records, in the same new chat."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Compare the asking, offer and counter with the income-based values."
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "Asking $2,150,000, counter $2,075,000 and offer $1,985,000 are all above the income-based values: about $1,532,000 on base NOI and about $1,910,000 with value-add, both at a 6.75% cap.\nYour offer note says the price relies on per-unit comps, $168,000–$184,000, and on rents reaching market."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "Price per unit at the offer?"
+          ],
+          [
+            "got",
+            "Retrieved from Elm Street"
+          ],
+          [
+            "ai",
+            "About $165,400."
+          ]
+        ]
+      ]
+    }
+  ]
+}

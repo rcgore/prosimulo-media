@@ -1,0 +1,160 @@
+{
+  "id": "STU-056",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The peer reviewer's comments",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Your partner's notes vs. what you already fixed.",
+      "h2": "One comment is already handled.",
+      "body": [
+        "The note and the November 15 fix are both saved."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the classmate's note and the fix to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Classmate on the introduction: add that the interview was recorded in 1978",
+              "Fix saved November 15: the introduction now says 1978"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which of these comments have I already handled?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "One: adding when the interview happened.\nThe introduction says Interview 14 was recorded in 1978, fixed November 15."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The note asked for the year.",
+      "h2": "The introduction already has it.",
+      "body": [
+        "Interview 14, recorded in 1978, so readers know it is memory."
+      ],
+      "label": "The decision",
+      "screens": [
+        [
+          [
+            "tag",
+            "Already fixed"
+          ],
+          [
+            "user",
+            "The classmate's note is saved: the opening quote works, add the interview date."
+          ],
+          [
+            "user",
+            "The fix is saved too. November 15, the introduction says 1978."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The reviewer's notes arrive.",
+      "h2": "Add when the interview happened.",
+      "body": [
+        "That line is the one to check against the fix."
+      ],
+      "label": "The work arrives",
+      "screens": [
+        [
+          [
+            "tag",
+            "The notes"
+          ],
+          [
+            "user",
+            "Add when the interview happened."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Which comments are already handled?",
+      "h2": "The interview date.",
+      "body": [
+        "The introduction says 1978, fixed November 15."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which of these comments have I already handled?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "One: adding when the interview happened.\nThe introduction says Interview 14 was recorded in 1978, fixed November 15."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "What year?",
+      "h2": "1978.",
+      "body": [
+        "That is the year the fix added."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What year?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "1978."
+          ]
+        ]
+      ]
+    }
+  ]
+}

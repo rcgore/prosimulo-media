@@ -1,0 +1,165 @@
+{
+  "id": "STU-044",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "How the thesis changed",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Three versions, each better.",
+      "h2": "What changed, and why?",
+      "body": [
+        "Each thesis version, the research question and the key dates are saved."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the thesis versions to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Thesis version 1, version 2, the draft and the one submitted",
+              "The research question and the key dates"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How did my thesis change, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Version 1, \"Federal programs ended the Dust Bowl,\" was too broad, and rain did most of the work after 1939.\nVersion 2 narrowed to Lakeview County but didn't say compared with what.\nThe final adds the comparison: programs changed practice faster than market forces did."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Three versions are on the paper.",
+      "h2": "The question is why they changed.",
+      "body": [
+        "Version 1, version 2, the draft and the submitted thesis are separate records."
+      ],
+      "label": "The records",
+      "screens": [
+        [
+          [
+            "tag",
+            "The versions"
+          ],
+          [
+            "user",
+            "Every version of the thesis is saved, plus the one I submitted."
+          ],
+          [
+            "user",
+            "The research question and the key dates are in there too."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Look across the versions.",
+      "h2": "What changed, and why?",
+      "body": [
+        "The versions only make sense next to each other."
+      ],
+      "label": "The question",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "Three versions are on the paper, and I want to see what changed."
+          ],
+          [
+            "user",
+            "How did my thesis change, and why?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Broad, then narrower,",
+      "h2": "then a comparison.",
+      "body": [
+        "Version 1 was too broad.",
+        "The final version adds the comparison."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How did my thesis change, and why?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Version 1, \"Federal programs ended the Dust Bowl,\" was too broad, and rain did most of the work after 1939.\nVersion 2 narrowed to Lakeview County but didn't say compared with what.\nThe final adds the comparison: programs changed practice faster than market forces did."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "It went in November 19.",
+      "h2": "A day early.",
+      "body": [
+        "The date is on the key dates, in the same new chat."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "When did it go in?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "November 19, a day early."
+          ]
+        ]
+      ]
+    }
+  ]
+}

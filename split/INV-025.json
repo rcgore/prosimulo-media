@@ -1,0 +1,179 @@
+{
+  "id": "INV-025",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "Wine valuations",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Pricing every bottle in the cellar",
+      "h2": "for an inventory that excludes wine.",
+      "body": [
+        "Wine is out of this inventory and not scheduled on the policy."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the policy scope to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Contents $1,100,000, deductible $2,500. Wine is not scheduled on the policy.",
+              "The wine collection is excluded from this inventory, in its own Item."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is the wine part of this inventory?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "No.\nThe wine collection is excluded at your direction and tracked in its own Item, and it isn't scheduled on the policy.\nThe cellar's racking, cooling unit, light, table and cases are in the inventory."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "The plan excludes the bottles.",
+      "h2": "The racking and the cooling unit stay.",
+      "body": [
+        "Contents coverage is $1,100,000.",
+        "The deductible is $2,500."
+      ],
+      "label": "The plan",
+      "screens": [
+        [
+          [
+            "tag",
+            "Wine is out"
+          ],
+          [
+            "user",
+            "The policy is saved. The wine collection is not scheduled on it."
+          ],
+          [
+            "user",
+            "The cellar overview says the bottles are excluded from this inventory."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Vintage by vintage.",
+      "h2": "A spreadsheet, one row per bottle.",
+      "body": [
+        "Cases too.",
+        "Forty messages of prices for bottles this inventory skips."
+      ],
+      "label": "The rabbit hole",
+      "screens": [
+        [
+          [
+            "tag",
+            "Pricing bottles"
+          ],
+          [
+            "user",
+            "Looking up what every bottle in the cellar is worth."
+          ],
+          [
+            "user",
+            "Vintage by vintage. Some are hard to find."
+          ],
+          [
+            "user",
+            "Started a spreadsheet, one row per bottle."
+          ],
+          [
+            "user",
+            "Should I price the cases too?"
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "Is the wine in this inventory?",
+      "h2": "No. It has its own Item.",
+      "body": [
+        "It is not scheduled on the policy.",
+        "The cellar's fittings are in."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Is the wine part of this inventory?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "No.\nThe wine collection is excluded at your direction and tracked in its own Item, and it isn't scheduled on the policy.\nThe cellar's racking, cooling unit, light, table and cases are in the inventory."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What does the insurer need?",
+      "h2": "Question 3, before January 1.",
+      "body": [
+        "It is already on the list for the agent."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What does the insurer need for it?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "That's question 3 on our list for the agent, before the January 1 renewal."
+          ]
+        ]
+      ]
+    }
+  ]
+}

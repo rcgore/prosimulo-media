@@ -1,0 +1,174 @@
+{
+  "id": "VEH-021",
+  "item": "Travel Trailer — 2021 Airstream Flying Cloud 25",
+  "link": "prosimulo.ai/airstream",
+  "title": "A bigger Airstream",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "Browsing 30-footers when the window still leaks.",
+      "h2": "The open list is already saved.",
+      "body": [
+        "The window, the latch and a squeak that was never logged."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the open list to Travel Trailer — 2021 Airstream Flying Cloud 25."
+          ],
+          [
+            "review",
+            "Ready to save to Travel Trailer — 2021 Airstream Flying Cloud 25",
+            [
+              "Front window leak: dealer checks the gasket and frame sealant April 6",
+              "Drawer latch part identified, not ordered. Awning squeak from July never logged."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Travel Trailer — 2021 Airstream Flying Cloud 25"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's open on the trailer we have?"
+          ],
+          [
+            "got",
+            "Retrieved from Travel Trailer — 2021 Airstream Flying Cloud 25"
+          ],
+          [
+            "ai",
+            "The front window leak, with the dealer checking the gasket and frame sealant on April 6, and the drawer latch, with a $24 part identified but not ordered.\nThe awning arm squeak from July was never logged."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The plan is the trailer we have.",
+      "h2": "The window still leaks.",
+      "body": [
+        "First trip is a May shakedown, then Acadia on June 14."
+      ],
+      "label": "The plan",
+      "screens": [
+        [
+          [
+            "tag",
+            "Before the season"
+          ],
+          [
+            "user",
+            "The open list is saved: window leak and drawer latch."
+          ],
+          [
+            "user",
+            "Dealer service is April 6. Registration by April 30. Insurance March 18."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "30-footers. A bigger bed.",
+      "h2": "Just looking, for now.",
+      "body": [
+        "An evening of floor plans while the window leak is still open."
+      ],
+      "label": "The rabbit hole",
+      "screens": [
+        [
+          [
+            "tag",
+            "Bigger trailers"
+          ],
+          [
+            "user",
+            "Been browsing 30-foot Airstreams all night."
+          ],
+          [
+            "user",
+            "More room. A bigger bed, maybe."
+          ],
+          [
+            "user",
+            "Just looking. For now."
+          ],
+          [
+            "tag",
+            "40 messages later"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What's open on this trailer?",
+      "h2": "The window, the latch, the squeak.",
+      "body": [
+        "Dealer on April 6.",
+        "The latch part is $24 and not ordered."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's open on the trailer we have?"
+          ],
+          [
+            "got",
+            "Retrieved from Travel Trailer — 2021 Airstream Flying Cloud 25"
+          ],
+          [
+            "ai",
+            "The front window leak, with the dealer checking the gasket and frame sealant on April 6, and the drawer latch, with a $24 part identified but not ordered.\nThe awning arm squeak from July was never logged."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "What never got logged?",
+      "h2": "The awning arm squeak.",
+      "body": [
+        "Noted on the July trip.",
+        "Never entered as an issue."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "Anything else?"
+          ],
+          [
+            "got",
+            "Retrieved from Travel Trailer — 2021 Airstream Flying Cloud 25"
+          ],
+          [
+            "ai",
+            "The awning arm squeak from July.\nIt was never logged as an issue."
+          ]
+        ]
+      ]
+    }
+  ]
+}

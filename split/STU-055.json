@@ -1,0 +1,161 @@
+{
+  "id": "STU-055",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The footnotes",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Twenty-three footnotes, one style.",
+      "h2": "Do the repeats follow Chicago?",
+      "body": [
+        "The rule is saved: a full note first, a short note after."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the citation rule to History 210 Research Paper."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Chicago notes-bibliography: footnotes, not parenthetical citations",
+              "Full note the first time; later a short note with author, short title and page"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Do my repeat citations follow the Chicago rule?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "First citation of a source: a full note.\nLater citations: a short note with author, short title and page."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The rule is Chicago notes.",
+      "h2": "Repeats get a short note.",
+      "body": [
+        "Author, short title and page.",
+        "Bibliography alphabetical by author."
+      ],
+      "label": "The decision",
+      "screens": [
+        [
+          [
+            "tag",
+            "The rule"
+          ],
+          [
+            "user",
+            "The Chicago rule is saved."
+          ],
+          [
+            "user",
+            "Footnotes, not parentheticals. Newspapers in the notes. Bibliography by author."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The footnote list arrives.",
+      "h2": "Twenty-three of them to check.",
+      "body": [
+        "Introduction, three sections, one style to hold them to."
+      ],
+      "label": "The work arrives",
+      "screens": [
+        [
+          [
+            "tag",
+            "The list"
+          ],
+          [
+            "user",
+            "My footnote list."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Do the repeats follow the rule?",
+      "h2": "Full note, then short.",
+      "body": [
+        "Later citations: author, short title and page."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Do my repeat citations follow the Chicago rule?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "First citation of a source: a full note.\nLater citations: a short note with author, short title and page."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Where are the footnotes so far?",
+      "h2": "23, across four parts.",
+      "body": [
+        "Introduction 4, section 1 has 8, section 2 has 6, section 3 has 5."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "Where are footnotes so far?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "23: introduction 4, section 1 8, section 2 6, section 3 5."
+          ]
+        ]
+      ]
+    }
+  ]
+}

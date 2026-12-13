@@ -1,0 +1,160 @@
+{
+  "id": "INV-054",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "The appraisal report",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "An appraisal is only useful",
+      "h2": "if it's on the right piece.",
+      "body": [
+        "The Great Room artwork is appraised at $35,000, September 2026."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the artwork appraisal to Home Furnishings."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Great Room framed abstract, mostly green and neutral, by the bar",
+              "Replacement value $35,000, September 2026, saved as Art-Appraisal.pdf"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which item does this appraisal belong to, and does the value match?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The Great Room's framed abstract artwork, mostly green and neutral, on the right-side wall by the bar.\nThe appraisal on file is $35,000, September 2026. Compare the new value with that."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "One appraisal is already on file.",
+      "h2": "It names the wall and the value.",
+      "body": [
+        "Right-side wall of the Great Room, beside the bar."
+      ],
+      "label": "The decision",
+      "screens": [
+        [
+          [
+            "tag",
+            "On file"
+          ],
+          [
+            "user",
+            "The Great Room artwork appraisal is saved."
+          ],
+          [
+            "user",
+            "$35,000 replacement value, September 2026, from an independent appraiser."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "h1": "A new appraisal arrives by email.",
+      "h2": "Which piece is it?",
+      "body": [
+        "The file has to be tied to an item before the value means anything."
+      ],
+      "label": "The work arrives",
+      "screens": [
+        [
+          [
+            "tag",
+            "The email"
+          ],
+          [
+            "user",
+            "A new appraisal came in."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Which item, and does it match?",
+      "h2": "The Great Room artwork.",
+      "body": [
+        "Compare the new value with $35,000 from September 2026."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which item does this appraisal belong to, and does the value match?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The Great Room's framed abstract artwork, mostly green and neutral, on the right-side wall by the bar.\nThe appraisal on file is $35,000, September 2026. Compare the new value with that."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Which records change?",
+      "h2": "The artwork's value, and the room total.",
+      "body": [
+        "Only if the new appraisal differs."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "Which records change?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "The artwork's value and the Great Room total, if the new appraisal differs."
+          ]
+        ]
+      ]
+    }
+  ]
+}

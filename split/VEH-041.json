@@ -1,0 +1,164 @@
+{
+  "id": "VEH-041",
+  "item": "Flying Cloud",
+  "link": "prosimulo.ai/airstream",
+  "title": "The squeak that slipped through",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The problem you mentioned once",
+      "h2": "is the one nobody fixes.",
+      "body": [
+        "Trip notes and open issues are saved across the season."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the trip notes and open issues to Flying Cloud."
+          ],
+          [
+            "review",
+            "Ready to save to Flying Cloud",
+            [
+              "Trips: Outer Banks, July 2026, and Shenandoah, May 2026",
+              "Open issues: kitchen drawer latch and front window gasket leak"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Flying Cloud"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Look across our trip notes and open issues. Did anything slip through?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "Yes: the awning arm squeak. It shows up in the July Outer Banks trip notes but was never logged as an open issue.\nThe drawer latch and window stain were written down the day they happened, so they're still on the list."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Notes in one place.",
+      "h2": "Open issues in another.",
+      "body": [
+        "A squeak can sit in a campground note and never make the list."
+      ],
+      "label": "The records",
+      "screens": [
+        [
+          [
+            "tag",
+            "The season"
+          ],
+          [
+            "user",
+            "Trip notes and open issues are both saved on the Flying Cloud."
+          ],
+          [
+            "user",
+            "Outer Banks in July, Shenandoah in May, the drawer latch and the window leak."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Did anything slip through?",
+      "h2": "Read the notes against the list.",
+      "body": [
+        "What was written down the day it happened is still on the list."
+      ],
+      "label": "The question",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "The trip notes and the open-issue list have never been read together."
+          ],
+          [
+            "user",
+            "Look across our trip notes and open issues. Did anything slip through?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "The awning arm squeak.",
+      "h2": "Never logged as an issue.",
+      "body": [
+        "It shows up in the July Outer Banks notes and nowhere on the list."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Look across our trip notes and open issues. Did anything slip through?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "Yes: the awning arm squeak. It shows up in the July Outer Banks trip notes but was never logged as an open issue.\nThe drawer latch and window stain were written down the day they happened, so they're still on the list."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "h1": "Where was it noted?",
+      "h2": "Outer Banks, July 2026.",
+      "body": [
+        "The campground notes still have it."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "Where was it noted?"
+          ],
+          [
+            "got",
+            "Retrieved from Flying Cloud"
+          ],
+          [
+            "ai",
+            "In the Outer Banks campground notes from July 2026."
+          ]
+        ]
+      ]
+    }
+  ]
+}

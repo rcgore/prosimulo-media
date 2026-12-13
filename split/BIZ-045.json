@@ -1,0 +1,210 @@
+{
+  "id": "BIZ-045",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "What changed a decision",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Which results actually changed what we did?",
+      "h2": "The lessons are already saved.",
+      "body": [
+        "Campaign results and the investment decision sit on Northline Travel."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Save the campaign lessons to Northline Travel."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Work Trip Ready campaign investment decision",
+              "Results for Five Days, 30-Second Pack, ChatGPT Ads and Google AI"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which lessons changed a decision?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Work Trip Ready's split: Meta got 60% because Five Days and 30-Second Pack favored demonstration creative.\nChatGPT Ads and Google AI got test budgets because their results justified more testing at higher CAC.\nThe rejected \"Last Carry-On\" became \"Designed for years of travel.\""
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Results in one pile.",
+      "h2": "Decisions in another.",
+      "body": [
+        "A result only matters if a decision moved because of it."
+      ],
+      "label": "The records",
+      "screens": [
+        [
+          [
+            "tag",
+            "The lessons"
+          ],
+          [
+            "user",
+            "The investment decision and the campaign results are all saved."
+          ],
+          [
+            "user",
+            "So is the rejected Last Carry-On line."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Same sitting"
+          ],
+          [
+            "user",
+            "Five Days, 30-Second Pack, the ChatGPT ads and the Google AI test."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Which lessons changed a decision?",
+      "h2": "Look across the campaigns.",
+      "body": [
+        "The rejected slogan is a record too."
+      ],
+      "label": "The question",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "I want to see which of these lessons actually changed a decision."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which lessons changed a decision?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "Meta got 60%.",
+      "h2": "A slogan was replaced.",
+      "body": [
+        "ChatGPT Ads and Google AI got test budgets."
+      ],
+      "label": "A new chat",
+      "screens": [
+        [
+          [
+            "tag",
+            "Across the records"
+          ],
+          [
+            "user",
+            "I want to see which of these lessons actually changed a decision."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which lessons changed a decision?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Work Trip Ready's split: Meta got 60% because Five Days and 30-Second Pack favored demonstration creative.\nChatGPT Ads and Google AI got test budgets because their results justified more testing at higher CAC.\nThe rejected \"Last Carry-On\" became \"Designed for years of travel.\""
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "h1": "What did Meta get?",
+      "h2": "$36,000, 60%.",
+      "body": [
+        "The split is on the investment decision."
+      ],
+      "label": "The payoff",
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which lessons changed a decision?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Work Trip Ready's split: Meta got 60% because Five Days and 30-Second Pack favored demonstration creative.\nChatGPT Ads and Google AI got test budgets because their results justified more testing at higher CAC.\nThe rejected \"Last Carry-On\" became \"Designed for years of travel.\""
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Next question"
+          ],
+          [
+            "user",
+            "What did Meta get?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "$36,000, 60%."
+          ]
+        ]
+      ]
+    }
+  ]
+}
