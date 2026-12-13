@@ -1,0 +1,180 @@
+{
+  "id": "BOA-011",
+  "item": "Cool Change",
+  "link": "prosimulo.ai/sabre-45",
+  "title": "Spring 2027, before launch",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Launch day goes smoothly",
+      "h2": "when the list was made early.",
+      "body": [
+        "Save the spring order. A new chat reads what has to happen first."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final plan: coolant, commissioning, watermaker, safety, spares, renewals."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "Plan — spring 2027 commissioning",
+              "Coolant service, launch, watermaker, safety, spares",
+              "June 1 renewals: insurance, slip, registration, Starlink",
+              "Propulsion service due by October 1, 2027 or 811 hours"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What has to happen before the 2027 season starts?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "In order: (1) book the Volvo two-year coolant service for May 2027; (2) spring launch and commissioning, with exterior detail and teak; (3) flush and recommission the watermaker; (4) the annual safety inspection, extinguishers and life raft; (5) replenish spares; (6) the June 1 renewals: insurance, slip, registration and Starlink."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Six things before the season.",
+      "h2": "They have an order.",
+      "body": [
+        "Coolant, commissioning, watermaker, safety, spares, then the June 1 renewals."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Book the Volvo two-year coolant service for May 2027."
+          ],
+          [
+            "user",
+            "June 1 renewals: insurance, slip, registration and Starlink."
+          ],
+          [
+            "user",
+            "Final plan: coolant, commissioning, watermaker, safety, spares, renewals."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the order, then start.",
+      "h2": "You confirm the spring list.",
+      "body": [
+        "The Volvo coolant service is first, booked for May 2027."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final plan: coolant, commissioning, watermaker, safety, spares, renewals."
+          ],
+          [
+            "review",
+            "Ready to save to Cool Change",
+            [
+              "Plan — spring 2027 commissioning",
+              "Coolant service, launch, watermaker, safety, spares",
+              "June 1 renewals: insurance, slip, registration, Starlink",
+              "Propulsion service due by October 1, 2027 or 811 hours"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cool Change"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Before the season",
+      "h1": "What has to happen before the season?",
+      "h2": "Asked at the laptop, not the dock.",
+      "body": [
+        "A new chat reads the six steps, and the hours to watch."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What has to happen before the 2027 season starts?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "In order: (1) book the Volvo two-year coolant service for May 2027; (2) spring launch and commissioning, with exterior detail and teak; (3) flush and recommission the watermaker; (4) the annual safety inspection, extinguishers and life raft; (5) replenish spares; (6) the June 1 renewals: insurance, slip, registration and Starlink.\nWatch the hours: the propulsion service is due by October 1, 2027 or 811 hours."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The season list",
+      "h1": "The season list stays in the chat.",
+      "h2": "Still at the laptop.",
+      "body": [
+        "Step 1 is still the May coolant service when you ask again."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What has to happen before the 2027 season starts?"
+          ],
+          [
+            "got",
+            "Retrieved from Cool Change"
+          ],
+          [
+            "ai",
+            "In order: (1) book the Volvo two-year coolant service for May 2027; (2) spring launch and commissioning, with exterior detail and teak; (3) flush and recommission the watermaker; (4) the annual safety inspection, extinguishers and life raft; (5) replenish spares; (6) the June 1 renewals: insurance, slip, registration and Starlink.\nWatch the hours: the propulsion service is due by October 1, 2027 or 811 hours."
+          ]
+        ]
+      ]
+    }
+  ]
+}

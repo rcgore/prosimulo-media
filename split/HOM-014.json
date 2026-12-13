@@ -1,0 +1,180 @@
+{
+  "id": "HOM-014",
+  "item": "72 Bellwether Farm Road",
+  "link": "prosimulo.ai/farmhouse",
+  "title": "The maintenance year",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A job almost every month.",
+      "h2": "Put them on one calendar.",
+      "body": [
+        "Save the year. A new chat says what the next three months hold."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Let's put every recurring job on one calendar."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Plan — yearly maintenance calendar",
+              "March: book the spring HVAC visit, by March 20",
+              "April: HVAC visit, filter, outdoor water back on",
+              "Every Wednesday at noon: generator self-test"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's December 3. What's coming up on the house in the next three months?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "January–February: watch the propane level.\nMarch: book the spring HVAC visit, by March 20.\nEvery Wednesday at noon: the generator self-test."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Propane, HVAC, water, septic.",
+      "h2": "And a generator test every Wednesday.",
+      "body": [
+        "October is the furnace tune-up, the filter and the propane fill."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "August: well water test. Septic every 3 years, overdue since August 2026."
+          ],
+          [
+            "user",
+            "November: generator service, sump test, winterize the outdoor water."
+          ],
+          [
+            "user",
+            "Let's put every recurring job on one calendar."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the maintenance year.",
+      "h2": "You confirm the calendar.",
+      "body": [
+        "From the propane watch in January to winterizing in November."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Let's put every recurring job on one calendar."
+          ],
+          [
+            "review",
+            "Ready to save to 72 Bellwether Farm Road",
+            [
+              "Plan — yearly maintenance calendar",
+              "March: book the spring HVAC visit, by March 20",
+              "April: HVAC visit, filter, outdoor water back on",
+              "Every Wednesday at noon: generator self-test"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to 72 Bellwether Farm Road"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The calendar",
+      "h1": "It's December 3. What's next?",
+      "h2": "The next three months.",
+      "body": [
+        "A new chat reads propane, the March booking and the Wednesday test."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's December 3. What's coming up on the house in the next three months?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "January–February: watch the propane level.\nMarch: book the spring HVAC visit, by March 20.\nEvery Wednesday at noon: the generator self-test.\nAlso still open from the owner's list: the septic pumping (due since August 2026) and the 2026 well water sample."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The next months",
+      "h1": "The next three months stay here.",
+      "h2": "Still in that chat.",
+      "body": [
+        "January and February are still the propane watch."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's December 3. What's coming up on the house in the next three months?"
+          ],
+          [
+            "got",
+            "Retrieved from 72 Bellwether Farm Road"
+          ],
+          [
+            "ai",
+            "January–February: watch the propane level.\nMarch: book the spring HVAC visit, by March 20.\nEvery Wednesday at noon: the generator self-test.\nAlso still open from the owner's list: the septic pumping (due since August 2026) and the 2026 well water sample."
+          ]
+        ]
+      ]
+    }
+  ]
+}

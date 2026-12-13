@@ -1,0 +1,180 @@
+{
+  "id": "STA-014",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Year-end close",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Your first December in business has a checklist.",
+      "h2": "Books, the accountant, the notice.",
+      "body": [
+        "Save the list. A new chat says what has to happen before year end."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final year-end list."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Plan — first year-end close",
+              "Close November's books, then December's in early January",
+              "Ask Marsh & Pell about a retirement plan before December 31",
+              "Brand kit price notice for January 1. Mileage and home office share"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's December 10. What has to happen before year end?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Close November's books; they were due to the accountant December 5. Close December's books in the first week of January."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Six things, most of them in December.",
+      "h2": "The accountant is in the list.",
+      "body": [
+        "Books, a retirement-plan question, the January price notice, mileage."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "November's books were due to the accountant December 5."
+          ],
+          [
+            "user",
+            "The price notice honors proposals already out."
+          ],
+          [
+            "user",
+            "Final year-end list."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the year-end list.",
+      "h2": "You confirm it before you start.",
+      "body": [
+        "December 31 is the retirement-plan question. January 1 is the price notice."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final year-end list."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Plan — first year-end close",
+              "Close November's books, then December's in early January",
+              "Ask Marsh & Pell about a retirement plan before December 31",
+              "Brand kit price notice for January 1. Mileage and home office share"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Before year end",
+      "h1": "It's December 10. What is left?",
+      "h2": "Asked at the laptop.",
+      "body": [
+        "A new chat reads the books, Marsh & Pell, the notice and the mileage."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's December 10. What has to happen before year end?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Close November's books; they were due to the accountant December 5. Close December's books in the first week of January.\nAsk Marsh & Pell about a retirement plan before December 31. Gather what the accountant needs for the January 15 estimate, which they'll calculate after November closes.\nSend the brand kit price notice for January 1. Total the year's mileage and home office share."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The year-end list",
+      "h1": "The list stays on the laptop.",
+      "h2": "December 31 is still on it.",
+      "body": [
+        "The retirement-plan question is still before year end."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "It's December 10. What has to happen before year end?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Close November's books; they were due to the accountant December 5. Close December's books in the first week of January.\nAsk Marsh & Pell about a retirement plan before December 31. Gather what the accountant needs for the January 15 estimate, which they'll calculate after November closes.\nSend the brand kit price notice for January 1. Total the year's mileage and home office share."
+          ]
+        ]
+      ]
+    }
+  ]
+}

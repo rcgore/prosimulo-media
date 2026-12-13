@@ -1,0 +1,216 @@
+{
+  "id": "SAL-032",
+  "item": "Coffee prospects",
+  "link": "prosimulo.ai/coffee-prospects",
+  "title": "Lead time doubles",
+  "slides": [
+    {
+      "template": "Phone + laptop",
+      "h1": "The plant says 8 weeks.",
+      "h2": "Who was promised 4?",
+      "body": [
+        "The terms still say about 4 weeks. Two records have to change."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Printed lead time now 8 weeks."
+          ],
+          [
+            "review",
+            "Ready to save to Coffee prospects",
+            [
+              "Terms and lead time — printed bags now 8 weeks",
+              "Competitors",
+              "Plain stock still ships in 1",
+              "Capitol Hill expects to reorder in January"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Coffee prospects"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The news"
+          ],
+          [
+            "user",
+            "Printed lead time now 8 weeks."
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Who's expecting printed bags, and what did we tell them?"
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "The terms say printed bags ship in about 4 weeks, plain stock in 1."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "Four prospects are on printed bags.",
+      "h2": "Capitol Hill reorders in January.",
+      "body": [
+        "The terms say printed bags in about 4 weeks, plain stock in 1."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Who was told 4 weeks"
+          ],
+          [
+            "user",
+            "Tidewater, Ironworks, Cobblestone and Ridgeback are quoting printed bags."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "GreenSeal"
+          ],
+          [
+            "user",
+            "GreenSeal's 8-week lead time was its weakness."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The news",
+      "h1": "The plant's news, on the phone.",
+      "h2": "8 weeks, not 4.",
+      "body": [
+        "Capitol Hill, Tidewater, Ironworks, Cobblestone and Ridgeback were told 4."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The call"
+          ],
+          [
+            "user",
+            "Printed lead time now 8 weeks."
+          ],
+          [
+            "user",
+            "We had been saying about 4 weeks for printed bags."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "Who is expecting printed bags?",
+      "h2": "And what were they told?",
+      "body": [
+        "A new chat reads the terms, Capitol Hill and the four quotes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "Printed lead time now 8 weeks."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Who's expecting printed bags, and what did we tell them?"
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "The terms say printed bags ship in about 4 weeks, plain stock in 1.\nCapitol Hill expects to reorder in January.\nTidewater, Ironworks, Cobblestone and Ridgeback are quoting or deciding on printed bags.\nGreenSeal's 8-week lead time was its weakness.\nRecords to update: Terms and lead time and Competitors."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "Two records take the 8 weeks.",
+      "h2": "The chat names who heard 4.",
+      "body": [
+        "You confirm the terms. The answer lists who was told about 4 weeks."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The update"
+          ],
+          [
+            "review",
+            "Ready to save to Coffee prospects",
+            [
+              "Terms and lead time — printed bags now 8 weeks",
+              "Competitors",
+              "Plain stock still ships in 1",
+              "Capitol Hill expects to reorder in January"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Coffee prospects"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Who's expecting printed bags, and what did we tell them?"
+          ],
+          [
+            "got",
+            "Retrieved from Coffee prospects"
+          ],
+          [
+            "ai",
+            "The terms say printed bags ship in about 4 weeks, plain stock in 1.\nCapitol Hill expects to reorder in January.\nTidewater, Ironworks, Cobblestone and Ridgeback are quoting or deciding on printed bags.\nGreenSeal's 8-week lead time was its weakness.\nRecords to update: Terms and lead time and Competitors."
+          ]
+        ]
+      ]
+    }
+  ]
+}

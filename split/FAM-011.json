@@ -1,0 +1,180 @@
+{
+  "id": "FAM-011",
+  "item": "Family Records",
+  "link": "prosimulo.ai/family-records",
+  "title": "Building the whole record, before starting",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "What does done mean?",
+      "h2": "Where things are, and who to call.",
+      "body": [
+        "Save that, and nothing else. A new chat says what is still open."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "So the plan is: where things are and who to call. No numbers or passwords."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records",
+            [
+              "Plan — where things are",
+              "Where the papers are, and who to call",
+              "No account numbers, ID numbers or passwords",
+              "Still open: beneficiary review, the walkthrough, 9 of 15 photo albums"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What does our family records plan cover, and what's not done yet?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "Where the family's important papers are and who to call, so anyone in the family can find them, with no account numbers, ID numbers or passwords."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Every paper on the list is located.",
+      "h2": "Three things are still open.",
+      "body": [
+        "No account numbers, ID numbers or passwords go in the plan."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Wills, powers of attorney, the deed, titles and certificates are located."
+          ],
+          [
+            "user",
+            "Insurance, retirement and pension papers, the cemetery deed and tax returns too."
+          ],
+          [
+            "user",
+            "So the plan is: where things are and who to call. No numbers or passwords."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the plan before you start.",
+      "h2": "You confirm what done means.",
+      "body": [
+        "Locations and who to call. The beneficiary review is still open."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "So the plan is: where things are and who to call. No numbers or passwords."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records",
+            [
+              "Plan — where things are",
+              "Where the papers are, and who to call",
+              "No account numbers, ID numbers or passwords",
+              "Still open: beneficiary review, the walkthrough, 9 of 15 photo albums"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What does the plan cover?",
+      "h2": "And what isn't done yet?",
+      "body": [
+        "A new chat reads the located papers and the three open items."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What does our family records plan cover, and what's not done yet?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "Where the family's important papers are and who to call, so anyone in the family can find them, with no account numbers, ID numbers or passwords.\nEvery paper on the checklist is located: wills, powers of attorney, deed, titles, certificates, insurance, retirement and pension papers, cemetery deed and tax returns.\nStill open: the beneficiary review, walking the kids through, and 9 of 15 photo albums."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Done has a definition.",
+      "h2": "The open items are still open.",
+      "body": [
+        "Nine of 15 photo albums are still on the list."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What does our family records plan cover, and what's not done yet?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records"
+          ],
+          [
+            "ai",
+            "Where the family's important papers are and who to call, so anyone in the family can find them, with no account numbers, ID numbers or passwords.\nEvery paper on the checklist is located: wills, powers of attorney, deed, titles, certificates, insurance, retirement and pension papers, cemetery deed and tax returns.\nStill open: the beneficiary review, walking the kids through, and 9 of 15 photo albums."
+          ]
+        ]
+      ]
+    }
+  ]
+}

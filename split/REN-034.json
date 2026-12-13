@@ -1,0 +1,190 @@
+{
+  "id": "REN-034",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Medicine cabinet instead of a mirror",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "One small swap needs an empty wall cavity.",
+      "h2": "Check the stud bay before drywall.",
+      "body": [
+        "The mirror-or-cabinet choice touches two records."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "We'd rather have the recessed medicine cabinet."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Open: mirror or medicine cabinet",
+              "Selection: mirror MR-2030-BN",
+              "A recessed 16 x 26 cabinet needs an empty stud bay",
+              "Check it at demolition, before drywall"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we go with the medicine cabinet, what has to be checked and when?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "A recessed 16 x 26 cabinet needs an empty stud bay behind the vanity, checked at demolition before drywall."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "The change shows up at the wall.",
+      "h2": "The records are still a mirror.",
+      "body": [
+        "The stud bay has to be checked at demolition, before drywall."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "At the vanity"
+          ],
+          [
+            "user",
+            "We'd rather have the recessed medicine cabinet."
+          ],
+          [
+            "user",
+            "A recessed 16 x 26 cabinet needs an empty stud bay behind the vanity."
+          ],
+          [
+            "user",
+            "The new GFCI outlet goes at about 42 inches, right of the mirror."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The update",
+      "h1": "Sort the records at the desk.",
+      "h2": "Two of them change together.",
+      "body": [
+        "The open choice, and the mirror selection MR-2030-BN."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "We'd rather have the recessed medicine cabinet."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Open: mirror or medicine cabinet",
+              "Selection: mirror MR-2030-BN",
+              "A recessed 16 x 26 cabinet needs an empty stud bay",
+              "Check it at demolition, before drywall"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What has to be checked, and when?",
+      "h2": "The bay, before drywall.",
+      "body": [
+        "A new chat reads the cabinet size, the outlet and the light height."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we go with the medicine cabinet, what has to be checked and when?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "A recessed 16 x 26 cabinet needs an empty stud bay behind the vanity, checked at demolition before drywall.\nThe new GFCI outlet goes at about 42 inches to the right of the mirror, and the vanity light at about 78 inches.\nRecords to update: Open: mirror or medicine cabinet and Selection: mirror MR-2030-BN."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The choice matches the wall.",
+      "h2": "Both records are confirmed.",
+      "body": [
+        "The open choice and the mirror selection are confirmed together."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Consistent again"
+          ],
+          [
+            "user",
+            "We'd rather have the recessed medicine cabinet."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Open: mirror or medicine cabinet",
+              "Selection: mirror MR-2030-BN",
+              "A recessed 16 x 26 cabinet needs an empty stud bay",
+              "Check it at demolition, before drywall"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    }
+  ]
+}

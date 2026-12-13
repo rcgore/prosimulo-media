@@ -1,0 +1,180 @@
+{
+  "id": "HOB-011",
+  "item": "Vegetable Garden Log",
+  "link": "prosimulo.ai/vegetable-garden",
+  "title": "The 2027 season, before ordering seed",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Most gardens start in the catalog.",
+      "h2": "Plan the season first.",
+      "body": [
+        "Save February through October. A new chat walks it month by month."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final plan for 2027, February through October."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "Plan — 2027 season roadmap",
+              "Seed order by February 1, after leftover seed and Brandywine",
+              "Tomatoes and peppers under lights about March 6",
+              "Transplant late April, after the April 20 average last frost"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Walk me through the 2027 garden plan, month by month."
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "By February 1: the seed order, after checking leftover seed and deciding on Brandywine.\nAbout March 6: start tomatoes and peppers under lights.\nEarly April: cut the rye in beds 1–5.\nApril 20–29: harden off.\nLate April: transplant, with tomatoes off beds 4–5.\nAt planting: row cover on the zucchini.\nEarly July: garlic harvest and a second zucchini round.\nOctober: garlic and cover crop again."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The seed order is February 1.",
+      "h2": "Brandywine is still a decision.",
+      "body": [
+        "Lights in March, rye in early April, transplant after April 20."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "By February 1: place the seed order. Check leftover seed first."
+          ],
+          [
+            "user",
+            "October: plant garlic and sow the cover crop again."
+          ],
+          [
+            "user",
+            "Final plan for 2027, February through October."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the season before you order.",
+      "h2": "You confirm the final year.",
+      "body": [
+        "From the seed order through garlic and cover crop in October."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final plan for 2027, February through October."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "Plan — 2027 season roadmap",
+              "Seed order by February 1, after leftover seed and Brandywine",
+              "Tomatoes and peppers under lights about March 6",
+              "Transplant late April, after the April 20 average last frost"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Walk 2027, month by month.",
+      "h2": "The order is already saved.",
+      "body": [
+        "A new chat starts at the February seed order and ends in October."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Walk me through the 2027 garden plan, month by month."
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "By February 1: the seed order, after checking leftover seed and deciding on Brandywine.\nAbout March 6: start tomatoes and peppers under lights.\nEarly April: cut the rye in beds 1–5.\nApril 20–29: harden off.\nLate April: transplant, with tomatoes off beds 4–5.\nAt planting: row cover on the zucchini.\nEarly July: garlic harvest and a second zucchini round.\nOctober: garlic and cover crop again."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The year outlived the planning chat.",
+      "h2": "Order seed from the plan.",
+      "body": [
+        "February 1 is still the seed order when you ask again."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Walk me through the 2027 garden plan, month by month."
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "By February 1: the seed order, after checking leftover seed and deciding on Brandywine.\nAbout March 6: start tomatoes and peppers under lights.\nEarly April: cut the rye in beds 1–5.\nApril 20–29: harden off.\nLate April: transplant, with tomatoes off beds 4–5.\nAt planting: row cover on the zucchini.\nEarly July: garlic harvest and a second zucchini round.\nOctober: garlic and cover crop again."
+          ]
+        ]
+      ]
+    }
+  ]
+}

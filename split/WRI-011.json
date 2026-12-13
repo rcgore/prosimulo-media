@@ -1,0 +1,180 @@
+{
+  "id": "WRI-011",
+  "item": "The Lighthouse Keeper's Daughter — Series Bible",
+  "link": "prosimulo.ai/series-bible",
+  "title": "The book, mapped before revising",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Revising without a map.",
+      "h2": "Chapter 14 fights chapter 3.",
+      "body": [
+        "Save the three parts. A new chat reads the book part by part."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final: three parts, 22 chapters, 1898–1912."
+          ],
+          [
+            "review",
+            "Ready to save to The Lighthouse Keeper's Daughter — Series Bible",
+            [
+              "Plan — the book's structure",
+              "Three parts, 22 chapters, 1898–1912",
+              "Part 1, chapters 1–7: Nora learns the light",
+              "Part 3 ends with her appointment as acting keeper"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Give me the book's structure, part by part."
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "Part 1, chapters 1–7, 1898–1903: Nora learns the light, from the November storm to the wreck of the Abigail Ross."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Twenty-two chapters, three parts.",
+      "h2": "1898 to 1912.",
+      "body": [
+        "Nora learns the light, carries it, then fights for Gull Rock."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Part 1 runs from the November storm to the wreck of the Abigail Ross."
+          ],
+          [
+            "user",
+            "Part 2: she carries the light until the Board names Walter Grange keeper."
+          ],
+          [
+            "user",
+            "Final: three parts, 22 chapters, 1898–1912."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the structure before revising.",
+      "h2": "You confirm the final map.",
+      "body": [
+        "Parts, chapter ranges and years, from the storm to acting keeper."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final: three parts, 22 chapters, 1898–1912."
+          ],
+          [
+            "review",
+            "Ready to save to The Lighthouse Keeper's Daughter — Series Bible",
+            [
+              "Plan — the book's structure",
+              "Three parts, 22 chapters, 1898–1912",
+              "Part 1, chapters 1–7: Nora learns the light",
+              "Part 3 ends with her appointment as acting keeper"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to The Lighthouse Keeper's Daughter — Series Bible"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Give me the structure, part by part.",
+      "h2": "The map is already saved.",
+      "body": [
+        "A new chat reads Part 1, Part 2 and Part 3 in order."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Give me the book's structure, part by part."
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "Part 1, chapters 1–7, 1898–1903: Nora learns the light, from the November storm to the wreck of the Abigail Ross.\nPart 2, chapters 8–14, 1903–1909: she carries the light as her father fails, until the Board names Walter Grange keeper.\nPart 3, chapters 15–22, 1909–1912: Nora under a new keeper and the fight for Gull Rock, from the dark light and the inquiry to her appointment as acting keeper."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The map outlived the drafting chat.",
+      "h2": "Revise from it.",
+      "body": [
+        "Chapter 14 still sits in Part 2, 1903 to 1909."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Give me the book's structure, part by part."
+          ],
+          [
+            "got",
+            "Retrieved from The Lighthouse Keeper's Daughter — Series Bible"
+          ],
+          [
+            "ai",
+            "Part 1, chapters 1–7, 1898–1903: Nora learns the light, from the November storm to the wreck of the Abigail Ross.\nPart 2, chapters 8–14, 1903–1909: she carries the light as her father fails, until the Board names Walter Grange keeper.\nPart 3, chapters 15–22, 1909–1912: Nora under a new keeper and the fight for Gull Rock, from the dark light and the inquiry to her appointment as acting keeper."
+          ]
+        ]
+      ]
+    }
+  ]
+}

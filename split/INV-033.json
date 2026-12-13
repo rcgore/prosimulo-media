@@ -1,0 +1,210 @@
+{
+  "id": "INV-033",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "A burst pipe in Bedroom 3",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "Water damage in one room.",
+      "h2": "What's on the list for it?",
+      "body": [
+        "Photograph the note, confirm the Bedroom 3 list, and ask again later."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "BEDROOM 3",
+            [
+              "Pipe burst, January 10",
+              "11 items worth $7,760",
+              "Bed $1,800, reading chair $1,100",
+              "Desk $900, bookcase $800, rug $600"
+            ]
+          ],
+          [
+            "user",
+            "It's January 10. A pipe burst in Bedroom 3."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "11 Bedroom 3 items that were damaged",
+              "Bed, reading chair, desk, bookcase, bedding",
+              "Shades, rug, nightstand and smaller items",
+              "Listed value $7,760"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Bedroom 3 had water damage. What's on the list for that room?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Bedroom 3 has 11 items worth $7,760: the upholstered bed ($1,800), the new reading chair ($1,100, with a purchase price and delivery photo), the desk or vanity ($900), the bookcase ($800), bedding ($700), the two shades ($700, likely part of the house), the rug ($600), nightstand ($500) and smaller items."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "A pipe burst in Bedroom 3.",
+      "h2": "The list is back at the house.",
+      "body": [
+        "Eleven items, from the bed at $1,800 to the smaller pieces."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "January 10"
+          ],
+          [
+            "user",
+            "It's January 10. A pipe burst in Bedroom 3."
+          ],
+          [
+            "user",
+            "Bedroom 3 has 11 items worth $7,760."
+          ],
+          [
+            "user",
+            "The two shades are likely part of the house."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Take a picture",
+      "label": "The update",
+      "h1": "Photograph the room list.",
+      "h2": "Confirm the damaged items.",
+      "body": [
+        "Eleven Bedroom 3 records, $7,760, wait for your confirm."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "BEDROOM 3",
+            [
+              "Pipe burst, January 10",
+              "11 items worth $7,760",
+              "Bed $1,800, reading chair $1,100",
+              "Desk $900, bookcase $800, rug $600"
+            ]
+          ],
+          [
+            "user",
+            "It's January 10. A pipe burst in Bedroom 3."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "11 Bedroom 3 items that were damaged",
+              "Bed, reading chair, desk, bookcase, bedding",
+              "Shades, rug, nightstand and smaller items",
+              "Listed value $7,760"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What's on the list for that room?",
+      "h2": "Eleven items, $7,760.",
+      "body": [
+        "The new chat reads the bed, the chair, the desk and the rest."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Bedroom 3 had water damage. What's on the list for that room?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "Bedroom 3 has 11 items worth $7,760: the upholstered bed ($1,800), the new reading chair ($1,100, with a purchase price and delivery photo), the desk or vanity ($900), the bookcase ($800), bedding ($700), the two shades ($700, likely part of the house), the rug ($600), nightstand ($500) and smaller items.\nRecords to update: the Bedroom 3 items that were damaged."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The room list is consistent.",
+      "h2": "Every damaged item is named.",
+      "body": [
+        "The eleven Bedroom 3 records are confirmed together."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Consistent again"
+          ],
+          [
+            "user",
+            "It's January 10. A pipe burst in Bedroom 3."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "11 Bedroom 3 items that were damaged",
+              "Bed, reading chair, desk, bookcase, bedding",
+              "Shades, rug, nightstand and smaller items",
+              "Listed value $7,760"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    }
+  ]
+}

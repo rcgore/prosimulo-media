@@ -1,0 +1,232 @@
+{
+  "id": "BIZ-036",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "Dropping Google AI",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "Ending a test changes the plan.",
+      "h2": "The Google AI test stops.",
+      "body": [
+        "The campaign decision is the record. The test spent $30,000."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Stopping the Google AI test."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Campaign Investment Decision — Google AI $9,000. The test stops.",
+              "Carry-On Decision Guide: $30,000 spent, 318 orders",
+              "$94.34 CAC and 4.49 ROAS",
+              "Work Trip Ready gives Google AI $9,000"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What was the Google AI test, and what did it show?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The Carry-On Decision Guide test: $30,000 spent, 318 orders, $94.34 CAC and 4.49 ROAS."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "318 orders, $94.34 to acquire one.",
+      "h2": "The social ads cost less.",
+      "body": [
+        "Work Trip Ready still assigns Google AI $9,000."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What changed"
+          ],
+          [
+            "user",
+            "The test converted well enough to justify more testing."
+          ],
+          [
+            "user",
+            "It cost more to acquire a customer than the social demonstration campaigns."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The change"
+          ],
+          [
+            "user",
+            "Stopping the Google AI test."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The update",
+      "h1": "Decided in the planning chat.",
+      "h2": "One record stops the test.",
+      "body": [
+        "The campaign investment decision, after you confirm."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Stopping the Google AI test."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Ready to save"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Campaign Investment Decision — Google AI $9,000. The test stops.",
+              "Carry-On Decision Guide: $30,000 spent, 318 orders",
+              "$94.34 CAC and 4.49 ROAS",
+              "Work Trip Ready gives Google AI $9,000"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "What did the Google AI test show?",
+      "h2": "Good enough, and expensive.",
+      "body": [
+        "A new chat reads the orders, the CAC, the ROAS and the $9,000."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "Stopping the Google AI test."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What was the Google AI test, and what did it show?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The Carry-On Decision Guide test: $30,000 spent, 318 orders, $94.34 CAC and 4.49 ROAS.\nIt converted well enough to justify more testing but cost more to acquire than the social demonstration campaigns.\nWork Trip Ready gives Google AI $9,000.\nRecords to update: the Campaign Investment Decision."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The decision matches the stop.",
+      "h2": "The test's numbers stay with it.",
+      "body": [
+        "Ask what the test showed: 318 orders, a $94.34 CAC and 4.49 ROAS."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The update"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Campaign Investment Decision — Google AI $9,000. The test stops.",
+              "Carry-On Decision Guide: $30,000 spent, 318 orders",
+              "$94.34 CAC and 4.49 ROAS",
+              "Work Trip Ready gives Google AI $9,000"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What was the Google AI test, and what did it show?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "The Carry-On Decision Guide test: $30,000 spent, 318 orders, $94.34 CAC and 4.49 ROAS.\nIt converted well enough to justify more testing but cost more to acquire than the social demonstration campaigns.\nWork Trip Ready gives Google AI $9,000.\nRecords to update: the Campaign Investment Decision."
+          ]
+        ]
+      ]
+    }
+  ]
+}

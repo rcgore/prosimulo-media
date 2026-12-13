@@ -1,0 +1,176 @@
+{
+  "id": "HOB-032",
+  "item": "Vegetable Garden Log",
+  "link": "prosimulo.ai/vegetable-garden",
+  "title": "A late frost",
+  "slides": [
+    {
+      "template": "Phone in hand",
+      "h1": "A late frost moves the whole spring.",
+      "h2": "April 28 is transplant week.",
+      "body": [
+        "The season roadmap is the record the forecast touches."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "It's April 25. Frost is forecast for April 28."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "Plan — 2027 season roadmap",
+              "Transplant in late April, after the April 20 average last frost",
+              "Hardening off is April 20–29",
+              "Last year's last frost was April 17"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If frost hits April 28, what's affected?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "The plan is to transplant in late April, after the April 20 average last frost, following hardening off April 20–29."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The plan says late April.",
+      "h2": "That is transplant week.",
+      "body": [
+        "Last year's last frost was April 17. This forecast is April 28."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "The plan transplants in late April, after April 20."
+          ],
+          [
+            "user",
+            "Hardening off runs April 20–29."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The news",
+      "h1": "The forecast, in the garden.",
+      "h2": "April 25.",
+      "body": [
+        "April 28 falls on the week the plan says to transplant."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "April 25"
+          ],
+          [
+            "user",
+            "It's April 25. Frost is forecast for April 28."
+          ],
+          [
+            "user",
+            "A frost on April 28 would fall right at transplant time."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "If frost hits April 28, what's affected?",
+      "h2": "The transplant, not the seed order.",
+      "body": [
+        "A new chat reads the roadmap and last year's frost date."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If frost hits April 28, what's affected?"
+          ],
+          [
+            "got",
+            "Retrieved from Vegetable Garden Log"
+          ],
+          [
+            "ai",
+            "The plan is to transplant in late April, after the April 20 average last frost, following hardening off April 20–29.\nLast year's last frost was April 17.\nA frost on April 28 would fall right at transplant time.\nRecords to update: Plan — 2027 season roadmap."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The roadmap carries the frost.",
+      "h2": "One record, confirmed.",
+      "body": [
+        "The 2027 season plan is the record you confirmed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Consistent again"
+          ],
+          [
+            "user",
+            "It's April 25. Frost is forecast for April 28."
+          ],
+          [
+            "review",
+            "Ready to save to Vegetable Garden Log",
+            [
+              "Plan — 2027 season roadmap",
+              "Transplant in late April, after the April 20 average last frost",
+              "Hardening off is April 20–29",
+              "Last year's last frost was April 17"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Vegetable Garden Log"
+          ]
+        ]
+      ]
+    }
+  ]
+}

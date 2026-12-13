@@ -1,0 +1,180 @@
+{
+  "id": "FRE-011",
+  "item": "Cedar & Pine",
+  "link": "prosimulo.ai/cedar-pine",
+  "title": "The project, mapped at kickoff",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Every scope fight starts unmapped.",
+      "h2": "Map the project at kickoff.",
+      "body": [
+        "Save scope, rounds, fee and timeline. A new chat reads them back."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final: scope, two rounds, fee, timeline, exclusions."
+          ],
+          [
+            "review",
+            "Ready to save to Cedar & Pine",
+            [
+              "Plan — project kickoff",
+              "Logo, palette, 6 product labels, storefront sign",
+              "Two revision rounds each, $6,800",
+              "Excluded: website, social templates, photography, printing"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cedar & Pine"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Walk me through the project plan: scope, rounds, timeline and how changes work."
+          ],
+          [
+            "got",
+            "Retrieved from Cedar & Pine"
+          ],
+          [
+            "ai",
+            "Scope: new logo, color palette, labels for 6 packaged products and storefront sign artwork, with two revision rounds each, for $6,800."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Scope, rounds, fee, timeline.",
+      "h2": "And what is not included.",
+      "body": [
+        "Website, social templates, photography and printing are out."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Kickoff August 21, logo September 23, final files December 11."
+          ],
+          [
+            "user",
+            "Out-of-scope work needs a written quote and email approval before it starts."
+          ],
+          [
+            "user",
+            "Final: scope, two rounds, fee, timeline, exclusions."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the kickoff plan.",
+      "h2": "You confirm before the work starts.",
+      "body": [
+        "Two revision rounds each, for $6,800."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final: scope, two rounds, fee, timeline, exclusions."
+          ],
+          [
+            "review",
+            "Ready to save to Cedar & Pine",
+            [
+              "Plan — project kickoff",
+              "Logo, palette, 6 product labels, storefront sign",
+              "Two revision rounds each, $6,800",
+              "Excluded: website, social templates, photography, printing"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Cedar & Pine"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Walk the plan.",
+      "h2": "Scope, rounds, timeline, changes.",
+      "body": [
+        "A new chat reads what is in, what is out, and how a change gets approved."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Walk me through the project plan: scope, rounds, timeline and how changes work."
+          ],
+          [
+            "got",
+            "Retrieved from Cedar & Pine"
+          ],
+          [
+            "ai",
+            "Scope: new logo, color palette, labels for 6 packaged products and storefront sign artwork, with two revision rounds each, for $6,800.\nExcluded: website, social templates, photography and printing.\nTimeline: kickoff August 21, logo September 23, palette September 30, labels November 4, sign artwork December 4, final files December 11.\nChanges: anything out of scope gets a written quote, work starts only after email approval, and approved changes are billed with the final balance."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The kickoff plan outlived the chat.",
+      "h2": "Start the work from it.",
+      "body": [
+        "The timeline still runs from August 21 to December 11."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Walk me through the project plan: scope, rounds, timeline and how changes work."
+          ],
+          [
+            "got",
+            "Retrieved from Cedar & Pine"
+          ],
+          [
+            "ai",
+            "Scope: new logo, color palette, labels for 6 packaged products and storefront sign artwork, with two revision rounds each, for $6,800.\nExcluded: website, social templates, photography and printing.\nTimeline: kickoff August 21, logo September 23, palette September 30, labels November 4, sign artwork December 4, final files December 11.\nChanges: anything out of scope gets a written quote, work starts only after email approval, and approved changes are billed with the final balance."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "STU-035",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "Ochoa's page is wrong",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "One page number, three footnotes.",
+      "h2": "The record still says 161.",
+      "body": [
+        "The note says 163. The saved page is still to confirm."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Ochoa's quote is on 163, not 161."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Quote — Ochoa, p. 161",
+              "Open: confirm Ochoa page number",
+              "A paraphrase in section 4, not a quote",
+              "Page still to confirm. Section 4 isn't drafted, so no footnote is counted"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where do I cite Ochoa?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "In section 4, as a paraphrase, not a quote: the wheat price rise after 1937 explains most farm recovery."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "It is a paraphrase, not a quote.",
+      "h2": "Section 4 isn't written yet.",
+      "body": [
+        "No Ochoa footnote is counted until that section is drafted."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What changed"
+          ],
+          [
+            "user",
+            "Section 4 paraphrases Ochoa: the wheat price rise after 1937 explains most farm recovery."
+          ],
+          [
+            "user",
+            "Section 4 isn't drafted, so no Ochoa footnote is counted yet."
+          ],
+          [
+            "user",
+            "Ochoa's quote is on 163, not 161."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The update",
+      "h1": "Decided at the desk.",
+      "h2": "Two records hold the page.",
+      "body": [
+        "The Ochoa quote record and the open item to confirm the page."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Ochoa's quote is on 163, not 161."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Quote — Ochoa, p. 161",
+              "Open: confirm Ochoa page number",
+              "A paraphrase in section 4, not a quote",
+              "Page still to confirm. Section 4 isn't drafted, so no footnote is counted"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Where do I cite Ochoa?",
+      "h2": "Section 4, page still open.",
+      "body": [
+        "A new chat says paraphrase, not quote, and that the page is unconfirmed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where do I cite Ochoa?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "In section 4, as a paraphrase, not a quote: the wheat price rise after 1937 explains most farm recovery.\nThe page number is still to confirm.\nSection 4 isn't drafted yet, so no Ochoa footnote is counted.\nRecords to update: Quote — Ochoa, p. 161 and Open: confirm Ochoa page number."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Both records still say unconfirmed.",
+      "h2": "163 is not saved as fact.",
+      "body": [
+        "The quote record and the open page check are confirmed as they stand."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Consistent again"
+          ],
+          [
+            "user",
+            "Ochoa's quote is on 163, not 161."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Quote — Ochoa, p. 161",
+              "Open: confirm Ochoa page number",
+              "A paraphrase in section 4, not a quote",
+              "Page still to confirm. Section 4 isn't drafted, so no footnote is counted"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    }
+  ]
+}

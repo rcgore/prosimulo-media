@@ -1,0 +1,180 @@
+{
+  "id": "INV-012",
+  "item": "Home Furnishings",
+  "link": "prosimulo.ai/home-inventory",
+  "title": "Filling the gaps",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Your inventory is done. Now make it hold up.",
+      "h2": "Close-ups first, then receipts.",
+      "body": [
+        "Save the gap list. A new chat says what is first."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final plan: close-ups for the big guesses, find receipts, count the collections."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Plan — strengthen the inventory",
+              "Close-ups for closet cabinetry, wine racking, office cabinetry, shoes",
+              "Receipts since 2020, then count the collections",
+              "Wine, the car and jewelry are not in it"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's our plan to firm up the inventory, and what's first?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "In order: (1) close-up photos and paperwork for the four biggest low-confidence items: the closet cabinetry, wine racking, office cabinetry and shoe collection; (2) receipts for the Great Room sofa, armchairs and anything bought since 2020; (3) count the collections never verified (shoes, handbags, books, glassware); (4) settle the one 'verify' item with the insurer; (5) save every purchase, sale or move the same day."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The big guesses are still guesses.",
+      "h2": "Receipts and counts are open.",
+      "body": [
+        "Closet cabinetry, wine racking, office cabinetry and the shoes."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Four biggest low-confidence items need close-ups and any paperwork."
+          ],
+          [
+            "user",
+            "Settle the one verify item with the insurer."
+          ],
+          [
+            "user",
+            "Final plan: close-ups for the big guesses, find receipts, count the collections."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the order of the work.",
+      "h2": "You confirm it before you start.",
+      "body": [
+        "Close-ups first. Receipts, counts and the verify item follow."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Final plan: close-ups for the big guesses, find receipts, count the collections."
+          ],
+          [
+            "review",
+            "Ready to save to Home Furnishings",
+            [
+              "Plan — strengthen the inventory",
+              "Close-ups for closet cabinetry, wine racking, office cabinetry, shoes",
+              "Receipts since 2020, then count the collections",
+              "Wine, the car and jewelry are not in it"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Home Furnishings"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Firming it up",
+      "h1": "What's first on the gap list?",
+      "h2": "Worked out at the desk.",
+      "body": [
+        "A new chat starts with the four biggest low-confidence items."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's our plan to firm up the inventory, and what's first?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "In order: (1) close-up photos and paperwork for the four biggest low-confidence items: the closet cabinetry, wine racking, office cabinetry and shoe collection; (2) receipts for the Great Room sofa, armchairs and anything bought since 2020; (3) count the collections never verified (shoes, handbags, books, glassware); (4) settle the one 'verify' item with the insurer; (5) save every purchase, sale or move the same day.\nNot in it: wine, the car, jewelry."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "What's first",
+      "h1": "What's first stays in that chat.",
+      "h2": "Still at the desk.",
+      "body": [
+        "Close-ups of the four big items are still step 1."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's our plan to firm up the inventory, and what's first?"
+          ],
+          [
+            "got",
+            "Retrieved from Home Furnishings"
+          ],
+          [
+            "ai",
+            "In order: (1) close-up photos and paperwork for the four biggest low-confidence items: the closet cabinetry, wine racking, office cabinetry and shoe collection; (2) receipts for the Great Room sofa, armchairs and anything bought since 2020; (3) count the collections never verified (shoes, handbags, books, glassware); (4) settle the one 'verify' item with the insurer; (5) save every purchase, sale or move the same day.\nNot in it: wine, the car, jewelry."
+          ]
+        ]
+      ]
+    }
+  ]
+}

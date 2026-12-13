@@ -1,0 +1,180 @@
+{
+  "id": "REN-012",
+  "item": "Upstairs Bathroom Remodel",
+  "link": "prosimulo.ai/bathroom-remodel",
+  "title": "Comparing bids the right way",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "The lowest bid isn't cheapest.",
+      "h2": "Not if it leaves things out.",
+      "body": [
+        "Save the comparison. A new chat says why Brookside won."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Line up all three bids by what they include."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Plan — comparing the bids",
+              "Brookside $24,600, whole scope, December start",
+              "Ace $21,400, excludes permit, membrane and electrical",
+              "Hartwell $27,900, earliest start in February"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Why did we pick Brookside over the cheaper bid?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Brookside, at $24,600, covered the whole scope: permit, waterproofing membrane and electrical, and it could start in December."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Three bids, three scopes.",
+      "h2": "The cheap one leaves work out.",
+      "body": [
+        "Ace is $21,400 before an estimated $3,500 or more to add."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Line up all three bids by what they include."
+          ],
+          [
+            "user",
+            "Ace excludes the permit, the membrane and all electrical."
+          ],
+          [
+            "user",
+            "Line up all three bids by what they include."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the comparison, not the first take.",
+      "h2": "You confirm the final read.",
+      "body": [
+        "Brookside covers the whole scope and can start in December."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Line up all three bids by what they include."
+          ],
+          [
+            "review",
+            "Ready to save to Upstairs Bathroom Remodel",
+            [
+              "Plan — comparing the bids",
+              "Brookside $24,600, whole scope, December start",
+              "Ace $21,400, excludes permit, membrane and electrical",
+              "Hartwell $27,900, earliest start in February"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Upstairs Bathroom Remodel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Why Brookside, not the cheaper bid?",
+      "h2": "The scope is the difference.",
+      "body": [
+        "A new chat lines up Brookside, Ace and Hartwell."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Why did we pick Brookside over the cheaper bid?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Brookside, at $24,600, covered the whole scope: permit, waterproofing membrane and electrical, and it could start in December.\nAce was $21,400 but excluded the permit, membrane and all electrical, an estimated $3,500 or more to add.\nHartwell was the highest, $27,900, with the earliest start in February."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The comparison outlived the chat.",
+      "h2": "Use it when the next bid arrives.",
+      "body": [
+        "Brookside at $24,600 still covers what Ace left out."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Why did we pick Brookside over the cheaper bid?"
+          ],
+          [
+            "got",
+            "Retrieved from Upstairs Bathroom Remodel"
+          ],
+          [
+            "ai",
+            "Brookside, at $24,600, covered the whole scope: permit, waterproofing membrane and electrical, and it could start in December.\nAce was $21,400 but excluded the permit, membrane and all electrical, an estimated $3,500 or more to add.\nHartwell was the highest, $27,900, with the earliest start in February."
+          ]
+        ]
+      ]
+    }
+  ]
+}

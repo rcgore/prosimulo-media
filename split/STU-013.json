@@ -1,0 +1,180 @@
+{
+  "id": "STU-013",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "The research question to the thesis",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "A question became a thesis.",
+      "h2": "It took three versions.",
+      "body": [
+        "Save the path. A new chat walks from the question to November 19."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Question, then three thesis versions."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Plan — from question to thesis",
+              "Lakeview County, 1935–1940: programs or markets",
+              "Version 1 was too broad. The final went in November 19",
+              "Three points: demonstration, payments and local buy-in"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How did I get from my research question to my thesis?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "You started with a question: in Lakeview County, 1935–1940, did federal programs or market forces change farming faster?"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The question was programs or markets.",
+      "h2": "The first answer was too broad.",
+      "body": [
+        "Lakeview County, 1935 to 1940. The final thesis went in a day early."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Version 1 was too broad. Rain did most of the work after 1939."
+          ],
+          [
+            "user",
+            "Version 2 named the county but didn't say compared with what."
+          ],
+          [
+            "user",
+            "Question, then three thesis versions."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "Saving it",
+      "h1": "Save the path, not the first draft.",
+      "h2": "You confirm the final thesis.",
+      "body": [
+        "Demonstration, payments and local buy-in."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Question, then three thesis versions."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Plan — from question to thesis",
+              "Lakeview County, 1935–1940: programs or markets",
+              "Version 1 was too broad. The final went in November 19",
+              "Three points: demonstration, payments and local buy-in"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "How did the question become the thesis?",
+      "h2": "The versions are saved.",
+      "body": [
+        "A new chat reads version 1, version 2 and the November 19 thesis."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How did I get from my research question to my thesis?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "You started with a question: in Lakeview County, 1935–1940, did federal programs or market forces change farming faster?\nVersion 1, \"Federal programs ended the Dust Bowl,\" was too broad; rain did most of the work after 1939. Version 2 narrowed to the county but didn't say compared with what.\nThe final thesis went in a day early, November 19: programs changed practice faster than markets did, with three points: demonstration, payments and local buy-in."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The path outlived the drafting chat.",
+      "h2": "Start the defense from it.",
+      "body": [
+        "The three points are still demonstration, payments and local buy-in."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "How did I get from my research question to my thesis?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "You started with a question: in Lakeview County, 1935–1940, did federal programs or market forces change farming faster?\nVersion 1, \"Federal programs ended the Dust Bowl,\" was too broad; rain did most of the work after 1939. Version 2 narrowed to the county but didn't say compared with what.\nThe final thesis went in a day early, November 19: programs changed practice faster than markets did, with three points: demonstration, payments and local buy-in."
+          ]
+        ]
+      ]
+    }
+  ]
+}

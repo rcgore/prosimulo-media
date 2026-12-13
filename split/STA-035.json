@@ -1,0 +1,190 @@
+{
+  "id": "STA-035",
+  "item": "Harbor Lane Studio LLC",
+  "link": "prosimulo.ai/harbor-lane",
+  "title": "Raising the half-day rate",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "One price change, every proposal.",
+      "h2": "The half day goes to $750.",
+      "body": [
+        "Pricing and the lead pipeline both still name $650."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Half-day goes to $750."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Pricing",
+              "Lead pipeline",
+              "Harbor Wine Cellars is a $650 half day",
+              "Pier 9's second $650 half-day shoot is November 30"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which proposals and clients are on the old rate?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Harbor Wine Cellars' proposal is a $650 half day."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Two proposals are still at $650.",
+      "h2": "One booking is November 30.",
+      "body": [
+        "Seaside Grill is a full day at $1,150, not a half day."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What changed"
+          ],
+          [
+            "user",
+            "Seaside Grill's $1,150 is a full day."
+          ],
+          [
+            "user",
+            "The brand kit change honored proposals already out. This one has no rule yet."
+          ],
+          [
+            "user",
+            "Half-day goes to $750."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The update",
+      "h1": "Her decision, at the laptop.",
+      "h2": "Two records carry the rate.",
+      "body": [
+        "Pricing, and the lead pipeline with the open proposals."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Half-day goes to $750."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Pricing",
+              "Lead pipeline",
+              "Harbor Wine Cellars is a $650 half day",
+              "Pier 9's second $650 half-day shoot is November 30"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Who is still on the old rate?",
+      "h2": "Two half days, one full day.",
+      "body": [
+        "A new chat names Harbor Wine Cellars, Pier 9 and Seaside Grill."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Which proposals and clients are on the old rate?"
+          ],
+          [
+            "got",
+            "Retrieved from Harbor Lane Studio LLC"
+          ],
+          [
+            "ai",
+            "Harbor Wine Cellars' proposal is a $650 half day.\nPier 9's second $650 half-day shoot is booked for November 30.\nSeaside Grill's $1,150 is a full day.\nYour brand kit change honored existing proposals; your records don't set a rule for this one.\nRecords to update: Pricing and Lead pipeline."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Pricing and the pipeline agree.",
+      "h2": "The new half day is $750.",
+      "body": [
+        "Both records are confirmed with the rate change."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Consistent again"
+          ],
+          [
+            "user",
+            "Half-day goes to $750."
+          ],
+          [
+            "review",
+            "Ready to save to Harbor Lane Studio LLC",
+            [
+              "Pricing",
+              "Lead pipeline",
+              "Harbor Wine Cellars is a $650 half day",
+              "Pier 9's second $650 half-day shoot is November 30"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Harbor Lane Studio LLC"
+          ]
+        ]
+      ]
+    }
+  ]
+}

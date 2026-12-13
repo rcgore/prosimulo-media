@@ -1,0 +1,200 @@
+{
+  "id": "FAM-032",
+  "item": "Family Records — Where Things Are",
+  "link": "prosimulo.ai/family-records",
+  "title": "Moving the fireproof box",
+  "slides": [
+    {
+      "template": "Take a picture",
+      "h1": "The box moved.",
+      "h2": "Every office-closet note is wrong.",
+      "body": [
+        "Photograph the new spot. Four records still say the office closet."
+      ],
+      "screens": [
+        [
+          [
+            "doc",
+            "FIREPROOF BOX",
+            [
+              "Moved to the basement storage room",
+              "Was in the office closet",
+              "Deed, car titles, will copies",
+              "Birth certificates and discharge papers"
+            ]
+          ],
+          [
+            "user",
+            "We moved the fireproof box to the basement storage room."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records — Where Things Are",
+            [
+              "Fireproof box — what's inside",
+              "House deed",
+              "Where to start in an emergency",
+              "Plan — walking the kids through this Item"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records — Where Things Are"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we move the fireproof box to the basement, which records need to change?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records — Where Things Are"
+          ],
+          [
+            "ai",
+            "The office closet location appears in Fireproof box — what's inside, House deed, Where to start in an emergency and the walkthrough plan."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The situation",
+      "h1": "Basement storage room now.",
+      "h2": "The notes say office closet.",
+      "body": [
+        "Deed, emergency start and the walkthrough plan all name the old spot."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The move"
+          ],
+          [
+            "user",
+            "We moved the fireproof box to the basement storage room."
+          ],
+          [
+            "user",
+            "The office closet is named on the deed, the emergency note and the walkthrough."
+          ],
+          [
+            "user",
+            "The box also holds the car titles and the will copies."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The update",
+      "h1": "Sort the records at the desk.",
+      "h2": "Four of them name the spot.",
+      "body": [
+        "The box, the deed, the emergency note and the walkthrough plan."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "We moved the fireproof box to the basement storage room."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records — Where Things Are",
+            [
+              "Fireproof box — what's inside",
+              "House deed",
+              "Where to start in an emergency",
+              "Plan — walking the kids through this Item"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records — Where Things Are"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "Which records still say office closet?",
+      "h2": "Four of them.",
+      "body": [
+        "A new chat names the box, the deed, the emergency note and the plan."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If we move the fireproof box to the basement, which records need to change?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Records — Where Things Are"
+          ],
+          [
+            "ai",
+            "The office closet location appears in Fireproof box — what's inside, House deed, Where to start in an emergency and the walkthrough plan.\nThe box also holds the car titles, birth certificates, discharge papers, Social Security cards, will copies and the second safe deposit key.\nRecords to update: Fireproof box — what's inside, House deed, Where to start in an emergency, and Plan — walking the kids through this Item."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The new spot is on all four.",
+      "h2": "Basement, not the closet.",
+      "body": [
+        "The box, the deed, the emergency note and the plan are confirmed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Consistent again"
+          ],
+          [
+            "user",
+            "We moved the fireproof box to the basement storage room."
+          ],
+          [
+            "review",
+            "Ready to save to Family Records — Where Things Are",
+            [
+              "Fireproof box — what's inside",
+              "House deed",
+              "Where to start in an emergency",
+              "Plan — walking the kids through this Item"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Records — Where Things Are"
+          ]
+        ]
+      ]
+    }
+  ]
+}

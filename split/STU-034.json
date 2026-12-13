@@ -1,0 +1,187 @@
+{
+  "id": "STU-034",
+  "item": "History 210 Research Paper",
+  "link": "prosimulo.ai/history-paper",
+  "title": "Dropping a section",
+  "slides": [
+    {
+      "template": "Laptop",
+      "h1": "Over the page limit.",
+      "h2": "Something has to go.",
+      "body": [
+        "Cutting section 3 touches the outline and the thesis."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Thinking of cutting section 3."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Outline — section 3: local buy-in",
+              "Thesis submitted — local buy-in is one of three points",
+              "April 1936 Gazette editorial and the March 1937 vote, 212 to 41"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's in section 3, and which sources would lose their place?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Section 3 is local buy-in, about 1.5 pages: the April 1936 Gazette editorial against federal programs, and the March 1937 vote, 212 to 41."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "Section 3 is on the block.",
+      "h2": "It is one of three thesis points.",
+      "body": [
+        "The April 1936 editorial and the March 1937 vote, 212 to 41."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What changed"
+          ],
+          [
+            "user",
+            "Section 3 is local buy-in, about 1.5 pages."
+          ],
+          [
+            "user",
+            "Both Gazette issues would lose their place."
+          ],
+          [
+            "user",
+            "Thinking of cutting section 3."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The update",
+      "h1": "Decided at the desk.",
+      "h2": "Two records feel the cut.",
+      "body": [
+        "The section 3 outline and the submitted thesis."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Thinking of cutting section 3."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Outline — section 3: local buy-in",
+              "Thesis submitted — local buy-in is one of three points",
+              "April 1936 Gazette editorial and the March 1937 vote, 212 to 41"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "What is in section 3?",
+      "h2": "And which sources lose their place?",
+      "body": [
+        "A new chat names the Gazette issues and the thesis point."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's in section 3, and which sources would lose their place?"
+          ],
+          [
+            "got",
+            "Retrieved from History 210 Research Paper"
+          ],
+          [
+            "ai",
+            "Section 3 is local buy-in, about 1.5 pages: the April 1936 Gazette editorial against federal programs, and the March 1937 vote, 212 to 41.\nBoth Gazette issues would lose their place, and local buy-in is one of the thesis's three points.\nRecords to update: Outline — section 3 and Thesis submitted."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "The cut is on both records.",
+      "h2": "Outline and thesis agree.",
+      "body": [
+        "Section 3 and the thesis point are confirmed together."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Consistent again"
+          ],
+          [
+            "user",
+            "Thinking of cutting section 3."
+          ],
+          [
+            "review",
+            "Ready to save to History 210 Research Paper",
+            [
+              "Outline — section 3: local buy-in",
+              "Thesis submitted — local buy-in is one of three points",
+              "April 1936 Gazette editorial and the March 1937 vote, 212 to 41"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to History 210 Research Paper"
+          ]
+        ]
+      ]
+    }
+  ]
+}

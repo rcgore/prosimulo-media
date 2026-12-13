@@ -1,0 +1,232 @@
+{
+  "id": "BIZ-014",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "The review checklist",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "One checklist before anything goes live.",
+      "h2": "Claims, brand, platform.",
+      "body": [
+        "Save the review rules. A new chat reads them back before an ad ships."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "Platform, truthfulness, claims."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Checklist — ad review",
+              "Only approved terms: impact-resistant shell, durable construction, designed for repeated travel",
+              "No lifetime, impact-proof or indestructible language",
+              "Copy, image and landing page all compliant"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's our ad review checklist?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Claims: check product facts against current records; only approved terms (impact-resistant shell, durable construction, designed for repeated travel); no lifetime, impact-proof or indestructible language."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "Three kinds of check.",
+      "h2": "Facts, voice, and the platform.",
+      "body": [
+        "Approved terms only. No lifetime, impact-proof or indestructible language."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Planning"
+          ],
+          [
+            "user",
+            "Check product facts against current records."
+          ],
+          [
+            "user",
+            "No imitation of the platform's interface. The destination matches the product."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The plan"
+          ],
+          [
+            "user",
+            "Platform, truthfulness, claims."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "Saving it",
+      "h1": "Save the checklist.",
+      "h2": "You confirm it before the next review.",
+      "body": [
+        "Claims, brand boundaries, and a destination that matches the product."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "Platform, truthfulness, claims."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Ready to save"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Checklist — ad review",
+              "Only approved terms: impact-resistant shell, durable construction, designed for repeated travel",
+              "No lifetime, impact-proof or indestructible language",
+              "Copy, image and landing page all compliant"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "What's our ad review checklist?",
+      "h2": "Asked before anything goes live.",
+      "body": [
+        "A new chat reads claims, brand and platform, in that order."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "Platform, truthfulness, claims."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What's our ad review checklist?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Claims: check product facts against current records; only approved terms (impact-resistant shell, durable construction, designed for repeated travel); no lifetime, impact-proof or indestructible language.\nBrand: tone, positioning and messaging boundaries.\nPlatform: truthful claims; copy, image and landing page all compliant; no imitation of the platform's interface; accurate advertiser identity; a destination that matches the product."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The checklist outlived the chat.",
+      "h2": "Run the next ad through it.",
+      "body": [
+        "The banned words are still lifetime, impact-proof and indestructible."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The update"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "Checklist — ad review",
+              "Only approved terms: impact-resistant shell, durable construction, designed for repeated travel",
+              "No lifetime, impact-proof or indestructible language",
+              "Copy, image and landing page all compliant"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What's our ad review checklist?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Claims: check product facts against current records; only approved terms (impact-resistant shell, durable construction, designed for repeated travel); no lifetime, impact-proof or indestructible language.\nBrand: tone, positioning and messaging boundaries.\nPlatform: truthful claims; copy, image and landing page all compliant; no imitation of the platform's interface; accurate advertiser identity; a destination that matches the product."
+          ]
+        ]
+      ]
+    }
+  ]
+}

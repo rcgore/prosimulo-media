@@ -1,0 +1,186 @@
+{
+  "id": "MOV-032",
+  "item": "Family Move — Spring 2027",
+  "link": "prosimulo.ai/family-move",
+  "title": "The house sells fast",
+  "slides": [
+    {
+      "template": "Phone + laptop",
+      "h1": "The house sold in a week.",
+      "h2": "Now everything is early.",
+      "body": [
+        "An early-April closing touches the dates, the watch, the thermostat and the policy."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "We got an offer with a closing in early April."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Key dates",
+              "House watch after moving out",
+              "Columbus house thermostat plan",
+              "Homeowners insurance — cancel on the closing date, ask about the prorated refund"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The news"
+          ],
+          [
+            "user",
+            "We got an offer with a closing in early April."
+          ],
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the Columbus house closes in early April, what changes in our plan?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Cancel the homeowners policy effective the closing date and ask for the prorated refund."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The situation",
+      "h1": "The move was built around May.",
+      "h2": "The closing just moved up.",
+      "body": [
+        "Buckeye's load date is still May 14. The utilities stay until closing."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The May plan"
+          ],
+          [
+            "user",
+            "The utilities stay on until closing."
+          ],
+          [
+            "user",
+            "The neighbor's weekly checks end at closing."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Phone in hand",
+      "label": "The news",
+      "h1": "The offer, on the phone.",
+      "h2": "Closing in early April.",
+      "body": [
+        "The watch, the thermostat plan and the policy all run to that date."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The offer"
+          ],
+          [
+            "user",
+            "We got an offer with a closing in early April."
+          ],
+          [
+            "user",
+            "Buckeye's load date is still May 14."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "A new chat",
+      "h1": "If closing is early April, what changes?",
+      "h2": "Watch, thermostat, insurance.",
+      "body": [
+        "A new chat reads the four records and the May 14 load date."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "If the Columbus house closes in early April, what changes in our plan?"
+          ],
+          [
+            "got",
+            "Retrieved from Family Move — Spring 2027"
+          ],
+          [
+            "ai",
+            "Cancel the homeowners policy effective the closing date and ask for the prorated refund.\nThe thermostat plan and the neighbor's weekly checks end at closing; the utilities stay on until then.\nBuckeye's load date is still May 14.\nRecords to update: Key dates, House watch after moving out, Columbus house thermostat plan and Homeowners insurance."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Laptop",
+      "label": "The payoff",
+      "h1": "Four records share the new date.",
+      "h2": "May 14 is still the load.",
+      "body": [
+        "Key dates, the watch, the thermostat and the policy are confirmed."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Consistent again"
+          ],
+          [
+            "user",
+            "We got an offer with a closing in early April."
+          ],
+          [
+            "review",
+            "Ready to save to Family Move — Spring 2027",
+            [
+              "Key dates",
+              "House watch after moving out",
+              "Columbus house thermostat plan",
+              "Homeowners insurance — cancel on the closing date, ask about the prorated refund"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Family Move — Spring 2027"
+          ]
+        ]
+      ]
+    }
+  ]
+}

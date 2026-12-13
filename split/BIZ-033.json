@@ -1,0 +1,226 @@
+{
+  "id": "BIZ-033",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "The price changes",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "The Waypoint 38 goes to $395.",
+      "h2": "Say the new price once.",
+      "body": [
+        "The old $375 lives in one product record. Confirm the update."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "New price $395."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "NLT-004 — Waypoint 38 Carry-On",
+              "MSRP $375. Now $395."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where does the $375 price appear in our records?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "In the Waypoint 38 product record: MSRP $375."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "Waypoint 38 is still at $375.",
+      "h2": "The new price is $395.",
+      "body": [
+        "The asset requirements never state a price. The product record does."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What changed"
+          ],
+          [
+            "user",
+            "The Waypoint 38 product record still says MSRP $375."
+          ],
+          [
+            "user",
+            "None of the Work Trip Ready asset requirements state the price."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The change"
+          ],
+          [
+            "user",
+            "New price $395."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The update",
+      "h1": "Decided in the planning chat.",
+      "h2": "One record, NLT-004.",
+      "body": [
+        "The carry-on MSRP moves from $375 to $395 after you confirm."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "New price $395."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Ready to save"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "NLT-004 — Waypoint 38 Carry-On",
+              "MSRP $375. Now $395."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "Where does $375 appear?",
+      "h2": "Only the product record.",
+      "body": [
+        "A new chat finds the price on Waypoint 38, not in the asset rules."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "New price $395."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "Where does the $375 price appear in our records?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "In the Waypoint 38 product record: MSRP $375.\nNone of the Work Trip Ready asset requirements state the price.\nRecords to update: NLT-004."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "One record moves to $395.",
+      "h2": "The chat found only that record.",
+      "body": [
+        "You confirm NLT-004. The answer shows the old $375 lived nowhere else."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The update"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "NLT-004 — Waypoint 38 Carry-On",
+              "MSRP $375. Now $395."
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "Where does the $375 price appear in our records?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "In the Waypoint 38 product record: MSRP $375.\nNone of the Work Trip Ready asset requirements state the price.\nRecords to update: NLT-004."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": "BIZ-035",
+  "item": "Northline Travel",
+  "link": "prosimulo.ai/northline",
+  "title": "A new Brand Lead",
+  "slides": [
+    {
+      "template": "Two monitors",
+      "h1": "The person who owns voice just left.",
+      "h2": "A new Brand Lead starts Monday.",
+      "body": [
+        "Two records name the role and the approval still waiting."
+      ],
+      "screens": [
+        [
+          [
+            "user",
+            "New Brand Lead starts Monday."
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "NLT-045 — Brand Lead Role",
+              "Owns voice, standards and creative principles",
+              "Creative review — final approval pending the corrected assets"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What does the Brand Lead own, and what's waiting on them?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Interpretation of positioning, voice, brand standards and changes to approved creative principles."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The situation",
+      "h1": "Voice, standards, principles.",
+      "h2": "And one approval still open.",
+      "body": [
+        "Work Trip Ready is pending review of the corrected assets."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "What changed"
+          ],
+          [
+            "user",
+            "They own interpretation of positioning, voice and brand standards."
+          ],
+          [
+            "user",
+            "Work Trip Ready's final approval is waiting on the corrected assets."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "The change"
+          ],
+          [
+            "user",
+            "New Brand Lead starts Monday."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The update",
+      "h1": "Entered in the planning chat.",
+      "h2": "Two records, one role.",
+      "body": [
+        "The Brand Lead role and the creative review decision."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The decision"
+          ],
+          [
+            "user",
+            "New Brand Lead starts Monday."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Ready to save"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "NLT-045 — Brand Lead Role",
+              "Owns voice, standards and creative principles",
+              "Creative review — final approval pending the corrected assets"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "A new chat",
+      "h1": "What do they own, and what's waiting?",
+      "h2": "Voice, and one approval.",
+      "body": [
+        "A new chat reads the role and the assets still in review."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "Earlier"
+          ],
+          [
+            "user",
+            "New Brand Lead starts Monday."
+          ]
+        ],
+        [
+          [
+            "tag",
+            "New chat"
+          ],
+          [
+            "user",
+            "What does the Brand Lead own, and what's waiting on them?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Interpretation of positioning, voice, brand standards and changes to approved creative principles.\nWaiting: Work Trip Ready's final approval, pending review of the corrected assets.\nRecords to update: NLT-045 and the creative review decision."
+          ]
+        ]
+      ]
+    },
+    {
+      "template": "Two monitors",
+      "label": "The payoff",
+      "h1": "The role and the wait agree.",
+      "h2": "Monday's start is on the record.",
+      "body": [
+        "The chat says the role owns voice, standards and creative principles."
+      ],
+      "screens": [
+        [
+          [
+            "tag",
+            "The update"
+          ],
+          [
+            "review",
+            "Ready to save to Northline Travel",
+            [
+              "NLT-045 — Brand Lead Role",
+              "Owns voice, standards and creative principles",
+              "Creative review — final approval pending the corrected assets"
+            ]
+          ],
+          [
+            "user",
+            "Confirm"
+          ],
+          [
+            "saved",
+            "Saved to Northline Travel"
+          ]
+        ],
+        [
+          [
+            "tag",
+            "Today · new chat"
+          ],
+          [
+            "user",
+            "What does the Brand Lead own, and what's waiting on them?"
+          ],
+          [
+            "got",
+            "Retrieved from Northline Travel"
+          ],
+          [
+            "ai",
+            "Interpretation of positioning, voice, brand standards and changes to approved creative principles.\nWaiting: Work Trip Ready's final approval, pending review of the corrected assets.\nRecords to update: NLT-045 and the creative review decision."
+          ]
+        ]
+      ]
+    }
+  ]
+}
