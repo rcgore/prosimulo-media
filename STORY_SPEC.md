@@ -2,7 +2,7 @@
 
 This is the one place for every rule about ProSimulo social stories. Use it whether you are Claude, Cursor or another agent. If a rule here conflicts with an older note, this file wins. Change it only with the founder's approval, and add the date.
 
-Last updated: December 14, 2026 (copy rules from the first-batch review; phone and laptop on the last two slides). Earlier: December 3, 2026 (audience and reach, six story structures, Showcase records can change to serve a story).
+Last updated: December 14, 2026 (copy rules from the first-batch review; "This example" label on slide 1; phone and laptop on the last two slides). Earlier: December 3, 2026 (audience and reach, six story structures, Showcase records can change to serve a story).
 
 ---
 
@@ -203,6 +203,38 @@ Approved December 13, 2026 for the next rebuild of the stories. Where it conflic
 3. **Phone + laptop.** Saved on the phone, used on the laptop. Use it where the story's point is that the same records reach every device, most often on slide 1.
 4. **Take a picture.** Any photo save: a label, a receipt, a delivery ticket, a permit card, a place. The background stays the same (a phone photographing papers on a table); the chat shows the actual photo.
 5. **Laptop.** Sit-down work for people without an office setup: students, writers, freelancers, homeowners doing totals, plans and comparisons.
+
+**"This example" label on slide 1 (founder, December 14, 2026):** so the reader sees the story comes from a specific Item (a database), not just a chat.
+- **Where:** on slide 1, in the left panel, directly above the headline. Keep the same gap below "Your AI. Your data. Your way." that the headline had; move everything below down to make room.
+- **Look:** brand yellow (#F2A900), left-aligned with the headline, about 24 px, no box and no shadow. It pairs with "A database you can talk to." (the label names the database; the closing line says what it is), so keep yellow for only these two lines.
+- **Three lines:** `This example:` / the Showcase Item in bold / the Showcase feature in parentheses. Use "This example:", not "This Showcase example:".
+- **Names** come from the Showcase Map (Story Code Cross-Reference):
+
+| Code | Item (line 2) | Feature (line 3) |
+|---|---|---|
+| STU | History 210 Research Paper | (Term Papers) |
+| WRI | Series Bible | (Book Writing) |
+| AGC | Fernwood Studio | (Agentic Coding) |
+| HOM, RUR | 72 Bellwether Farm Road | (Homeownership) |
+| INV | Home Furnishings | (Home Inventory) |
+| REN | Upstairs Bathroom Remodel | (Renovations) |
+| LAN | Maple Street House | (Rental Property) |
+| DEA | Elm Street 12-Unit Garden Apartments * | (Deal Analysis) |
+| BOA | 2023 Sabre 45 Salon Express | (Boats) |
+| VEH | 2021 Airstream Flying Cloud 25 * | (RVs) |
+| EQP | D5 Dozer | (Heavy Equipment) |
+| STA | Harbor Lane Studio LLC | (Business Startup) |
+| FRE | Cedar & Pine Bakery Rebrand | (Client Projects) |
+| RES | Mid-Atlantic Coffee Roasters | (Sales Pipeline) |
+| BIZ | Northline Travel | (Business Processes) |
+| AIP | Newsletter Launch Plan | (Project Planning) |
+| LIF | Family Move Spring 2027 | (Moving) |
+| FAM | Where Things Are | (Estate Records) |
+| BRD | Oak Hollow HOA Board | (HOAs & Boards) |
+| COL | Wine Collection | (Collections) |
+| HOB | Vegetable Garden Log | (Gardening) |
+
+\* Too long for one line at this size. Proposed slide-only names, pending founder approval: "Elm Street Apartments" and "2021 Airstream Trailer". Course Management (School) has no code or Item yet. Full decision, rejected placements and a mockup: Social Media Item record "Story slides — General note 1".
 
 **Phone and laptop on the last two slides (founder, December 14, 2026):** when the last two slides would show the same screen image, put one on the phone and the other on the laptop (either order). This shows that you can come back later, on any device, and get the same data. Where it applies, this rule takes precedence over the pick in `review/slide-templates.csv` for that slide.
 
