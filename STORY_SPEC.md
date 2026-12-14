@@ -2,7 +2,7 @@
 
 This is the one place for every rule about ProSimulo social stories. Use it whether you are Claude, Cursor or another agent. If a rule here conflicts with an older note, this file wins. Change it only with the founder's approval, and add the date.
 
-Last updated: December 3, 2026 (audience and reach, six story structures, Showcase records can change to serve a story).
+Last updated: December 14, 2026 (copy rules from the first-batch review; phone and laptop on the last two slides). Earlier: December 3, 2026 (audience and reach, six story structures, Showcase records can change to serve a story).
 
 ---
 
@@ -61,6 +61,12 @@ Never describe an intentional save as casual; nobody casually happens to mention
 - **Examples:** every example is a made-up Showcase Item. Say so: "In our X example, a made-up …".
 - **Advice:** no financial, legal or investment advice. Lay out the numbers; don't recommend (for example, don't suggest a rent).
 - **Personal details:** never show tenant names, contact details, tax IDs, account numbers or other personal identifiers.
+
+### Copy rules (founder, December 14, 2026; from the first-batch review)
+These apply to every line on the slides and in the posts: headlines, explainers, chat lines and post text.
+1. **Plain questions in full words.** A headline or opening line is a plain question a real person would ask, written out in full. No clipped shorthand that only makes sense if you already know the story. If it won't fit, cut words or rewrite; don't compress it into a phrase. Examples flagged in review: "Agree the rules before the dumpster" (REN-009), "Where are the points?" (STU-005), "Where did we leave work trip ready?" (BIZ-001), "Two weeks out, why these sources?" (STU-001).
+2. **The precise term, not a vague word.** Use the word a person in that field would use. Examples: "HVAC tech", not "tech" (HOM-001); "clean out", not "lid" (HOM-002); "Is the new tub left or right handed?", not "Is the drain on the right side?" (REN-001); "drinking window" for wine (COL-001); "room contents", not "the room" (INV-001). Don't use a vague noun like "box" or "platform" unless the story has already said what it is (FAM-002, STU-009, AIP-001).
+3. **One name for each thing, and the key point stated.** Call each thing by the same name all the way through a story: not "living room" on one slide and "great room" on the next (INV-002). When the story turns on a distinction, say it outright: for example, that the mattress counts as part of the bed for value or cost (INV-007).
 
 ---
 
@@ -197,6 +203,8 @@ Approved December 13, 2026 for the next rebuild of the stories. Where it conflic
 3. **Phone + laptop.** Saved on the phone, used on the laptop. Use it where the story's point is that the same records reach every device, most often on slide 1.
 4. **Take a picture.** Any photo save: a label, a receipt, a delivery ticket, a permit card, a place. The background stays the same (a phone photographing papers on a table); the chat shows the actual photo.
 5. **Laptop.** Sit-down work for people without an office setup: students, writers, freelancers, homeowners doing totals, plans and comparisons.
+
+**Phone and laptop on the last two slides (founder, December 14, 2026):** when the last two slides would show the same screen image, put one on the phone and the other on the laptop (either order). This shows that you can come back later, on any device, and get the same data. Where it applies, this rule takes precedence over the pick in `review/slide-templates.csv` for that slide.
 
 **Choosing:** choose by the storyline, slide by slide, never by silo. A story can switch templates between slides (for example laptop → take a picture → phone in hand). Pick the place where that slide's moment really happens. Each story's picks are in `review/slide-templates.csv`, locked by the founder on December 13, 2026 after a story-by-story check of slides 2–5: use them as written; do not change a pick while building a story.
 
