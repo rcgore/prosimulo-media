@@ -25,11 +25,11 @@ Footer: from GameRoom1.png, valued Oct 3, 2026. Not in the total: pendant light 
 
 The save in the hook is staged (story setup) and shows only information already in the Item.
 
-## Voiceover
-Narrator: "Your basement flooded. Now the adjuster wants a list of everything that was in it… with values." / "Except you already made one. One photo, before anything happened." / "The adjuster wants a list. Yours is already done." / "Twelve items. Seventeen thousand and fifty dollars. In seconds." / end line.
+## Voiceover (Maggie)
+Narrator (Maggie): "Your basement flooded. Now the adjuster wants a list of everything that was in it… with values." / "Except you already made one. One photo, before anything happened." / "The adjuster wants a list. Yours is already done." / "Twelve items. Seventeen thousand and fifty dollars. In seconds." / end line.
 Homeowner (second voice): "Save this photo and a list of items to my Home Furnishings Item."
 
 ## Build notes
 Keyframes and camera moves made in Runway (photorealistic); the real GameRoom1.png is shown in the viewfinder. Logo, wordmark, captions, phone chat and laptop screen are composited from the official brand files, never generated.
 
-Pronunciation: the closing line is voiced from the respelling "Pro Simmulo" (the Educational Stories TTS rule) so the narrator says the brand correctly; on screen it is always "ProSimulo".
+Voice: the whole narration is Maggie, the voice of the Educational Stories videos V1–V4 (Runway preset "Maggie", eleven_v4). Her closing "ProSimulo." is cut from the approved V1 closing clip (maggie-close.mp3); "A database you can talk to." is a new take in her voice.

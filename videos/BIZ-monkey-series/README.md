@@ -20,7 +20,7 @@ Version shared December 17, 2026. Share page: https://claude.ai/artifact/5BwsYPc
 - Confirm → "✓ Saved to Northline Travel"
 - Weeks later · a new chat: "Can we say 'lifetime'?" → "No. It's a 10-year limited warranty, so it can't be called lifetime."
 
-## Voiceover lines
+## Voiceover lines (Maggie)
 "But one of them… figured it out." / "Your AI. Your data. Working together… Your way." / "Save what matters. Confirm it." / "Weeks later, in a new chat… it's still there." / "Always a human in the loop… Well… mostly." / "ProSimulo. A database you can talk to."
 
 ## Build notes
@@ -28,4 +28,4 @@ Keyframes and camera moves made in Runway (photorealistic chimps); logo, wordmar
 
 Tagline note: captions use "Your AI. Your data. Your way." (STORY_SPEC); the end card uses the Educational Stories wording "Your data, your AI, your way."; the Branding Guide record has "Your Data. Your AI. Your Way."
 
-Pronunciation: the closing line is voiced from the respelling "Pro Simmulo" (the Educational Stories TTS rule) so the narrator says the brand correctly; on screen it is always "ProSimulo".
+Voice: the whole narration is Maggie, the voice of the Educational Stories videos V1–V4 (Runway preset "Maggie", eleven_v4). Her closing "ProSimulo." is cut from the approved V1 closing clip (maggie-close.mp3); "A database you can talk to." is a new take in her voice.
