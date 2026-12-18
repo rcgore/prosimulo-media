@@ -29,3 +29,5 @@ The professor's email is staged (story setup); office hours Tuesday, Room 214 co
 
 ## Build notes
 Keyframes and camera moves made in Runway (photorealistic); logo, wordmark, captions, phone email and laptop screen composited from the official brand files, never generated.
+
+Pronunciation: the closing line is voiced from the respelling "Pro Simmulo" (the Educational Stories TTS rule) so the narrator says the brand correctly; on screen it is always "ProSimulo".

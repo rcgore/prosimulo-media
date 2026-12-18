@@ -31,3 +31,5 @@ Homeowner (second voice): "Save this photo and a list of items to my Home Furnis
 
 ## Build notes
 Keyframes and camera moves made in Runway (photorealistic); the real GameRoom1.png is shown in the viewfinder. Logo, wordmark, captions, phone chat and laptop screen are composited from the official brand files, never generated.
+
+Pronunciation: the closing line is voiced from the respelling "Pro Simmulo" (the Educational Stories TTS rule) so the narrator says the brand correctly; on screen it is always "ProSimulo".

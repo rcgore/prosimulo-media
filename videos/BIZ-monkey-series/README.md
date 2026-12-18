@@ -27,3 +27,5 @@ Version shared December 17, 2026. Share page: https://claude.ai/artifact/5BwsYPc
 Keyframes and camera moves made in Runway (photorealistic chimps); logo, wordmark, captions, laptop screens and the handwritten "monkey" are composited from the official brand files, never generated.
 
 Tagline note: captions use "Your AI. Your data. Your way." (STORY_SPEC); the end card uses the Educational Stories wording "Your data, your AI, your way."; the Branding Guide record has "Your Data. Your AI. Your Way."
+
+Pronunciation: the closing line is voiced from the respelling "Pro Simmulo" (the Educational Stories TTS rule) so the narrator says the brand correctly; on screen it is always "ProSimulo".
