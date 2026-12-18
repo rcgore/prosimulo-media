@@ -12,7 +12,7 @@ Version shared December 17, 2026. Share page: https://claude.ai/artifact/5BwsYPc
 3. Wire — the whole troop working on ProSimulo, on laptops and phones. Caption: "Your AI. Your data. / Your way."
 4. Payoff — close on the laptop screen: save, review, Confirm, then recall weeks later. Caption: "Save → Confirm → Recall / In your preferred AI model."
 5. Gag — "Always a ~~human~~ monkey in the loop": "human" is struck through and "monkey" is handwritten above it.
-6. End card — official logo; "A database you can talk to." / "Your AI. Your data. Your way." / "Save → Confirm → Recall" / the loop line.
+6. End card — the Educational Stories end card (same as V1–V4): solid Navy #123A5A, official reversed logo (brand pack v2.0.1, 07_dark_mode / 01_master_svg/prosimulo_logo_dark_bg.svg), "Your data, your AI, your way." in bold white, "prosimulo.ai" in Connector Blue #9FB6CC.
 
 ## Laptop screen (Northline Travel)
 - "Save our approved durability wording."
@@ -26,4 +26,4 @@ Version shared December 17, 2026. Share page: https://claude.ai/artifact/5BwsYPc
 ## Build notes
 Keyframes and camera moves made in Runway (photorealistic chimps); logo, wordmark, captions, laptop screens and the handwritten "monkey" are composited from the official brand files, never generated.
 
-Open item: the tagline reads "Your AI. Your data. Your way." (STORY_SPEC); the Branding Guide record has "Your Data. Your AI. Your Way."
+Tagline note: captions use "Your AI. Your data. Your way." (STORY_SPEC); the end card uses the Educational Stories wording "Your data, your AI, your way."; the Branding Guide record has "Your Data. Your AI. Your Way."

@@ -16,7 +16,7 @@ Approved version: December 17, 2026. Share page: https://claude.ai/artifact/8R91
    - Confirm tapped → "✓ Saved to Home Furnishings".
 4. Wire — flash forward to after the flood; the homeowner opens his laptop. Caption: "The adjuster wants a list. / Yours is already done."
 5. Payoff — laptop answer. Caption: "One question. / Every item and its value."
-6. End card — official logo; "A database you can talk to." / "Your AI. Your data. Your way." / "Save → Confirm → Recall".
+6. End card — the Educational Stories end card (same as V1–V4): solid Navy #123A5A, official reversed logo (brand pack v2.0.1, 07_dark_mode / 01_master_svg/prosimulo_logo_dark_bg.svg), "Your data, your AI, your way." in bold white, "prosimulo.ai" in Connector Blue #9FB6CC.
 
 ## Laptop screen (real Home Furnishings records)
 Prompt: "The basement flooded. What was in the Game Room, and what's it worth?" · Retrieved from Home Furnishings
