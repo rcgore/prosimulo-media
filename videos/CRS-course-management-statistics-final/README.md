@@ -3,7 +3,7 @@
 Storyboard: The Sting › Story Silo — Course Management. Showcase Item referenced: Statistics 101.
 Approved version: December 19, 2026.
 
-- `CRS-Course-Management-video.mp4` — 1080×1920, 54.5 s, photorealistic, Maggie voiceover, library and exam-room sound.
+- `CRS-Course-Management-video.mp4` — 1080×1920, 78.4 s, photorealistic, Maggie voiceover, library and exam-room sound.
 - `CRS-Course-Management-slide-1.png` … `-7.png` — the same piece as slides (bait, save, review card, recall, recall chart, payoff, end card).
 
 ## Screens are real recordings
@@ -21,6 +21,7 @@ Only the Confirm press and the line "✓ Saved to Statistics 101" under the card
 4. Payoff — night turns to morning in the exam hall: Maya writes calmly, he holds his head behind her. Caption: "ProSimulo & AI / kept Maya on track."
 5. End card — navy Educational Stories end card.
 
-## Voiceover (Maggie)
-"Have you been here before? The night before the final, and nothing to study from." / "Maya used ProSimulo to manage her course work, every day." / "When she got a homework problem wrong, she saved the correction." / "Review it. Confirm it." / "Weeks later, the night before the final, she just asked." / "Her homework, her notes, her own mistakes. All there to help." / "ProSimulo and AI kept Maya on track." / "ProSimulo. A database you can talk to."
+## Voiceover (Maggie) — runs through the entire video (revised December 21, 2026)
+"Have you been here before? The night before the final, and nothing to study from. Weeks of homework, scattered across a hundred chats." / "Maya used ProSimulo to manage her course work, every day." / "In October, she asked her AI to check her homework. Her answer was wrong. So she saved the correction to ProSimulo, right in Homework 9.1." / "Review it. Confirm it." / "Saved. Her mistake and the fix, in one record." / "Chat memory keeps a summary. A database keeps her actual work: every problem, every answer, every correction, exactly as she confirmed it." / "December. The night before the final, she just asked. Her AI didn't guess. It pulled up the coffee shop problem, her saved solution, and the mistake she made." / "Then it showed her why. One tail, not two. A mistake she'll never make again." / "Her homework, her notes, her own mistakes. All there to help." / "The next morning, she walked in ready. He walked in hoping." / "ProSimulo and AI kept Maya on track." / "ProSimulo. A database you can talk to."
+The real screen recordings are retimed to the narration (held frames, no content changed).
 Every spoken "ProSimulo" is her real word from the approved V1 closing clip.

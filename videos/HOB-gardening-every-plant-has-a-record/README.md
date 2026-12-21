@@ -3,7 +3,7 @@
 Storyboard: The Sting › Story Silo — HOB Gardening (Vegetable Garden Log prequel). Showcase Item referenced: Vegetable Garden Log.
 Approved version: December 20, 2026 (revised the same day: narration expanded so Maggie speaks through the whole video).
 
-- `HOB-Gardening-video.mp4` — 1080×1920, 80.8 s, photorealistic, Maggie voiceover, back yard and kitchen sound.
+- `HOB-Gardening-video.mp4` — 1080×1920, 81.1 s, photorealistic, Maggie voiceover, back yard and kitchen sound.
 - `HOB-Gardening-slide-1.png` … `-8.png` — the same piece as slides (horror, review card, saved, weekly records, recall, payoff, close, end card).
 
 ## STAGED CONTENT
@@ -22,3 +22,5 @@ Written as advertising. Every chat screen (the July 14 save, the weekly bed-phot
 Every spoken "ProSimulo" is her real word from the approved V1 closing clip.
 
 Production note: the first camera move had a brief double-figure morph mid-turn; it is removed with a hard cut from the wide shot to the over-the-shoulder shot.
+
+Correction (December 21, 2026): the closing line now correctly says "ProSimulo and AI remembered every season." The earlier splice of Maggie's real "ProSimulo" word had cut the word "and".
